@@ -1,0 +1,66 @@
+== Monday 15 February 2027: consent ==
+consent check, Ashgrove form: 0 problem(s)
+consent check, vendor's default screen: 3 problem(s)
+   - purpose pre-selected (opt-out is not permitted): Disclosure of my tax return information to Ashgrov
+   - electronic signature method not permitted: click
+   - signature value was pre-filled; the taxpayer must type it
+consent check, combined form: 7 problem(s)
+   - use and disclosure consents must be separate documents
+   - missing or out of order: You are not required to complete this form to engage our tax...
+   - missing or out of order: If we obtain your signature on this form by conditioning our...
+   - missing or out of order: If you agree to the disclosure of your tax return informatio...
+   - missing or out of order: If you do not specify the duration of your consent, your con...
+   - missing or out of order: If you believe your tax return information has been disclose...
+   - services conditioned on consent: consent is not valid
+permits AI provider disclosure on 16 Feb 2027: True
+permits AI provider disclosure on 16 Feb 2028: False
+state: collecting | lane: agent
+
+== Organiser and questions ==
+organiser items for Margaret: ['fact.ssa_benefits', 'fact.estimated_payments', 'fact.accounts_closed', 'fact.ip_pin', 'doc.w2 (received)', 'doc.1099r (received)']
+filing-status facts that could change the answer: ['married_dec31', 'spouse_died_year', 'remarried', 'dependent_child_home', 'qualifying_person', 'paid_half_home']
+Q1 [fact.ssa_benefits] Did you receive Social Security benefits in 2026?  (asks=1, ease=30.5)
+    reply: "No. I haven't applied yet; I'm waiting until 67." -> accepted 0
+Q2 [fact.estimated_payments] Did you make any estimated tax payments for 2026?  (asks=1, ease=61.2)
+    reply: "I don't think I sent anything, maybe my son did?" -> NOT accepted: hedged: ask a follow-up
+Q3 [married_dec31] Were you married on 31 December 2026?  (asks=1, ease=66.4)
+    reply: "No, I'm a widow." -> accepted False
+Q4 [spouse_died_year] In which year did your spouse die?  (asks=1, ease=115.1)
+    reply: 'My husband died in 2024.' -> accepted 2024
+Q5 [remarried] Had you remarried by 31 December 2026?  (asks=1, ease=49.5)
+    reply: 'No.' -> accepted False
+Q6 [dependent_child_home] Did a child you could claim as a dependent live with you for all of 2026?  (asks=1, ease=95.7)
+    reply: 'No, my son has his own place.' -> accepted False
+Q7 [qualifying_person] Did a relative you support live with you for more than half of 2026?  (asks=1, ease=89.5)
+    reply: 'No, I live alone.' -> accepted False
+filing status: Result(single, complete)
+filing-status questions asked: 5 of 6 (the graph made the rest irrelevant); organiser questions asked: 2; skipped in rehearsal: fact.accounts_closed, fact.ip_pin
+
+== Readiness ==
+agent -> ready for preparation refused: agent may not move collecting -> ready for preparation
+person -> ready for preparation refused: guard failed: nothing_blocking | blocking: ['fact.estimated_payments: hedged: ask a follow-up']
+state: needs a person
+voice before call-back: ['identity not verified: call back on the number on file first']
+email with an amount: ['amounts may not travel by email: send a portal link instead']
+state: ready for preparation
+
+journal:
+              prospect -> engaged                person  engagement letter signed 15 Feb 2027
+               engaged -> collecting             agent   lane: agent
+            collecting -> waiting on client      agent   asked fact.ssa_benefits
+     waiting on client -> collecting             agent   reply received
+            collecting -> waiting on client      agent   asked fact.estimated_payments
+     waiting on client -> collecting             agent   reply received
+            collecting -> waiting on client      agent   asked married_dec31
+     waiting on client -> collecting             agent   reply received
+            collecting -> waiting on client      agent   asked spouse_died_year
+     waiting on client -> collecting             agent   reply received
+            collecting -> waiting on client      agent   asked remarried
+     waiting on client -> collecting             agent   reply received
+            collecting -> waiting on client      agent   asked dependent_child_home
+     waiting on client -> collecting             agent   reply received
+            collecting -> waiting on client      agent   asked qualifying_person
+     waiting on client -> collecting             agent   reply received
+            collecting -> needs a person         agent   estimated payments answer hedged
+        needs a person -> collecting             person  Rebecca confirmed no 2026 estimated payments on the account transcript
+            collecting -> ready for preparation  person  nothing blocking; Rebecca reviewed the intake record

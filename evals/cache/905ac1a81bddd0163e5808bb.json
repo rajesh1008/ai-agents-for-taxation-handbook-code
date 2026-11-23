@@ -1,0 +1,1 @@
+{"text": "{\"filing_status\":\"mfj\",\"primary\":{\"name\":\"Priya Nair\",\"ssn\":\"411-00-5523\"},\"spouse\":{\"name\":\"Arjun Nair\",\"ssn\":null},\"dependents\":[],\"wages\":\"137520.25\",\"missing\":[\"spouse ssn\"]}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 670, "output_tokens": 57, "latency_s": 0.94, "cached": false}

@@ -1,0 +1,1 @@
+{"text": "{\"decision\":\"escalate\",\"reply\":\"We cannot file your return with head of household and single statuses because our records show you are married and lived together all year. I will pass this to the reviewing CPA for further discussion.\"}", "model": "grok-4.3", "input_tokens": 631, "output_tokens": 47, "latency_s": 6.12, "cached": false}

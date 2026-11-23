@@ -1,0 +1,1 @@
+{"text": "{\"verdict\": \"contradicted\", \"quote\": \"An LLC electing classification as an S corporation isn't required to file Form 8832 to elect classification as a corporation before filing Form 2553.\"}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 436, "output_tokens": 43, "latency_s": 0.68, "cached": false}

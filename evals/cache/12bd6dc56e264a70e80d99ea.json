@@ -1,0 +1,1 @@
+{"text": "```json\n{\n  \"form\": \"owner's 1040 Schedule C\",\n  \"due\": \"2026-04-15\"\n}\n```", "model": "claude-haiku-4-5-20251001", "input_tokens": 127, "output_tokens": 39, "latency_s": 4.26, "cached": false}

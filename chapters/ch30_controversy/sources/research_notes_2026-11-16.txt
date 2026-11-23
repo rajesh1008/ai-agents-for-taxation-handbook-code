@@ -1,0 +1,21 @@
+Recent Research notes for Chapter 30, retrieved 16 Nov 2026 IST via WebFetch/WebSearch.
+
+1. Fatemi, Kazemi, Tsitsulin, Malkan, Yim, Palowitch, Seo, Halcrow, Perozzi, 'Test of Time: A Benchmark for Evaluating LLMs on Temporal Reasoning', arXiv 2406.09170 (2024). Models evaluated: Claude-3-Sonnet, GPT-4, Gemini 1.5 Pro. Extracted verbatim:
+Categorize: We then grouped the remaining problems into seven categories, shown with examples in Table 2. Categories are formed based on the time arithmetic operations required, as follows: AddSubtract: adding or subtracting a number (corresponding to days, weeks, minutes, hours, etc.) from a date or time; Compare: comparing a number of dates/times provided in different formats chronologically; Duration: computing the difference between two dates/times; Schedule: finding mutual free spots within multiple blocked times; Timezone: involving dealing with different timezones; Trick: involving questions with slight twists; and MultiOp: involving questions where multiple of the above operations are needed.
+Table 8: LLM accuracy on the ToT-Arithmetic dataset by question type.
+
+| Category | Claude-3-Sonnet | GPT-4 | Gemini 1.5 Pro |
+| --- | --- | --- | --- |
+| AddSubtract | 58.57 | 76.28 | 71.14 |
+| Compare | 39.14 | 63.14 | 55.43 |
+| Duration | 15.00 | 16.00 | 13.50 |
+| Schedule | 29.60 | 43.60 | 40.00 |
+| Timezone | 74.00 | 88.00 | 90.00 |
+| Trick | 40.40 | 45.60 | 41.20 |
+This study examined the performance of temporal arithmetic capabilities in LLMs using the ToT-Arithmetic dataset. Results, as shown in Table 8, indicate that the models consistently excelled in Timezone questions, while struggling the most with Duration questions. This superior performance in Timezone questions could be attributed to the abundance of information about various timezones available online, compared to other question types. Scheduling and Trick questions also proved challenging for LLMs, likely due to their creative nature and requirement for deeper reasoning. In contrast, AddSubtract results were relatively strong, potentially reflecting LLMs’ optimization for mathematical reasoning and their ability to apply that knowledge to temporal reasoning tasks.
+Analysis on Duration questions. Analysis of Duration questions in the ToT-Arithmetic dataset revealed them to be the most challenging for the evaluated models. Notably, the most common error among incorrect answers was a deviation of precisely one day from the ground truth label. Specifically, when GPT-4 or Gemini 1.5 Pro erred on Duration questions, approximately $21\%$ and $25\%$ of its responses were within one day of the ground truth, respectively. This suggests that LLMs can approximate the correct calculation but often stumble in the final steps, highlighting a gap in their ability to execute complex arithmetic with precision.
+Common failure: leap year calculation. Another frequent error in ToT-Arithmetic arises when determining the number of days between two dates that span multiple years. Incorrectly accounting for leap years, which have an extra day (February 29th), often leads to inaccurate results.
+
+2. IRS, IR-2026-30, 5 March 2026, 'Dirty Dozen tax scams for 2026', https://www.irs.gov/newsroom/dirty-dozen-tax-scams-for-2026-irs-reminds-taxpayers-to-watch-out-for-dangerous-threats. Extracted verbatim (item 2):
+The IRS reminds taxpayers that it generally contacts taxpayers by mail first and does not leave urgent, threatening prerecorded messages, call to demand immediate payment, or threaten arrest. Taxpayers should not rely on AI-generated responses to complex tax questions, and they should verify any calculations or information provided by artificial intelligence.
+Item 1: IRS impersonation by email and text (phishing + smishing) ... often using alarming language and QR codes that direct taxpayers to fake IRS websites ... The IRS reported over 600 social media impersonators during fiscal year 2025.

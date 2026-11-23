@@ -1,0 +1,1 @@
+{"text": "B", "model": "grok-4.7", "input_tokens": 1409, "output_tokens": 1, "latency_s": 2.32, "cached": false, "cached_tokens": 1152, "reasoning_tokens": 198, "cost_usd": 0.002284}

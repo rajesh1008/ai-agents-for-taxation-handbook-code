@@ -1,0 +1,1 @@
+{"text": "[\n    {\"type\": \"RECIPIENT'S TIN\", \"value\": \"395-49-2351\"},\n    {\"type\": \"RECIPIENT'S name\", \"value\": \"Kavya MacLeod\"},\n    {\"type\": \"Account number\", \"value\": \"501726006387\"}\n]", "model": "qwen2.5:3b-instruct", "input_tokens": 238, "output_tokens": 79, "latency_s": 40.77, "cached": false}

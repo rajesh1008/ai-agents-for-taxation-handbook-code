@@ -1,0 +1,72 @@
+{
+  "segment": "ctc_phaseout",
+  "input": {
+    "case_id": "AG-044",
+    "tax_year": 2025,
+    "filing_status": "head_of_household",
+    "primary_age": 33,
+    "spouse_age": null,
+    "primary_blind": false,
+    "spouse_blind": false,
+    "w2s": [
+      {
+        "employer": "Circle City Software",
+        "wages": "223620.91",
+        "federal_withholding": "13417.20"
+      }
+    ],
+    "interest": [],
+    "dividends": [],
+    "dependents": [
+      {
+        "first_name": "Aria",
+        "age_at_year_end": 10,
+        "has_valid_ssn": true,
+        "months_lived_with_taxpayer": 12
+      }
+    ]
+  },
+  "gold": {
+    "wages": 223621,
+    "taxable_interest": 0,
+    "ordinary_dividends": 0,
+    "qualified_dividends": 0,
+    "total_income": 223621,
+    "agi": 223621,
+    "standard_deduction": 23625,
+    "taxable_income": 199996,
+    "tax": 39323,
+    "ctc_odc_nonrefundable": 1000,
+    "total_tax": 38323,
+    "withholding": 13417,
+    "actc_refundable": 0,
+    "total_payments": 13417,
+    "refund": 0,
+    "amount_owed": 24906
+  },
+  "trace": [
+    {
+      "step": "income",
+      "wages": "223621",
+      "interest": "0",
+      "ordinary_dividends": "0",
+      "agi": "223621",
+      "standard_deduction": "23625",
+      "taxable_income": "199996"
+    },
+    {
+      "step": "tax",
+      "method": "Tax Computation Worksheet",
+      "tax": "39323"
+    },
+    {
+      "step": "credits",
+      "qualifying_children": 1,
+      "other_dependents": 0,
+      "gross_credit": "2200",
+      "phaseout_reduction": "1200",
+      "nonrefundable": "1000",
+      "actc": "0"
+    }
+  ]
+}

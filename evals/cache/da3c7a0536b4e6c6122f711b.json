@@ -1,0 +1,1 @@
+{"text": "Namaste [[NAME_1]], thank you for providing your details and confirming that Order #178314888 has shipped.  \nA preparer will review this shortly and confirm next steps with you.", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 312, "output_tokens": 39, "latency_s": 0.58, "cached": false}

@@ -1,0 +1,548 @@
+{
+ "graph": {
+  "nodes": 58298,
+  "edges": 51082,
+  "by_type": {
+   "Entity": 2,
+   "Form": 18,
+   "Jurisdiction": 2,
+   "Line": 53,
+   "Person": 2,
+   "Provision": 58221
+  },
+  "by_relation": {
+   "CITES": 33423,
+   "FILES": 3,
+   "FLOWS_TO": 48,
+   "GOVERNED_BY": 20,
+   "HAS_LINE": 53,
+   "IN": 1,
+   "ISSUES": 1,
+   "LIMITED_BY": 9,
+   "OWNS": 2,
+   "USES_TERM": 17522
+  }
+ },
+ "dangling statute refs skipped": 2743,
+ "summary": {
+  "passages": {
+   "complete": "1/12",
+   "gold recall": 0.143,
+   "mean provisions": 5.0,
+   "mean words": 819
+  },
+  "passages+comp": {
+   "complete": "3/12",
+   "gold recall": 0.286,
+   "mean provisions": 10.3,
+   "mean words": 1614
+  },
+  "graph, forms only": {
+   "complete": "7/12",
+   "gold recall": 0.679,
+   "mean provisions": 2.2,
+   "mean words": 535
+  },
+  "graph": {
+   "complete": "8/12",
+   "gold recall": 0.714,
+   "mean provisions": 8.9,
+   "mean words": 5764
+  },
+  "graph+passages": {
+   "complete": "9/12",
+   "gold recall": 0.786,
+   "mean provisions": 13.6,
+   "mean words": 6544
+  }
+ },
+ "rows": [
+  {
+   "id": "M01",
+   "starts": [
+    "us/irc/179",
+    "1120-S:K11"
+   ],
+   "passages": {
+    "complete": false,
+    "gold_found": 0,
+    "of": 4,
+    "provisions": 5,
+    "words": 554
+   },
+   "passages+comp": {
+    "complete": false,
+    "gold_found": 1,
+    "of": 4,
+    "provisions": 13,
+    "words": 1929
+   },
+   "graph, forms only": {
+    "complete": true,
+    "gold_found": 4,
+    "of": 4,
+    "provisions": 8,
+    "words": 1994
+   },
+   "graph": {
+    "complete": true,
+    "gold_found": 4,
+    "of": 4,
+    "provisions": 37,
+    "words": 37768
+   },
+   "graph+passages": {
+    "complete": true,
+    "gold_found": 4,
+    "of": 4,
+    "provisions": 41,
+    "words": 38286
+   }
+  },
+  {
+   "id": "M02",
+   "starts": [],
+   "passages": {
+    "complete": false,
+    "gold_found": 0,
+    "of": 3,
+    "provisions": 5,
+    "words": 683
+   },
+   "passages+comp": {
+    "complete": false,
+    "gold_found": 0,
+    "of": 3,
+    "provisions": 9,
+    "words": 1061
+   },
+   "graph, forms only": {
+    "complete": false,
+    "gold_found": 0,
+    "of": 3,
+    "provisions": 0,
+    "words": 0
+   },
+   "graph": {
+    "complete": false,
+    "gold_found": 0,
+    "of": 3,
+    "provisions": 0,
+    "words": 0
+   },
+   "graph+passages": {
+    "complete": false,
+    "gold_found": 0,
+    "of": 3,
+    "provisions": 5,
+    "words": 683
+   }
+  },
+  {
+   "id": "M03",
+   "starts": [
+    "1120-S:K12a"
+   ],
+   "passages": {
+    "complete": false,
+    "gold_found": 0,
+    "of": 2,
+    "provisions": 5,
+    "words": 758
+   },
+   "passages+comp": {
+    "complete": false,
+    "gold_found": 1,
+    "of": 2,
+    "provisions": 13,
+    "words": 1942
+   },
+   "graph, forms only": {
+    "complete": true,
+    "gold_found": 2,
+    "of": 2,
+    "provisions": 3,
+    "words": 507
+   },
+   "graph": {
+    "complete": true,
+    "gold_found": 2,
+    "of": 2,
+    "provisions": 8,
+    "words": 2404
+   },
+   "graph+passages": {
+    "complete": true,
+    "gold_found": 2,
+    "of": 2,
+    "provisions": 13,
+    "words": 3162
+   }
+  },
+  {
+   "id": "M04",
+   "starts": [
+    "K-1(1120-S):16D"
+   ],
+   "passages": {
+    "complete": false,
+    "gold_found": 0,
+    "of": 2,
+    "provisions": 5,
+    "words": 1137
+   },
+   "passages+comp": {
+    "complete": false,
+    "gold_found": 0,
+    "of": 2,
+    "provisions": 12,
+    "words": 2626
+   },
+   "graph, forms only": {
+    "complete": true,
+    "gold_found": 2,
+    "of": 2,
+    "provisions": 2,
+    "words": 101
+   },
+   "graph": {
+    "complete": true,
+    "gold_found": 2,
+    "of": 2,
+    "provisions": 4,
+    "words": 1007
+   },
+   "graph+passages": {
+    "complete": true,
+    "gold_found": 2,
+    "of": 2,
+    "provisions": 9,
+    "words": 2144
+   }
+  },
+  {
+   "id": "M05",
+   "starts": [
+    "K-1(1120-S):17V"
+   ],
+   "passages": {
+    "complete": false,
+    "gold_found": 0,
+    "of": 1,
+    "provisions": 5,
+    "words": 418
+   },
+   "passages+comp": {
+    "complete": false,
+    "gold_found": 0,
+    "of": 1,
+    "provisions": 10,
+    "words": 1280
+   },
+   "graph, forms only": {
+    "complete": true,
+    "gold_found": 1,
+    "of": 1,
+    "provisions": 1,
+    "words": 87
+   },
+   "graph": {
+    "complete": true,
+    "gold_found": 1,
+    "of": 1,
+    "provisions": 6,
+    "words": 3338
+   },
+   "graph+passages": {
+    "complete": true,
+    "gold_found": 1,
+    "of": 1,
+    "provisions": 11,
+    "words": 3756
+   }
+  },
+  {
+   "id": "M06",
+   "starts": [
+    "SchC:31"
+   ],
+   "passages": {
+    "complete": false,
+    "gold_found": 0,
+    "of": 3,
+    "provisions": 5,
+    "words": 559
+   },
+   "passages+comp": {
+    "complete": false,
+    "gold_found": 0,
+    "of": 3,
+    "provisions": 8,
+    "words": 766
+   },
+   "graph, forms only": {
+    "complete": true,
+    "gold_found": 3,
+    "of": 3,
+    "provisions": 3,
+    "words": 2313
+   },
+   "graph": {
+    "complete": true,
+    "gold_found": 3,
+    "of": 3,
+    "provisions": 29,
+    "words": 14694
+   },
+   "graph+passages": {
+    "complete": true,
+    "gold_found": 3,
+    "of": 3,
+    "provisions": 34,
+    "words": 15253
+   }
+  },
+  {
+   "id": "M07",
+   "starts": [
+    "SchD:21"
+   ],
+   "passages": {
+    "complete": false,
+    "gold_found": 1,
+    "of": 2,
+    "provisions": 5,
+    "words": 887
+   },
+   "passages+comp": {
+    "complete": true,
+    "gold_found": 2,
+    "of": 2,
+    "provisions": 10,
+    "words": 1145
+   },
+   "graph, forms only": {
+    "complete": true,
+    "gold_found": 2,
+    "of": 2,
+    "provisions": 2,
+    "words": 307
+   },
+   "graph": {
+    "complete": true,
+    "gold_found": 2,
+    "of": 2,
+    "provisions": 3,
+    "words": 1142
+   },
+   "graph+passages": {
+    "complete": true,
+    "gold_found": 2,
+    "of": 2,
+    "provisions": 7,
+    "words": 1789
+   }
+  },
+  {
+   "id": "M08",
+   "starts": [
+    "W-2:10"
+   ],
+   "passages": {
+    "complete": false,
+    "gold_found": 0,
+    "of": 3,
+    "provisions": 5,
+    "words": 312
+   },
+   "passages+comp": {
+    "complete": false,
+    "gold_found": 0,
+    "of": 3,
+    "provisions": 7,
+    "words": 609
+   },
+   "graph, forms only": {
+    "complete": true,
+    "gold_found": 3,
+    "of": 3,
+    "provisions": 3,
+    "words": 448
+   },
+   "graph": {
+    "complete": true,
+    "gold_found": 3,
+    "of": 3,
+    "provisions": 9,
+    "words": 3582
+   },
+   "graph+passages": {
+    "complete": true,
+    "gold_found": 3,
+    "of": 3,
+    "provisions": 13,
+    "words": 3852
+   }
+  },
+  {
+   "id": "M09",
+   "starts": [
+    "W-2:6"
+   ],
+   "passages": {
+    "complete": false,
+    "gold_found": 0,
+    "of": 2,
+    "provisions": 5,
+    "words": 630
+   },
+   "passages+comp": {
+    "complete": false,
+    "gold_found": 0,
+    "of": 2,
+    "provisions": 12,
+    "words": 1673
+   },
+   "graph, forms only": {
+    "complete": false,
+    "gold_found": 1,
+    "of": 2,
+    "provisions": 1,
+    "words": 160
+   },
+   "graph": {
+    "complete": true,
+    "gold_found": 2,
+    "of": 2,
+    "provisions": 3,
+    "words": 603
+   },
+   "graph+passages": {
+    "complete": true,
+    "gold_found": 2,
+    "of": 2,
+    "provisions": 8,
+    "words": 1233
+   }
+  },
+  {
+   "id": "M10",
+   "starts": [
+    "8949:totals"
+   ],
+   "passages": {
+    "complete": true,
+    "gold_found": 2,
+    "of": 2,
+    "provisions": 5,
+    "words": 554
+   },
+   "passages+comp": {
+    "complete": true,
+    "gold_found": 2,
+    "of": 2,
+    "provisions": 8,
+    "words": 1114
+   },
+   "graph, forms only": {
+    "complete": false,
+    "gold_found": 1,
+    "of": 2,
+    "provisions": 4,
+    "words": 508
+   },
+   "graph": {
+    "complete": false,
+    "gold_found": 1,
+    "of": 2,
+    "provisions": 8,
+    "words": 4625
+   },
+   "graph+passages": {
+    "complete": true,
+    "gold_found": 2,
+    "of": 2,
+    "provisions": 12,
+    "words": 5030
+   }
+  },
+  {
+   "id": "M11",
+   "starts": [],
+   "passages": {
+    "complete": false,
+    "gold_found": 0,
+    "of": 2,
+    "provisions": 5,
+    "words": 2963
+   },
+   "passages+comp": {
+    "complete": false,
+    "gold_found": 0,
+    "of": 2,
+    "provisions": 12,
+    "words": 4031
+   },
+   "graph, forms only": {
+    "complete": false,
+    "gold_found": 0,
+    "of": 2,
+    "provisions": 0,
+    "words": 0
+   },
+   "graph": {
+    "complete": false,
+    "gold_found": 0,
+    "of": 2,
+    "provisions": 0,
+    "words": 0
+   },
+   "graph+passages": {
+    "complete": false,
+    "gold_found": 0,
+    "of": 2,
+    "provisions": 5,
+    "words": 2963
+   }
+  },
+  {
+   "id": "M12",
+   "starts": [],
+   "passages": {
+    "complete": false,
+    "gold_found": 1,
+    "of": 2,
+    "provisions": 5,
+    "words": 377
+   },
+   "passages+comp": {
+    "complete": true,
+    "gold_found": 2,
+    "of": 2,
+    "provisions": 10,
+    "words": 1195
+   },
+   "graph, forms only": {
+    "complete": false,
+    "gold_found": 0,
+    "of": 2,
+    "provisions": 0,
+    "words": 0
+   },
+   "graph": {
+    "complete": false,
+    "gold_found": 0,
+    "of": 2,
+    "provisions": 0,
+    "words": 0
+   },
+   "graph+passages": {
+    "complete": false,
+    "gold_found": 1,
+    "of": 2,
+    "provisions": 5,
+    "words": 377
+   }
+  }
+ ]
+}

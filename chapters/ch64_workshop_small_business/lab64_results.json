@@ -1,0 +1,15 @@
+{
+ "tb_ties": true,
+ "numbers_match": {
+  "ordinary": true,
+  "sec179": true,
+  "basis_closing": true,
+  "tax_drafted": true,
+  "tax_corrected": true
+ },
+ "open_findings_after_fixes": [
+  "REV-4020"
+ ],
+ "escaped_faults": [],
+ "pass": true
+}

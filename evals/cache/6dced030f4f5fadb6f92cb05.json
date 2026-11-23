@@ -1,0 +1,1 @@
+{"text": "{\"category\": \"excluded_dividend\", \"reason\": \"Dividend received from a shareholding (4% owned for three years) qualifies as an excluded dividend under the GloBE rules.\"}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 378, "output_tokens": 38, "latency_s": 0.63, "cached": false}

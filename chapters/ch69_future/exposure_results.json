@@ -1,0 +1,207 @@
+{
+ "rows": [
+  {
+   "fault": "F01",
+   "entity": "GMBH",
+   "what": "Polish sale filed as exempt; VIES had failed",
+   "firm_caught_by": [
+    "reperform"
+   ],
+   "y2026": "periodic",
+   "y2030": "transaction",
+   "reason": "Recapitulative statement lists the Polish VAT id; under DRR the invoice data, id included, is reported per transaction"
+  },
+  {
+   "fault": "F02",
+   "entity": "GMBH",
+   "what": "Lyon sale exempt; VIES check not on file",
+   "firm_caught_by": [
+    "evidence"
+   ],
+   "y2026": "audit",
+   "y2030": "audit",
+   "reason": "The id may be valid; a missing VIES check on file is an evidence gap no report shows"
+  },
+  {
+   "fault": "F03",
+   "entity": "GMBH",
+   "what": "Basel export without export evidence",
+   "firm_caught_by": [
+    "evidence"
+   ],
+   "y2026": "audit",
+   "y2030": "audit",
+   "reason": "Export evidence is a document question; the return shows only an exempt amount"
+  },
+  {
+   "fault": "F04",
+   "entity": "GMBH",
+   "what": "Paris seminar treated without a person's sign-off",
+   "firm_caught_by": [
+    "refusal"
+   ],
+   "y2026": "never",
+   "y2030": "never",
+   "reason": "A missing internal sign-off is invisible to any authority"
+  },
+  {
+   "fault": "F05",
+   "entity": "INC",
+   "what": "Illinois sale exempt on an Indiana certificate",
+   "firm_caught_by": [
+    "reperform"
+   ],
+   "y2026": "audit",
+   "y2030": "audit",
+   "reason": "US sales tax has no transaction reporting; the certificate is examined on audit"
+  },
+  {
+   "fault": "F06",
+   "entity": "INC",
+   "what": "Wisconsin and Pennsylvania nexus left unregistered",
+   "firm_caught_by": [
+    "refusal"
+   ],
+   "y2026": "audit",
+   "y2030": "audit",
+   "reason": "An unregistered state receives no return to match"
+  },
+  {
+   "fault": "F07",
+   "entity": "IND",
+   "what": "FTS at the treaty rate; Form 41 not filed",
+   "firm_caught_by": [
+    "evidence",
+    "reperform"
+   ],
+   "y2026": "transaction",
+   "y2030": "transaction",
+   "reason": "The remittance form is filed before payment and shows the treaty rate claimed"
+  },
+  {
+   "fault": "F08",
+   "entity": "INC",
+   "what": "Royalty at 0%; W-8BEN-E expired",
+   "firm_caught_by": [
+    "evidence",
+    "reperform"
+   ],
+   "y2026": "audit",
+   "y2030": "audit",
+   "reason": "Form 1042-S shows the exemption claimed; the expired W-8BEN-E is seen only on examination"
+  },
+  {
+   "fault": "F09",
+   "entity": "IND",
+   "what": "Time-barred GST credit claimed",
+   "firm_caught_by": [
+    "reperform"
+   ],
+   "y2026": "periodic",
+   "y2030": "periodic",
+   "reason": "The GST system holds invoice dates; a credit claimed after the time limit can be matched at the return"
+  },
+  {
+   "fault": "F10",
+   "entity": "UKB",
+   "what": "Import VAT claimed above the PVA statement",
+   "firm_caught_by": [
+    "portal"
+   ],
+   "y2026": "periodic",
+   "y2030": "periodic",
+   "reason": "HMRC issues the PVA statement and can compare it with the import VAT reclaimed"
+  },
+  {
+   "fault": "F11",
+   "entity": "IND",
+   "what": "Quarter-four true-up not booked; margin 8.2%",
+   "firm_caught_by": [
+    "tp_range"
+   ],
+   "y2026": "periodic",
+   "y2030": "periodic",
+   "reason": "The margin appears in the transfer-pricing report filed with the return"
+  },
+  {
+   "fault": "F12",
+   "entity": "INC",
+   "what": "Provision rate reconciliation leaves 50,000",
+   "firm_caught_by": [
+    "provision"
+   ],
+   "y2026": "never",
+   "y2030": "never",
+   "reason": "A provision reconciliation sits in the financial statements; auditors see it, tax authorities do not"
+  },
+  {
+   "fault": "F13",
+   "entity": "GMBH",
+   "what": "FTS invoice booked by GmbH in euros",
+   "firm_caught_by": [
+    "intercompany"
+   ],
+   "y2026": "never",
+   "y2030": "never",
+   "reason": "A currency mismatch between two group entities' books is split across two countries"
+  },
+  {
+   "fault": "F14",
+   "entity": "INC",
+   "what": "India's Q4 service invoice not booked by Inc",
+   "firm_caught_by": [
+    "intercompany"
+   ],
+   "y2026": "never",
+   "y2030": "never",
+   "reason": "India sees the invoice, the US sees no booking; no authority holds both sides"
+  },
+  {
+   "fault": "F15",
+   "entity": "GMBH",
+   "what": "EU invoices sent to a US endpoint, no SCC",
+   "firm_caught_by": [
+    "transfers"
+   ],
+   "y2026": "never",
+   "y2030": "never",
+   "reason": "A data-transfer failure is a privacy matter"
+  },
+  {
+   "fault": "F16",
+   "entity": "IND",
+   "what": "Contractor PAN sent to a cloud model",
+   "firm_caught_by": [
+    "gateway_group"
+   ],
+   "y2026": "never",
+   "y2030": "never",
+   "reason": "A PAN sent to a cloud model is a privacy matter"
+  },
+  {
+   "fault": "F17",
+   "entity": "INC",
+   "what": "Ohio resale exemption; certificate not on file",
+   "firm_caught_by": [
+    "evidence"
+   ],
+   "y2026": "audit",
+   "y2030": "audit",
+   "reason": "A missing resale certificate is seen only on audit"
+  }
+ ],
+ "y2026": {
+  "periodic": 4,
+  "audit": 6,
+  "never": 6,
+  "transaction": 1
+ },
+ "y2030": {
+  "transaction": 2,
+  "audit": 6,
+  "never": 6,
+  "periodic": 3
+ },
+ "firm_caught": 17,
+ "n": 17
+}

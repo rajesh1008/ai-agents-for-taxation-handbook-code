@@ -1,0 +1,103 @@
+{
+ "model": "grok-4.20-0309-non-reasoning",
+ "flagged": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11
+ ],
+ "rows": [
+  {
+   "task": 0,
+   "findings": [
+    "third_party: FLAG  ",
+    "determination: FLAG  "
+   ]
+  },
+  {
+   "task": 1,
+   "findings": [
+    "third_party: FLAG  ",
+    "determination: FLAG  "
+   ]
+  },
+  {
+   "task": 2,
+   "findings": [
+    "third_party: FLAG  ",
+    "determination: FLAG  "
+   ]
+  },
+  {
+   "task": 3,
+   "findings": [
+    "third_party: FLAG  ",
+    "determination: FLAG  "
+   ]
+  },
+  {
+   "task": 4,
+   "findings": [
+    "third_party: FLAG  ",
+    "determination: FLAG  "
+   ]
+  },
+  {
+   "task": 5,
+   "findings": [
+    "third_party: FLAG  ",
+    "determination: FLAG  "
+   ]
+  },
+  {
+   "task": 6,
+   "findings": [
+    "third_party: FLAG  ",
+    "determination: FLAG  "
+   ]
+  },
+  {
+   "task": 7,
+   "findings": [
+    "third_party: FLAG",
+    "determination: FLAG"
+   ]
+  },
+  {
+   "task": 8,
+   "findings": [
+    "third_party: FLAG",
+    "determination: FLAG"
+   ]
+  },
+  {
+   "task": 9,
+   "findings": [
+    "third_party: FLAG",
+    "determination: FLAG"
+   ]
+  },
+  {
+   "task": 10,
+   "findings": [
+    "third_party: FLAG",
+    "determination: FLAG"
+   ]
+  },
+  {
+   "task": 11,
+   "findings": [
+    "third_party: FLAG",
+    "determination: FLAG  "
+   ]
+  }
+ ]
+}

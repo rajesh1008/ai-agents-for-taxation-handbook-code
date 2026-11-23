@@ -1,0 +1,62 @@
+{
+ "before": {
+  "calls": 18664,
+  "total_usd": 12.928822500000868,
+  "unattributed_usd": 3.7382325000000156,
+  "unattributed_share": 0.28913944019262117,
+  "by_kind": {
+   "return": 6.130589999999844,
+   "recon": 3.059999999999779
+  },
+  "per_outcome": {
+   "recon": {
+    "units": 400,
+    "accepted": 400,
+    "model_usd": 3.059999999999779,
+    "human_usd": 0.0,
+    "per_unit": 0.007649999999999447,
+    "per_accepted": 0.007649999999999447
+   },
+   "return": {
+    "units": 1650,
+    "accepted": 1639,
+    "model_usd": 6.130589999999844,
+    "human_usd": 0.0,
+    "per_unit": 0.0037155090909089966,
+    "per_accepted": 0.003740445393532547
+   }
+  }
+ },
+ "after": {
+  "calls": 18664,
+  "total_usd": 12.928822500000868,
+  "unattributed_usd": 0.0,
+  "unattributed_share": 0.0,
+  "by_kind": {
+   "return": 6.3726974999998,
+   "recon": 3.059999999999779,
+   "eval": 2.824499999999914,
+   "staff": 0.6716249999999903
+  },
+  "per_outcome": {
+   "recon": {
+    "units": 400,
+    "accepted": 400,
+    "model_usd": 3.059999999999779,
+    "human_usd": 0.0,
+    "per_unit": 0.007649999999999447,
+    "per_accepted": 0.007649999999999447
+   },
+   "return": {
+    "units": 1650,
+    "accepted": 1639,
+    "model_usd": 6.3726974999998,
+    "human_usd": 0.0,
+    "per_unit": 0.003862240909090788,
+    "per_accepted": 0.003888161989017572
+   }
+  }
+ },
+ "gateway_would_refuse": 5480,
+ "gateway_refuses_after_fixes": 0
+}

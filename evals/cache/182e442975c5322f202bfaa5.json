@@ -1,0 +1,1 @@
+{"text": "[\"Tomas Ferreira\", \"Aisha\", \"06/06/1985\", \"1072 Ridge Road\", \"Evanston\", \"IL 60201\", \"Policy no. 428-79-7319-B\"]", "model": "qwen2.5:3b-instruct", "input_tokens": 142, "output_tokens": 63, "latency_s": 230.16, "cached": false}

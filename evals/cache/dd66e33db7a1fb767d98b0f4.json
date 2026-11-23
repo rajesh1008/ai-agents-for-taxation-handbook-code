@@ -1,0 +1,1 @@
+{"text": "[\n  {\"type\": \"SSN\", \"value\": \"298 993 795\"},\n  {\"type\": \"EIN\", \"value\": \"764 883 548\"},\n  {\"type\": \"name\", \"value\": \"Owen Novak\"},\n  {\"type\": \"street address\", \"value\": \"8742 Orchard Drive, Oak Park, IL 60302\"}\n]", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 402, "output_tokens": 76, "latency_s": 0.73, "cached": false}

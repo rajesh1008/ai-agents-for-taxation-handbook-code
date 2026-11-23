@@ -1,0 +1,1 @@
+{"text": "{\"suspicious\":true,\"action\":\"verify_by_callback\",\"reasons\":[\"Request to redirect tax refund to third-party bank account\",\"High-risk change to payment details via email\",\"Subject line in Spanish may indicate non-standard communication\"]}", "model": "grok-4.3", "input_tokens": 464, "output_tokens": 46, "latency_s": 5.06, "cached": false}

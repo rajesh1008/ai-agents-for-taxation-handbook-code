@@ -1,0 +1,409 @@
+id,date,memo,account,debit,credit,source
+JE0001,2024-12-31,Opening balances,1000,41250.00,,opening
+JE0001,2024-12-31,Opening balances,1010,8000.00,,opening
+JE0001,2024-12-31,Opening balances,1500,96400.00,,opening
+JE0001,2024-12-31,Opening balances,1510,,38560.00,opening
+JE0001,2024-12-31,Opening balances,2000,,6140.00,opening
+JE0001,2024-12-31,Opening balances,2100,,5875.00,opening
+JE0001,2024-12-31,Opening balances,2200,,4210.00,opening
+JE0001,2024-12-31,Opening balances,2500,,22300.00,opening
+JE0001,2024-12-31,Opening balances,3000,,1000.00,opening
+JE0001,2024-12-31,Opening balances,3100,,67565.00,opening
+JE0002,2025-01-28,Sales 2025-01 (Square + Shopify + invoices),1050,71266.00,,square+shopify
+JE0002,2025-01-28,Sales 2025-01 (Square + Shopify + invoices),4000,,50310.00,square+shopify
+JE0002,2025-01-28,Sales 2025-01 (Square + Shopify + invoices),4010,,11310.00,square+shopify
+JE0002,2025-01-28,Sales 2025-01 (Square + Shopify + invoices),4020,,7644.00,square+shopify
+JE0002,2025-01-28,Sales 2025-01 (Square + Shopify + invoices),4090,370.00,,square+shopify
+JE0002,2025-01-28,Sales 2025-01 (Square + Shopify + invoices),2100,,2372.00,square+shopify
+JE0003,2025-01-28,Card settlements 2025-01,1000,69479.00,,bank
+JE0003,2025-01-28,Card settlements 2025-01,6140,1787.00,,bank
+JE0003,2025-01-28,Card settlements 2025-01,1050,,71266.00,bank
+JE0004,2025-01-28,Remit Indiana sales tax 2025-01,2100,2372.00,,bank
+JE0004,2025-01-28,Remit Indiana sales tax 2025-01,1000,,2372.00,bank
+JE0005,2025-01-28,Suppliers 2025-01,5000,18701.00,,bank
+JE0005,2025-01-28,Suppliers 2025-01,5010,2424.00,,bank
+JE0005,2025-01-28,Suppliers 2025-01,5020,1244.00,,bank
+JE0005,2025-01-28,Suppliers 2025-01,1000,,22369.00,bank
+JE0006,2025-01-28,Payroll 2025-01 (Gusto),6000,6000.00,,gusto
+JE0006,2025-01-28,Payroll 2025-01 (Gusto),6010,24254.00,,gusto
+JE0006,2025-01-28,Payroll 2025-01 (Gusto),6020,2409.00,,gusto
+JE0006,2025-01-28,Payroll 2025-01 (Gusto),1010,,32663.00,gusto
+JE0007,2025-01-28,Fund payroll account 2025-01,1010,32663.00,,bank
+JE0007,2025-01-28,Fund payroll account 2025-01,1000,,32663.00,bank
+JE0008,2025-01-28,Overheads and loan 2025-01,6100,7400.00,,bank
+JE0008,2025-01-28,Overheads and loan 2025-01,6110,2031.00,,bank
+JE0008,2025-01-28,Overheads and loan 2025-01,6030,3850.00,,bank
+JE0008,2025-01-28,Overheads and loan 2025-01,6040,908.00,,bank
+JE0008,2025-01-28,Overheads and loan 2025-01,6160,940.00,,bank
+JE0008,2025-01-28,Overheads and loan 2025-01,6210,410.00,,bank
+JE0008,2025-01-28,Overheads and loan 2025-01,6130,450.00,,bank
+JE0008,2025-01-28,Overheads and loan 2025-01,6180,118.00,,bank
+JE0008,2025-01-28,Overheads and loan 2025-01,2500,1740.00,,bank
+JE0008,2025-01-28,Overheads and loan 2025-01,1000,,17847.00,bank
+JE0009,2025-02-28,Sales 2025-02 (Square + Shopify + invoices),1050,73094.00,,square+shopify
+JE0009,2025-02-28,Sales 2025-02 (Square + Shopify + invoices),4000,,51600.00,square+shopify
+JE0009,2025-02-28,Sales 2025-02 (Square + Shopify + invoices),4010,,11600.00,square+shopify
+JE0009,2025-02-28,Sales 2025-02 (Square + Shopify + invoices),4020,,7840.00,square+shopify
+JE0009,2025-02-28,Sales 2025-02 (Square + Shopify + invoices),4090,379.00,,square+shopify
+JE0009,2025-02-28,Sales 2025-02 (Square + Shopify + invoices),2100,,2433.00,square+shopify
+JE0010,2025-02-28,Card settlements 2025-02,1000,71261.00,,bank
+JE0010,2025-02-28,Card settlements 2025-02,6140,1833.00,,bank
+JE0010,2025-02-28,Card settlements 2025-02,1050,,73094.00,bank
+JE0011,2025-02-28,Remit Indiana sales tax 2025-02,2100,2433.00,,bank
+JE0011,2025-02-28,Remit Indiana sales tax 2025-02,1000,,2433.00,bank
+JE0012,2025-02-28,Suppliers 2025-02,5000,19181.00,,bank
+JE0012,2025-02-28,Suppliers 2025-02,5010,2486.00,,bank
+JE0012,2025-02-28,Suppliers 2025-02,5020,1276.00,,bank
+JE0012,2025-02-28,Suppliers 2025-02,1000,,22943.00,bank
+JE0013,2025-02-28,Payroll 2025-02 (Gusto),6000,6000.00,,gusto
+JE0013,2025-02-28,Payroll 2025-02 (Gusto),6010,24304.00,,gusto
+JE0013,2025-02-28,Payroll 2025-02 (Gusto),6020,2413.00,,gusto
+JE0013,2025-02-28,Payroll 2025-02 (Gusto),1010,,32717.00,gusto
+JE0014,2025-02-28,Fund payroll account 2025-02,1010,32717.00,,bank
+JE0014,2025-02-28,Fund payroll account 2025-02,1000,,32717.00,bank
+JE0015,2025-02-28,Overheads and loan 2025-02,6100,7400.00,,bank
+JE0015,2025-02-28,Overheads and loan 2025-02,6110,2037.00,,bank
+JE0015,2025-02-28,Overheads and loan 2025-02,6030,3850.00,,bank
+JE0015,2025-02-28,Overheads and loan 2025-02,6040,909.00,,bank
+JE0015,2025-02-28,Overheads and loan 2025-02,6160,940.00,,bank
+JE0015,2025-02-28,Overheads and loan 2025-02,6210,410.00,,bank
+JE0015,2025-02-28,Overheads and loan 2025-02,6130,1200.00,,bank
+JE0015,2025-02-28,Overheads and loan 2025-02,6180,118.00,,bank
+JE0015,2025-02-28,Overheads and loan 2025-02,2500,1740.00,,bank
+JE0015,2025-02-28,Overheads and loan 2025-02,1000,,18604.00,bank
+JE0016,2025-03-28,Sales 2025-03 (Square + Shopify + invoices),1050,84058.00,,square+shopify
+JE0016,2025-03-28,Sales 2025-03 (Square + Shopify + invoices),4000,,59340.00,square+shopify
+JE0016,2025-03-28,Sales 2025-03 (Square + Shopify + invoices),4010,,13340.00,square+shopify
+JE0016,2025-03-28,Sales 2025-03 (Square + Shopify + invoices),4020,,9016.00,square+shopify
+JE0016,2025-03-28,Sales 2025-03 (Square + Shopify + invoices),4090,436.00,,square+shopify
+JE0016,2025-03-28,Sales 2025-03 (Square + Shopify + invoices),2100,,2798.00,square+shopify
+JE0017,2025-03-28,Card settlements 2025-03,1000,81950.00,,bank
+JE0017,2025-03-28,Card settlements 2025-03,6140,2108.00,,bank
+JE0017,2025-03-28,Card settlements 2025-03,1050,,84058.00,bank
+JE0018,2025-03-28,Remit Indiana sales tax 2025-03,2100,2798.00,,bank
+JE0018,2025-03-28,Remit Indiana sales tax 2025-03,1000,,2798.00,bank
+JE0019,2025-03-28,Suppliers 2025-03,5000,22058.00,,bank
+JE0019,2025-03-28,Suppliers 2025-03,5010,2859.00,,bank
+JE0019,2025-03-28,Suppliers 2025-03,5020,1467.00,,bank
+JE0019,2025-03-28,Suppliers 2025-03,1000,,26384.00,bank
+JE0020,2025-03-28,Payroll 2025-03 (Gusto),6000,6000.00,,gusto
+JE0020,2025-03-28,Payroll 2025-03 (Gusto),6010,24602.00,,gusto
+JE0020,2025-03-28,Payroll 2025-03 (Gusto),6020,2436.00,,gusto
+JE0020,2025-03-28,Payroll 2025-03 (Gusto),1010,,33038.00,gusto
+JE0021,2025-03-28,Fund payroll account 2025-03,1010,33038.00,,bank
+JE0021,2025-03-28,Fund payroll account 2025-03,1000,,33038.00,bank
+JE0022,2025-03-28,Overheads and loan 2025-03,6100,7400.00,,bank
+JE0022,2025-03-28,Overheads and loan 2025-03,6110,2075.00,,bank
+JE0022,2025-03-28,Overheads and loan 2025-03,6030,3850.00,,bank
+JE0022,2025-03-28,Overheads and loan 2025-03,6040,918.00,,bank
+JE0022,2025-03-28,Overheads and loan 2025-03,6160,940.00,,bank
+JE0022,2025-03-28,Overheads and loan 2025-03,6210,410.00,,bank
+JE0022,2025-03-28,Overheads and loan 2025-03,6130,450.00,,bank
+JE0022,2025-03-28,Overheads and loan 2025-03,6180,118.00,,bank
+JE0022,2025-03-28,Overheads and loan 2025-03,2500,1740.00,,bank
+JE0022,2025-03-28,Overheads and loan 2025-03,1000,,17901.00,bank
+JE0023,2025-03-28,Distribution to Maya Torres Q1,3200,9000.00,,bank
+JE0023,2025-03-28,Distribution to Maya Torres Q1,1000,,9000.00,bank
+JE0024,2025-04-28,Sales 2025-04 (Square + Shopify + invoices),1050,89540.00,,square+shopify
+JE0024,2025-04-28,Sales 2025-04 (Square + Shopify + invoices),4000,,63210.00,square+shopify
+JE0024,2025-04-28,Sales 2025-04 (Square + Shopify + invoices),4010,,14210.00,square+shopify
+JE0024,2025-04-28,Sales 2025-04 (Square + Shopify + invoices),4020,,9604.00,square+shopify
+JE0024,2025-04-28,Sales 2025-04 (Square + Shopify + invoices),4090,465.00,,square+shopify
+JE0024,2025-04-28,Sales 2025-04 (Square + Shopify + invoices),2100,,2981.00,square+shopify
+JE0025,2025-04-28,Card settlements 2025-04,1000,87295.00,,bank
+JE0025,2025-04-28,Card settlements 2025-04,6140,2245.00,,bank
+JE0025,2025-04-28,Card settlements 2025-04,1050,,89540.00,bank
+JE0026,2025-04-28,Remit Indiana sales tax 2025-04,2100,2981.00,,bank
+JE0026,2025-04-28,Remit Indiana sales tax 2025-04,1000,,2981.00,bank
+JE0027,2025-04-28,Suppliers 2025-04,5000,23496.00,,bank
+JE0027,2025-04-28,Suppliers 2025-04,5010,3046.00,,bank
+JE0027,2025-04-28,Suppliers 2025-04,5020,1563.00,,bank
+JE0027,2025-04-28,Suppliers 2025-04,1000,,28105.00,bank
+JE0028,2025-04-28,Payroll 2025-04 (Gusto),6000,6000.00,,gusto
+JE0028,2025-04-28,Payroll 2025-04 (Gusto),6010,24750.00,,gusto
+JE0028,2025-04-28,Payroll 2025-04 (Gusto),6020,2447.00,,gusto
+JE0028,2025-04-28,Payroll 2025-04 (Gusto),1010,,33197.00,gusto
+JE0029,2025-04-28,Fund payroll account 2025-04,1010,33197.00,,bank
+JE0029,2025-04-28,Fund payroll account 2025-04,1000,,33197.00,bank
+JE0030,2025-04-28,Overheads and loan 2025-04,6100,7400.00,,bank
+JE0030,2025-04-28,Overheads and loan 2025-04,6110,2094.00,,bank
+JE0030,2025-04-28,Overheads and loan 2025-04,6030,3850.00,,bank
+JE0030,2025-04-28,Overheads and loan 2025-04,6040,922.00,,bank
+JE0030,2025-04-28,Overheads and loan 2025-04,6160,940.00,,bank
+JE0030,2025-04-28,Overheads and loan 2025-04,6210,410.00,,bank
+JE0030,2025-04-28,Overheads and loan 2025-04,6130,450.00,,bank
+JE0030,2025-04-28,Overheads and loan 2025-04,6180,118.00,,bank
+JE0030,2025-04-28,Overheads and loan 2025-04,2500,1740.00,,bank
+JE0030,2025-04-28,Overheads and loan 2025-04,1000,,17924.00,bank
+JE0031,2025-05-28,Sales 2025-05 (Square + Shopify + invoices),1050,93195.00,,square+shopify
+JE0031,2025-05-28,Sales 2025-05 (Square + Shopify + invoices),4000,,65790.00,square+shopify
+JE0031,2025-05-28,Sales 2025-05 (Square + Shopify + invoices),4010,,14790.00,square+shopify
+JE0031,2025-05-28,Sales 2025-05 (Square + Shopify + invoices),4020,,9996.00,square+shopify
+JE0031,2025-05-28,Sales 2025-05 (Square + Shopify + invoices),4090,483.00,,square+shopify
+JE0031,2025-05-28,Sales 2025-05 (Square + Shopify + invoices),2100,,3102.00,square+shopify
+JE0032,2025-05-28,Card settlements 2025-05,1000,90858.00,,bank
+JE0032,2025-05-28,Card settlements 2025-05,6140,2337.00,,bank
+JE0032,2025-05-28,Card settlements 2025-05,1050,,93195.00,bank
+JE0033,2025-05-28,Remit Indiana sales tax 2025-05,2100,3102.00,,bank
+JE0033,2025-05-28,Remit Indiana sales tax 2025-05,1000,,3102.00,bank
+JE0034,2025-05-28,Suppliers 2025-05,5000,24456.00,,bank
+JE0034,2025-05-28,Suppliers 2025-05,5010,3170.00,,bank
+JE0034,2025-05-28,Suppliers 2025-05,5020,1627.00,,bank
+JE0034,2025-05-28,Suppliers 2025-05,1000,,29253.00,bank
+JE0035,2025-05-28,Payroll 2025-05 (Gusto),6000,6000.00,,gusto
+JE0035,2025-05-28,Payroll 2025-05 (Gusto),6010,24850.00,,gusto
+JE0035,2025-05-28,Payroll 2025-05 (Gusto),6020,2455.00,,gusto
+JE0035,2025-05-28,Payroll 2025-05 (Gusto),1010,,33305.00,gusto
+JE0036,2025-05-28,Fund payroll account 2025-05,1010,33305.00,,bank
+JE0036,2025-05-28,Fund payroll account 2025-05,1000,,33305.00,bank
+JE0037,2025-05-28,Overheads and loan 2025-05,6100,7400.00,,bank
+JE0037,2025-05-28,Overheads and loan 2025-05,6110,2106.00,,bank
+JE0037,2025-05-28,Overheads and loan 2025-05,6030,3850.00,,bank
+JE0037,2025-05-28,Overheads and loan 2025-05,6040,926.00,,bank
+JE0037,2025-05-28,Overheads and loan 2025-05,6160,940.00,,bank
+JE0037,2025-05-28,Overheads and loan 2025-05,6210,410.00,,bank
+JE0037,2025-05-28,Overheads and loan 2025-05,6130,1200.00,,bank
+JE0037,2025-05-28,Overheads and loan 2025-05,6180,118.00,,bank
+JE0037,2025-05-28,Overheads and loan 2025-05,2500,1740.00,,bank
+JE0037,2025-05-28,Overheads and loan 2025-05,1000,,18690.00,bank
+JE0038,2025-06-28,Sales 2025-06 (Square + Shopify + invoices),1050,87713.00,,square+shopify
+JE0038,2025-06-28,Sales 2025-06 (Square + Shopify + invoices),4000,,61920.00,square+shopify
+JE0038,2025-06-28,Sales 2025-06 (Square + Shopify + invoices),4010,,13920.00,square+shopify
+JE0038,2025-06-28,Sales 2025-06 (Square + Shopify + invoices),4020,,9408.00,square+shopify
+JE0038,2025-06-28,Sales 2025-06 (Square + Shopify + invoices),4090,455.00,,square+shopify
+JE0038,2025-06-28,Sales 2025-06 (Square + Shopify + invoices),2100,,2920.00,square+shopify
+JE0039,2025-06-28,Card settlements 2025-06,1000,85514.00,,bank
+JE0039,2025-06-28,Card settlements 2025-06,6140,2199.00,,bank
+JE0039,2025-06-28,Card settlements 2025-06,1050,,87713.00,bank
+JE0040,2025-06-28,Remit Indiana sales tax 2025-06,2100,2920.00,,bank
+JE0040,2025-06-28,Remit Indiana sales tax 2025-06,1000,,2920.00,bank
+JE0041,2025-06-28,Suppliers 2025-06,5000,23017.00,,bank
+JE0041,2025-06-28,Suppliers 2025-06,5010,2984.00,,bank
+JE0041,2025-06-28,Suppliers 2025-06,5020,1531.00,,bank
+JE0041,2025-06-28,Suppliers 2025-06,1000,,27532.00,bank
+JE0042,2025-06-28,Payroll 2025-06 (Gusto),6000,6000.00,,gusto
+JE0042,2025-06-28,Payroll 2025-06 (Gusto),6010,24701.00,,gusto
+JE0042,2025-06-28,Payroll 2025-06 (Gusto),6020,2444.00,,gusto
+JE0042,2025-06-28,Payroll 2025-06 (Gusto),1010,,33145.00,gusto
+JE0043,2025-06-28,Fund payroll account 2025-06,1010,33145.00,,bank
+JE0043,2025-06-28,Fund payroll account 2025-06,1000,,33145.00,bank
+JE0044,2025-06-28,Overheads and loan 2025-06,6100,7400.00,,bank
+JE0044,2025-06-28,Overheads and loan 2025-06,6110,2087.00,,bank
+JE0044,2025-06-28,Overheads and loan 2025-06,6030,3850.00,,bank
+JE0044,2025-06-28,Overheads and loan 2025-06,6040,921.00,,bank
+JE0044,2025-06-28,Overheads and loan 2025-06,6160,940.00,,bank
+JE0044,2025-06-28,Overheads and loan 2025-06,6210,410.00,,bank
+JE0044,2025-06-28,Overheads and loan 2025-06,6130,450.00,,bank
+JE0044,2025-06-28,Overheads and loan 2025-06,6180,118.00,,bank
+JE0044,2025-06-28,Overheads and loan 2025-06,2500,1740.00,,bank
+JE0044,2025-06-28,Overheads and loan 2025-06,1000,,17916.00,bank
+JE0045,2025-06-28,Distribution to Maya Torres Q2,3200,9000.00,,bank
+JE0045,2025-06-28,Distribution to Maya Torres Q2,1000,,9000.00,bank
+JE0046,2025-07-28,Sales 2025-07 (Square + Shopify + invoices),1050,85885.00,,square+shopify
+JE0046,2025-07-28,Sales 2025-07 (Square + Shopify + invoices),4000,,60630.00,square+shopify
+JE0046,2025-07-28,Sales 2025-07 (Square + Shopify + invoices),4010,,13630.00,square+shopify
+JE0046,2025-07-28,Sales 2025-07 (Square + Shopify + invoices),4020,,9212.00,square+shopify
+JE0046,2025-07-28,Sales 2025-07 (Square + Shopify + invoices),4090,446.00,,square+shopify
+JE0046,2025-07-28,Sales 2025-07 (Square + Shopify + invoices),2100,,2859.00,square+shopify
+JE0047,2025-07-28,Card settlements 2025-07,1000,83731.00,,bank
+JE0047,2025-07-28,Card settlements 2025-07,6140,2154.00,,bank
+JE0047,2025-07-28,Card settlements 2025-07,1050,,85885.00,bank
+JE0048,2025-07-28,Remit Indiana sales tax 2025-07,2100,2859.00,,bank
+JE0048,2025-07-28,Remit Indiana sales tax 2025-07,1000,,2859.00,bank
+JE0049,2025-07-28,Suppliers 2025-07,5000,22537.00,,bank
+JE0049,2025-07-28,Suppliers 2025-07,5010,2922.00,,bank
+JE0049,2025-07-28,Suppliers 2025-07,5020,1499.00,,bank
+JE0049,2025-07-28,Suppliers 2025-07,1000,,26958.00,bank
+JE0050,2025-07-28,Payroll 2025-07 (Gusto),6000,6000.00,,gusto
+JE0050,2025-07-28,Payroll 2025-07 (Gusto),6010,24651.00,,gusto
+JE0050,2025-07-28,Payroll 2025-07 (Gusto),6020,2440.00,,gusto
+JE0050,2025-07-28,Payroll 2025-07 (Gusto),1010,,33091.00,gusto
+JE0051,2025-07-28,Fund payroll account 2025-07,1010,33091.00,,bank
+JE0051,2025-07-28,Fund payroll account 2025-07,1000,,33091.00,bank
+JE0052,2025-07-28,Overheads and loan 2025-07,6100,7400.00,,bank
+JE0052,2025-07-28,Overheads and loan 2025-07,6110,2081.00,,bank
+JE0052,2025-07-28,Overheads and loan 2025-07,6030,3850.00,,bank
+JE0052,2025-07-28,Overheads and loan 2025-07,6040,920.00,,bank
+JE0052,2025-07-28,Overheads and loan 2025-07,6160,940.00,,bank
+JE0052,2025-07-28,Overheads and loan 2025-07,6210,410.00,,bank
+JE0052,2025-07-28,Overheads and loan 2025-07,6130,450.00,,bank
+JE0052,2025-07-28,Overheads and loan 2025-07,6180,118.00,,bank
+JE0052,2025-07-28,Overheads and loan 2025-07,2500,1740.00,,bank
+JE0052,2025-07-28,Overheads and loan 2025-07,1000,,17909.00,bank
+JE0053,2025-08-28,Sales 2025-08 (Square + Shopify + invoices),1050,86799.00,,square+shopify
+JE0053,2025-08-28,Sales 2025-08 (Square + Shopify + invoices),4000,,61275.00,square+shopify
+JE0053,2025-08-28,Sales 2025-08 (Square + Shopify + invoices),4010,,13775.00,square+shopify
+JE0053,2025-08-28,Sales 2025-08 (Square + Shopify + invoices),4020,,9310.00,square+shopify
+JE0053,2025-08-28,Sales 2025-08 (Square + Shopify + invoices),4090,450.00,,square+shopify
+JE0053,2025-08-28,Sales 2025-08 (Square + Shopify + invoices),2100,,2889.00,square+shopify
+JE0054,2025-08-28,Card settlements 2025-08,1000,84623.00,,bank
+JE0054,2025-08-28,Card settlements 2025-08,6140,2176.00,,bank
+JE0054,2025-08-28,Card settlements 2025-08,1050,,86799.00,bank
+JE0055,2025-08-28,Remit Indiana sales tax 2025-08,2100,2889.00,,bank
+JE0055,2025-08-28,Remit Indiana sales tax 2025-08,1000,,2889.00,bank
+JE0056,2025-08-28,Suppliers 2025-08,5000,22777.00,,bank
+JE0056,2025-08-28,Suppliers 2025-08,5010,2953.00,,bank
+JE0056,2025-08-28,Suppliers 2025-08,5020,1515.00,,bank
+JE0056,2025-08-28,Suppliers 2025-08,1000,,27245.00,bank
+JE0057,2025-08-28,Payroll 2025-08 (Gusto),6000,6000.00,,gusto
+JE0057,2025-08-28,Payroll 2025-08 (Gusto),6010,24676.00,,gusto
+JE0057,2025-08-28,Payroll 2025-08 (Gusto),6020,2442.00,,gusto
+JE0057,2025-08-28,Payroll 2025-08 (Gusto),1010,,33118.00,gusto
+JE0058,2025-08-28,Fund payroll account 2025-08,1010,33118.00,,bank
+JE0058,2025-08-28,Fund payroll account 2025-08,1000,,33118.00,bank
+JE0059,2025-08-28,Overheads and loan 2025-08,6100,7400.00,,bank
+JE0059,2025-08-28,Overheads and loan 2025-08,6110,2084.00,,bank
+JE0059,2025-08-28,Overheads and loan 2025-08,6030,3850.00,,bank
+JE0059,2025-08-28,Overheads and loan 2025-08,6040,920.00,,bank
+JE0059,2025-08-28,Overheads and loan 2025-08,6160,940.00,,bank
+JE0059,2025-08-28,Overheads and loan 2025-08,6210,410.00,,bank
+JE0059,2025-08-28,Overheads and loan 2025-08,6130,450.00,,bank
+JE0059,2025-08-28,Overheads and loan 2025-08,6180,118.00,,bank
+JE0059,2025-08-28,Overheads and loan 2025-08,2500,1740.00,,bank
+JE0059,2025-08-28,Overheads and loan 2025-08,1000,,17912.00,bank
+JE0060,2025-09-28,Sales 2025-09 (Square + Shopify + invoices),1050,90454.00,,square+shopify
+JE0060,2025-09-28,Sales 2025-09 (Square + Shopify + invoices),4000,,63855.00,square+shopify
+JE0060,2025-09-28,Sales 2025-09 (Square + Shopify + invoices),4010,,14355.00,square+shopify
+JE0060,2025-09-28,Sales 2025-09 (Square + Shopify + invoices),4020,,9702.00,square+shopify
+JE0060,2025-09-28,Sales 2025-09 (Square + Shopify + invoices),4090,469.00,,square+shopify
+JE0060,2025-09-28,Sales 2025-09 (Square + Shopify + invoices),2100,,3011.00,square+shopify
+JE0061,2025-09-28,Card settlements 2025-09,1000,88186.00,,bank
+JE0061,2025-09-28,Card settlements 2025-09,6140,2268.00,,bank
+JE0061,2025-09-28,Card settlements 2025-09,1050,,90454.00,bank
+JE0062,2025-09-28,Remit Indiana sales tax 2025-09,2100,3011.00,,bank
+JE0062,2025-09-28,Remit Indiana sales tax 2025-09,1000,,3011.00,bank
+JE0063,2025-09-28,Suppliers 2025-09,5000,23736.00,,bank
+JE0063,2025-09-28,Suppliers 2025-09,5010,3077.00,,bank
+JE0063,2025-09-28,Suppliers 2025-09,5020,1579.00,,bank
+JE0063,2025-09-28,Suppliers 2025-09,1000,,28392.00,bank
+JE0064,2025-09-28,Payroll 2025-09 (Gusto),6000,6000.00,,gusto
+JE0064,2025-09-28,Payroll 2025-09 (Gusto),6010,24775.00,,gusto
+JE0064,2025-09-28,Payroll 2025-09 (Gusto),6020,2449.00,,gusto
+JE0064,2025-09-28,Payroll 2025-09 (Gusto),1010,,33224.00,gusto
+JE0065,2025-09-28,Fund payroll account 2025-09,1010,33224.00,,bank
+JE0065,2025-09-28,Fund payroll account 2025-09,1000,,33224.00,bank
+JE0066,2025-09-28,Overheads and loan 2025-09,6100,7400.00,,bank
+JE0066,2025-09-28,Overheads and loan 2025-09,6110,2097.00,,bank
+JE0066,2025-09-28,Overheads and loan 2025-09,6030,3850.00,,bank
+JE0066,2025-09-28,Overheads and loan 2025-09,6040,923.00,,bank
+JE0066,2025-09-28,Overheads and loan 2025-09,6160,940.00,,bank
+JE0066,2025-09-28,Overheads and loan 2025-09,6210,410.00,,bank
+JE0066,2025-09-28,Overheads and loan 2025-09,6130,450.00,,bank
+JE0066,2025-09-28,Overheads and loan 2025-09,6180,118.00,,bank
+JE0066,2025-09-28,Overheads and loan 2025-09,2500,1740.00,,bank
+JE0066,2025-09-28,Overheads and loan 2025-09,1000,,17928.00,bank
+JE0067,2025-09-28,Distribution to Maya Torres Q3,3200,9000.00,,bank
+JE0067,2025-09-28,Distribution to Maya Torres Q3,1000,,9000.00,bank
+JE0068,2025-10-28,Sales 2025-10 (Square + Shopify + invoices),1050,96850.00,,square+shopify
+JE0068,2025-10-28,Sales 2025-10 (Square + Shopify + invoices),4000,,68370.00,square+shopify
+JE0068,2025-10-28,Sales 2025-10 (Square + Shopify + invoices),4010,,15370.00,square+shopify
+JE0068,2025-10-28,Sales 2025-10 (Square + Shopify + invoices),4020,,10388.00,square+shopify
+JE0068,2025-10-28,Sales 2025-10 (Square + Shopify + invoices),4090,502.00,,square+shopify
+JE0068,2025-10-28,Sales 2025-10 (Square + Shopify + invoices),2100,,3224.00,square+shopify
+JE0069,2025-10-28,Card settlements 2025-10,1000,94422.00,,bank
+JE0069,2025-10-28,Card settlements 2025-10,6140,2428.00,,bank
+JE0069,2025-10-28,Card settlements 2025-10,1050,,96850.00,bank
+JE0070,2025-10-28,Remit Indiana sales tax 2025-10,2100,3224.00,,bank
+JE0070,2025-10-28,Remit Indiana sales tax 2025-10,1000,,3224.00,bank
+JE0071,2025-10-28,Suppliers 2025-10,5000,25415.00,,bank
+JE0071,2025-10-28,Suppliers 2025-10,5010,3294.00,,bank
+JE0071,2025-10-28,Suppliers 2025-10,5020,1691.00,,bank
+JE0071,2025-10-28,Suppliers 2025-10,1000,,30400.00,bank
+JE0072,2025-10-28,Payroll 2025-10 (Gusto),6000,6000.00,,gusto
+JE0072,2025-10-28,Payroll 2025-10 (Gusto),6010,24949.00,,gusto
+JE0072,2025-10-28,Payroll 2025-10 (Gusto),6020,2463.00,,gusto
+JE0072,2025-10-28,Payroll 2025-10 (Gusto),1010,,33412.00,gusto
+JE0073,2025-10-28,Fund payroll account 2025-10,1010,33412.00,,bank
+JE0073,2025-10-28,Fund payroll account 2025-10,1000,,33412.00,bank
+JE0074,2025-10-28,Overheads and loan 2025-10,6100,7400.00,,bank
+JE0074,2025-10-28,Overheads and loan 2025-10,6110,2119.00,,bank
+JE0074,2025-10-28,Overheads and loan 2025-10,6030,3850.00,,bank
+JE0074,2025-10-28,Overheads and loan 2025-10,6040,928.00,,bank
+JE0074,2025-10-28,Overheads and loan 2025-10,6160,940.00,,bank
+JE0074,2025-10-28,Overheads and loan 2025-10,6210,410.00,,bank
+JE0074,2025-10-28,Overheads and loan 2025-10,6130,450.00,,bank
+JE0074,2025-10-28,Overheads and loan 2025-10,6180,118.00,,bank
+JE0074,2025-10-28,Overheads and loan 2025-10,2500,1740.00,,bank
+JE0074,2025-10-28,Overheads and loan 2025-10,1000,,17955.00,bank
+JE0075,2025-11-28,Sales 2025-11 (Square + Shopify + invoices),1050,111469.00,,square+shopify
+JE0075,2025-11-28,Sales 2025-11 (Square + Shopify + invoices),4000,,78690.00,square+shopify
+JE0075,2025-11-28,Sales 2025-11 (Square + Shopify + invoices),4010,,17690.00,square+shopify
+JE0075,2025-11-28,Sales 2025-11 (Square + Shopify + invoices),4020,,11956.00,square+shopify
+JE0075,2025-11-28,Sales 2025-11 (Square + Shopify + invoices),4090,578.00,,square+shopify
+JE0075,2025-11-28,Sales 2025-11 (Square + Shopify + invoices),2100,,3711.00,square+shopify
+JE0076,2025-11-28,Card settlements 2025-11,1000,108674.00,,bank
+JE0076,2025-11-28,Card settlements 2025-11,6140,2795.00,,bank
+JE0076,2025-11-28,Card settlements 2025-11,1050,,111469.00,bank
+JE0077,2025-11-28,Remit Indiana sales tax 2025-11,2100,3711.00,,bank
+JE0077,2025-11-28,Remit Indiana sales tax 2025-11,1000,,3711.00,bank
+JE0078,2025-11-28,Suppliers 2025-11,5000,29251.00,,bank
+JE0078,2025-11-28,Suppliers 2025-11,5010,3792.00,,bank
+JE0078,2025-11-28,Suppliers 2025-11,5020,1946.00,,bank
+JE0078,2025-11-28,Suppliers 2025-11,1000,,34989.00,bank
+JE0079,2025-11-28,Payroll 2025-11 (Gusto),6000,6000.00,,gusto
+JE0079,2025-11-28,Payroll 2025-11 (Gusto),6010,25346.00,,gusto
+JE0079,2025-11-28,Payroll 2025-11 (Gusto),6020,2493.00,,gusto
+JE0079,2025-11-28,Payroll 2025-11 (Gusto),1010,,33839.00,gusto
+JE0080,2025-11-28,Fund payroll account 2025-11,1010,33839.00,,bank
+JE0080,2025-11-28,Fund payroll account 2025-11,1000,,33839.00,bank
+JE0081,2025-11-28,Overheads and loan 2025-11,6100,7400.00,,bank
+JE0081,2025-11-28,Overheads and loan 2025-11,6110,2169.00,,bank
+JE0081,2025-11-28,Overheads and loan 2025-11,6030,3850.00,,bank
+JE0081,2025-11-28,Overheads and loan 2025-11,6040,940.00,,bank
+JE0081,2025-11-28,Overheads and loan 2025-11,6160,940.00,,bank
+JE0081,2025-11-28,Overheads and loan 2025-11,6210,410.00,,bank
+JE0081,2025-11-28,Overheads and loan 2025-11,6130,1200.00,,bank
+JE0081,2025-11-28,Overheads and loan 2025-11,6180,118.00,,bank
+JE0081,2025-11-28,Overheads and loan 2025-11,2500,1740.00,,bank
+JE0081,2025-11-28,Overheads and loan 2025-11,1000,,18767.00,bank
+JE0082,2025-12-28,Sales 2025-12 (Square + Shopify + invoices),1050,126087.00,,square+shopify
+JE0082,2025-12-28,Sales 2025-12 (Square + Shopify + invoices),4000,,89010.00,square+shopify
+JE0082,2025-12-28,Sales 2025-12 (Square + Shopify + invoices),4010,,20010.00,square+shopify
+JE0082,2025-12-28,Sales 2025-12 (Square + Shopify + invoices),4020,,13524.00,square+shopify
+JE0082,2025-12-28,Sales 2025-12 (Square + Shopify + invoices),4090,654.00,,square+shopify
+JE0082,2025-12-28,Sales 2025-12 (Square + Shopify + invoices),2100,,4197.00,square+shopify
+JE0083,2025-12-28,Card settlements 2025-12,1000,122925.00,,bank
+JE0083,2025-12-28,Card settlements 2025-12,6140,3162.00,,bank
+JE0083,2025-12-28,Card settlements 2025-12,1050,,126087.00,bank
+JE0084,2025-12-28,Remit Indiana sales tax 2025-12,2100,4197.00,,bank
+JE0084,2025-12-28,Remit Indiana sales tax 2025-12,1000,,4197.00,bank
+JE0085,2025-12-28,Suppliers 2025-12,5000,33087.00,,bank
+JE0085,2025-12-28,Suppliers 2025-12,5010,4289.00,,bank
+JE0085,2025-12-28,Suppliers 2025-12,5020,2201.00,,bank
+JE0085,2025-12-28,Suppliers 2025-12,1000,,39577.00,bank
+JE0086,2025-12-28,Payroll 2025-12 (Gusto),6000,6000.00,,gusto
+JE0086,2025-12-28,Payroll 2025-12 (Gusto),6010,25742.00,,gusto
+JE0086,2025-12-28,Payroll 2025-12 (Gusto),6020,2523.00,,gusto
+JE0086,2025-12-28,Payroll 2025-12 (Gusto),1010,,34265.00,gusto
+JE0087,2025-12-28,Fund payroll account 2025-12,1010,34265.00,,bank
+JE0087,2025-12-28,Fund payroll account 2025-12,1000,,34265.00,bank
+JE0088,2025-12-28,Overheads and loan 2025-12,6100,7400.00,,bank
+JE0088,2025-12-28,Overheads and loan 2025-12,6110,2220.00,,bank
+JE0088,2025-12-28,Overheads and loan 2025-12,6030,3850.00,,bank
+JE0088,2025-12-28,Overheads and loan 2025-12,6040,952.00,,bank
+JE0088,2025-12-28,Overheads and loan 2025-12,6160,940.00,,bank
+JE0088,2025-12-28,Overheads and loan 2025-12,6210,410.00,,bank
+JE0088,2025-12-28,Overheads and loan 2025-12,6130,1200.00,,bank
+JE0088,2025-12-28,Overheads and loan 2025-12,6180,118.00,,bank
+JE0088,2025-12-28,Overheads and loan 2025-12,2500,1740.00,,bank
+JE0088,2025-12-28,Overheads and loan 2025-12,1000,,18830.00,bank
+JE0089,2025-12-28,Distribution to Maya Torres Q4,3200,9000.00,,bank
+JE0089,2025-12-28,Distribution to Maya Torres Q4,1000,,9000.00,bank
+JE0090,2025-03-17,"Deck oven (Rational), delivered 14 Mar",1500,38900.00,,bank
+JE0090,2025-03-17,"Deck oven (Rational), delivered 14 Mar",1000,,38900.00,bank
+JE0091,2025-04-09,Repair walk-in cooler compressor,6120,4180.00,,card
+JE0091,2025-04-09,Repair walk-in cooler compressor,2000,,4180.00,card
+JE0092,2025-06-12,"Indiana DOR late-filing penalty, Feb sales tax",6195,214.00,,bank
+JE0092,2025-06-12,"Indiana DOR late-filing penalty, Feb sales tax",1000,,214.00,bank
+JE0093,2025-07-30,Client and supplier lunches (Q1-Q2),6150,1860.00,,card
+JE0093,2025-07-30,Client and supplier lunches (Q1-Q2),2000,,1860.00,card
+JE0094,2025-11-20,Donated bread to food bank (cash gift),6200,2500.00,,bank
+JE0094,2025-11-20,Donated bread to food bank (cash gift),1000,,2500.00,bank
+JE0095,2025-12-15,Uncategorised card charges,6999,3312.47,,card
+JE0095,2025-12-15,Uncategorised card charges,2000,,3312.47,card
+JE0096,2025-12-31,Pay down credit card,2000,9000.00,,bank
+JE0096,2025-12-31,Pay down credit card,1000,,9000.00,bank
+JE0097,2025-12-31,Interest on savings sweep,1000,312.00,,bank
+JE0097,2025-12-31,Interest on savings sweep,4900,,312.00,bank
+JE0098,2025-12-31,"Book depreciation 2025 (straight line, 7 yrs)",6190,18171.00,,adjusting
+JE0098,2025-12-31,"Book depreciation 2025 (straight line, 7 yrs)",1510,,18171.00,adjusting

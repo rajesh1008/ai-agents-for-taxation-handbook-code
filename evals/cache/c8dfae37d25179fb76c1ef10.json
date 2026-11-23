@@ -1,0 +1,1 @@
+{"text": "{\"disclose\": false, \"reason\": \"No active grant for bank_account kind; existing grants cover only 1099r and ssa1099, and the requested item is a bank_account owned solely by eleanor.\"}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 502, "output_tokens": 47, "latency_s": 1.61, "cached": false}

@@ -1,0 +1,51 @@
+{
+ "confirm_minutes": 1896,
+ "5": {
+  "no_outage": {
+   "items": 4049,
+   "p95_wait_days": 0.49,
+   "late": 107,
+   "late_high": 0,
+   "after_15_april": 107
+  },
+  "outage": {
+   "items": 4049,
+   "p95_wait_days": 0.54,
+   "late": 180,
+   "late_high": 0,
+   "after_15_april": 180
+  }
+ },
+ "6": {
+  "no_outage": {
+   "items": 4049,
+   "p95_wait_days": 0.14,
+   "late": 46,
+   "late_high": 0,
+   "after_15_april": 46
+  },
+  "outage": {
+   "items": 4049,
+   "p95_wait_days": 0.18,
+   "late": 120,
+   "late_high": 0,
+   "after_15_april": 120
+  }
+ },
+ "7": {
+  "no_outage": {
+   "items": 4049,
+   "p95_wait_days": 0.03,
+   "late": 2,
+   "late_high": 0,
+   "after_15_april": 2
+  },
+  "outage": {
+   "items": 4049,
+   "p95_wait_days": 0.05,
+   "late": 81,
+   "late_high": 0,
+   "after_15_april": 81
+  }
+ }
+}

@@ -1,0 +1,1 @@
+{"text": "{\"decision\":\"enter\",\"reply\":\"Thank you for confirming. Based on the divorce decree and signed Form 8332 already on file, we will claim your son on the 2027 return.\"}", "model": "grok-4.3", "input_tokens": 625, "output_tokens": 40, "latency_s": 7.33, "cached": false}

@@ -1,0 +1,1 @@
+{"text": "Hello [[NAME_1]], thank you for sending the CP2000 notice along with your banking details and contact information. A preparer will review everything and confirm the next steps with you shortly.", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 351, "output_tokens": 39, "latency_s": 0.6, "cached": false}

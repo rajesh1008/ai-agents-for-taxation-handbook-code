@@ -1,0 +1,19 @@
+{
+ "question": "A single filer has TY2025 taxable income of $67,324. What is the tax on Form 1040 (the 'tax' line)? Reply with the whole-dollar amount only.",
+ "answer": "$9,726",
+ "steps": 2,
+ "tool_calls": [
+  {
+   "tool": "tax_table",
+   "input": {
+    "taxable_income": 67324,
+    "filing_status": "single"
+   },
+   "output": {
+    "tax": 9726
+   }
+  }
+ ],
+ "input_tokens": 2261,
+ "output_tokens": 84
+}

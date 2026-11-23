@@ -1,0 +1,1 @@
+{"text": "{\"category\": \"net_taxes\", \"reason\": \"Late-filing surcharge on a VAT return is a tax penalty/expense directly related to covered taxes (VAT is generally a covered tax under GloBE). It is recorded as part of net taxes expense in the accounts.\"}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 369, "output_tokens": 56, "latency_s": 0.84, "cached": false}

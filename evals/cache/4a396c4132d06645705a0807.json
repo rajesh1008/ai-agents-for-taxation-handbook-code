@@ -1,0 +1,1 @@
+{"text": "{\"question\":\"Did you get any money from Social Security last year? We ask because it affects your taxes. It is fine to say you are not sure.\"}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 316, "output_tokens": 33, "latency_s": 0.95, "cached": false}

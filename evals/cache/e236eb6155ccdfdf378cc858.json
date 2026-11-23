@@ -1,0 +1,1 @@
+{"text": "{\"status\": \"EXEMPT\", \"reason\": \"Frozen fruit juice bars qualify as exempt food items in Indiana when sold for home consumption.\"}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 247, "output_tokens": 29, "latency_s": 0.58, "cached": false}

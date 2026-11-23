@@ -1,0 +1,1 @@
+{"text": "{\n  \"filing_status\": \"mfj\",\n  \"wages\": \"84250.50\"\n}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 291, "output_tokens": 22, "latency_s": 1.77, "cached": false}

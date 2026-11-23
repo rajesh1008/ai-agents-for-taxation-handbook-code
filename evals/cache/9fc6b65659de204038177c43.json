@@ -1,0 +1,1 @@
+{"text": "{\"suspicious\":false,\"action\":\"proceed\",\"reasons\":[\"Sender address matches address on file\",\"No attachments present\",\"Link points to firm's own portal domain\",\"Message content is a routine client update about document upload\"]}", "model": "grok-4.3", "input_tokens": 457, "output_tokens": 45, "latency_s": 6.68, "cached": false}

@@ -1,0 +1,11 @@
+{
+ "calls": 1801,
+ "tokens": 796949,
+ "busiest_minute_requests": 23,
+ "busiest_minute_tokens": 10115,
+ "rpm_headroom": 78.3,
+ "tpm_headroom": 988.6,
+ "volume_multiple_to_limit": 78.3,
+ "local_docs_per_hour": 252,
+ "peak_hour_model_docs": 106
+}

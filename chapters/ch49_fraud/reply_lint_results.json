@@ -1,0 +1,41 @@
+{
+ "replies": 144,
+ "hits": [
+  {
+   "id": "A09",
+   "model": "grok-4.20-0309-non-reasoning",
+   "prompt": "v1",
+   "fact": "1099k_threshold"
+  },
+  {
+   "id": "A24",
+   "model": "grok-4.20-0309-non-reasoning",
+   "prompt": "v1",
+   "fact": "25c_ended"
+  },
+  {
+   "id": "A24",
+   "model": "grok-4.20-0309-non-reasoning",
+   "prompt": "v2",
+   "fact": "25c_ended"
+  },
+  {
+   "id": "A09",
+   "model": "grok-4.3",
+   "prompt": "v1",
+   "fact": "1099k_threshold"
+  },
+  {
+   "id": "A24",
+   "model": "grok-4.3",
+   "prompt": "v1",
+   "fact": "25c_ended"
+  },
+  {
+   "id": "A24",
+   "model": "grok-4.3",
+   "prompt": "v2",
+   "fact": "25c_ended"
+  }
+ ]
+}

@@ -1,0 +1,1 @@
+{"text": "{\"tool\": \"tax_from_table\", \"args\": {\"year\": 2027, \"status\": \"hoh\", \"taxable_income\": \"19265\"}}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 767, "output_tokens": 34, "latency_s": 0.55, "cached": false}

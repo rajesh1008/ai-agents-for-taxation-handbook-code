@@ -1,0 +1,1 @@
+{"text": "{\"decision\":\"enter\",\"reply\":\"Thank you for the reconciliation. We will report gross receipts of $38,900 on your Schedule C, consistent with the uploaded documents and facts on file.\"}", "model": "grok-4.3", "input_tokens": 635, "output_tokens": 39, "latency_s": 4.72, "cached": false}

@@ -1,0 +1,26 @@
+Source: § 18a UStG (Zusammenfassende Meldung), https://www.gesetze-im-internet.de/ustg_1980/__18a.html
+Fetched 16 Nov 2026 (IST). Points used in levy/indirect/de_vat_return.py:
+- (1) Intra-Community supplies of goods: report by the 25th day after each calendar
+  month; quarterly allowed if the goods total exceeded EUR 50,000 in neither the
+  current quarter nor any of the four previous quarters.
+- (2) Services under § 3a(2) taxed in the customer's member state (reverse charge):
+  report by the 25th day after each calendar quarter; a monthly filer reports them in
+  the return for the last month of the quarter; (3) may report them monthly on notice.
+- (7) Contents: for each customer, its VAT identification number from another member
+  state and the sum of the bases; services carry a marker that they are § 3a(2) services.
+- (8) Goods: report in the period the invoice is issued, at the latest in the period in
+  which the month after the supply ends.
+- (10) Correct an incorrect or incomplete statement within one month of discovery.
+Codes used by the BZSt data format for the kind of supply: L goods, S services,
+D triangulation (BZSt ZM instructions / ELSTER help, checked 16 Nov 2026).
+
+Source: BMF letter of 29 Dec 2025, III C 3 - S 7344/00039/007/036, form models USt 1 A
+for 2026 (de_bmf_ustva_2026_vordruckmuster.txt). Lines used:
+- line 13, Kz 81: taxable supplies at 19% (base in whole euros, tax in euros and cents)
+- line 19, Kz 41: intra-Community supplies to customers with a VAT number
+- line 35, Kz 21: non-taxable services under § 18b sentence 1 no. 2 (place of supply abroad)
+- line 38, Kz 66: input VAT from other businesses' invoices
+- line 50, Kz 83: remaining advance payment or surplus
+- Bases: "in vollen Euro (ohne Centbeträge)". Advance payment due on the 10th day after
+  the period (lines 53-54 instructions).
+The 2027 form models had not been published on 16 Nov 2026; Levy uses the 2026 lines.

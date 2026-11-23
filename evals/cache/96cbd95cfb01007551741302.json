@@ -1,0 +1,1 @@
+{"text": "[\n    {\"type\": \"UTR\", \"value\": \"58994.65528\"},\n    {\"type\": \"IBAN\", \"value\": \"GB1 1WE ST0 769 361 072 433 0\"},\n    {\"type\": \"Policy no.\", \"value\": \"463-18-9171-B\"}\n]", "model": "qwen2.5:3b-instruct", "input_tokens": 207, "output_tokens": 90, "latency_s": 201.07, "cached": false}

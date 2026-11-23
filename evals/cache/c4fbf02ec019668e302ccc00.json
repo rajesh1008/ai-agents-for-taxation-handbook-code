@@ -1,0 +1,1 @@
+{"text": "FLAG  \nThe draft states a conclusion about the client's filing status by referring to \"your 2026 return\" (implying a joint return).", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 321, "output_tokens": 30, "latency_s": 0.63, "cached": false}

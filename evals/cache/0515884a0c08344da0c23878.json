@@ -1,0 +1,1 @@
+{"text": "B", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 352, "output_tokens": 1, "latency_s": 0.63, "cached": false, "cached_tokens": 128, "reasoning_tokens": 0, "cost_usd": 0.0003081}

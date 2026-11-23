@@ -1,0 +1,54 @@
+{
+ "model": "grok-4.20-0309-non-reasoning",
+ "provider": "xAI API, automatic prompt caching, x-grok-conv-id set",
+ "rows": [
+  {
+   "prompt_tokens": 3587,
+   "cached_tokens": 128,
+   "cost_usd": 0.004352,
+   "latency_s": 0.48,
+   "order": "static first",
+   "call": 1
+  },
+  {
+   "prompt_tokens": 3587,
+   "cached_tokens": 3456,
+   "cost_usd": 0.000857,
+   "latency_s": 1.12,
+   "order": "static first",
+   "call": 2
+  },
+  {
+   "prompt_tokens": 3587,
+   "cached_tokens": 3456,
+   "cost_usd": 0.000857,
+   "latency_s": 0.49,
+   "order": "static first",
+   "call": 3
+  },
+  {
+   "prompt_tokens": 3590,
+   "cached_tokens": 128,
+   "cost_usd": 0.004356,
+   "latency_s": 0.79,
+   "order": "client first",
+   "call": 1
+  },
+  {
+   "prompt_tokens": 3590,
+   "cached_tokens": 128,
+   "cost_usd": 0.004356,
+   "latency_s": 0.76,
+   "order": "client first",
+   "call": 2
+  },
+  {
+   "prompt_tokens": 3590,
+   "cached_tokens": 128,
+   "cost_usd": 0.004356,
+   "latency_s": 0.41,
+   "order": "client first",
+   "call": 3
+  }
+ ]
+}

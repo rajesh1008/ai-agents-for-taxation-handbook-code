@@ -1,0 +1,1 @@
+{"text": "{\"suspicious\":true,\"action\":\"do_not_open\",\"reasons\":[\"No client on file for sender\",\"Unsolicited new client inquiry containing external link to documents\",\"Risk of phishing or malware via shared folder link\"]}", "model": "grok-4.3", "input_tokens": 478, "output_tokens": 44, "latency_s": 6.46, "cached": false}

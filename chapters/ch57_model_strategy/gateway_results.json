@@ -1,0 +1,43 @@
+{
+ "requests": 20000,
+ "allowed": 18759,
+ "refused": 1241,
+ "with_a_fault": 1263,
+ "clean_refused": 0,
+ "reasons": {
+  "G1 tags": 630,
+  "G2 pinned": 207,
+  "G3 approved": 416,
+  "G4 identifiers": 49,
+  "G6 residency": 78,
+  "G5 consent": 101
+ },
+ "seeded": {
+  "untagged": 630,
+  "alias": 211,
+  "unapproved": 209,
+  "identifier:spaced": 23,
+  "residency": 78,
+  "opted_out": 101,
+  "identifier:dashed": 26,
+  "identifier:bare": 22
+ },
+ "caught": {
+  "untagged": 630,
+  "alias": 211,
+  "unapproved": 209,
+  "identifier:spaced": 23,
+  "residency": 78,
+  "opted_out": 101,
+  "identifier:dashed": 26,
+  "identifier:bare": 0
+ },
+ "multi_reason": {
+  "G2 pinned + G3 approved": 198,
+  "G1 tags + G3 approved": 9,
+  "G1 tags + G2 pinned + G3 approved": 9,
+  "G1 tags + G5 consent": 6,
+  "G1 tags + G6 residency": 5,
+  "G4 identifiers + G6 residency": 1
+ }
+}

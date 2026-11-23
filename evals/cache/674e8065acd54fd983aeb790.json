@@ -1,0 +1,1 @@
+{"text": "```json\n[\n  \"*Answer.* Because the income at vest is already in W-2 wages, while the broker may report a cost basis that omits it; the sale's base must use **the fair value at vest as basis**.\"\n]\n```", "model": "claude-haiku-4-5-20251001", "input_tokens": 211, "output_tokens": 60, "latency_s": 0.68, "cached": false}

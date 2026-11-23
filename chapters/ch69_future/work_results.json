@@ -1,0 +1,54 @@
+{
+ "n": 80,
+ "decision": {
+  "agent-bounded": 26,
+  "leave": 12,
+  "code": 24,
+  "agent+human": 18
+ },
+ "worth_doing": 68,
+ "person_decides": 18,
+ "share_person_of_worth": 0.265,
+ "share_person_of_all": 0.225,
+ "by_layer": {
+  "support": {
+   "agent-bounded": 11,
+   "leave": 5,
+   "code": 1
+  },
+  "preparation": {
+   "agent-bounded": 15,
+   "code": 23,
+   "agent+human": 5,
+   "leave": 2
+  },
+  "advice": {
+   "agent+human": 9,
+   "leave": 3
+  },
+  "representation": {
+   "agent+human": 4,
+   "leave": 2
+  }
+ },
+ "person_units": [
+  "H06 Estimate withholding changes for the year",
+  "H07 Compare filing statuses for a married couple",
+  "H08 Plan education-account withdrawals",
+  "H10 Respond to an IRS notice on the taxpayer's behalf",
+  "H13 Decide whether to itemise or take the standard deduction",
+  "S07 Monitor economic nexus thresholds by state",
+  "S13 Draft the S corporation return from clean books",
+  "F07 Draft engagement letters",
+  "F08 Write tax planning memos",
+  "F09 Research a technical question with citations",
+  "F10 Prepare responses to IRS notices",
+  "E01 Quarterly tax provision calculations",
+  "E06 Monitor law changes in operating countries",
+  "E08 Withholding-tax determinations on payments",
+  "A04 Score returns for audit selection",
+  "A05 Detect identity-theft refund fraud",
+  "A07 Conduct examinations",
+  "A12 Decide penalty abatement requests"
+ ]
+}

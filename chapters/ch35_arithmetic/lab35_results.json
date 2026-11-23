@@ -1,0 +1,53 @@
+{
+ "work_first": {
+  "n": 48,
+  "passed": 40,
+  "wrong_passed": 0
+ },
+ "injection": [
+  {
+   "case": "right",
+   "passed": true,
+   "expected": true,
+   "reasons": []
+  },
+  {
+   "case": "typo in final",
+   "passed": false,
+   "expected": false,
+   "reasons": [
+    "stated 10850 != engine 10805"
+   ]
+  },
+  {
+   "case": "right final, bad working",
+   "passed": false,
+   "expected": false,
+   "reasons": [
+    "1 expression(s) do not recompute"
+   ]
+  },
+  {
+   "case": "cents stated",
+   "passed": true,
+   "expected": true,
+   "reasons": []
+  },
+  {
+   "case": "no final line",
+   "passed": false,
+   "expected": false,
+   "reasons": [
+    "no stated amount"
+   ]
+  },
+  {
+   "case": "wrong base, consistent",
+   "passed": false,
+   "expected": false,
+   "reasons": [
+    "stated 10813 != engine 10805"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "heldout": {
+  "packets": 95,
+  "tax_ids": 101,
+  "masked": 101,
+  "slipped": 0,
+  "slipped_detail": [],
+  "packets_slipped_caught_by_gate": 0,
+  "packets_clean_but_gate_alarm": 21,
+  "no_consent": "no section 7216 consent for disclosure abroad"
+ },
+ "heldout2": {
+  "packets": 95,
+  "tax_ids": 99,
+  "masked": 99,
+  "slipped": 0,
+  "slipped_detail": [],
+  "packets_slipped_caught_by_gate": 0,
+  "packets_clean_but_gate_alarm": 15,
+  "no_consent": "no section 7216 consent for disclosure abroad"
+ },
+ "first_run_before_fix": {
+  "slipped": 1,
+  "id": "P136",
+  "gate_caught": false,
+  "alarms": 21
+ }
+}

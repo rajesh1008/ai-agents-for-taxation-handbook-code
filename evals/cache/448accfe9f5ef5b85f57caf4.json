@@ -1,0 +1,1 @@
+{"text": "{\"status\": \"answered\", \"value\": 3200, \"quote\": \"Four payments of $800, April, June, September and January.\"}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 312, "output_tokens": 32, "latency_s": 0.77, "cached": false}

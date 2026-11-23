@@ -1,0 +1,47 @@
+Chapter 50 sources (checked 22 Nov 2026 IST)
+
+IRS, "Data theft information for tax professionals".
+  https://www.irs.gov/individuals/data-theft-information-for-tax-professionals
+  Report client data theft to the local IRS stakeholder liaison; liaisons
+  notify IRS-CI; "Speed is critical. If reported quickly, the IRS can take
+  steps to block fraudulent returns". Also FBI, Secret Service (if
+  directed), local police, FTC if 500 or more affected; states via FTA;
+  state attorneys general. Recommends a WISP.
+IRS Stakeholder Liaison contacts page (reviewed 17 Dec 2025).
+IRS Publication 5961 (Rev. 4-2026): notify states via StateAlert@taxadmin.org;
+  W-2 data loss to dataloss@irs.gov.
+Federation of Tax Administrators, "Report a Data Breach - For Businesses".
+  StateAlert: company name, FEIN/PTIN, brief description (ND tax page).
+
+FTC Safeguards Rule: 16 CFR 314.4(j) (notice within 30 days of discovery,
+  500+ consumers, contents (i)-(vi), law-enforcement delay); 314.2(m)
+  notification event; 314.5 effective 13 May 2024; 88 FR 77499 (13 Nov 2023):
+  unauthorised access presumed acquisition absent reliable evidence.
+  Discovery: first day known to any employee, officer or agent other than
+  the person committing the breach (314.4(j)(2)).
+
+State laws: Mintz, "State Data Security Breach Notification Laws", current
+  as of 22 Jan 2026 (saved: mintz_matrix_2026-01-22.pdf, raw.txt).
+  Indiana: residents within 45 days; AG for any breach (form); CRAs if more
+    than 1,000 (Ind. Code 24-4.9); exemption for entities complying with
+    their own GLBA/HIPAA procedures (noted, not encoded).
+  Texas: residents within 60 days; AG within 30 days if at least 250.
+  Colorado: residents 30 days after determination; AG 30 days if 500 or
+    more; CRAs if more than 1,000.
+  Florida: residents 30 days after determination; Dept of Legal Affairs
+    30 days if more than 500.
+  Washington: residents 30 days; AG 30 days if more than 500 (RCW 19.255.010).
+  California (SB 446, eff. 1 Jan 2026): residents within 30 calendar days;
+    AG within 15 calendar days after notifying residents if more than 500.
+
+GDPR Art. 33 (72 hours, where feasible) and Art. 34 (without undue delay,
+  high risk).
+DPDP Rules 2025 (G.S.R., published 13/14 Nov 2025), rule 7: Data Principals
+  and Board without delay; detailed report to Board within 72 hours. Rule 7
+  commences 18 months after publication (13 May 2027).
+DPDP Act 2023 s.17(1)(d): Chapter II (except s.8(1), 8(5)) does not apply to
+  personal data of Data Principals not within India processed in India under
+  a contract with a person outside India.
+CERT-In Directions No. 20(3)/2022-CERT-In, 28 Apr 2022, under s.70B(6) IT Act:
+  report listed incidents within 6 hours of noticing; logs 180 days.
+NIST SP 800-61 Rev. 3 (3 Apr 2025), CSF 2.0 Community Profile.

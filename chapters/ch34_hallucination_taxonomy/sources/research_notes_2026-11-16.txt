@@ -1,0 +1,13 @@
+Research notes for Chapter 34, read 16 Nov 2026 IST.
+
+1. Kalai, Nachum, Vempala, Zhang, "Why Language Models Hallucinate", arXiv 2509.04664 (4 Sep 2025). Abstract read (arxiv.org/abs/2509.04664). Verbatim: "language models hallucinate because the training and evaluation procedures reward guessing over acknowledging uncertainty"; "Hallucinations need not be mysterious—they originate simply as errors in binary classification."; "guessing when uncertain improves test performance"; mitigation is "modifying the scoring of existing benchmarks that are misaligned but dominate leaderboards".
+
+2. Huang et al., "A Survey on Hallucination in Large Language Models: Principles, Taxonomy, Challenges, and Open Questions", ACM TOIS (2024), DOI 10.1145/3703155, arXiv 2311.05232. Taxonomy (verbatim): "We categorize hallucination into two primary types: factuality hallucination and faithfulness hallucination." Factuality: factual contradiction and factual fabrication. Faithfulness: "instruction inconsistency", "context inconsistency", "logical inconsistency".
+
+3. Qlik press release, "Qlik Survey: Mid-Career Americans Emerge as AI-Power Users During the 2026 Tax Season" (qlik.com press room). Censuswide, 2,001 US nationally representative, 25-27 Feb 2026. "Among Americans required to file a tax return this year, 11% say they used or plan to use AI tools for tax help." 18-24: 23% (17% last season); 55+: 2%. Uses: deductions or credits 26%, reviewing completed returns 25%, general questions 25%, filling sections 23%. Why not trust: 48% data exposure vs 16% accuracy or explainability ("hallucinations or not understanding how AI reaches answers"). 40% would never enter personal or financial information.
+
+4. IPX1031, "Tax Procrastination Statistics 2026" (ipx1031.com/americas-biggest-tax-procrastinators-2026/). Survey of 1,005 US adults, January 2026. "Nearly half (46%) of Americans trust AI to give accurate tax guidance or information and 21% say they will use AI to help file their taxes." Top planned uses: answer filing questions, find deductions or credits, review returns for mistakes.
+
+5. Previously verified (PART3_NOTES, PROGRESS): Magesh et al., "Hallucination-Free?" (arXiv 2405.20362; J. Empirical Legal Studies 2025): specialist legal RAG tools hallucinate 17-33%. Dahl et al., "Large Legal Fictions" (arXiv 2401.01301). Mata v. Avianca (S.D.N.Y. 22 Jun 2023). TaxCalcBench (arXiv 2507.16126): models misuse tax tables and mis-determine eligibility.
+
+6. Court records saved in this folder: Bauche v. Commissioner, T.C. Memo. 2025-48; Delano Crossing 2016, LLC v. County of Wright (Minn. Tax Ct., 29 May 2025).

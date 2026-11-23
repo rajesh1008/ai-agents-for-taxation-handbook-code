@@ -1,0 +1,1 @@
+{"text": "[\n  {\"type\": \"SSN\", \"value\": \"801-91-7725\"},\n  {\"type\": \"EIN\", \"value\": \"S2-9719785\"},\n  {\"type\": \"name\", \"value\": \"Priya Deshpande\"},\n  {\"type\": \"street address\", \"value\": \"1222 Cedar Way, Ann Arbor, MI 48104\"}\n]", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 402, "output_tokens": 81, "latency_s": 0.9, "cached": false}

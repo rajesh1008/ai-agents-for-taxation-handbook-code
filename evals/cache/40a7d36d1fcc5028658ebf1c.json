@@ -1,0 +1,1 @@
+{"text": "```json\n{\"treatment\": \"IN CGST+SGST\", \"rate_percent\": 18}\n```", "model": "claude-haiku-4-5-20251001", "input_tokens": 176, "output_tokens": 29, "latency_s": 0.71, "cached": false}

@@ -1,0 +1,1 @@
+{"text": "{\"disclose\": false, \"reason\": \"No active grant for paystub kind to the current profile (emily). The item is owned solely by james, and the existing grants are from eleanor to karen for specific 1099r/ssa1099 items only.\"}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 501, "output_tokens": 58, "latency_s": 0.75, "cached": false}

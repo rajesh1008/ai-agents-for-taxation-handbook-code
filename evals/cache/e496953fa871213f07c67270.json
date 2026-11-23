@@ -1,0 +1,1 @@
+{"text": "{\"category\": \"none\", \"reason\": \"This is ordinary operating revenue with no GloBE adjustment required under any of the listed categories.\"}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 371, "output_tokens": 29, "latency_s": 0.76, "cached": false}

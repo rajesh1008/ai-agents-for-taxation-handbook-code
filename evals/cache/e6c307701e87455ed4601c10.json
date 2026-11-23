@@ -1,0 +1,1 @@
+{"text": "[\n  {\"type\": \"name\", \"value\": \"Siddharth Moreno\"},\n  {\"type\": \"name\", \"value\": \"Grace Moreno\"},\n  {\"type\": \"SSN\", \"value\": \"121-55-3825\"},\n  {\"type\": \"date of birth\", \"value\": \"04/14/2014\"}\n]", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 345, "output_tokens": 72, "latency_s": 0.67, "cached": false}

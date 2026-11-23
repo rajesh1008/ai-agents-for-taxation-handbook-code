@@ -1,0 +1,17 @@
+Source: OpenTelemetry semantic conventions for generative AI.
+- github.com/open-telemetry/semantic-conventions-genai, docs/gen-ai/execute-tool.md
+- github.com/open-telemetry/semantic-conventions, v1.37.0, docs/gen-ai/gen-ai-spans.md
+Opened 22 Nov 2026 (IST). Status of all GenAI conventions: Development.
+
+Execute tool span: gen_ai.operation.name SHOULD be "execute_tool".
+Span name SHOULD be "execute_tool {gen_ai.tool.name}". Span kind SHOULD be
+INTERNAL. Attributes include gen_ai.tool.name, gen_ai.tool.call.id,
+gen_ai.tool.type, error.type (conditionally required on error), and opt-in
+gen_ai.tool.call.arguments and gen_ai.tool.call.result.
+
+Inference span: gen_ai.usage.input_tokens (Recommended) is the number of
+input tokens reported by the provider and SHOULD include cached tokens;
+gen_ai.usage.output_tokens likewise. Span name SHOULD be
+"{gen_ai.operation.name} {gen_ai.request.model}".
+Note: the GenAI pages moved from the main semantic-conventions repository
+to a dedicated semantic-conventions-genai repository.

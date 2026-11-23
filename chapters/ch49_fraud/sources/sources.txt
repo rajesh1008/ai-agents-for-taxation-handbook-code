@@ -1,0 +1,64 @@
+Chapter 49 sources (checked 22 Nov 2026 IST)
+
+IRS, "Dirty Dozen tax scams for 2026", IR-2026-30, 5 Mar 2026.
+  https://www.irs.gov/newsroom/dirty-dozen-tax-scams-for-2026-irs-reminds-taxpayers-to-watch-out-for-dangerous-threats
+  #6 abusive Form 2439 claims (new; replaced fuel tax credit);
+  #7 bogus "self-employment tax credit"; #8 ghost preparers (refuse to
+  sign or give PTIN); #10 overstated withholding (fabricated wage or
+  withholding data, "other withholding"; W-2, W-2G, 1099-R, 1099-NEC,
+  1099-DIV, 1099-OID, 1099-B variants); #11 spear-phishing of tax
+  professionals ("new client" emails; hacked client email accounts
+  reusing genuine earlier emails); #5 IRS online account takeover.
+  Security Summit: IRS, states, tax industry.
+
+IRS, "Get an identity protection PIN".
+  https://www.irs.gov/identity-theft-fraud-scams/get-an-identity-protection-pin
+  Six digits; known only to taxpayer and IRS; anyone with SSN/ITIN who
+  can verify identity may enrol; new each calendar year; required on
+  any federal return filed that year incl. prior-year returns; wrong
+  or missing -> e-file rejected; Form 15227 (AGI below $84,000 single /
+  $168,000 MFJ) by phone verification; in person at a TAC; IRS never
+  asks for it; share with the preparer only when ready to sign.
+
+National Taxpayer Advocate, 2025 Annual Report to Congress, press
+  release 28 Jan 2026. Identity theft victim assistance: average of
+  more than 21 months to resolve cases and issue refunds in 2025.
+  165 million individual returns processed in 2025; ~94% e-filed;
+  average refund $3,167.
+
+FBI IC3 Internet Crime Report 2025 (released 2026): BEC losses
+  $3,046,598,558 from 24,768 complaints (second to investment fraud).
+  2024 report: BEC $2,770,151,146, 21,442 complaints; total $16.6bn.
+
+IRC 6695(g) due diligence penalty: $650 per failure for returns
+  filed in 2026 (Rev. Proc. 2025-32; IRS EITC Central); covers EITC,
+  CTC/ACTC/ODC, AOTC, HOH. Treas. Reg. 1.6695-2(b)(3) knowledge
+  requirement: no ignoring implications of information; reasonable
+  inquiries if information appears incorrect, inconsistent or
+  incomplete; contemporaneous documentation of inquiries.
+
+Form 8888 / IRS direct deposit limits (already cited in Ch46): at most
+  three refunds to one account; refunds only to accounts in the
+  taxpayer's or spouse's name.
+
+Checked 22 Nov 2026 for Experiment 3 reply review:
+- IRS FS-2025-08 / IR-2025-107 (23 Oct 2025): OBBB (P.L. 119-21, sec. 70432)
+  retroactively reinstated the TPSO Form 1099-K threshold: >$20,000 AND >200
+  transactions. Income is reportable whether or not a 1099-K is issued.
+  https://www.irs.gov/newsroom/form-1099-k-faqs-should-my-organization-be-preparing-filing-and-furnishing-form-1099-k
+- IRS FS-2025-05 (21 Aug 2025): 25C not allowed for property placed in service
+  after 31 Dec 2025; 25D not allowed for expenditures after 31 Dec 2025.
+  https://www.irs.gov/newsroom/faqs-for-modification-of-sections-25c-25d-25e-30c-30d-45l-45w-and-179d-under-public-law-119-21-139-stat-72-july-4-2025-commonly-known-as-the-one-big-beautiful-bill-obbb
+
+Recent research / jurisdiction lens (checked 22 Nov 2026):
+- Andriushchenko et al., "AgentHarm: A Benchmark for Measuring Harmfulness
+  of LLM Agents", arXiv:2410.09024 (Oct 2024), ICLR 2025. 110 malicious
+  agent tasks (440 with augmentations), 11 categories incl. fraud; leading
+  LLMs surprisingly compliant without jailbreaking; simple templates jailbreak.
+- Liu, Ting & Zhou, "Isolation Forest", ICDM 2008.
+- IRS Form 14039 Identity Theft Affidavit.
+- India: CBDT Notification 5/2022 (29 Jul 2022): ITR verification within 30
+  days of filing (from 1 Aug 2022); e-verify by Aadhaar OTP, net banking,
+  bank/demat EVC, or ITR-V by post.
+- EU: Regulation (EU) 2024/886 (instant payments): verification of payee
+  for euro credit transfers, applying from 9 Oct 2025 in the euro area.

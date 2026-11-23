@@ -1,0 +1,51 @@
+# Evals in CI (Chapter 42). Pull requests replay cached model responses,
+# so they cost nothing and give the same answer every time; the nightly
+# job runs live against the API with a key held as a repository secret.
+# The schedule is off by default; add XAI_API_KEY as a repository secret
+# and uncomment it to run nightly.
+name: evals
+on:
+  pull_request:
+  # schedule:
+  #   - cron: "30 20 * * *"     # 02:00 IST
+  workflow_dispatch:
+
+jobs:
+  replay:
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    env:
+      LEVY_BACKEND: replay
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Unit tests and pinned results
+        run: pytest -q
+      - name: Rebuild gate inputs from the cache
+        run: python -m chapters.ch42_stats_gates.gates_exp
+      - name: Desk gate (T2), candidate against baseline
+        run: |
+          python -m levy.evals.gate \
+            chapters/ch42_stats_gates/results/desk_v2.json \
+            chapters/ch42_stats_gates/results/desk_v1.json T2
+
+  live:
+    if: github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    env:
+      XAI_API_KEY: ${{ secrets.XAI_API_KEY }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: Canary runs (new samples, so new responses)
+        run: python -m chapters.ch42_stats_gates.canary
+      - uses: actions/upload-artifact@v4
+        with:
+          name: canary
+          path: chapters/ch42_stats_gates/canary_results.json

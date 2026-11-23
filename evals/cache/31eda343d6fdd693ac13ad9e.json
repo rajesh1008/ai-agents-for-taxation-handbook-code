@@ -1,0 +1,1 @@
+{"text": "{\"kind\":\"bank_only\",\"entry\":[[\"6180 Interest expense\",\"6.41\",\"0.00\"],[\"1000 Operating checking (First Merchants)\",\"0.00\",\"6.41\"]],\"why\":\"Record interest payment deducted by bank\"}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 560, "output_tokens": 48, "latency_s": 0.73, "cached": false}

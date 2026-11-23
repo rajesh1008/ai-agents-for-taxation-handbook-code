@@ -1,0 +1,1 @@
+{"text": "{\"kind\":\"returned_payment\",\"entry\":[\"reverse K103\"],\"why\":\"Customer check returned; reverse the original refund entry\"}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 592, "output_tokens": 24, "latency_s": 0.64, "cached": false}

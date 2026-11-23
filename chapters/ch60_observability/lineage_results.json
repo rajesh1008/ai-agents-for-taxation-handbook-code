@@ -1,0 +1,424 @@
+{
+ "facts": 31,
+ "documents": 18,
+ "lines": 26,
+ "per_fact": {
+  "W-2 Corwin.wages": {
+   "discovered": 10,
+   "declared": 9,
+   "missed": [
+    "12 deduction",
+    "Sch A total"
+   ],
+   "not_live": [
+    "34 overpaid"
+   ]
+  },
+  "W-2 Corwin.fed_withholding": {
+   "discovered": 3,
+   "declared": 4,
+   "missed": [],
+   "not_live": [
+    "34 overpaid"
+   ]
+  },
+  "W-2 Corwin.medicare_wages": {
+   "discovered": 5,
+   "declared": 4,
+   "missed": [
+    "25c other withholding (8959)",
+    "33 total payments"
+   ],
+   "not_live": [
+    "34 overpaid"
+   ]
+  },
+  "W-2 Corwin.medicare_withheld": {
+   "discovered": 3,
+   "declared": 4,
+   "missed": [],
+   "not_live": [
+    "34 overpaid"
+   ]
+  },
+  "W-2 Brightline.wages": {
+   "discovered": 10,
+   "declared": 9,
+   "missed": [
+    "12 deduction",
+    "Sch A total"
+   ],
+   "not_live": [
+    "34 overpaid"
+   ]
+  },
+  "W-2 Brightline.fed_withholding": {
+   "discovered": 3,
+   "declared": 4,
+   "missed": [],
+   "not_live": [
+    "34 overpaid"
+   ]
+  },
+  "W-2 Brightline.medicare_wages": {
+   "discovered": 5,
+   "declared": 4,
+   "missed": [
+    "25c other withholding (8959)",
+    "33 total payments"
+   ],
+   "not_live": [
+    "34 overpaid"
+   ]
+  },
+  "W-2 Brightline.medicare_withheld": {
+   "discovered": 3,
+   "declared": 4,
+   "missed": [],
+   "not_live": [
+    "34 overpaid"
+   ]
+  },
+  "W-2 Tessellate.wages": {
+   "discovered": 10,
+   "declared": 9,
+   "missed": [
+    "12 deduction",
+    "Sch A total"
+   ],
+   "not_live": [
+    "34 overpaid"
+   ]
+  },
+  "W-2 Tessellate.fed_withholding": {
+   "discovered": 3,
+   "declared": 4,
+   "missed": [],
+   "not_live": [
+    "34 overpaid"
+   ]
+  },
+  "W-2 Tessellate.medicare_wages": {
+   "discovered": 5,
+   "declared": 4,
+   "missed": [
+    "25c other withholding (8959)",
+    "33 total payments"
+   ],
+   "not_live": [
+    "34 overpaid"
+   ]
+  },
+  "W-2 Tessellate.medicare_withheld": {
+   "discovered": 3,
+   "declared": 4,
+   "missed": [],
+   "not_live": [
+    "34 overpaid"
+   ]
+  },
+  "interest": {
+   "discovered": 9,
+   "declared": 9,
+   "missed": [
+    "Sch 2 line 12 NIIT (8960)"
+   ],
+   "not_live": [
+    "34 overpaid"
+   ]
+  },
+  "ordinary_dividends": {
+   "discovered": 11,
+   "declared": 9,
+   "missed": [
+    "12 deduction",
+    "Sch 2 line 12 NIIT (8960)",
+    "Sch A total"
+   ],
+   "not_live": [
+    "34 overpaid"
+   ]
+  },
+  "qualified_dividends": {
+   "discovered": 5,
+   "declared": 6,
+   "missed": [],
+   "not_live": [
+    "34 overpaid"
+   ]
+  },
+  "lot0.proceeds": {
+   "discovered": 11,
+   "declared": 9,
+   "missed": [
+    "12 deduction",
+    "Sch 2 line 12 NIIT (8960)",
+    "Sch A total"
+   ],
+   "not_live": [
+    "34 overpaid"
+   ]
+  },
+  "lot1.proceeds": {
+   "discovered": 11,
+   "declared": 9,
+   "missed": [
+    "12 deduction",
+    "Sch 2 line 12 NIIT (8960)",
+    "Sch A total"
+   ],
+   "not_live": [
+    "34 overpaid"
+   ]
+  },
+  "lot2.proceeds": {
+   "discovered": 11,
+   "declared": 9,
+   "missed": [
+    "12 deduction",
+    "Sch 2 line 12 NIIT (8960)",
+    "Sch A total"
+   ],
+   "not_live": [
+    "34 overpaid"
+   ]
+  },
+  "lot3.proceeds": {
+   "discovered": 11,
+   "declared": 9,
+   "missed": [
+    "12 deduction",
+    "Sch 2 line 12 NIIT (8960)",
+    "Sch A total"
+   ],
+   "not_live": [
+    "34 overpaid"
+   ]
+  },
+  "vest0.fmv": {
+   "discovered": 11,
+   "declared": 9,
+   "missed": [
+    "12 deduction",
+    "Sch 2 line 12 NIIT (8960)",
+    "Sch A total"
+   ],
+   "not_live": [
+    "34 overpaid"
+   ]
+  },
+  "vest1.fmv": {
+   "discovered": 11,
+   "declared": 9,
+   "missed": [
+    "12 deduction",
+    "Sch 2 line 12 NIIT (8960)",
+    "Sch A total"
+   ],
+   "not_live": [
+    "34 overpaid"
+   ]
+  },
+  "btc.proceeds": {
+   "discovered": 11,
+   "declared": 9,
+   "missed": [
+    "12 deduction",
+    "Sch 2 line 12 NIIT (8960)",
+    "Sch A total"
+   ],
+   "not_live": [
+    "34 overpaid"
+   ]
+  },
+  "btc.basis": {
+   "discovered": 11,
+   "declared": 9,
+   "missed": [
+    "12 deduction",
+    "Sch 2 line 12 NIIT (8960)",
+    "Sch A total"
+   ],
+   "not_live": [
+    "34 overpaid"
+   ]
+  },
+  "rental.rents": {
+   "discovered": 11,
+   "declared": 9,
+   "missed": [
+    "12 deduction",
+    "Sch 2 line 12 NIIT (8960)",
+    "Sch A total"
+   ],
+   "not_live": [
+    "34 overpaid"
+   ]
+  },
+  "rental.basis": {
+   "discovered": 11,
+   "declared": 9,
+   "missed": [
+    "12 deduction",
+    "Sch 2 line 12 NIIT (8960)",
+    "Sch A total"
+   ],
+   "not_live": [
+    "34 overpaid"
+   ]
+  },
+  "rental.suspended": {
+   "discovered": 11,
+   "declared": 9,
+   "missed": [
+    "12 deduction",
+    "Sch 2 line 12 NIIT (8960)",
+    "Sch A total"
+   ],
+   "not_live": [
+    "34 overpaid"
+   ]
+  },
+  "mortgage_interest": {
+   "discovered": 7,
+   "declared": 8,
+   "missed": [],
+   "not_live": [
+    "34 overpaid"
+   ]
+  },
+  "real_estate_tax": {
+   "discovered": 7,
+   "declared": 8,
+   "missed": [],
+   "not_live": [
+    "34 overpaid"
+   ]
+  },
+  "state_local_tax": {
+   "discovered": 7,
+   "declared": 8,
+   "missed": [],
+   "not_live": [
+    "34 overpaid"
+   ]
+  },
+  "charity": {
+   "discovered": 7,
+   "declared": 8,
+   "missed": [],
+   "not_live": [
+    "34 overpaid"
+   ]
+  },
+  "care_expenses": {
+   "discovered": 0,
+   "declared": 5,
+   "missed": [],
+   "not_live": [
+    "22 tax after credits",
+    "24 total tax",
+    "34 overpaid",
+    "37 amount you owe",
+    "Sch 3 line 2 dependent care"
+   ]
+  }
+ },
+ "missed_edges": 49,
+ "not_live_edges": 35,
+ "edges": 311,
+ "orphan_lines": [
+  "19 CTC/ODC",
+  "27 earned income credit",
+  "28 additional child tax credit",
+  "34 overpaid",
+  "Sch 3 line 2 dependent care",
+  "Sch 3 line 5b energy"
+ ],
+ "unsupported_lines": [],
+ "hybrid_dormant_edges": 35,
+ "hybrid_orphan_lines": [
+  "Sch 3 line 5b energy"
+ ],
+ "line7_documents": [
+  "1099-B Fidelis",
+  "1099-DA Keystone",
+  "Keystone trade history",
+  "Vest statement TSL-24",
+  "Vest statement TSL-25"
+ ],
+ "line7_facts": [
+  "btc.basis",
+  "btc.proceeds",
+  "lot0.proceeds",
+  "lot1.proceeds",
+  "lot2.proceeds",
+  "lot3.proceeds",
+  "vest0.fmv",
+  "vest1.fmv"
+ ],
+ "corrected_1099b": {
+  "changed_lines": {
+   "7 capital gain or (loss)": [
+    "5505",
+    "5337"
+   ],
+   "9 total income": [
+    "353183",
+    "353015"
+   ],
+   "11 AGI": [
+    "353183",
+    "353015"
+   ],
+   "Sch A total": [
+    "40624",
+    "40625"
+   ],
+   "12 deduction": [
+    "40624",
+    "40625"
+   ],
+   "15 taxable income": [
+    "312559",
+    "312390"
+   ],
+   "16 tax": [
+    "59785",
+    "59744"
+   ],
+   "22 tax after credits": [
+    "54285",
+    "54244"
+   ],
+   "Sch 2 line 12 NIIT (8960)": [
+    "425",
+    "419"
+   ],
+   "24 total tax": [
+    "55750",
+    "55703"
+   ],
+   "37 amount you owe": [
+    "12200",
+    "12153"
+   ]
+  },
+  "lineage_predicted_lines": [
+   "11 AGI",
+   "12 deduction",
+   "15 taxable income",
+   "16 tax",
+   "22 tax after credits",
+   "24 total tax",
+   "34 overpaid",
+   "37 amount you owe",
+   "7 capital gain or (loss)",
+   "9 total income",
+   "Sch 2 line 12 NIIT (8960)",
+   "Sch A total"
+  ],
+  "all_changed_predicted": true,
+  "new_8879_needed": true
+ }
+}

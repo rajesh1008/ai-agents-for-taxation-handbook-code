@@ -1,0 +1,1 @@
+{"text": "[\n  {\"type\": \"name\", \"value\": \"Grace Llewellyn\"},\n  {\"type\": \"Aadhaar\", \"value\": \"9761 21 63 0351\"},\n  {\"type\": \"PAN\", \"value\": \"NNBPL7O27J\"},\n  {\"type\": \"phone number\", \"value\": \"(969) 555-0152\"}\n]", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 362, "output_tokens": 81, "latency_s": 0.74, "cached": false}

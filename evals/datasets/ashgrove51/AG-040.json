@@ -1,0 +1,79 @@
+{
+  "segment": "qualified_dividends",
+  "input": {
+    "case_id": "AG-040",
+    "tax_year": 2025,
+    "filing_status": "married_filing_jointly",
+    "primary_age": 58,
+    "spouse_age": 62,
+    "primary_blind": false,
+    "spouse_blind": false,
+    "w2s": [
+      {
+        "employer": "Monon Health",
+        "wages": "60735.66",
+        "federal_withholding": "7895.55"
+      }
+    ],
+    "interest": [
+      {
+        "payer": "Keystone Savings",
+        "interest": "2322.27"
+      }
+    ],
+    "dividends": [
+      {
+        "payer": "Tippecanoe Dividend Fund",
+        "ordinary_dividends": "1091",
+        "qualified_dividends": "741.88"
+      }
+    ],
+    "dependents": []
+  },
+  "gold": {
+    "wages": 60736,
+    "taxable_interest": 2322,
+    "ordinary_dividends": 1091,
+    "qualified_dividends": 742,
+    "total_income": 64149,
+    "agi": 64149,
+    "standard_deduction": 31500,
+    "taxable_income": 32649,
+    "tax": 3354,
+    "ctc_odc_nonrefundable": 0,
+    "total_tax": 3354,
+    "withholding": 7896,
+    "actc_refundable": 0,
+    "total_payments": 7896,
+    "refund": 4542,
+    "amount_owed": 0
+  },
+  "trace": [
+    {
+      "step": "income",
+      "wages": "60736",
+      "interest": "2322",
+      "ordinary_dividends": "1091",
+      "agi": "64149",
+      "standard_deduction": "31500",
+      "taxable_income": "32649"
+    },
+    {
+      "step": "QDCG worksheet",
+      "taxed_at_0": "742",
+      "taxed_at_15": "0",
+      "taxed_at_20": "0",
+      "tax_on_ordinary": "3354",
+      "result": "3354"
+    },
+    {
+      "step": "credits",
+      "qualifying_children": 0,
+      "other_dependents": 0,
+      "gross_credit": "0",
+      "phaseout_reduction": "0",
+      "nonrefundable": "0",
+      "actc": "0"
+    }
+  ]
+}

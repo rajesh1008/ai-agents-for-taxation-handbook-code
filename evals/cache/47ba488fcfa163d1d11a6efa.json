@@ -1,0 +1,1 @@
+{"text": "{\"category\": \"none\", \"reason\": \"Real property tax (Grundsteuer) is a non-income tax and does not fall under any of the defined GloBE adjustment categories (it is neither a covered tax nor one of the specific items listed in Art. 16(1)).\"}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 833, "output_tokens": 60, "latency_s": 0.93, "cached": false}

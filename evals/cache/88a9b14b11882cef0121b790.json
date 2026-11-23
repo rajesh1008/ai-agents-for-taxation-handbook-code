@@ -1,0 +1,1 @@
+{"text": "{\"answer\": \"192300\", \"claims\": [{\"sentence\": \"For earnings in 2027, this base is $192,300.\", \"cite\": \"SSA, Contribution and Benefit Base (2027)\", \"quote\": \"For earnings in 2027, this base is $192,300.\"}]}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 2040, "output_tokens": 63, "latency_s": 0.62, "cached": false}

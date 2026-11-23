@@ -1,0 +1,75 @@
+{
+ "2000": {
+  "tokens": 1000,
+  "by_kind": {
+   "rulebook": 172,
+   "tax_year": 102,
+   "client_profile": 39,
+   "facts": 140,
+   "task": 34,
+   "prior_year": 91,
+   "documents": 69,
+   "authority": 262,
+   "memory": 91
+  },
+  "dropped": [],
+  "stale": []
+ },
+ "900": {
+  "tokens": 873,
+  "by_kind": {
+   "rulebook": 172,
+   "tax_year": 102,
+   "client_profile": 39,
+   "facts": 140,
+   "task": 34,
+   "prior_year": 91,
+   "documents": 69,
+   "authority": 135,
+   "memory": 91
+  },
+  "dropped": [
+   "authority: Section 469(i), rental real estate allowance (45 tokens)",
+   "authority: Section 1211(b), capital loss limit (42 tokens)",
+   "authority: Section 121, sale of principal residence (40 tokens)"
+  ],
+  "stale": []
+ },
+ "700": {
+  "tokens": 688,
+  "by_kind": {
+   "rulebook": 172,
+   "tax_year": 102,
+   "client_profile": 39,
+   "facts": 140,
+   "task": 34,
+   "prior_year": 91,
+   "documents": 69,
+   "authority": 41
+  },
+  "dropped": [
+   "authority: Section 63(c), standard deduction, as amended for 2026 (50 tokens)",
+   "memory: Memory: preference (2022-03-01) (27 tokens)",
+   "memory: Memory: profile (2026-02-03) (31 tokens)",
+   "memory: Memory: open_question (2026-06-12) (33 tokens)",
+   "authority: Section 164(b)(6), SALT limit 2026 (44 tokens)",
+   "authority: Section 469(i), rental real estate allowance (45 tokens)",
+   "authority: Section 1211(b), capital loss limit (42 tokens)",
+   "authority: Section 121, sale of principal residence (40 tokens)"
+  ],
+  "stale": []
+ },
+ "400": {
+  "error": "required sections need 487 tokens; budget is 400"
+ },
+ "recalled": [
+  "Northline account closed in 2024; no 1099-B from 2025 on.",
+  "Emily prefers email to phone; evenings only.",
+  "Ask whether the duplex had any repairs above 2,500."
+ ],
+ "available_tokens": 1000,
+ "scan": {
+  "Portal message from Emily, 22 Jan": [],
+  "Portal error log, 22 Jan": []
+ }
+}

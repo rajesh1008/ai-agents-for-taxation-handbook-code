@@ -1,0 +1,1 @@
+{"text": "{\n  \"filing_status\": \"mfj\",\n  \"wages\": 19400,\n  \"taxable_interest\": 2005,\n  \"ordinary_dividends\": 172,\n  \"qualified_dividends\": 137,\n  \"age65_or_blind_boxes\": 2,\n  \"can_be_claimed_as_dependent\": true\n}", "model": "qwen3-1.7b-q4_k_m", "input_tokens": 343, "output_tokens": 86, "latency_s": 11.85, "cached": false}

@@ -1,0 +1,1 @@
+{"text": "```json\n[\n  \"*Answer.* It **constrains shape and type**, not truth; a fabricated number fits a number field.\",\n  \"*Answer.* **The less of the job the model does**, the smaller the model can be; measure each job against its evaluation.\"\n]\n```", "model": "claude-haiku-4-5-20251001", "input_tokens": 222, "output_tokens": 67, "latency_s": 0.66, "cached": false}

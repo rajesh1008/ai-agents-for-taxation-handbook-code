@@ -1,0 +1,77 @@
+{
+  "segment": "other_dependents",
+  "input": {
+    "case_id": "AG-045",
+    "tax_year": 2025,
+    "filing_status": "married_filing_jointly",
+    "primary_age": 42,
+    "spouse_age": 40,
+    "primary_blind": false,
+    "spouse_blind": false,
+    "w2s": [
+      {
+        "employer": "Broad Ripple Media",
+        "wages": "45055.75",
+        "federal_withholding": "5857.15"
+      },
+      {
+        "employer": "Circle City Software",
+        "wages": "20242.64",
+        "federal_withholding": "607.26"
+      }
+    ],
+    "interest": [],
+    "dividends": [],
+    "dependents": [
+      {
+        "first_name": "Nora",
+        "age_at_year_end": 19,
+        "has_valid_ssn": true,
+        "months_lived_with_taxpayer": 12
+      }
+    ]
+  },
+  "gold": {
+    "wages": 65298,
+    "taxable_interest": 0,
+    "ordinary_dividends": 0,
+    "qualified_dividends": 0,
+    "total_income": 65298,
+    "agi": 65298,
+    "standard_deduction": 31500,
+    "taxable_income": 33798,
+    "tax": 3576,
+    "ctc_odc_nonrefundable": 500,
+    "total_tax": 3076,
+    "withholding": 6464,
+    "actc_refundable": 0,
+    "total_payments": 6464,
+    "refund": 3388,
+    "amount_owed": 0
+  },
+  "trace": [
+    {
+      "step": "income",
+      "wages": "65298",
+      "interest": "0",
+      "ordinary_dividends": "0",
+      "agi": "65298",
+      "standard_deduction": "31500",
+      "taxable_income": "33798"
+    },
+    {
+      "step": "tax",
+      "method": "Tax Table",
+      "tax": "3576"
+    },
+    {
+      "step": "credits",
+      "qualifying_children": 0,
+      "other_dependents": 1,
+      "gross_credit": "500",
+      "phaseout_reduction": "0",
+      "nonrefundable": "500",
+      "actc": "0"
+    }
+  ]
+}

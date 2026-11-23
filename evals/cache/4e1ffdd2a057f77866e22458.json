@@ -1,0 +1,1 @@
+{"text": "{\"status\": \"EXEMPT\", \"reason\": \"This is a food ingredient for human consumption that contains flour (listed on the label as wheat flour), so it does not meet the definition of candy and is not otherwise excluded.\"}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 594, "output_tokens": 47, "latency_s": 0.63, "cached": false}

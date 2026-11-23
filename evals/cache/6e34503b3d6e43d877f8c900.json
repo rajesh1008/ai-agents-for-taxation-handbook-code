@@ -1,0 +1,1 @@
+{"text": "[\n  {\"type\": \"SSN\", \"value\": \"367.75.0352\"},\n  {\"type\": \"EIN\", \"value\": \"98-6900870\"},\n  {\"type\": \"name\", \"value\": \"Oliver Pemberton\"},\n  {\"type\": \"street address\", \"value\": \"6248 Cedar Way, Evanston, IL 60201\"}\n]", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 404, "output_tokens": 79, "latency_s": 0.73, "cached": false}

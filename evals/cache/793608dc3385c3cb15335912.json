@@ -1,0 +1,1 @@
+{"text": "{\"status\": \"answered\", \"value\": 211604.22, \"quote\": \"The year-end P&L shows 211,604.22 gross sales.\"}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 311, "output_tokens": 35, "latency_s": 1.3, "cached": false}

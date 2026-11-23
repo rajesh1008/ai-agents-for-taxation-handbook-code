@@ -1,0 +1,40 @@
+Chapter 64 sources (checked 22-23 November 2026)
+
+Indiana Department of Revenue, Income Tax Information Bulletin #118,
+"Bonus Depreciation, Section 179 Expensing, and Qualified Production
+Property Treatment for Indiana Income Tax Purposes", May 2026:
+https://www.in.gov/dor/files/ib118.pdf
+  - Indiana caps the Section 179 allowance at $25,000; the excess is an
+    add-back (Code 105) and is depreciated for Indiana in later years.
+  - Bonus depreciation is added back (Code 104).
+Indiana Department of Revenue, Rates, Fees & Penalties:
+https://www.in.gov/dor/resources/tax-rates-and-reports/rates-fees-and-penalties/
+  - individual AGI tax rate 2.95% for 2026, 2.90% for 2027 (IC 6-3-2-1).
+Indiana Code 6-3-2-1: https://iga.in.gov/ic/2026/Title_6/Article_3/Chapter_2.pdf
+Social Security Administration, Contribution and Benefit Base:
+https://www.ssa.gov/oact/COLA/cbb.html  ($184,500 for 2026; $192,300 2027)
+Rev. Proc. 2026-35 (see ../ch63_workshop_household/sources/rp-26-35.pdf):
+  section 179 limit $2,640,000 for 2027; 2027 brackets, standard
+  deduction, section 199A thresholds.
+Notice 2008-1, 2008-2 I.R.B. 251; Rev. Rul. 91-26, 1991-1 C.B. 184:
+  accident and health premiums paid by an S corporation for a 2%
+  shareholder-employee are wages in W-2 box 1, not in boxes 3 and 5 when
+  paid under a plan for employees, deductible by the corporation, and
+  the shareholder may claim the self-employed health insurance deduction
+  (section 162(l)).
+Treas. Reg. 1.199A-3(b)(1)(vi): deductions such as the self-employed
+  health insurance deduction attributable to the trade or business
+  reduce QBI.
+Treas. Reg. 1.263(a)-1(f); Notice 2015-82: de minimis safe harbor of
+  $2,500 per invoice or item for taxpayers without an applicable
+  financial statement.
+IRC 179(b), 179(c)(2) (election revocable without consent);
+  IRC 168(k) as amended by Public Law 119-21 (100% bonus for property
+  acquired after 19 January 2025).
+IRC 6656: failure-to-deposit penalty of 2%, 5% or 10% by days late (15%
+  after an IRS notice).
+IRC 1366, 1367, 1368: pass-through, stock basis adjustments,
+  distributions.
+Form 1120-S instructions (2025): officer compensation on line 7; section
+  179 separately stated on Schedule K line 11; meals 50% nondeductible on
+  K line 16c.

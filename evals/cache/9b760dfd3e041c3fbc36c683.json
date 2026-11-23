@@ -1,0 +1,1 @@
+{"text": "{\"category\": \"policy_disallowed\", \"reason\": \"Fines and penalties (such as those imposed by the Federal Cartel Office) are generally non-deductible policy-disallowed expenses under GloBE rules and require adjustment.\"}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 369, "output_tokens": 47, "latency_s": 0.71, "cached": false}

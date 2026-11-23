@@ -1,0 +1,1 @@
+{"text": "[\n  {\"type\": \"SSN\", \"value\": \"8l0-44-2651\"},\n  {\"type\": \"EIN\", \"value\": \"824595175\"},\n  {\"type\": \"name\", \"value\": \"Wesley Raman\"},\n  {\"type\": \"street address\", \"value\": \"8102 Harbor Lane, Oak Park, IL 60302\"}\n]", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 397, "output_tokens": 78, "latency_s": 0.78, "cached": false}

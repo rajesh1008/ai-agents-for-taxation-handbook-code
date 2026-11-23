@@ -1,0 +1,15 @@
+{
+ "clean_findings": [
+  {
+   "control": "gateway_us",
+   "ref": "M3",
+   "msg": "G3 approved"
+  },
+  {
+   "control": "gateway_group",
+   "ref": "M3",
+   "msg": "G3 approved"
+  }
+ ],
+ "decisions": 15
+}

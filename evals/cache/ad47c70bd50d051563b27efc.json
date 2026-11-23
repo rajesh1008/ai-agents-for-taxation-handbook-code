@@ -1,0 +1,1 @@
+{"text": "client_reply", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 286, "output_tokens": 2, "latency_s": 0.5, "cached": false}

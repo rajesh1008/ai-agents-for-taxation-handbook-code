@@ -1,0 +1,72 @@
+{
+  "segment": "qss_child",
+  "input": {
+    "case_id": "AG-051",
+    "tax_year": 2025,
+    "filing_status": "qualifying_surviving_spouse",
+    "primary_age": 42,
+    "spouse_age": null,
+    "primary_blind": false,
+    "spouse_blind": false,
+    "w2s": [
+      {
+        "employer": "Fishers Logistics",
+        "wages": "45859.54",
+        "federal_withholding": "3668.72"
+      }
+    ],
+    "interest": [],
+    "dividends": [],
+    "dependents": [
+      {
+        "first_name": "Ruby",
+        "age_at_year_end": 4,
+        "has_valid_ssn": true,
+        "months_lived_with_taxpayer": 12
+      }
+    ]
+  },
+  "gold": {
+    "wages": 45860,
+    "taxable_interest": 0,
+    "ordinary_dividends": 0,
+    "qualified_dividends": 0,
+    "total_income": 45860,
+    "agi": 45860,
+    "standard_deduction": 31500,
+    "taxable_income": 14360,
+    "tax": 1438,
+    "ctc_odc_nonrefundable": 1438,
+    "total_tax": 0,
+    "withholding": 3669,
+    "actc_refundable": 762,
+    "total_payments": 4431,
+    "refund": 4431,
+    "amount_owed": 0
+  },
+  "trace": [
+    {
+      "step": "income",
+      "wages": "45860",
+      "interest": "0",
+      "ordinary_dividends": "0",
+      "agi": "45860",
+      "standard_deduction": "31500",
+      "taxable_income": "14360"
+    },
+    {
+      "step": "tax",
+      "method": "Tax Table",
+      "tax": "1438"
+    },
+    {
+      "step": "credits",
+      "qualifying_children": 1,
+      "other_dependents": 0,
+      "gross_credit": "2200",
+      "phaseout_reduction": "0",
+      "nonrefundable": "1438",
+      "actc": "762"
+    }
+  ]
+}

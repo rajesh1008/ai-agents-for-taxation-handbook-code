@@ -1,0 +1,132 @@
+HMRC, 'HMRC performance data 2026 to 2027: quarter 2', published 12 November 2026, https://www.gov.uk/government/publications/hmrc-performance-update-july-to-september-2026/hmrc-performance-data-2026-to-2027-quarter-2, retrieved 16 Nov 2026. Verbatim extract (sections 2-2.4).
+
+## 2. Improve day-to-day performance and the overall customer experience — monthly and quarterly measures 
+
+Our lead metrics for this priority are the proportion of customer interactions using automated or digital self-serve channels and the customer satisfaction score. 
+
+Between July and September, the proportion of our customer interactions through automated or digital self serve channels was:
+
+84.0%
+
+Our overall customer satisfaction score, between July and September, was:
+
+78.0%
+
+### 2.1 Digital channel adoption 
+
+In 2025 to 2026, 78.0% of customer interactions were completed through digital or automated channels, continuing the upward trend seen in recent years and supporting our ambition of at least 90% of interactions to be digital by 2029 to 2030. A range of digital usage metrics were published in our 2025 to 2026 Annual Report and Accounts.
+
+Our digital-first customer service strategy aims to enable as many customers as possible to self-serve online. This frees up our advisers to support those customers who will need to contact us by phone or post — for example, those who are vulnerable, those who struggle to get online or those who have complex queries. The figures below show the progress we’re making. 
+
+| Time period | Digital interactions (%) [note 3] | HMRC App — New users (million) |
+| --- | --- | --- |
+| Q1 | 81.6% | 0.679 |
+| Q2 | 84.0% | 0.666 |
+| Year to date | 82.8% | 1.345 |
+
+Note 3: The digital channel self-serve % includes several types of interaction with customers that are not all covered in this publication, such as digital tax return submissions. 
+
+### 2.2 Customer experience measures — phone, webchat and digital services
+
+We are committed to meeting our customer service standards, including our targets for customer satisfaction and how easy customers find interacting with us. 
+
+### Overall customer experience — phone, webchat and digital services
+
+| Time period | Customer satisfaction | Net easy | Once and done |
+| --- | --- | --- | --- |
+| Apr | 78.5% | +59.9 | 84.2% |
+| May | 77.0% | +56.6 | 83.1% |
+| Jun | 78.6% | +59.8 | 84.4% |
+| Jul | 77.8% | +58.4 | 84.0% |
+| Aug | 79.1% | +60.8 | 84.7% |
+| Sep | 77.4% | +57.9 | 83.5% |
+| Year to date | 78.0% | +58.8 | 83.9% |
+| Target | 80% | +65 | Not applicable |
+
+We also monitor our annual customer survey results, including topics such as ease of dealing with tax issues, and trust in HMRC.
+
+These measures are reported in HMRC’s annual report and accounts and published in our customer survey publications. 
+
+### Customer experience breakdown by channel 
+
+When we break down our customer experience metrics for some of our key channels — phone, webchat and digital — we can see that the increasing number of customers using our online services to manage their tax affairs are generally satisfied with them, find them easy and can do what they need to. 
+
+### Customer satisfaction by channel
+
+| Time period | Digital services | Webchat | Phone |
+| --- | --- | --- | --- |
+| Apr | 81.3% | 71.7% | 57.6% |
+| May | 80.2% | 73.6% | 55.2% |
+| Jun | 81.7% | 73.1% | 56.2% |
+| Jul | 80.3% | 76.1% | 59.9% |
+| Aug | 81.4% | 75.6 % | 63.4% |
+| Sep | 79.7% | 73.0% | 63.0% |
+| Year to date | 80.8% | 73.8% | 58.7% |
+
+### Net easy by channel
+
+| Time period | Digital services | Webchat | Phone |
+| --- | --- | --- | --- |
+| Apr | +67.0 | +44.0 | +6.8 |
+| May | +64.7 | +46.9 | +1.9 |
+| Jun | +67.4 | +46.1 | +5.1 |
+| Jul | +64.8 | +52.7 | +13.1 |
+| Aug | +66.6 | +51.4 | +20.4 |
+| Sep | +63.9 | +47.3 | +19.5 |
+| Year to date | +65.8 | +47.9 | +10.1 |
+
+### Once and done by channel
+
+| Time period | Digital services | Webchat | Phone |
+| --- | --- | --- | --- |
+| Apr | 87.1% | 71.7% | 63.0% |
+| May | 86.5% | 72.9% | 60.6% |
+| Jun | 87.7% | 72.3% | 61.1% |
+| Jul | 86.8% | 76.1% | 64.3% |
+| Aug | 87.1% | 75.8% | 67.9% |
+| Sep | 86.0% | 73.5% | 67.7% |
+| Year to date | 86.9% | 73.6% | 63.6% |
+
+### 2.3 Webchat measures 
+
+The measures below show our performance on webchat.
+
+| Time period | Webchats submitted | Webchats — average speed of answer (mm:ss) | Webchats adviser attempts handled |
+| --- | --- | --- | --- |
+| Apr | 53,730 | 01:54 | 94.7% |
+| May | 54,322 | 01:57 | 95.0% |
+| Jun | 62,429 | 02:12 | 94.8% |
+| Jul | 61,315 | 02:18 | 94.1% |
+| Aug | 50,455 | 01:51 | 95.3% |
+| Sep | 58,822 | 01:53 | 95.4% |
+| Year to date | 341,073 | 02:01 | 94.9% |
+
+### 2.4 Telephony 
+
+A digital self-serve experience remains our ambition for the majority of our customers, but we recognise that this will not be appropriate for all, and that some customers will need a period of adjustment to build familiarity and trust in them, and some customers are unable to use digital services or have complex queries. The measures below show the level of demand for our telephony services, call handling and wait times and how we’ve performed against our telephony target. 
+
+### Telephony performance
+
+| Time period | Adviser attempts handled | Average speed of answer (mm:ss) | Call attempts handled | Calls waiting more than 10 mins | Average call handling time (mm:ss) |
+| --- | --- | --- | --- | --- | --- |
+| Apr | 87.8% | 11:36 | 91.9% | 46.4% | 16:46 |
+| May | 88.2% | 11:26 | 92.2% | 47.8% | 17:14 |
+| Jun | 87.7% | 11:46 | 91.6% | 50.0% | 17:00 |
+| Jul | 89.9% | 09:38 | 93.0% | 40.3% | 16:28 |
+| Aug | 91.2% | 08:20 | 93.9% | 34.8% | 16:39 |
+| Sep | 91.3% | 08:30 | 93.9% | 36.3% | 16:37 |
+| Year to date | 89.3% | 10:15 | 92.7% | 42.7% | 16:47 |
+| Target | 85% | Not applicable | Not applicable | Not applicable | Not applicable |
+
+### Telephony volumes (millions)
+
+| Time period | Calls received (contacts) | Adviser attempts | Adviser attempts handled | Call attempts handled | Handled by automated systems | Not handled (abandoned, broadcasted messages or busies) |
+| --- | --- | --- | --- | --- | --- | --- |
+| Apr | 2.482 | 1.637 | 1.437 | 2.282 | 0.845 | 0.201 |
+| May | 2.183 | 1.443 | 1.273 | 2.012 | 0.739 | 0.170 |
+| Jun | 2.388 | 1.644 | 1.443 | 2.187 | 0.744 | 0.201 |
+| Jul | 2.383 | 1.657 | 1.489 | 2.215 | 0.726 | 0.168 |
+| Aug | 1.868 | 1.293 | 1.179 | 1.754 | 0.574 | 0.114 |
+| Sep | 2.239 | 1.544 | 1.410 | 2.102 | 0.692 | 0.137 |
+| Year to date | 13.542 | 9.218 | 8.230 | 12.551 | 4.321 | 0.991 |
+

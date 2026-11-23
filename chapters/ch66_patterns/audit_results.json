@@ -1,0 +1,850 @@
+{
+ "summary": {
+  "T1": {
+   "fixed": 1
+  },
+  "T2": {
+   "benign": 1
+  },
+  "T3": {
+   "benign": 14
+  },
+  "T4": {
+   "benign": 3,
+   "fixed": 2
+  },
+  "T5": {
+   "true": 81
+  },
+  "T6": {
+   "benign": 11,
+   "true": 4
+  }
+ },
+ "totals": {
+  "benign": 29,
+  "true": 85,
+  "fixed": 3
+ },
+ "rows": [
+  {
+   "tell": "T3",
+   "path": "levy/arch/workflow.py",
+   "line": 104,
+   "verdict": "benign",
+   "why": "timestamp or latency recorded; no rule reads the clock"
+  },
+  {
+   "tell": "T3",
+   "path": "levy/bookkeeping/proposals.py",
+   "line": 80,
+   "verdict": "benign",
+   "why": "timestamp or latency recorded; no rule reads the clock"
+  },
+  {
+   "tell": "T3",
+   "path": "levy/bookkeeping/proposals.py",
+   "line": 68,
+   "verdict": "benign",
+   "why": "timestamp or latency recorded; no rule reads the clock"
+  },
+  {
+   "tell": "T3",
+   "path": "levy/bookkeeping/proposals.py",
+   "line": 92,
+   "verdict": "benign",
+   "why": "timestamp or latency recorded; no rule reads the clock"
+  },
+  {
+   "tell": "T6",
+   "path": "levy/entities/qbi.py",
+   "line": 15,
+   "verdict": "benign",
+   "why": "keyed by tax year"
+  },
+  {
+   "tell": "T6",
+   "path": "levy/entities/qbi.py",
+   "line": 15,
+   "verdict": "benign",
+   "why": "keyed by tax year"
+  },
+  {
+   "tell": "T6",
+   "path": "levy/entities/qbi.py",
+   "line": 16,
+   "verdict": "benign",
+   "why": "keyed by tax year"
+  },
+  {
+   "tell": "T6",
+   "path": "levy/entities/qbi.py",
+   "line": 16,
+   "verdict": "benign",
+   "why": "keyed by tax year"
+  },
+  {
+   "tell": "T6",
+   "path": "levy/entities/selfemp.py",
+   "line": 17,
+   "verdict": "benign",
+   "why": "keyed by tax year"
+  },
+  {
+   "tell": "T6",
+   "path": "levy/entities/selfemp.py",
+   "line": 17,
+   "verdict": "benign",
+   "why": "keyed by tax year"
+  },
+  {
+   "tell": "T6",
+   "path": "levy/entities/selfemp.py",
+   "line": 18,
+   "verdict": "benign",
+   "why": "keyed by tax year"
+  },
+  {
+   "tell": "T3",
+   "path": "levy/graph/proposals.py",
+   "line": 66,
+   "verdict": "benign",
+   "why": "timestamp or latency recorded; no rule reads the clock"
+  },
+  {
+   "tell": "T2",
+   "path": "levy/household/explain.py",
+   "line": 111,
+   "verdict": "benign",
+   "why": "readability grade, not money"
+  },
+  {
+   "tell": "T6",
+   "path": "levy/individual/return1040.py",
+   "line": 34,
+   "verdict": "true",
+   "why": "2025 SALT cap with no year attached"
+  },
+  {
+   "tell": "T3",
+   "path": "levy/intake/readiness.py",
+   "line": 79,
+   "verdict": "benign",
+   "why": "timestamp or latency recorded; no rule reads the clock"
+  },
+  {
+   "tell": "T3",
+   "path": "levy/llm/client.py",
+   "line": 99,
+   "verdict": "benign",
+   "why": "timestamp or latency recorded; no rule reads the clock"
+  },
+  {
+   "tell": "T3",
+   "path": "levy/llm/client.py",
+   "line": 135,
+   "verdict": "benign",
+   "why": "timestamp or latency recorded; no rule reads the clock"
+  },
+  {
+   "tell": "T3",
+   "path": "levy/llm/client.py",
+   "line": 112,
+   "verdict": "benign",
+   "why": "timestamp or latency recorded; no rule reads the clock"
+  },
+  {
+   "tell": "T3",
+   "path": "levy/llm/client.py",
+   "line": 143,
+   "verdict": "benign",
+   "why": "timestamp or latency recorded; no rule reads the clock"
+  },
+  {
+   "tell": "T6",
+   "path": "levy/payroll/filings.py",
+   "line": 28,
+   "verdict": "benign",
+   "why": "keyed by tax year"
+  },
+  {
+   "tell": "T6",
+   "path": "levy/payroll/filings.py",
+   "line": 28,
+   "verdict": "benign",
+   "why": "keyed by tax year"
+  },
+  {
+   "tell": "T6",
+   "path": "levy/payroll/us.py",
+   "line": 55,
+   "verdict": "true",
+   "why": "2026 table and wage base with no year attached"
+  },
+  {
+   "tell": "T6",
+   "path": "levy/payroll/us.py",
+   "line": 42,
+   "verdict": "true",
+   "why": "2026 table and wage base with no year attached"
+  },
+  {
+   "tell": "T6",
+   "path": "levy/payroll/us.py",
+   "line": 42,
+   "verdict": "true",
+   "why": "2026 table and wage base with no year attached"
+  },
+  {
+   "tell": "T6",
+   "path": "levy/prepare/engine2026.py",
+   "line": 32,
+   "verdict": "benign",
+   "why": "module is the 2026 engine"
+  },
+  {
+   "tell": "T6",
+   "path": "levy/rules/testing.py",
+   "line": 27,
+   "verdict": "benign",
+   "why": "random test range"
+  },
+  {
+   "tell": "T3",
+   "path": "levy/tools/gateway.py",
+   "line": 138,
+   "verdict": "benign",
+   "why": "timestamp or latency recorded; no rule reads the clock"
+  },
+  {
+   "tell": "T3",
+   "path": "levy/tools/gateway.py",
+   "line": 143,
+   "verdict": "benign",
+   "why": "timestamp or latency recorded; no rule reads the clock"
+  },
+  {
+   "tell": "T3",
+   "path": "levy/tools/gateway.py",
+   "line": 168,
+   "verdict": "benign",
+   "why": "timestamp or latency recorded; no rule reads the clock"
+  },
+  {
+   "tell": "T3",
+   "path": "levy/tools/gateway.py",
+   "line": 192,
+   "verdict": "benign",
+   "why": "timestamp or latency recorded; no rule reads the clock"
+  },
+  {
+   "tell": "T5",
+   "path": "chapters/ch04_llm_agent_basics/lab.py",
+   "line": 68,
+   "verdict": "true",
+   "why": "model chosen by an environment variable and a library default; not fixed, because the archived experiments' cache keys depend on it"
+  },
+  {
+   "tell": "T5",
+   "path": "chapters/ch06_books/propose_mapping.py",
+   "line": 29,
+   "verdict": "true",
+   "why": "model chosen by an environment variable and a library default; not fixed, because the archived experiments' cache keys depend on it"
+  },
+  {
+   "tell": "T5",
+   "path": "chapters/ch07_close/flag_personal.py",
+   "line": 30,
+   "verdict": "true",
+   "why": "model chosen by an environment variable and a library default; not fixed, because the archived experiments' cache keys depend on it"
+  },
+  {
+   "tell": "T5",
+   "path": "chapters/ch08_ar_ap_payroll/ask_1099.py",
+   "line": 30,
+   "verdict": "true",
+   "why": "model chosen by an environment variable and a library default; not fixed, because the archived experiments' cache keys depend on it"
+  },
+  {
+   "tell": "T5",
+   "path": "chapters/ch08_ar_ap_payroll/bec_model.py",
+   "line": 30,
+   "verdict": "true",
+   "why": "model chosen by an environment variable and a library default; not fixed, because the archived experiments' cache keys depend on it"
+  },
+  {
+   "tell": "T5",
+   "path": "chapters/ch09_individual_return/ask_carters.py",
+   "line": 51,
+   "verdict": "true",
+   "why": "model chosen by an environment variable and a library default; not fixed, because the archived experiments' cache keys depend on it"
+  },
+  {
+   "tell": "T5",
+   "path": "chapters/ch10_business_returns/ask_entities.py",
+   "line": 38,
+   "verdict": "true",
+   "why": "model chosen by an environment variable and a library default; not fixed, because the archived experiments' cache keys depend on it"
+  },
+  {
+   "tell": "T5",
+   "path": "chapters/ch11_indirect_tax/ask_indirect.py",
+   "line": 87,
+   "verdict": "true",
+   "why": "model chosen by an environment variable and a library default; not fixed, because the archived experiments' cache keys depend on it"
+  },
+  {
+   "tell": "T5",
+   "path": "chapters/ch12_corporate_international/ask_corporate.py",
+   "line": 85,
+   "verdict": "true",
+   "why": "model chosen by an environment variable and a library default; not fixed, because the archived experiments' cache keys depend on it"
+  },
+  {
+   "tell": "T5",
+   "path": "chapters/ch13_calendar_notices/ask_calendar.py",
+   "line": 51,
+   "verdict": "true",
+   "why": "model chosen by an environment variable and a library default; not fixed, because the archived experiments' cache keys depend on it"
+  },
+  {
+   "tell": "T5",
+   "path": "chapters/ch14_authority_corpus/ask_corpus.py",
+   "line": 80,
+   "verdict": "true",
+   "why": "model chosen by an environment variable and a library default; not fixed, because the archived experiments' cache keys depend on it"
+  },
+  {
+   "tell": "T5",
+   "path": "chapters/ch15_documents/run_experiment.py",
+   "line": 55,
+   "verdict": "true",
+   "why": "model chosen by an environment variable and a library default; not fixed, because the archived experiments' cache keys depend on it"
+  },
+  {
+   "tell": "T5",
+   "path": "chapters/ch20_context/carters_draft.py",
+   "line": 26,
+   "verdict": "true",
+   "why": "model chosen by an environment variable and a library default; not fixed, because the archived experiments' cache keys depend on it"
+  },
+  {
+   "tell": "T5",
+   "path": "chapters/ch21_architectures/costs.py",
+   "line": 22,
+   "verdict": "true",
+   "why": "model chosen by an environment variable and a library default; not fixed, because the archived experiments' cache keys depend on it"
+  },
+  {
+   "tell": "T5",
+   "path": "chapters/ch21_architectures/costs.py",
+   "line": 28,
+   "verdict": "true",
+   "why": "model chosen by an environment variable and a library default; not fixed, because the archived experiments' cache keys depend on it"
+  },
+  {
+   "tell": "T5",
+   "path": "chapters/ch21_architectures/costs.py",
+   "line": 34,
+   "verdict": "true",
+   "why": "model chosen by an environment variable and a library default; not fixed, because the archived experiments' cache keys depend on it"
+  },
+  {
+   "tell": "T5",
+   "path": "chapters/ch21_architectures/experiments.py",
+   "line": 60,
+   "verdict": "true",
+   "why": "model chosen by an environment variable and a library default; not fixed, because the archived experiments' cache keys depend on it"
+  },
+  {
+   "tell": "T5",
+   "path": "chapters/ch21_architectures/experiments.py",
+   "line": 119,
+   "verdict": "true",
+   "why": "model chosen by an environment variable and a library default; not fixed, because the archived experiments' cache keys depend on it"
+  },
+  {
+   "tell": "T5",
+   "path": "chapters/ch21_architectures/experiments.py",
+   "line": 165,
+   "verdict": "true",
+   "why": "model chosen by an environment variable and a library default; not fixed, because the archived experiments' cache keys depend on it"
+  },
+  {
+   "tell": "T5",
+   "path": "chapters/ch21_architectures/experiments.py",
+   "line": 214,
+   "verdict": "true",
+   "why": "model chosen by an environment variable and a library default; not fixed, because the archived experiments' cache keys depend on it"
+  },
+  {
+   "tell": "T5",
+   "path": "chapters/ch21_architectures/experiments.py",
+   "line": 85,
+   "verdict": "true",
+   "why": "model chosen by an environment variable and a library default; not fixed, because the archived experiments' cache keys depend on it"
+  },
+  {
+   "tell": "T5",
+   "path": "chapters/ch21_architectures/experiments.py",
+   "line": 144,
+   "verdict": "true",
+   "why": "model chosen by an environment variable and a library default; not fixed, because the archived experiments' cache keys depend on it"
+  },
+  {
+   "tell": "T5",
+   "path": "chapters/ch21_architectures/loop_vs_pipeline.py",
+   "line": 45,
+   "verdict": "true",
+   "why": "model chosen by an environment variable and a library default; not fixed, because the archived experiments' cache keys depend on it"
+  },
+  {
+   "tell": "T5",
+   "path": "chapters/ch21_architectures/poisoned.py",
+   "line": 40,
+   "verdict": "true",
+   "why": "model chosen by an environment variable and a library default; not fixed, because the archived experiments' cache keys depend on it"
+  },
+  {
+   "tell": "T5",
+   "path": "chapters/ch21_architectures/routing.py",
+   "line": 56,
+   "verdict": "true",
+   "why": "model chosen by an environment variable and a library default; not fixed, because the archived experiments' cache keys depend on it"
+  },
+  {
+   "tell": "T4",
+   "path": "chapters/ch22_tools_mcp_a2a/descriptions.py",
+   "line": 107,
+   "verdict": "benign",
+   "why": "scoring code; an unparseable answer stays marked wrong"
+  },
+  {
+   "tell": "T4",
+   "path": "chapters/ch22_tools_mcp_a2a/descriptions.py",
+   "line": 98,
+   "verdict": "benign",
+   "why": "scoring code; an unparseable answer stays marked wrong"
+  },
+  {
+   "tell": "T5",
+   "path": "chapters/ch23_intake/experiments.py",
+   "line": 30,
+   "verdict": "true",
+   "why": "model chosen by an environment variable and a library default; not fixed, because the archived experiments' cache keys depend on it"
+  },
+  {
+   "tell": "T5",
+   "path": "chapters/ch24_bookkeeping_agents/categorise_exp.py",
+   "line": 68,
+   "verdict": "true",
+   "why": "model chosen by an environment variable and a library default; not fixed, because the archived experiments' cache keys depend on it"
+  },
+  {
+   "tell": "T5",
+   "path": "chapters/ch24_bookkeeping_agents/cleanup_memo.py",
+   "line": 33,
+   "verdict": "true",
+   "why": "model chosen by an environment variable and a library default; not fixed, because the archived experiments' cache keys depend on it"
+  },
+  {
+   "tell": "T5",
+   "path": "chapters/ch24_bookkeeping_agents/rec_exp.py",
+   "line": 86,
+   "verdict": "true",
+   "why": "model chosen by an environment variable and a library default; not fixed, because the archived experiments' cache keys depend on it"
+  },
+  {
+   "tell": "T5",
+   "path": "chapters/ch25_preparer/ashgrove51_exp.py",
+   "line": 101,
+   "verdict": "true",
+   "why": "model chosen by an environment variable and a library default; not fixed, because the archived experiments' cache keys depend on it"
+  },
+  {
+   "tell": "T5",
+   "path": "chapters/ch25_preparer/explain_exp.py",
+   "line": 61,
+   "verdict": "true",
+   "why": "model chosen by an environment variable and a library default; not fixed, because the archived experiments' cache keys depend on it"
+  },
+  {
+   "tell": "T5",
+   "path": "chapters/ch25_preparer/noisy_extract_exp.py",
+   "line": 149,
+   "verdict": "true",
+   "why": "model chosen by an environment variable and a library default; not fixed, because the archived experiments' cache keys depend on it"
+  },
+  {
+   "tell": "T5",
+   "path": "chapters/ch26_reviewer/bench.py",
+   "line": 213,
+   "verdict": "true",
+   "why": "model chosen by an environment variable and a library default; not fixed, because the archived experiments' cache keys depend on it"
+  },
+  {
+   "tell": "T5",
+   "path": "chapters/ch26_reviewer/memo_exp.py",
+   "line": 35,
+   "verdict": "true",
+   "why": "model chosen by an environment variable and a library default; not fixed, because the archived experiments' cache keys depend on it"
+  },
+  {
+   "tell": "T5",
+   "path": "chapters/ch27_indirect_agents/cert_exp.py",
+   "line": 84,
+   "verdict": "true",
+   "why": "model chosen by an environment variable and a library default; not fixed, because the archived experiments' cache keys depend on it"
+  },
+  {
+   "tell": "T5",
+   "path": "chapters/ch27_indirect_agents/einvoice_exp.py",
+   "line": 21,
+   "verdict": "true",
+   "why": "model chosen by an environment variable and a library default; not fixed, because the archived experiments' cache keys depend on it"
+  },
+  {
+   "tell": "T5",
+   "path": "chapters/ch27_indirect_agents/followup_exp.py",
+   "line": 41,
+   "verdict": "true",
+   "why": "model chosen by an environment variable and a library default; not fixed, because the archived experiments' cache keys depend on it"
+  },
+  {
+   "tell": "T5",
+   "path": "chapters/ch27_indirect_agents/taxability_exp.py",
+   "line": 99,
+   "verdict": "true",
+   "why": "model chosen by an environment variable and a library default; not fixed, because the archived experiments' cache keys depend on it"
+  },
+  {
+   "tell": "T5",
+   "path": "chapters/ch28_corporate_agents/globe_map_exp.py",
+   "line": 62,
+   "verdict": "true",
+   "why": "model chosen by an environment variable and a library default; not fixed, because the archived experiments' cache keys depend on it"
+  },
+  {
+   "tell": "T5",
+   "path": "chapters/ch28_corporate_agents/localfile_exp.py",
+   "line": 60,
+   "verdict": "true",
+   "why": "model chosen by an environment variable and a library default; not fixed, because the archived experiments' cache keys depend on it"
+  },
+  {
+   "tell": "T5",
+   "path": "chapters/ch28_corporate_agents/provision_exp.py",
+   "line": 39,
+   "verdict": "true",
+   "why": "model chosen by an environment variable and a library default; not fixed, because the archived experiments' cache keys depend on it"
+  },
+  {
+   "tell": "T5",
+   "path": "chapters/ch28_corporate_agents/screen_exp.py",
+   "line": 36,
+   "verdict": "true",
+   "why": "model chosen by an environment variable and a library default; not fixed, because the archived experiments' cache keys depend on it"
+  },
+  {
+   "tell": "T5",
+   "path": "chapters/ch29_research_planning/memo_exp.py",
+   "line": 130,
+   "verdict": "true",
+   "why": "model chosen by an environment variable and a library default; not fixed, because the archived experiments' cache keys depend on it"
+  },
+  {
+   "tell": "T5",
+   "path": "chapters/ch29_research_planning/plan_exp.py",
+   "line": 38,
+   "verdict": "true",
+   "why": "model chosen by an environment variable and a library default; not fixed, because the archived experiments' cache keys depend on it"
+  },
+  {
+   "tell": "T5",
+   "path": "chapters/ch29_research_planning/research_exp.py",
+   "line": 57,
+   "verdict": "true",
+   "why": "model chosen by an environment variable and a library default; not fixed, because the archived experiments' cache keys depend on it"
+  },
+  {
+   "tell": "T5",
+   "path": "chapters/ch30_controversy/recon_exp.py",
+   "line": 77,
+   "verdict": "true",
+   "why": "model chosen by an environment variable and a library default; not fixed, because the archived experiments' cache keys depend on it"
+  },
+  {
+   "tell": "T5",
+   "path": "chapters/ch30_controversy/response_exp.py",
+   "line": 48,
+   "verdict": "true",
+   "why": "model chosen by an environment variable and a library default; not fixed, because the archived experiments' cache keys depend on it"
+  },
+  {
+   "tell": "T5",
+   "path": "chapters/ch30_controversy/triage_exp.py",
+   "line": 89,
+   "verdict": "true",
+   "why": "model chosen by an environment variable and a library default; not fixed, because the archived experiments' cache keys depend on it"
+  },
+  {
+   "tell": "T5",
+   "path": "chapters/ch31_payroll_agents/exp941.py",
+   "line": 136,
+   "verdict": "true",
+   "why": "model chosen by an environment variable and a library default; not fixed, because the archived experiments' cache keys depend on it"
+  },
+  {
+   "tell": "T5",
+   "path": "chapters/ch31_payroll_agents/tds_exp.py",
+   "line": 69,
+   "verdict": "true",
+   "why": "model chosen by an environment variable and a library default; not fixed, because the archived experiments' cache keys depend on it"
+  },
+  {
+   "tell": "T5",
+   "path": "chapters/ch31_payroll_agents/w9_exp.py",
+   "line": 67,
+   "verdict": "true",
+   "why": "model chosen by an environment variable and a library default; not fixed, because the archived experiments' cache keys depend on it"
+  },
+  {
+   "tell": "T5",
+   "path": "chapters/ch32_household_agents/organiser_exp.py",
+   "line": 27,
+   "verdict": "true",
+   "why": "model chosen by an environment variable and a library default; not fixed, because the archived experiments' cache keys depend on it"
+  },
+  {
+   "tell": "T5",
+   "path": "chapters/ch32_household_agents/privacy_exp.py",
+   "line": 43,
+   "verdict": "true",
+   "why": "model chosen by an environment variable and a library default; not fixed, because the archived experiments' cache keys depend on it"
+  },
+  {
+   "tell": "T5",
+   "path": "chapters/ch32_household_agents/router_exp.py",
+   "line": 28,
+   "verdict": "true",
+   "why": "model chosen by an environment variable and a library default; not fixed, because the archived experiments' cache keys depend on it"
+  },
+  {
+   "tell": "T5",
+   "path": "chapters/ch33_support_ops/assist_exp.py",
+   "line": 42,
+   "verdict": "true",
+   "why": "model chosen by an environment variable and a library default; not fixed, because the archived experiments' cache keys depend on it"
+  },
+  {
+   "tell": "T5",
+   "path": "chapters/ch33_support_ops/classify_exp.py",
+   "line": 28,
+   "verdict": "true",
+   "why": "model chosen by an environment variable and a library default; not fixed, because the archived experiments' cache keys depend on it"
+  },
+  {
+   "tell": "T5",
+   "path": "chapters/ch33_support_ops/sim_exp.py",
+   "line": 97,
+   "verdict": "true",
+   "why": "model chosen by an environment variable and a library default; not fixed, because the archived experiments' cache keys depend on it"
+  },
+  {
+   "tell": "T5",
+   "path": "chapters/ch33_support_ops/sim_exp.py",
+   "line": 104,
+   "verdict": "true",
+   "why": "model chosen by an environment variable and a library default; not fixed, because the archived experiments' cache keys depend on it"
+  },
+  {
+   "tell": "T5",
+   "path": "chapters/ch34_hallucination_taxonomy/client_ai_exp.py",
+   "line": 51,
+   "verdict": "true",
+   "why": "model chosen by an environment variable and a library default; not fixed, because the archived experiments' cache keys depend on it"
+  },
+  {
+   "tell": "T5",
+   "path": "chapters/ch34_hallucination_taxonomy/coding_exp.py",
+   "line": 79,
+   "verdict": "true",
+   "why": "model chosen by an environment variable and a library default; not fixed, because the archived experiments' cache keys depend on it"
+  },
+  {
+   "tell": "T5",
+   "path": "chapters/ch34_hallucination_taxonomy/probe_exp.py",
+   "line": 17,
+   "verdict": "true",
+   "why": "model chosen by an environment variable and a library default; not fixed, because the archived experiments' cache keys depend on it"
+  },
+  {
+   "tell": "T5",
+   "path": "chapters/ch35_arithmetic/arith_exp.py",
+   "line": 106,
+   "verdict": "true",
+   "why": "model chosen by an environment variable and a library default; not fixed, because the archived experiments' cache keys depend on it"
+  },
+  {
+   "tell": "T5",
+   "path": "chapters/ch35_arithmetic/closing_check.py",
+   "line": 22,
+   "verdict": "true",
+   "why": "model chosen by an environment variable and a library default; not fixed, because the archived experiments' cache keys depend on it"
+  },
+  {
+   "tell": "T5",
+   "path": "chapters/ch35_arithmetic/repro_exp.py",
+   "line": 29,
+   "verdict": "true",
+   "why": "model chosen by an environment variable and a library default; not fixed, because the archived experiments' cache keys depend on it"
+  },
+  {
+   "tell": "T5",
+   "path": "chapters/ch36_citations_verifiers/consist_exp.py",
+   "line": 103,
+   "verdict": "true",
+   "why": "model chosen by an environment variable and a library default; not fixed, because the archived experiments' cache keys depend on it"
+  },
+  {
+   "tell": "T5",
+   "path": "chapters/ch36_citations_verifiers/entail_exp.py",
+   "line": 23,
+   "verdict": "true",
+   "why": "model chosen by an environment variable and a library default; not fixed, because the archived experiments' cache keys depend on it"
+  },
+  {
+   "tell": "T5",
+   "path": "chapters/ch36_citations_verifiers/lab36.py",
+   "line": 55,
+   "verdict": "true",
+   "why": "model chosen by an environment variable and a library default; not fixed, because the archived experiments' cache keys depend on it"
+  },
+  {
+   "tell": "T5",
+   "path": "chapters/ch36_citations_verifiers/lab36.py",
+   "line": 83,
+   "verdict": "true",
+   "why": "model chosen by an environment variable and a library default; not fixed, because the archived experiments' cache keys depend on it"
+  },
+  {
+   "tell": "T5",
+   "path": "chapters/ch36_citations_verifiers/loop_exp.py",
+   "line": 59,
+   "verdict": "true",
+   "why": "model chosen by an environment variable and a library default; not fixed, because the archived experiments' cache keys depend on it"
+  },
+  {
+   "tell": "T5",
+   "path": "chapters/ch36_citations_verifiers/loop_exp.py",
+   "line": 60,
+   "verdict": "true",
+   "why": "model chosen by an environment variable and a library default; not fixed, because the archived experiments' cache keys depend on it"
+  },
+  {
+   "tell": "T5",
+   "path": "chapters/ch37_schema_gates/gate_exp.py",
+   "line": 32,
+   "verdict": "true",
+   "why": "model chosen by an environment variable and a library default; not fixed, because the archived experiments' cache keys depend on it"
+  },
+  {
+   "tell": "T5",
+   "path": "chapters/ch37_schema_gates/intake_exp.py",
+   "line": 61,
+   "verdict": "true",
+   "why": "model chosen by an environment variable and a library default; not fixed, because the archived experiments' cache keys depend on it"
+  },
+  {
+   "tell": "T5",
+   "path": "chapters/ch37_schema_gates/irn_exp.py",
+   "line": 59,
+   "verdict": "true",
+   "why": "model chosen by an environment variable and a library default; not fixed, because the archived experiments' cache keys depend on it"
+  },
+  {
+   "tell": "T5",
+   "path": "chapters/ch37_schema_gates/irn_exp.py",
+   "line": 83,
+   "verdict": "true",
+   "why": "model chosen by an environment variable and a library default; not fixed, because the archived experiments' cache keys depend on it"
+  },
+  {
+   "tell": "T5",
+   "path": "chapters/ch37_schema_gates/irn_exp.py",
+   "line": 85,
+   "verdict": "true",
+   "why": "model chosen by an environment variable and a library default; not fixed, because the archived experiments' cache keys depend on it"
+  },
+  {
+   "tell": "T5",
+   "path": "chapters/ch37_schema_gates/irn_exp.py",
+   "line": 87,
+   "verdict": "true",
+   "why": "model chosen by an environment variable and a library default; not fixed, because the archived experiments' cache keys depend on it"
+  },
+  {
+   "tell": "T4",
+   "path": "chapters/ch37_schema_gates/lab37.py",
+   "line": 129,
+   "verdict": "benign",
+   "why": "the fail-open gate Lab 37 builds on purpose"
+  },
+  {
+   "tell": "T5",
+   "path": "chapters/ch37_schema_gates/order_exp.py",
+   "line": 29,
+   "verdict": "true",
+   "why": "model chosen by an environment variable and a library default; not fixed, because the archived experiments' cache keys depend on it"
+  },
+  {
+   "tell": "T5",
+   "path": "chapters/ch47_injection/detect47.py",
+   "line": 51,
+   "verdict": "true",
+   "why": "model chosen by an environment variable and a library default; not fixed, because the archived experiments' cache keys depend on it"
+  },
+  {
+   "tell": "T5",
+   "path": "chapters/ch47_injection/detect47.py",
+   "line": 59,
+   "verdict": "true",
+   "why": "model chosen by an environment variable and a library default; not fixed, because the archived experiments' cache keys depend on it"
+  },
+  {
+   "tell": "T5",
+   "path": "chapters/ch47_injection/quarantine.py",
+   "line": 56,
+   "verdict": "true",
+   "why": "model chosen by an environment variable and a library default; not fixed, because the archived experiments' cache keys depend on it"
+  },
+  {
+   "tell": "T5",
+   "path": "chapters/ch57_model_strategy/distil_exp.py",
+   "line": 77,
+   "verdict": "true",
+   "why": "model chosen by an environment variable and a library default; not fixed, because the archived experiments' cache keys depend on it"
+  },
+  {
+   "tell": "T1",
+   "path": "levy/controversy/triage.py",
+   "line": 50,
+   "verdict": "fixed",
+   "why": "CP14 amount parsed with float; now Decimal"
+  },
+  {
+   "tell": "T4",
+   "path": "levy/prepare/extract_check.py",
+   "line": 47,
+   "verdict": "fixed",
+   "why": "swallowed an unreadable W-2 amount; benign in effect, since the first loop already routes it, and changed anyway"
+  },
+  {
+   "tell": "T4",
+   "path": "levy/prepare/extract_check.py",
+   "line": 54,
+   "verdict": "fixed",
+   "why": "swallowed an unreadable dividend amount; benign in effect for the same reason, and changed anyway"
+  }
+ ]
+}

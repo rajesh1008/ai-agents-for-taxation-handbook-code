@@ -1,0 +1,9 @@
+SSA, "Social Security Number Randomization", https://www.ssa.gov/employer/randomization.html
+Fetched 16 Nov 2026 IST through the web fetch tool (curl from the box returned Access Denied).
+"The Social Security Administration (SSA) changed the way Social Security Numbers (SSNs) are issued
+on June 25, 2011." ... "the SSN has always been comprised of the three-digit area number, followed by
+the two-digit group number, and ending with the four-digit serial number."
+"Previously unassigned area numbers were introduced for assignment excluding area numbers 000, 666
+and 900-999."
+Used for levy/schema/rules.py ssn_valid(production): area not 000, 666 or 900-999. Nothing else is
+asserted about production ranges. Test environment: Publication 1436 (group digits "00").

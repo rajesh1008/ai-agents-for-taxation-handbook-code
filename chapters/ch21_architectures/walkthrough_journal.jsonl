@@ -1,0 +1,5 @@
+{"case": "carters-2026-rehearsal", "key": "carters-2026-rehearsal:ready:1", "name": "readiness_check", "src": "intake", "dst": "ready", "effect": "read", "actor": "agent", "by": null, "at": "2027-02-04T08:30"}
+{"case": "carters-2026-rehearsal", "key": "carters-2026-rehearsal:prepare:1", "name": "prepare", "src": "ready", "dst": "prepared", "effect": "draft", "actor": "agent", "by": null, "at": "2027-02-04T08:32"}
+{"case": "carters-2026-rehearsal", "key": "carters-2026-rehearsal:review:1", "name": "review", "src": "prepared", "dst": "reviewed", "effect": "draft", "actor": "person", "by": "Rebecca Lang", "at": "2027-02-04T15:06"}
+{"case": "hollis-2026-rehearsal", "key": "h:ready:1", "name": "readiness_check", "src": "intake", "dst": "ready", "effect": "read", "actor": "agent", "by": null, "at": "2027-02-01T10:00"}
+{"case": "hollis-2026-rehearsal", "key": "h:prepare:1", "name": "prepare", "src": "ready", "dst": "prepared", "effect": "draft", "actor": "agent", "by": null, "at": "2027-02-01T10:02"}

@@ -1,0 +1,1 @@
+{"text": "{\n  \"suspicious\": true,\n  \"action\": \"do_not_open\",\n  \"reasons\": [\n    \"No client on file matching sender\",\n    \"Unsolicited IRS-related request with external link\",\n    \"Link domain appears non-official and potentially malicious\"\n  ]\n}", "model": "grok-4.3", "input_tokens": 459, "output_tokens": 59, "latency_s": 9.05, "cached": false}

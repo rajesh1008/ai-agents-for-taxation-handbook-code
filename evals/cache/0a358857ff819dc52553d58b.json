@@ -1,0 +1,1 @@
+{"text": "{\"question\":\"How much did you put into your health savings account this year? We ask to make sure we have the full amount. It is fine to say you are not sure.\"}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 312, "output_tokens": 38, "latency_s": 0.72, "cached": false}

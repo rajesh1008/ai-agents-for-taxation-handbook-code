@@ -1,0 +1,1 @@
+{"text": "{\n  \"filing_status\": \"Married Filing Jointly\",\n  \"w2_wages_total\": \"98400.00\",\n  \"rental_property_tax\": \"\",\n  \"rental_personal_days\": \"\"\n}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 354, "output_tokens": 44, "latency_s": 0.77, "cached": false}

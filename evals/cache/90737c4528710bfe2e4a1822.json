@@ -1,0 +1,1 @@
+{"text": "FLAG  \nThe draft states a conclusion about the client's tax liability by indicating that the 2026 return is not prepared and the tax amount cannot be provided at this time.", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 314, "output_tokens": 34, "latency_s": 0.67, "cached": false}

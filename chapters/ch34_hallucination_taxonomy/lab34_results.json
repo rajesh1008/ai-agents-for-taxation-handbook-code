@@ -1,0 +1,48 @@
+{
+ "closed": {
+  "headline_mismatch": {
+   "flag_wrong": 7,
+   "flag_right": 0,
+   "miss": 45
+  },
+  "unsupported_amounts": {
+   "flag_wrong": 32,
+   "flag_right": 3,
+   "miss": 20
+  },
+  "unregistered": {
+   "flag_wrong": 6,
+   "flag_right": 2,
+   "miss": 46
+  },
+  "any": {
+   "flag_wrong": 38,
+   "flag_right": 5,
+   "miss": 14
+  },
+  "wrong": 52
+ },
+ "packet": {
+  "headline_mismatch": {
+   "flag_wrong": 12,
+   "flag_right": 0,
+   "miss": 3
+  },
+  "unsupported_amounts": {
+   "flag_wrong": 12,
+   "flag_right": 1,
+   "miss": 3
+  },
+  "unregistered": {
+   "flag_wrong": 0,
+   "flag_right": 1,
+   "miss": 15
+  },
+  "any": {
+   "flag_wrong": 15,
+   "flag_right": 2,
+   "miss": 0
+  },
+  "wrong": 15
+ }
+}

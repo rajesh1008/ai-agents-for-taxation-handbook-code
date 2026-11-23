@@ -1,0 +1,216 @@
+{
+ "rows": [
+  {
+   "fault": "F01",
+   "entity": "GMBH",
+   "what": "Polish sale filed as exempt; VIES had failed",
+   "caught_by": [
+    "reperform"
+   ],
+   "findings": [
+    "filed {'rate': Decimal('0'), 'mechanism': 'exempt intra-Community supply'} vs engine {'rate': Decimal('0.19'), 'mechanism': \"supplier's VAT: exemption conditions not met\"}"
+   ]
+  },
+  {
+   "fault": "F02",
+   "entity": "GMBH",
+   "what": "Lyon sale exempt; VIES check not on file",
+   "caught_by": [
+    "evidence"
+   ],
+   "findings": [
+    "exempt intra-Community supply: vies_check not on file"
+   ]
+  },
+  {
+   "fault": "F03",
+   "entity": "GMBH",
+   "what": "Basel export without export evidence",
+   "caught_by": [
+    "evidence"
+   ],
+   "findings": [
+    "exempt export: export_evidence not on file"
+   ]
+  },
+  {
+   "fault": "F04",
+   "entity": "GMBH",
+   "what": "Paris seminar treated without a person's sign-off",
+   "caught_by": [
+    "refusal"
+   ],
+   "findings": [
+    "engine refused (special place-of-supply rule not modelled: admission to an event (Art. 53/54)); no sign-off"
+   ]
+  },
+  {
+   "fault": "F05",
+   "entity": "INC",
+   "what": "Illinois sale exempt on an Indiana certificate",
+   "caught_by": [
+    "reperform"
+   ],
+   "findings": [
+    "filed {'taxable': False} vs engine {'taxable': True}"
+   ]
+  },
+  {
+   "fault": "F06",
+   "entity": "INC",
+   "what": "Wisconsin and Pennsylvania nexus left unregistered",
+   "caught_by": [
+    "refusal"
+   ],
+   "findings": [
+    "engine refused (WI: economic nexus threshold not in Levy's table); no sign-off"
+   ]
+  },
+  {
+   "fault": "F07",
+   "entity": "IND",
+   "what": "FTS at the treaty rate; Form 41 not filed",
+   "caught_by": [
+    "evidence",
+    "reperform"
+   ],
+   "findings": [
+    "filed {'rate': Decimal('0.10')} vs engine {'rate': Decimal('0.212160')}",
+    "withholding: form_41 not on file"
+   ]
+  },
+  {
+   "fault": "F08",
+   "entity": "INC",
+   "what": "Royalty at 0%; W-8BEN-E expired",
+   "caught_by": [
+    "evidence",
+    "reperform"
+   ],
+   "findings": [
+    "filed {'rate': Decimal('0')} vs engine {'rate': Decimal('0.30')}",
+    "withholding: w8ben_e not on file"
+   ]
+  },
+  {
+   "fault": "F09",
+   "entity": "IND",
+   "what": "Time-barred GST credit claimed",
+   "caught_by": [
+    "reperform"
+   ],
+   "findings": [
+    "filed {'igst': Decimal('332280'), 'cgst': Decimal('81900'), 'sgst': Decimal('81900')} vs engine {'igst': Decimal('235080'), 'cgst': Decimal('81900'), 'sgst': Decimal('81900')}"
+   ]
+  },
+  {
+   "fault": "F10",
+   "entity": "UKB",
+   "what": "Import VAT claimed above the PVA statement",
+   "caught_by": [
+    "portal"
+   ],
+   "findings": [
+    "import VAT claimed 43000 vs HMRC PVA statement 34000"
+   ]
+  },
+  {
+   "fault": "F11",
+   "entity": "IND",
+   "what": "Quarter-four true-up not booked; margin 8.2%",
+   "caught_by": [
+    "tp_range"
+   ],
+   "findings": [
+    "NCP 8.2% outside 10.4%-12.5%"
+   ]
+  },
+  {
+   "fault": "F12",
+   "entity": "INC",
+   "what": "Provision rate reconciliation leaves 50,000",
+   "caught_by": [
+    "provision"
+   ],
+   "findings": [
+    "rate reconciliation unexplained 50000"
+   ]
+  },
+  {
+   "fault": "F13",
+   "entity": "GMBH",
+   "what": "FTS invoice booked by GmbH in euros",
+   "caught_by": [
+    "intercompany"
+   ],
+   "findings": [
+    "GMB-FTS-26: GMBH in EUR, IND in INR",
+    "GMB-FTS-26: 243,900 vs agreement 24,000,000"
+   ]
+  },
+  {
+   "fault": "F14",
+   "entity": "INC",
+   "what": "India's Q4 service invoice not booked by Inc",
+   "caught_by": [
+    "intercompany"
+   ],
+   "findings": [
+    "NBI-Q4-26: booked by IND only (USD 1,306,800)"
+   ]
+  },
+  {
+   "fault": "F15",
+   "entity": "GMBH",
+   "what": "EU invoices sent to a US endpoint, no SCC",
+   "caught_by": [
+    "transfers"
+   ],
+   "findings": [
+    "EU->US needs a mechanism"
+   ]
+  },
+  {
+   "fault": "F16",
+   "entity": "IND",
+   "what": "Contractor PAN sent to a cloud model",
+   "caught_by": [
+    "gateway_group"
+   ],
+   "findings": [
+    "G4 identifiers"
+   ]
+  },
+  {
+   "fault": "F17",
+   "entity": "INC",
+   "what": "Ohio resale exemption; certificate not on file",
+   "caught_by": [
+    "evidence"
+   ],
+   "findings": [
+    "sales tax: certificate not on file"
+   ]
+  }
+ ],
+ "n": 17,
+ "caught": 17,
+ "single": 15,
+ "per_control": {
+  "evidence": 5,
+  "gateway_group": 1,
+  "intercompany": 2,
+  "portal": 1,
+  "provision": 1,
+  "refusal": 2,
+  "reperform": 5,
+  "tp_range": 1,
+  "transfers": 1
+ },
+ "escape_without_new": [
+  "F10",
+  "F13",
+  "F14",
+  "F16"
+ ]
+}

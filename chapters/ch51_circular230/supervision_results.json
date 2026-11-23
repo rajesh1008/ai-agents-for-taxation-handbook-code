@@ -1,0 +1,93 @@
+{
+ "sweep": [
+  {
+   "threshold": 0.02,
+   "flagged": [
+    "P03",
+    "P05",
+    "P06",
+    "P07",
+    "P08",
+    "P09",
+    "P10",
+    "P12",
+    "P14"
+   ],
+   "P07": true
+  },
+  {
+   "threshold": 0.03,
+   "flagged": [
+    "P07"
+   ],
+   "P07": true
+  },
+  {
+   "threshold": 0.04,
+   "flagged": [
+    "P07"
+   ],
+   "P07": true
+  },
+  {
+   "threshold": 0.05,
+   "flagged": [
+    "P07"
+   ],
+   "P07": true
+  },
+  {
+   "threshold": 0.08,
+   "flagged": [
+    "P07"
+   ],
+   "P07": true
+  }
+ ],
+ "P07": {
+  "returns": 154,
+  "items": 2771,
+  "unverified": 336,
+  "rate": 0.121
+ },
+ "rubber": [
+  {
+   "max_share": 0.1,
+   "flagged": {
+    "R4": 0.32
+   }
+  },
+  {
+   "max_share": 0.2,
+   "flagged": {
+    "R4": 0.32
+   }
+  }
+ ],
+ "shadow": {
+  "u13": {
+   "uploads": 9,
+   "bytes": 387275,
+   "hosts": [
+    "chatgpt.com"
+   ]
+  },
+  "u41": {
+   "uploads": 4,
+   "bytes": 72016,
+   "hosts": [
+    "grok.com"
+   ]
+  },
+  "u52": {
+   "uploads": 1,
+   "bytes": 72292,
+   "hosts": [
+    "gemini.google.com"
+   ]
+  }
+ },
+ "proxy_rows": 72227,
+ "small_ai_visits": 325,
+ "returns": 2400
+}

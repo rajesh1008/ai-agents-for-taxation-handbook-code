@@ -1,0 +1,1 @@
+{"text": "{\"filing_status\":\"single\",\"primary\":{\"name\":\"Grace Liu\",\"ssn\":\"466-00-7781\"},\"spouse\":null,\"dependents\":[],\"wages\":null,\"missing\":[\"wages\"],\"status_evidence\":\"single\"}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 713, "output_tokens": 47, "latency_s": 0.85, "cached": false}

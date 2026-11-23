@@ -1,0 +1,8 @@
+Verified 2026-11-22 via export.arxiv.org API (tools/arxiv_check.py):
+- Zheng et al., "Judging LLM-as-a-Judge with MT-Bench and Chatbot Arena", arXiv:2306.05685 (2023). Position, verbosity, self-enhancement bias; reference-guided judging; >80% agreement with humans.
+- Wang et al., "Large Language Models are not Fair Evaluators", arXiv:2305.17926 (2023). Order manipulation: Vicuna-13B beat ChatGPT on 66 of 80 queries; balanced position calibration.
+- Thakur et al., "Judging the Judges: Evaluating Alignment and Vulnerabilities in LLMs-as-Judges", arXiv:2406.12624 (2024). 13 judge models; only best/largest reach reasonable alignment; scores differ by up to 5 points.
+- Ye et al., "Justice or Prejudice? Quantifying Biases in LLM-as-a-Judge", arXiv:2410.02736 (2024). CALM framework, 12 biases.
+- Liu et al., "G-Eval", arXiv:2303.16634 (2023).
+- Angelopoulos et al., "Prediction-Powered Inference", arXiv:2301.09633 (2023); Science 382 (2023).
+- Rogan, W.J. and Gladen, B., "Estimating prevalence from the results of a screening test", American Journal of Epidemiology 107(1):71-76 (1978).

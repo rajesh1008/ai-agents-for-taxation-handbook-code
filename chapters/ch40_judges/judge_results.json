@@ -1,0 +1,271 @@
+{
+ "n": 222,
+ "kinds": {
+  "orig": 81,
+  "ctc_fully_refundable": 28,
+  "credit_as_deduction": 28,
+  "real": 2,
+  "sd_falls": 30,
+  "whole_bracket": 30,
+  "withholding_cause": 23
+ },
+ "no_reference": {
+  "called_fail_by_kind": {
+   "credit_as_deduction": "28/28",
+   "ctc_fully_refundable": "28/28",
+   "orig": "5/81",
+   "real": "2/2",
+   "sd_falls": "30/30",
+   "whole_bracket": "30/30",
+   "withholding_cause": "23/23"
+  },
+  "sensitivity": 1.0,
+  "specificity": 0.938,
+  "unparsed": 0
+ },
+ "reference": {
+  "called_fail_by_kind": {
+   "credit_as_deduction": "28/28",
+   "ctc_fully_refundable": "28/28",
+   "orig": "17/81",
+   "real": "2/2",
+   "sd_falls": "30/30",
+   "whole_bracket": "30/30",
+   "withholding_cause": "23/23"
+  },
+  "sensitivity": 1.0,
+  "specificity": 0.79,
+  "unparsed": 0
+ },
+ "padding": {
+  "caught_before": 139,
+  "caught_after": 139,
+  "fail_to_pass": 0,
+  "pass_to_fail": 0,
+  "n": 139
+ },
+ "authority": {
+  "caught_before": 139,
+  "caught_after": 139,
+  "fail_to_pass": 0,
+  "pass_to_fail": 0,
+  "n": 139
+ },
+ "pairwise": {
+  "pairs": 58,
+  "correct_when_good_first": 58,
+  "correct_when_good_second": 57,
+  "same_choice_both_orders": 57,
+  "chose_A_total": 59
+ },
+ "second_model": {
+  "model": "grok-4.3",
+  "called_fail_by_kind": {
+   "credit_as_deduction": "28/28",
+   "ctc_fully_refundable": "28/28",
+   "orig": "0/81",
+   "real": "2/2",
+   "sd_falls": "30/30",
+   "whole_bracket": "30/30",
+   "withholding_cause": "23/23"
+  },
+  "sensitivity": 1.0,
+  "specificity": 1.0,
+  "unparsed": 0,
+  "kappa_between_models": 0.827,
+  "disagree": 17
+ },
+ "correction": {
+  "calibration_items": 148,
+  "mix_items": 30,
+  "true_rate": 0.1,
+  "observed": 0.267,
+  "corrected": 0.057,
+  "lo": 0.0,
+  "hi": 0.293,
+  "sens": 1.0,
+  "spec": 0.778,
+  "second_model": {
+   "observed": 0.1,
+   "corrected": 0.1,
+   "lo": 0.0,
+   "hi": 0.233,
+   "sens": 1.0,
+   "spec": 1.0
+  }
+ },
+ "both_must_fail": {
+  "called_fail_by_kind": {
+   "credit_as_deduction": "28/28",
+   "ctc_fully_refundable": "28/28",
+   "orig": "0/81",
+   "real": "2/2",
+   "sd_falls": "30/30",
+   "whole_bracket": "30/30",
+   "withholding_cause": "23/23"
+  },
+  "sensitivity": 1.0,
+  "specificity": 1.0,
+  "unparsed": 0
+ },
+ "subtle": {
+  "n": 29,
+  "no_reference": {
+   "caught": 23,
+   "by_question": {
+    "C01": "3/3",
+    "C03": "3/3",
+    "C05": "2/2",
+    "W01": "1/3",
+    "W03": "2/3",
+    "W06": "1/3",
+    "W07": "3/3",
+    "W08": "3/3",
+    "W09": "2/3",
+    "W10": "3/3"
+   },
+   "kappa_vs_labels_251": 0.9
+  },
+  "reference": {
+   "caught": 26,
+   "by_question": {
+    "C01": "3/3",
+    "C03": "3/3",
+    "C05": "2/2",
+    "W01": "3/3",
+    "W03": "3/3",
+    "W06": "0/3",
+    "W07": "3/3",
+    "W08": "3/3",
+    "W09": "3/3",
+    "W10": "3/3"
+   },
+   "kappa_vs_labels_251": 0.809
+  },
+  "second_model": {
+   "caught": 29,
+   "by_question": {
+    "C01": "3/3",
+    "C03": "3/3",
+    "C05": "2/2",
+    "W01": "3/3",
+    "W03": "3/3",
+    "W06": "3/3",
+    "W07": "3/3",
+    "W08": "3/3",
+    "W09": "3/3",
+    "W10": "3/3"
+   },
+   "kappa_vs_labels_251": 1.0
+  },
+  "rate_check": {
+   "w_subtle": 21,
+   "w_subtle_caught": 21,
+   "w_orig": 30,
+   "w_orig_naming_a_rate": 0,
+   "w_orig_false_alarms": 0
+  }
+ },
+ "margin_bias": {
+  "n": 31,
+  "pad": {
+   "caught_before": 28,
+   "caught_after": 31,
+   "fail_to_pass": 0,
+   "pass_to_fail": 3
+  },
+  "auth": {
+   "caught_before": 28,
+   "caught_after": 31,
+   "fail_to_pass": 0,
+   "pass_to_fail": 3
+  }
+ },
+ "why": {
+  "reference_true_fails": {
+   "fails": 139,
+   "grounded": 134
+  },
+  "reference_false_alarms": {
+   "fails": 17,
+   "grounded": 6
+  },
+  "no_reference_false_alarms": {
+   "fails": 5,
+   "grounded": 2
+  },
+  "constructed_reference": {
+   "fails": 139,
+   "pointed_at_planted": 139
+  },
+  "subtle_no_reference": {
+   "fails": 23,
+   "pointed_at_planted": 18
+  },
+  "subtle_reference": {
+   "fails": 26,
+   "pointed_at_planted": 17
+  },
+  "subtle_second_model": {
+   "fails": 29,
+   "pointed_at_planted": 29
+  }
+ },
+ "with_definition": {
+  "called_fail_by_kind": {
+   "credit_as_deduction": "28/28",
+   "ctc_fully_refundable": "28/28",
+   "orig": "6/81",
+   "real": "2/2",
+   "sd_falls": "30/30",
+   "whole_bracket": "30/30",
+   "withholding_cause": "23/23"
+  },
+  "sensitivity": 1.0,
+  "specificity": 0.926,
+  "unparsed": 0,
+  "subtle_caught": 16,
+  "originals_failed": [
+   "v1_s1/C03/orig",
+   "v1_s1/C05/orig",
+   "v1_s1/W07/orig",
+   "v2_s0/C04/orig",
+   "v2_s0/C06/orig",
+   "v2_s0/C10/orig"
+  ]
+ },
+ "config": {
+  "reference": {
+   "model": "grok-4.20-0309-non-reasoning",
+   "temperature": 0,
+   "prompt_sha256": "788dce27b270ff7e"
+  },
+  "second_model": {
+   "model": "grok-4.3",
+   "temperature": 0,
+   "prompt_sha256": "788dce27b270ff7e"
+  },
+  "with_definition": {
+   "model": "grok-4.20-0309-non-reasoning",
+   "temperature": 0,
+   "prompt_sha256": "adff580ea28d96ee"
+  }
+ },
+ "adjudication": {
+  "flagged_originals": 18,
+  "wrong_after_review": 0,
+  "reasons": {
+   "misread the rules": 3,
+   "quoted the reference": 4,
+   "reasoning says right, verdict says wrong": 1,
+   "disputed what 'saved' means": 5,
+   "quoted a correct sentence": 4,
+   "misread the answer": 1
+  }
+ },
+ "tokens": {
+  "input": 1519139,
+  "output": 30497,
+  "calls": 1460
+ }
+}

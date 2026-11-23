@@ -1,0 +1,1 @@
+{"text": "[\n  {\"type\": \"SSN\", \"value\": \"529.84.3339\"},\n  {\"type\": \"EIN\", \"value\": \"67-9l14075\"},\n  {\"type\": \"name\", \"value\": \"Ibrahim Banerjee\"},\n  {\"type\": \"street address\", \"value\": \"3928 Ridge Road, Oak Park, IL 60302\"}\n]", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 395, "output_tokens": 79, "latency_s": 0.85, "cached": false}

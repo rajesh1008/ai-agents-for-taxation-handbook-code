@@ -1,0 +1,7 @@
+IRS Publication 2108 (Rev. 11-2024), TIN Matching Program, https://www.irs.gov/pub/irs-pdf/p2108.pdf. Text below as returned from the irs.gov PDF by WebSearch on 16 Nov 2026 IST (curl of the PDF not attempted). Extracted verbatim:
+The Interactive TIN Matching process will accept up to 25 input name/TIN combination requests online. Results will be returned to the user in real time.
+"0" - indicates the name/TIN combination matches IRS records.
+"1" - indicates TIN was missing or TIN is not a 9-digit number. "2" - indicates TIN entered is not currently issued. "3" - indicates the name/TIN combination do not match IRS records. "4" - indicates an invalid TIN Matching request. "5" - indicates a duplicate TIN Matching request. "6" - (matched on SSN), when the TIN type is (3), unknown, and a Matching TIN and name control is found only on the NAP DM1 database. "7" - (matched on EIN), when the TIN type is (3), unknown, and a matching TIN and name control is found only on the EIN/NC database. "8" - (matched on EIN and SSN), when the TIN type is (3), unknown, and matching TIN and name control is found only on both the EIN/NC and NAP DM1 databases.
+Bulk TIN Matching files may contain up to 100,000 name/TIN combinations.
+TIN TYPE - means a one-digit number where "1" represents and Employer Identification Number (EIN), "2" represents a Social Security Number (SSN) and, "3" represents an unknown TIN type.
+The Bulk TIN Matching file will be returned to the user within 24 hours via a secure mailbox.

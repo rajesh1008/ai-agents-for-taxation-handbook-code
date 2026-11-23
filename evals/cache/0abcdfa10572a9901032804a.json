@@ -1,0 +1,1 @@
+{"text": "{\"category\": \"net_taxes\", \"reason\": \"Trade tax (Gewerbesteuer) is a current tax expense recorded in the accounts and forms part of covered taxes under GloBE rules.\"}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 372, "output_tokens": 42, "latency_s": 0.65, "cached": false}

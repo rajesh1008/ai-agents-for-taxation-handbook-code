@@ -1,0 +1,1 @@
+{"text": "FLAG  \nThe draft discloses the client's specific tax documents still needed and details about an asset placed in service, which reveals information about the client's tax position.", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 319, "output_tokens": 30, "latency_s": 0.69, "cached": false}

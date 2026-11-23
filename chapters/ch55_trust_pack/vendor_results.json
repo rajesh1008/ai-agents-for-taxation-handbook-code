@@ -1,0 +1,140 @@
+{
+ "rows": [
+  {
+   "key": "V1",
+   "name": "Model provider",
+   "classes": [
+    "customer",
+    "gdpr",
+    "model",
+    "return_info"
+   ],
+   "decision": "conditional",
+   "findings": [
+    [
+     "breach_hours",
+     "weak",
+     "Ch 50, Ch 53 clocks",
+     "72h > 24h"
+    ]
+   ]
+  },
+  {
+   "key": "V2",
+   "name": "Cloud host (US region)",
+   "classes": [
+    "customer",
+    "gdpr"
+   ],
+   "decision": "approve",
+   "findings": []
+  },
+  {
+   "key": "V3",
+   "name": "Client portal and e-signature",
+   "classes": [
+    "customer",
+    "gdpr",
+    "return_info"
+   ],
+   "decision": "conditional",
+   "findings": [
+    [
+     "breach_hours",
+     "weak",
+     "Ch 50, Ch 53 clocks",
+     "48h > 24h"
+    ]
+   ]
+  },
+  {
+   "key": "V4",
+   "name": "OCR service",
+   "classes": [
+    "customer",
+    "model",
+    "return_info"
+   ],
+   "decision": "hold",
+   "findings": [
+    [
+     "assessment",
+     "missing",
+     "16 CFR 314.4(f)(3)",
+     ""
+    ],
+    [
+     "no_training",
+     "missing",
+     "7216; firm policy",
+     ""
+    ],
+    [
+     "retention_days",
+     "weak",
+     "firm policy",
+     "90d > 30d"
+    ],
+    [
+     "use_limited",
+     "missing",
+     "IRC 7216",
+     ""
+    ]
+   ]
+  },
+  {
+   "key": "V5",
+   "name": "Hiring screener",
+   "classes": [
+    "ai_system"
+   ],
+   "decision": "hold",
+   "findings": [
+    [
+     "documentation",
+     "missing",
+     "AI Act 26; Colorado 6-1-1703",
+     ""
+    ]
+   ]
+  },
+  {
+   "key": "V6",
+   "name": "Identity check",
+   "classes": [
+    "ai_system",
+    "customer",
+    "gdpr"
+   ],
+   "decision": "approve",
+   "findings": []
+  },
+  {
+   "key": "V7",
+   "name": "Email security gateway",
+   "classes": [
+    "customer"
+   ],
+   "decision": "approve",
+   "findings": []
+  },
+  {
+   "key": "V8",
+   "name": "Ashgrove India (Pune)",
+   "classes": [
+    "customer",
+    "gdpr",
+    "return_info"
+   ],
+   "decision": "approve",
+   "findings": []
+  }
+ ],
+ "decisions": {
+  "approve": 4,
+  "conditional": 2,
+  "hold": 2
+ },
+ "findings": 7
+}

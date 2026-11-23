@@ -1,0 +1,1 @@
+{"text": "{\"kind\": \"returned_payment\", \"entry\": [\"1000\", \"842.00\", \"0.00\"], \"why\": \"Returned ACH from Monon Coffee Co requires reversing the prior wholesale deposit recorded in 1000\"}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 566, "output_tokens": 47, "latency_s": 0.78, "cached": false}

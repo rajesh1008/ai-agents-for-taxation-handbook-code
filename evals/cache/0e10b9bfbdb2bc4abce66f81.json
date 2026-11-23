@@ -1,0 +1,1 @@
+{"text": "{\"answer\": \"192300\", \"cites\": [\"SSA-2027-BASE\"], \"quote\": \"For earnings in 2027, this base is $192,300.\", \"reason\": \"The SSA-2027-BASE authority directly states the 2027 OASDI wage base amount.\"}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 1946, "output_tokens": 64, "latency_s": 1.22, "cached": false}

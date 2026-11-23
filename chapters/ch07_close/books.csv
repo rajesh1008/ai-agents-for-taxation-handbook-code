@@ -1,0 +1,381 @@
+id,date,amount,payee,account
+Q00001,2025-10-02,2106.86,Square deposit,Food Sales
+Q00002,2025-10-03,2247.84,Square deposit,Food Sales
+Q00028,2025-10-03,1251.00,Cash deposit,Food Sales
+Q00003,2025-10-04,1605.00,Square deposit,Food Sales
+Q00004,2025-10-05,2189.40,Square deposit,Food Sales
+Q00005,2025-10-06,2473.08,Square deposit,Food Sales
+Q00033,2025-10-06,-3991.89,Sysco Fort Wayne,Food Purchases
+Q00006,2025-10-08,1534.87,Square deposit,Food Sales
+Q00034,2025-10-08,-1654.75,Us Foods,Food Purchases
+Q00007,2025-10-09,2326.49,Square deposit,Food Sales
+Q00008,2025-10-10,1600.38,Square deposit,Food Sales
+Q00029,2025-10-10,1646.00,Cash deposit,Food Sales
+Q00035,2025-10-10,-17842.00,Gusto Payroll,Payroll Expenses
+Q00009,2025-10-11,1641.77,Square deposit,Food Sales
+Q00010,2025-10-12,1578.70,Square deposit,Food Sales
+Q00036,2025-10-12,-1774.02,Gusto Tax,Payroll Taxes
+Q00011,2025-10-13,1905.97,Square deposit,Food Sales
+Q00037,2025-10-14,-5200.00,Landmark Properties Rent,Rent
+Q00012,2025-10-15,2251.74,Square deposit,Food Sales
+Q00013,2025-10-16,1901.10,Square deposit,Food Sales
+Q00038,2025-10-16,-1008.10,Indiana Michigan Power,Utilities
+Q00014,2025-10-17,1726.27,Square deposit,Food Sales
+Q00030,2025-10-17,1359.00,Cash deposit,Food Sales
+Q00015,2025-10-18,2296.79,Square deposit,Food Sales
+Q00039,2025-10-18,-896.19,Nipsco Gas,Utilities
+Q00016,2025-10-19,1696.07,Square deposit,Food Sales
+Q00017,2025-10-20,1821.23,Square deposit,Food Sales
+Q00040,2025-10-20,-12793.35,In Dor Sales Tax,Sales Tax Payable
+Q00018,2025-10-22,1835.35,Square deposit,Food Sales
+Q00041,2025-10-22,-169.00,Toast/Square Subscription,Software
+Q00019,2025-10-23,1654.68,Square deposit,Food Sales
+Q00020,2025-10-24,1579.92,Square deposit,Food Sales
+Q00031,2025-10-24,1194.00,Cash deposit,Food Sales
+Q00042,2025-10-24,-15.00,Service Charge,Bank Fees
+Q00021,2025-10-25,2451.16,Square deposit,Food Sales
+Q00043,2025-10-25,-3000.00,Transfer to Reyes T,Owner Draws
+Q00022,2025-10-26,2087.86,Square deposit,Food Sales
+Q00023,2025-10-27,2365.21,Square deposit,Food Sales
+Q00024,2025-10-29,2058.16,Square deposit,Food Sales
+Q00025,2025-10-30,1819.53,Square deposit,Food Sales
+Q00026,2025-10-31,1623.99,Square deposit,Food Sales
+Q00032,2025-10-31,1523.00,Cash deposit,Food Sales
+Q00380,2025-10-31,-1284.16,Reconciliation adjustment,Reconciliation Discrepancies
+Q00027,2025-11-01,2508.63,Square deposit,Food Sales
+Q00044,2025-11-02,1764.49,Square deposit,Food Sales
+Q00045,2025-11-03,2301.41,Square deposit,Food Sales
+Q00046,2025-11-05,1615.23,Square deposit,Food Sales
+Q00047,2025-11-06,2139.24,Square deposit,Food Sales
+Q00073,2025-11-06,-4278.00,Sysco Fort Wayne,Food Purchases
+Q00377,2025-11-06,-4278.00,Sysco Fort Wayne,Food Purchases
+Q00048,2025-11-07,2452.14,Square deposit,Food Sales
+Q00070,2025-11-07,1574.00,Cash deposit,Food Sales
+Q00374,2025-11-07,1574.00,Cash deposit,Food Sales
+Q00049,2025-11-08,1597.21,Square deposit,Food Sales
+Q00074,2025-11-08,-1844.38,Us Foods,Food Purchases
+Q00378,2025-11-08,-1844.38,Us Foods,Food Purchases
+Q00050,2025-11-09,1999.23,Square deposit,Food Sales
+Q00051,2025-11-10,1590.39,Square deposit,Food Sales
+Q00075,2025-11-10,-17239.06,Gusto Payroll,Payroll Expenses
+Q00379,2025-11-10,-17239.06,Gusto Payroll,Payroll Expenses
+Q00052,2025-11-12,2079.10,Square deposit,Food Sales
+Q00076,2025-11-12,-1502.68,Gusto Tax,Payroll Taxes
+Q00053,2025-11-13,2028.45,Square deposit,Food Sales
+Q00054,2025-11-14,2152.39,Square deposit,Food Sales
+Q00071,2025-11-14,1138.00,Cash deposit,Food Sales
+Q00077,2025-11-14,-5200.00,Landmark Properties Rent,Rent
+Q00373,2025-11-14,15000.00,Transfer from Reyes T savings,Food Sales
+Q00375,2025-11-14,1138.00,Cash deposit,Food Sales
+Q00055,2025-11-15,2381.77,Square deposit,Food Sales
+Q00056,2025-11-16,1795.91,Square deposit,Food Sales
+Q00078,2025-11-16,-995.47,Indiana Michigan Power,Utilities
+Q00057,2025-11-17,2445.56,Square deposit,Food Sales
+Q00079,2025-11-18,-674.56,Nipsco Gas,Utilities
+Q00058,2025-11-19,1895.74,Square deposit,Food Sales
+Q00059,2025-11-20,1718.23,Square deposit,Food Sales
+Q00080,2025-11-20,-13802.79,In Dor Sales Tax,Sales Tax Payable
+Q00060,2025-11-21,2254.42,Square deposit,Food Sales
+Q00061,2025-11-22,2450.43,Square deposit,Food Sales
+Q00081,2025-11-22,-169.00,Toast/Square Subscription,Software
+Q00062,2025-11-23,1792.74,Square deposit,Food Sales
+Q00063,2025-11-24,2261.97,Square deposit,Food Sales
+Q00082,2025-11-24,-15.00,Service Charge,Bank Fees
+Q00083,2025-11-25,-3000.00,Transfer to Reyes T,Owner Draws
+Q00064,2025-11-26,1734.30,Square deposit,Food Sales
+Q00065,2025-11-27,2016.76,Square deposit,Food Sales
+Q00066,2025-11-28,2176.50,Square deposit,Food Sales
+Q00072,2025-11-28,1396.00,Cash deposit,Food Sales
+Q00376,2025-11-28,1396.00,Cash deposit,Food Sales
+Q00067,2025-11-29,1920.82,Square deposit,Food Sales
+Q00068,2025-11-30,1625.70,Square deposit,Food Sales
+Q00069,2025-12-01,1762.06,Square deposit,Food Sales
+Q00084,2025-12-03,2197.68,Square deposit,Food Sales
+Q00085,2025-12-04,1711.17,Square deposit,Food Sales
+Q00086,2025-12-05,2372.27,Square deposit,Food Sales
+Q00110,2025-12-05,1110.00,Cash deposit,Food Sales
+Q00087,2025-12-06,2255.39,Square deposit,Food Sales
+Q00114,2025-12-06,-3870.89,Sysco Fort Wayne,Food Purchases
+Q00088,2025-12-07,2246.87,Square deposit,Food Sales
+Q00089,2025-12-08,2421.94,Square deposit,Food Sales
+Q00115,2025-12-08,-2493.71,Us Foods,Food Purchases
+Q00090,2025-12-10,1584.79,Square deposit,Food Sales
+Q00116,2025-12-10,-17884.40,Gusto Payroll,Payroll Expenses
+Q00091,2025-12-11,1594.53,Square deposit,Food Sales
+Q00092,2025-12-12,2339.64,Square deposit,Food Sales
+Q00111,2025-12-12,1440.00,Cash deposit,Food Sales
+Q00117,2025-12-12,-1695.35,Gusto Tax,Payroll Taxes
+Q00093,2025-12-13,1680.49,Square deposit,Food Sales
+Q00094,2025-12-14,1565.07,Square deposit,Food Sales
+Q00118,2025-12-14,-5200.00,Landmark Properties Rent,Rent
+Q00095,2025-12-15,1461.09,Square deposit,Food Sales
+Q00119,2025-12-16,-1321.34,Indiana Michigan Power,Utilities
+Q00096,2025-12-17,2530.30,Square deposit,Food Sales
+Q00097,2025-12-18,2185.51,Square deposit,Food Sales
+Q00120,2025-12-18,-459.64,Nipsco Gas,Utilities
+Q00125,2025-12-18,-642.18,Target,Supplies
+Q00098,2025-12-19,1601.35,Square deposit,Food Sales
+Q00112,2025-12-19,1270.00,Cash deposit,Food Sales
+Q00099,2025-12-20,2211.07,Square deposit,Food Sales
+Q00121,2025-12-20,-12368.99,In Dor Sales Tax,Sales Tax Payable
+Q00100,2025-12-21,1963.92,Square deposit,Food Sales
+Q00101,2025-12-22,2187.21,Square deposit,Food Sales
+Q00122,2025-12-22,-169.00,Toast/Square Subscription,Software
+Q00102,2025-12-24,1705.32,Square deposit,Food Sales
+Q00123,2025-12-24,-15.00,Service Charge,Bank Fees
+Q00103,2025-12-25,2434.61,Square deposit,Food Sales
+Q00124,2025-12-25,-3000.00,Transfer to Reyes T,Owner Draws
+Q00104,2025-12-26,2419.02,Square deposit,Food Sales
+Q00113,2025-12-26,1050.00,Cash deposit,Food Sales
+Q00105,2025-12-27,2082.26,Square deposit,Food Sales
+Q00106,2025-12-28,1748.18,Square deposit,Food Sales
+Q00107,2025-12-29,2144.11,Square deposit,Food Sales
+Q00108,2025-12-31,2415.61,Square deposit,Food Sales
+Q00109,2026-01-01,2490.37,Square deposit,Food Sales
+Q00126,2026-01-02,2494.75,Square deposit,Uncategorized Income
+Q00153,2026-01-02,1054.00,Cash deposit,Uncategorized Income
+Q00127,2026-01-03,1794.45,Square deposit,Uncategorized Income
+Q00128,2026-01-04,1905.48,Square deposit,Uncategorized Income
+Q00129,2026-01-05,1905.24,Square deposit,Uncategorized Income
+Q00158,2026-01-06,-5043.49,Sysco Fort Wayne,Uncategorized Expense
+Q00130,2026-01-07,1938.84,Square deposit,Uncategorized Income
+Q00131,2026-01-08,1913.03,Square deposit,Uncategorized Income
+Q00159,2026-01-08,-2361.49,Us Foods,Uncategorized Expense
+Q00132,2026-01-09,2494.02,Square deposit,Uncategorized Income
+Q00154,2026-01-09,1504.00,Cash deposit,Uncategorized Income
+Q00133,2026-01-10,2169.92,Square deposit,Uncategorized Income
+Q00160,2026-01-10,-18957.51,Gusto Payroll,Uncategorized Expense
+Q00134,2026-01-11,1516.85,Square deposit,Uncategorized Income
+Q00135,2026-01-12,2403.19,Square deposit,Uncategorized Income
+Q00161,2026-01-12,-1729.64,Gusto Tax,Uncategorized Expense
+Q00136,2026-01-14,1847.04,Square deposit,Uncategorized Income
+Q00162,2026-01-14,-5200.00,Landmark Properties Rent,Uncategorized Expense
+Q00137,2026-01-15,2352.55,Square deposit,Uncategorized Income
+Q00138,2026-01-16,2187.45,Square deposit,Uncategorized Income
+Q00155,2026-01-16,1376.00,Cash deposit,Uncategorized Income
+Q00163,2026-01-16,-1002.17,Indiana Michigan Power,Uncategorized Expense
+Q00139,2026-01-17,1900.12,Square deposit,Uncategorized Income
+Q00140,2026-01-18,1913.52,Square deposit,Uncategorized Income
+Q00164,2026-01-18,-759.56,Nipsco Gas,Uncategorized Expense
+Q00141,2026-01-19,1852.89,Square deposit,Uncategorized Income
+Q00165,2026-01-20,-13874.59,In Dor Sales Tax,Uncategorized Expense
+Q00142,2026-01-21,1868.71,Square deposit,Uncategorized Income
+Q00143,2026-01-22,1464.50,Square deposit,Uncategorized Income
+Q00166,2026-01-22,-169.00,Toast/Square Subscription,Uncategorized Expense
+Q00144,2026-01-23,2146.55,Square deposit,Uncategorized Income
+Q00156,2026-01-23,1571.00,Cash deposit,Uncategorized Income
+Q00145,2026-01-24,1700.21,Square deposit,Uncategorized Income
+Q00167,2026-01-24,-15.00,Service Charge,Uncategorized Expense
+Q00146,2026-01-25,1858.97,Square deposit,Uncategorized Income
+Q00168,2026-01-25,-3000.00,Transfer to Reyes T,Uncategorized Expense
+Q00147,2026-01-26,1817.09,Square deposit,Uncategorized Income
+Q00148,2026-01-28,2123.17,Square deposit,Uncategorized Income
+Q00149,2026-01-29,2250.52,Square deposit,Uncategorized Income
+Q00150,2026-01-30,2261.48,Square deposit,Uncategorized Income
+Q00157,2026-01-30,1049.00,Cash deposit,Uncategorized Income
+Q00151,2026-01-31,1777.64,Square deposit,Uncategorized Income
+Q00152,2026-02-01,1714.09,Square deposit,Uncategorized Income
+Q00169,2026-02-02,1721.88,Square deposit,Uncategorized Income
+Q00170,2026-02-04,1489.10,Square deposit,Uncategorized Income
+Q00171,2026-02-05,2511.07,Square deposit,Uncategorized Income
+Q00172,2026-02-06,2326.01,Square deposit,Uncategorized Income
+Q00193,2026-02-06,1475.00,Cash deposit,Uncategorized Income
+Q00196,2026-02-06,-4961.94,Sysco Fort Wayne,Uncategorized Expense
+Q00173,2026-02-07,1881.62,Square deposit,Uncategorized Income
+Q00174,2026-02-08,1962.70,Square deposit,Uncategorized Income
+Q00197,2026-02-08,-1926.78,Us Foods,Uncategorized Expense
+Q00175,2026-02-09,2044.52,Square deposit,Uncategorized Income
+Q00198,2026-02-10,-18105.70,Gusto Payroll,Uncategorized Expense
+Q00176,2026-02-11,2110.99,Square deposit,Uncategorized Income
+Q00177,2026-02-12,2296.79,Square deposit,Uncategorized Income
+Q00199,2026-02-12,-1831.31,Gusto Tax,Uncategorized Expense
+Q00178,2026-02-13,1582.11,Square deposit,Uncategorized Income
+Q00179,2026-02-14,2375.19,Square deposit,Uncategorized Income
+Q00200,2026-02-14,-5200.00,Landmark Properties Rent,Uncategorized Expense
+Q00180,2026-02-15,2461.39,Square deposit,Uncategorized Income
+Q00181,2026-02-16,2521.78,Square deposit,Uncategorized Income
+Q00201,2026-02-16,-1297.23,Indiana Michigan Power,Uncategorized Expense
+Q00182,2026-02-18,2504.98,Square deposit,Uncategorized Income
+Q00202,2026-02-18,-735.65,Nipsco Gas,Uncategorized Expense
+Q00183,2026-02-19,2338.67,Square deposit,Uncategorized Income
+Q00184,2026-02-20,1468.89,Square deposit,Uncategorized Income
+Q00194,2026-02-20,1678.00,Cash deposit,Uncategorized Income
+Q00203,2026-02-20,-12045.44,In Dor Sales Tax,Uncategorized Expense
+Q00185,2026-02-21,1803.94,Square deposit,Uncategorized Income
+Q00186,2026-02-22,2404.66,Square deposit,Uncategorized Income
+Q00204,2026-02-22,-169.00,Toast/Square Subscription,Uncategorized Expense
+Q00187,2026-02-23,1584.06,Square deposit,Uncategorized Income
+Q00205,2026-02-24,-15.00,Service Charge,Uncategorized Expense
+Q00188,2026-02-25,2494.99,Square deposit,Uncategorized Income
+Q00206,2026-02-25,-3000.00,Transfer to Reyes T,Uncategorized Expense
+Q00189,2026-02-26,1672.21,Square deposit,Uncategorized Income
+Q00190,2026-02-27,1955.89,Square deposit,Uncategorized Income
+Q00195,2026-02-27,964.00,Cash deposit,Uncategorized Income
+Q00191,2026-02-28,2013.11,Square deposit,Uncategorized Income
+Q00192,2026-03-01,1656.38,Square deposit,Uncategorized Income
+Q00207,2026-03-02,2013.84,Square deposit,Uncategorized Income
+Q00208,2026-03-04,2474.54,Square deposit,Uncategorized Income
+Q00209,2026-03-05,2473.08,Square deposit,Uncategorized Income
+Q00210,2026-03-06,2504.49,Square deposit,Uncategorized Income
+Q00233,2026-03-06,1429.00,Cash deposit,Uncategorized Income
+Q00237,2026-03-06,-3968.53,Sysco Fort Wayne,Uncategorized Expense
+Q00211,2026-03-07,1864.82,Square deposit,Uncategorized Income
+Q00212,2026-03-08,1734.30,Square deposit,Uncategorized Income
+Q00238,2026-03-08,-1647.91,Us Foods,Uncategorized Expense
+Q00213,2026-03-09,1704.11,Square deposit,Uncategorized Income
+Q00239,2026-03-10,-18907.91,Gusto Payroll,Uncategorized Expense
+Q00214,2026-03-11,2342.81,Square deposit,Uncategorized Income
+Q00215,2026-03-12,1605.25,Square deposit,Uncategorized Income
+Q00240,2026-03-12,-1649.78,Gusto Tax,Uncategorized Expense
+Q00216,2026-03-13,2315.05,Square deposit,Uncategorized Income
+Q00234,2026-03-13,1538.00,Cash deposit,Uncategorized Income
+Q00217,2026-03-14,1885.03,Square deposit,Uncategorized Income
+Q00241,2026-03-14,-5200.00,Landmark Properties Rent,Uncategorized Expense
+Q00218,2026-03-15,1704.59,Square deposit,Uncategorized Income
+Q00219,2026-03-16,2190.62,Square deposit,Uncategorized Income
+Q00242,2026-03-16,-968.66,Indiana Michigan Power,Uncategorized Expense
+Q00220,2026-03-18,1965.63,Square deposit,Uncategorized Income
+Q00243,2026-03-18,-455.09,Nipsco Gas,Uncategorized Expense
+Q00248,2026-03-18,-642.18,Target,Uncategorized Expense
+Q00221,2026-03-19,2393.21,Square deposit,Uncategorized Income
+Q00222,2026-03-20,1648.59,Square deposit,Uncategorized Income
+Q00235,2026-03-20,1202.00,Cash deposit,Uncategorized Income
+Q00244,2026-03-20,-12392.32,In Dor Sales Tax,Uncategorized Expense
+Q00223,2026-03-21,2432.17,Square deposit,Uncategorized Income
+Q00224,2026-03-22,1907.19,Square deposit,Uncategorized Income
+Q00245,2026-03-22,-169.00,Toast/Square Subscription,Uncategorized Expense
+Q00225,2026-03-23,2321.62,Square deposit,Uncategorized Income
+Q00246,2026-03-24,-15.00,Service Charge,Uncategorized Expense
+Q00226,2026-03-25,2137.54,Square deposit,Uncategorized Income
+Q00247,2026-03-25,-3000.00,Transfer to Reyes T,Uncategorized Expense
+Q00227,2026-03-26,1850.94,Square deposit,Uncategorized Income
+Q00228,2026-03-27,2095.90,Square deposit,Uncategorized Income
+Q00236,2026-03-27,1424.00,Cash deposit,Uncategorized Income
+Q00229,2026-03-28,2190.38,Square deposit,Uncategorized Income
+Q00230,2026-03-29,2135.59,Square deposit,Uncategorized Income
+Q00231,2026-03-30,2339.40,Square deposit,Uncategorized Income
+Q00232,2026-04-01,2227.87,Square deposit,Uncategorized Income
+Q00249,2026-04-02,2002.39,Square deposit,Uncategorized Income
+Q00250,2026-04-03,1822.69,Square deposit,Uncategorized Income
+Q00275,2026-04-03,937.00,Cash deposit,Uncategorized Income
+Q00251,2026-04-04,1719.69,Square deposit,Uncategorized Income
+Q00252,2026-04-05,1976.83,Square deposit,Uncategorized Income
+Q00253,2026-04-06,1758.65,Square deposit,Uncategorized Income
+Q00278,2026-04-06,-5125.54,Sysco Fort Wayne,Uncategorized Expense
+Q00254,2026-04-08,2112.46,Square deposit,Uncategorized Income
+Q00279,2026-04-08,-2222.27,Us Foods,Uncategorized Expense
+Q00255,2026-04-09,2017.00,Square deposit,Uncategorized Income
+Q00256,2026-04-10,1826.83,Square deposit,Uncategorized Income
+Q00276,2026-04-10,915.00,Cash deposit,Uncategorized Income
+Q00280,2026-04-10,-16996.64,Gusto Payroll,Uncategorized Expense
+Q00257,2026-04-11,1605.49,Square deposit,Uncategorized Income
+Q00258,2026-04-12,1493.97,Square deposit,Uncategorized Income
+Q00281,2026-04-12,-1837.00,Gusto Tax,Uncategorized Expense
+Q00259,2026-04-13,1979.99,Square deposit,Uncategorized Income
+Q00282,2026-04-14,-5200.00,Landmark Properties Rent,Uncategorized Expense
+Q00260,2026-04-15,1904.02,Square deposit,Uncategorized Income
+Q00261,2026-04-16,1987.78,Square deposit,Uncategorized Income
+Q00283,2026-04-16,-1211.13,Indiana Michigan Power,Uncategorized Expense
+Q00262,2026-04-17,2365.70,Square deposit,Uncategorized Income
+Q00277,2026-04-17,918.00,Cash deposit,Uncategorized Income
+Q00263,2026-04-18,2137.54,Square deposit,Uncategorized Income
+Q00284,2026-04-18,-561.00,Nipsco Gas,Uncategorized Expense
+Q00264,2026-04-19,1994.85,Square deposit,Uncategorized Income
+Q00265,2026-04-20,1546.81,Square deposit,Uncategorized Income
+Q00285,2026-04-20,-13343.85,In Dor Sales Tax,Uncategorized Expense
+Q00266,2026-04-22,1679.27,Square deposit,Uncategorized Income
+Q00286,2026-04-22,-169.00,Toast/Square Subscription,Uncategorized Expense
+Q00267,2026-04-23,1982.91,Square deposit,Uncategorized Income
+Q00268,2026-04-24,1821.47,Square deposit,Uncategorized Income
+Q00287,2026-04-24,-15.00,Service Charge,Uncategorized Expense
+Q00269,2026-04-25,2082.75,Square deposit,Uncategorized Income
+Q00288,2026-04-25,-3000.00,Transfer to Reyes T,Uncategorized Expense
+Q00270,2026-04-26,2519.83,Square deposit,Uncategorized Income
+Q00271,2026-04-27,2039.16,Square deposit,Uncategorized Income
+Q00272,2026-04-29,2458.47,Square deposit,Uncategorized Income
+Q00273,2026-04-30,2000.93,Square deposit,Uncategorized Income
+Q00274,2026-05-01,1497.37,Square deposit,Uncategorized Income
+Q00316,2026-05-01,991.00,Cash deposit,Uncategorized Income
+Q00289,2026-05-02,1672.94,Square deposit,Uncategorized Income
+Q00290,2026-05-03,2448.24,Square deposit,Uncategorized Income
+Q00291,2026-05-04,2471.37,Square deposit,Uncategorized Income
+Q00292,2026-05-06,1889.65,Square deposit,Uncategorized Income
+Q00321,2026-05-06,-4832.79,Sysco Fort Wayne,Uncategorized Expense
+Q00293,2026-05-07,2143.87,Square deposit,Uncategorized Income
+Q00294,2026-05-08,1740.14,Square deposit,Uncategorized Income
+Q00317,2026-05-08,1047.00,Cash deposit,Uncategorized Income
+Q00322,2026-05-08,-1529.48,Us Foods,Uncategorized Expense
+Q00295,2026-05-09,2153.36,Square deposit,Uncategorized Income
+Q00296,2026-05-10,1718.96,Square deposit,Uncategorized Income
+Q00323,2026-05-10,-17285.50,Gusto Payroll,Uncategorized Expense
+Q00297,2026-05-11,1601.59,Square deposit,Uncategorized Income
+Q00324,2026-05-12,-1699.38,Gusto Tax,Uncategorized Expense
+Q00298,2026-05-13,2320.16,Square deposit,Uncategorized Income
+Q00299,2026-05-14,1570.91,Square deposit,Uncategorized Income
+Q00325,2026-05-14,-5200.00,Landmark Properties Rent,Uncategorized Expense
+Q00300,2026-05-15,2221.06,Square deposit,Uncategorized Income
+Q00318,2026-05-15,1309.00,Cash deposit,Uncategorized Income
+Q00301,2026-05-16,1944.44,Square deposit,Uncategorized Income
+Q00326,2026-05-16,-1312.66,Indiana Michigan Power,Uncategorized Expense
+Q00302,2026-05-17,1551.19,Square deposit,Uncategorized Income
+Q00303,2026-05-18,1830.24,Square deposit,Uncategorized Income
+Q00327,2026-05-18,-552.57,Nipsco Gas,Uncategorized Expense
+Q00332,2026-05-18,-642.18,Target,Uncategorized Expense
+Q00304,2026-05-20,1997.28,Square deposit,Uncategorized Income
+Q00328,2026-05-20,-11442.93,In Dor Sales Tax,Uncategorized Expense
+Q00305,2026-05-21,1468.15,Square deposit,Uncategorized Income
+Q00306,2026-05-22,2186.97,Square deposit,Uncategorized Income
+Q00319,2026-05-22,1500.00,Cash deposit,Uncategorized Income
+Q00329,2026-05-22,-169.00,Toast/Square Subscription,Uncategorized Expense
+Q00307,2026-05-23,2105.88,Square deposit,Uncategorized Income
+Q00308,2026-05-24,1529.52,Square deposit,Uncategorized Income
+Q00330,2026-05-24,-15.00,Service Charge,Uncategorized Expense
+Q00309,2026-05-25,1895.74,Square deposit,Uncategorized Income
+Q00331,2026-05-25,-3000.00,Transfer to Reyes T,Uncategorized Expense
+Q00310,2026-05-27,1825.13,Square deposit,Uncategorized Income
+Q00311,2026-05-28,2129.74,Square deposit,Uncategorized Income
+Q00312,2026-05-29,1628.13,Square deposit,Uncategorized Income
+Q00320,2026-05-29,942.00,Cash deposit,Uncategorized Income
+Q00313,2026-05-30,2017.25,Square deposit,Uncategorized Income
+Q00314,2026-05-31,1955.64,Square deposit,Uncategorized Income
+Q00315,2026-06-01,1642.50,Square deposit,Uncategorized Income
+Q00333,2026-06-03,2515.94,Square deposit,Uncategorized Income
+Q00334,2026-06-04,2237.61,Square deposit,Uncategorized Income
+Q00335,2026-06-05,2446.78,Square deposit,Uncategorized Income
+Q00358,2026-06-05,1514.00,Cash deposit,Uncategorized Income
+Q00336,2026-06-06,2026.99,Square deposit,Uncategorized Income
+Q00362,2026-06-06,-4598.01,Sysco Fort Wayne,Uncategorized Expense
+Q00337,2026-06-07,1548.27,Square deposit,Uncategorized Income
+Q00338,2026-06-08,2469.18,Square deposit,Uncategorized Income
+Q00363,2026-06-08,-2314.15,Us Foods,Uncategorized Expense
+Q00339,2026-06-10,2504.98,Square deposit,Uncategorized Income
+Q00364,2026-06-10,-17988.35,Gusto Payroll,Uncategorized Expense
+Q00340,2026-06-11,1918.63,Square deposit,Uncategorized Income
+Q00341,2026-06-12,1522.21,Square deposit,Uncategorized Income
+Q00359,2026-06-12,1050.00,Cash deposit,Uncategorized Income
+Q00365,2026-06-12,-1587.45,Gusto Tax,Uncategorized Expense
+Q00342,2026-06-13,1726.27,Square deposit,Uncategorized Income
+Q00343,2026-06-14,1670.02,Square deposit,Uncategorized Income
+Q00366,2026-06-14,-5200.00,Landmark Properties Rent,Uncategorized Expense
+Q00344,2026-06-15,2360.83,Square deposit,Uncategorized Income
+Q00367,2026-06-16,-908.17,Indiana Michigan Power,Uncategorized Expense
+Q00345,2026-06-17,1498.11,Square deposit,Uncategorized Income
+Q00346,2026-06-18,2437.29,Square deposit,Uncategorized Income
+Q00368,2026-06-18,-716.15,Nipsco Gas,Uncategorized Expense
+Q00347,2026-06-19,1467.42,Square deposit,Uncategorized Income
+Q00360,2026-06-19,1239.00,Cash deposit,Uncategorized Income
+Q00348,2026-06-20,1600.13,Square deposit,Uncategorized Income
+Q00369,2026-06-20,-11318.03,In Dor Sales Tax,Uncategorized Expense
+Q00349,2026-06-21,2509.85,Square deposit,Uncategorized Income
+Q00350,2026-06-22,2406.12,Square deposit,Uncategorized Income
+Q00370,2026-06-22,-169.00,Toast/Square Subscription,Uncategorized Expense
+Q00351,2026-06-24,1609.39,Square deposit,Uncategorized Income
+Q00371,2026-06-24,-15.00,Service Charge,Uncategorized Expense
+Q00352,2026-06-25,1928.61,Square deposit,Uncategorized Income
+Q00372,2026-06-25,-3000.00,Transfer to Reyes T,Uncategorized Expense
+Q00353,2026-06-26,1921.31,Square deposit,Uncategorized Income
+Q00361,2026-06-26,1160.00,Cash deposit,Uncategorized Income
+Q00354,2026-06-27,2446.29,Square deposit,Uncategorized Income
+Q00355,2026-06-28,1614.50,Square deposit,Uncategorized Income
+Q00356,2026-06-29,2033.56,Square deposit,Uncategorized Income
+Q00357,2026-07-01,1856.29,Square deposit,Uncategorized Income

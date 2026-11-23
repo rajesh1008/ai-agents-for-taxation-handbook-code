@@ -1,0 +1,65 @@
+{
+  "segment": "single_wages",
+  "input": {
+    "case_id": "AG-003",
+    "tax_year": 2025,
+    "filing_status": "single",
+    "primary_age": 30,
+    "spouse_age": null,
+    "primary_blind": false,
+    "spouse_blind": false,
+    "w2s": [
+      {
+        "employer": "Broad Ripple Media",
+        "wages": "48409.48",
+        "federal_withholding": "3388.63"
+      }
+    ],
+    "interest": [],
+    "dividends": [],
+    "dependents": []
+  },
+  "gold": {
+    "wages": 48409,
+    "taxable_interest": 0,
+    "ordinary_dividends": 0,
+    "qualified_dividends": 0,
+    "total_income": 48409,
+    "agi": 48409,
+    "standard_deduction": 15750,
+    "taxable_income": 32659,
+    "tax": 3683,
+    "ctc_odc_nonrefundable": 0,
+    "total_tax": 3683,
+    "withholding": 3389,
+    "actc_refundable": 0,
+    "total_payments": 3389,
+    "refund": 0,
+    "amount_owed": 294
+  },
+  "trace": [
+    {
+      "step": "income",
+      "wages": "48409",
+      "interest": "0",
+      "ordinary_dividends": "0",
+      "agi": "48409",
+      "standard_deduction": "15750",
+      "taxable_income": "32659"
+    },
+    {
+      "step": "tax",
+      "method": "Tax Table",
+      "tax": "3683"
+    },
+    {
+      "step": "credits",
+      "qualifying_children": 0,
+      "other_dependents": 0,
+      "gross_credit": "0",
+      "phaseout_reduction": "0",
+      "nonrefundable": "0",
+      "actc": "0"
+    }
+  ]
+}

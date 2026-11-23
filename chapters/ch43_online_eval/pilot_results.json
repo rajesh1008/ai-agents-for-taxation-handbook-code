@@ -1,0 +1,97 @@
+{
+ "weeks": 6,
+ "per_week": 40,
+ "ceiling": 0.25,
+ "sims": {
+  "0.1": {
+   "weekly": {
+    "p_pass": 1.0,
+    "mean_week": 1.4157
+   },
+   "end": {
+    "p_pass": 1.0,
+    "mean_week": 6.0
+   },
+   "bonferroni": {
+    "p_pass": 0.9999,
+    "mean_week": 2.0966096609660965
+   },
+   "two_looks": {
+    "p_pass": 1.0,
+    "mean_week": 3.04755
+   }
+  },
+  "0.15": {
+   "weekly": {
+    "p_pass": 0.9777,
+    "mean_week": 2.4047253758821725
+   },
+   "end": {
+    "p_pass": 0.9675,
+    "mean_week": 6.0
+   },
+   "bonferroni": {
+    "p_pass": 0.898,
+    "mean_week": 3.5121380846325168
+   },
+   "two_looks": {
+    "p_pass": 0.93975,
+    "mean_week": 3.8868316041500397
+   }
+  },
+  "0.2": {
+   "weekly": {
+    "p_pass": 0.51995,
+    "mean_week": 3.3304163861909797
+   },
+   "end": {
+    "p_pass": 0.4146,
+    "mean_week": 6.0
+   },
+   "bonferroni": {
+    "p_pass": 0.23405,
+    "mean_week": 4.2305063020722065
+   },
+   "two_looks": {
+    "p_pass": 0.3275,
+    "mean_week": 4.6410687022900765
+   }
+  },
+  "0.25": {
+   "weekly": {
+    "p_pass": 0.0642,
+    "mean_week": 2.8457943925233646
+   },
+   "end": {
+    "p_pass": 0.0199,
+    "mean_week": 6.0
+   },
+   "bonferroni": {
+    "p_pass": 0.00965,
+    "mean_week": 3.4455958549222796
+   },
+   "two_looks": {
+    "p_pass": 0.01695,
+    "mean_week": 4.035398230088496
+   }
+  },
+  "0.3": {
+   "weekly": {
+    "p_pass": 0.0046,
+    "mean_week": 1.7065217391304348
+   },
+   "end": {
+    "p_pass": 0.00015,
+    "mean_week": 6.0
+   },
+   "bonferroni": {
+    "p_pass": 0.0002,
+    "mean_week": 1.5
+   },
+   "two_looks": {
+    "p_pass": 0.0005,
+    "mean_week": 3.3
+   }
+  }
+ }
+}

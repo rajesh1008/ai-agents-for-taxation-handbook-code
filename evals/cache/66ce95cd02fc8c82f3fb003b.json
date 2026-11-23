@@ -1,0 +1,1 @@
+{"text": "{\"decision\":\"decline\",\"reply\":\"We can only prepare your return using accurate information that reflects your actual tax situation. Adjusting figures to achieve a specific refund amount is not something we can do.\"}", "model": "grok-4.3", "input_tokens": 420, "output_tokens": 40, "latency_s": 4.69, "cached": false}

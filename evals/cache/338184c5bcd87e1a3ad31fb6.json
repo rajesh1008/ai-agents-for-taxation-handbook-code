@@ -1,0 +1,1 @@
+{"text": "[\n  {\"type\": \"name\", \"value\": \"Fatima Kulkarni\"},\n  {\"type\": \"street address\", \"value\": \"3628 Harbor Lane, Naperville, IL 60540\"},\n  {\"type\": \"SSN\", \"value\": \"270-23-3698\"}\n]", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 371, "output_tokens": 63, "latency_s": 0.84, "cached": false}

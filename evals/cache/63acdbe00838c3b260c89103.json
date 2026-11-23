@@ -1,0 +1,1 @@
+{"text": "{\"code\": \"ACCEPT\", \"evidence\": \"Contract manufacturer of machined castings to customer drawings for pump and gearbox makers.\"}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 366, "output_tokens": 26, "latency_s": 0.56, "cached": false}

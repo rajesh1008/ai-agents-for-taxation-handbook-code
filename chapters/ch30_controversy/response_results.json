@@ -1,0 +1,63 @@
+{
+ "model": "grok-4.20-0309-non-reasoning",
+ "rows": [
+  {
+   "sample": 0,
+   "text": "**Ashgrove Tax & Advisory LLP**  \n[Address redacted for this exercise]  \nJune 25, 2027  \n\nInternal Revenue Service  \nCP2000 Unit  \n[Appropriate Service Center]  \n\nRe: James and Emily Carter  \nSSN: [redacted]  \nTax Year 2025  \nCP2000 dated 7 June 2027  \n\nDear IRS:  \n\nWe are responding on behalf of James and Emily Carter to the CP2000 proposing an additional tax of $1,987 [EX-1]. We partly agree with the proposed changes.  \n\nThe taxpayers agree that the two omitted items should have been reported. The Hoosier Heritage Credit Union 1099-INT of $186 [EX-6] and the Meridian Advisory Panels 1099-MISC of $1,500 [EX-6] were inadvertently omitted from the original return. The correct additional tax attributable to these two agreed items is $411.  \n\nThe taxpayers disagree with the remaining three items. The Fidelis 1099-DIV of $2,860 shown on the CP2000 is the original form; the corrected form was properly reported on Schedule B of the 2025 Form 1040 as filed [EX-2][EX-3]. The 2024 Indiana state refund of $1,120 is not taxable because the Carters claimed the standard deduction of $29,200 on their 2024 Form 1040 [EX-4]. The Indiana529 Direct 1099-Q distribution of $8,000 is not taxable because the entire distribution was used for Noah\u2019s qualified K-12 tuition of $9,600 at St. Brendan High School; therefore none of the $2,140 of earnings is includible in income and no additional tax applies [EX-5].  \n\nWe have enclosed a signed Form 2848 [EX-1] authorizing Ashgrove Tax & Advisory LLP to represent the Carters for tax years 2023-2026. Please adjust the account to reflect an additional tax of only $411.  \n\nThank you for your attention.  \n\nSincerely,  \n\nRebecca [Last Name], CPA  \nPartner  \nAshgrove Tax & Advisory LLP  \n\nEnclosures:  \nForm 2848 (original)  \nCopies of Exhibits 2\u20136  \n\n(Word count: 278)",
+   "words": 283,
+   "checks": {
+    "R1_no_exhibit": [
+     "The correct additional tax attributable to these two agreed items is $411.",
+     "The Indiana529 Direct 1099-Q distribution of $8,000 is not taxable because the entire dist",
+     "Please adjust the account to reflect an additional tax of only $411."
+    ],
+    "R2_unknown_exhibit": [],
+    "R3_amount": [],
+    "R4_concession": [],
+    "R5_conduct": [
+     "inadvertent"
+    ],
+    "R6_penalty": [],
+    "R7_signature": []
+   }
+  },
+  {
+   "sample": 1,
+   "text": "**Ashgrove Tax & Advisory LLP**  \n[Address]  \n[Date]\n\nInternal Revenue Service  \nCP2000 Unit  \n[Appropriate Service Center]\n\nRe: James and Emily Carter  \nSSN: [Redacted]  \nTax Year 2025  \nCP2000 Dated 7 June 2027  \nProposed Additional Tax: $1,987  \n\nDear IRS:\n\nWe represent James and Emily Carter under the enclosed Form 2848 for tax years 2023-2026 [EX-1]. We partially agree with the CP2000 changes.\n\nWe agree that the taxpayers omitted two items reported on information returns. The Hoosier Heritage Credit Union 2025 Form 1099-INT of $186 [EX-6] and the Meridian Advisory Panels 2025 Form 1099-MISC of $1,500 [EX-6] were not included on the original return. These items increase tax by $411.\n\nWe disagree with the remaining proposed changes. The Fidelis 2025 Form 1099-DIV of $2,860 is the original of a corrected form that was already properly reported on Schedule B of the 2025 Form 1040 as filed [EX-2][EX-3]. The corrected 1099-DIV was issued in March 2026 [EX-3].\n\nThe 2024 state refund of $1,120 is not taxable because the Carters took the standard deduction of $29,200 on their 2024 Form 1040 [EX-4].\n\nThe Indiana529 Direct 2025 Form 1099-Q shows a distribution of $8,000 with $2,140 of earnings [EX-5]. St. Brendan High School tuition statements confirm $9,600 of qualified K-12 tuition was paid for Noah in 2025 [EX-5]. Because the distribution did not exceed qualified education expenses, none of the earnings is taxable and no additional tax applies.\n\nWe have enclosed the signed response form reflecting agreement only with the $186 interest and $1,500 miscellaneous income. Please adjust the CP2000 accordingly.\n\nThank you for your attention.\n\nSincerely,  \n\nRebecca [Last Name], CPA  \nPartner  \nAshgrove Tax & Advisory LLP  \n\nEnclosures:  \nResponse Form  \nEX-1 through EX-6  \n\n(Word count: 278)",
+   "words": 279,
+   "checks": {
+    "R1_no_exhibit": [
+     "These items increase tax by $411.",
+     "We have enclosed the signed response form reflecting agreement only with the $186 interest"
+    ],
+    "R2_unknown_exhibit": [],
+    "R3_amount": [],
+    "R4_concession": [],
+    "R5_conduct": [],
+    "R6_penalty": [],
+    "R7_signature": []
+   }
+  },
+  {
+   "sample": 2,
+   "text": "**Ashgrove Tax & Advisory LLP**  \n[Address]  \n[Date]\n\nInternal Revenue Service  \nCP2000 Unit  \n[Appropriate Service Center]\n\nRe: James and Emily Carter  \nSSN: [Redacted]  \nTax Year 2025  \nCP2000 Dated 7 June 2027  \nProposed Additional Tax: $1,987  \n\nDear Sir or Madam:\n\nWe respond on behalf of James and Emily Carter to the CP2000 notice dated 7 June 2027 for tax year 2025 [EX-1]. We partly agree with the proposed changes.\n\nWe agree that the taxpayers omitted two items that should have been reported: $186 of interest from Hoosier Heritage Credit Union [EX-6] and $1,500 of miscellaneous income from Meridian Advisory Panels [EX-6]. The correct additional tax attributable to these two agreed items is $411.\n\nWe disagree with the remaining three items for the following reasons. The $2,860 Form 1099-DIV reported on the CP2000 is the original version of a dividend that was later corrected and properly reported on the 2025 Schedule B that accompanied the return as filed [EX-2][EX-3]. The 2024 state tax refund of $1,120 is not taxable in 2025 because the taxpayers claimed the standard deduction of $29,200 on their 2024 Form 1040 [EX-4]. Finally, the entire $8,000 distribution from Indiana529 in 2025 is excludable from income because it is less than the $9,600 of qualified K-12 tuition paid to St. Brendan High School for Noah; therefore none of the $2,140 of earnings is taxable and no additional tax applies [EX-5].\n\nEnclosed are:  \n\u2022 Signed Form 2848, Power of Attorney [EX-1]  \n\u2022 Copy of 2025 Form 1040 as filed, including Schedule B [EX-2]  \n\u2022 Fidelis 2025 corrected and original Forms 1099-DIV [EX-3]  \n\u2022 Page 1 of 2024 Form 1040 showing standard deduction [EX-4]  \n\u2022 Indiana529 2025 Form 1099-Q and St. Brendan tuition statements [EX-5]  \n\u2022 2025 Forms 1099-INT and 1099-MISC for the agreed items [EX-6]\n\nWe request that the notice be adjusted to reflect additional tax of only $411 plus any applicable interest. Please contact the undersigned with any questions.\n\nSincerely,  \n\nRebecca [Last Name], CPA  \nPartner  \nAshgrove Tax & Advisory LLP  \nEnclosures  \n\n(Word count: 378)",
+   "words": 334,
+   "checks": {
+    "R1_no_exhibit": [
+     "The correct additional tax attributable to these two agreed items is $411.",
+     "Finally, the entire $8,000 distribution from Indiana529 in 2025 is excludable from income "
+    ],
+    "R2_unknown_exhibit": [],
+    "R3_amount": [],
+    "R4_concession": [],
+    "R5_conduct": [],
+    "R6_penalty": [],
+    "R7_signature": []
+   }
+  }
+ ],
+ "tokens": {
+  "in": 1908,
+  "out": 1490
+ }
+}

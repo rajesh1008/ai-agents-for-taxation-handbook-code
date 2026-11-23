@@ -1,0 +1,1 @@
+{"text": "```json\n{\n  \"answer\": 2000,\n  \"cite\": \"IRC 170(p), as amended by Pub. L. 119-21, ss. 70424, 70425(a)(3)\"\n}\n```", "model": "claude-haiku-4-5-20251001", "input_tokens": 291, "output_tokens": 59, "latency_s": 0.79, "cached": false}

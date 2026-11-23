@@ -1,0 +1,1 @@
+{"text": "[\n  {\"type\": \"SSN\", \"value\": \"545 778 135\"},\n  {\"type\": \"EIN\", \"value\": \"86-172536B\"},\n  {\"type\": \"name\", \"value\": \"Luis Iyer\"},\n  {\"type\": \"street address\", \"value\": \"7718 Cedar Way, Naperville, IL 60540\"}\n]", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 394, "output_tokens": 77, "latency_s": 0.58, "cached": false}

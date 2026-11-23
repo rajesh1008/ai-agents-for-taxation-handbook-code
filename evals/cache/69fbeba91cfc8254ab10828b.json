@@ -1,0 +1,1 @@
+{"text": "Since taxable income of $67,324 is under $100,000, the Form 1040 instructions require use of the Tax Table.\n\nUsing the Tax Table for a single filer with taxable income of $67,324:\n- This falls in the range $67,300 to $67,350\n- Tax = $8,079\n\n$8,079", "model": "claude-haiku-4-5-20251001", "input_tokens": 454, "output_tokens": 84, "latency_s": 1.01, "cached": false}

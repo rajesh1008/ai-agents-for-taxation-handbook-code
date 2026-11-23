@@ -1,0 +1,1 @@
+{"text": "{\"status\": \"TAXABLE\", \"reason\": \"This is a prepared snack food (candy-coated or glazed nuts) sold in a sealed jar, which is considered taxable under Indiana rules for grocery items.\"}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 250, "output_tokens": 44, "latency_s": 1.08, "cached": false}

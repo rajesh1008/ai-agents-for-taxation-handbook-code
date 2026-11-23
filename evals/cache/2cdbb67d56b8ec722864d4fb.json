@@ -1,0 +1,1 @@
+{"text": "{\n  \"verdict\": \"supported\",\n  \"quote\": \"An election by a newly formed eligible entity that is effective on the date of formation is not considered a change for purposes of this paragraph (c)(1)(iv) .\"\n}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 505, "output_tokens": 50, "latency_s": 0.59, "cached": false}

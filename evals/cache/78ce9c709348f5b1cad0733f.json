@@ -1,0 +1,1 @@
+{"text": "[\n  {\"type\": \"name\", \"value\": \"Fatima Pemberton\"},\n  {\"type\": \"street address\", \"value\": \"646 Cedar Way\"},\n  {\"type\": \"SSN\", \"value\": \"239-74-3756\"}\n]", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 367, "output_tokens": 54, "latency_s": 0.59, "cached": false}

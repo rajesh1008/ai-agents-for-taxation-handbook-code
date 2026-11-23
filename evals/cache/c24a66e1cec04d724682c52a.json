@@ -1,0 +1,1 @@
+{"text": "{\"status\": \"EXEMPT\", \"reason\": \"Food and food ingredients for human consumption (peanut butter is not candy, not a soft drink, not a dietary supplement, and not otherwise excluded)\"}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 590, "output_tokens": 42, "latency_s": 0.98, "cached": false}

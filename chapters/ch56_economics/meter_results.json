@@ -1,0 +1,20 @@
+{
+ "reconciliation (Ch 24, nine exceptions, 4 briefs)": {
+  "calls": 36,
+  "prompt": 21256,
+  "completion": 1648,
+  "usd_upper": 0.03069,
+  "models": [
+   "grok-4.20-0309-non-reasoning"
+  ]
+ },
+ "research memo (Ch 29, 2 formats x 3 drafts)": {
+  "calls": 6,
+  "prompt": 36603,
+  "completion": 10977,
+  "usd_upper": 0.07319625,
+  "models": [
+   "grok-4.20-0309-non-reasoning"
+  ]
+ }
+}

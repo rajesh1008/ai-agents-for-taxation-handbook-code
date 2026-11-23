@@ -1,0 +1,1 @@
+{"text": "{\"filing_status\": \"mfs\", \"wages\": 19750, \"taxable_interest\": 1615, \"ordinary_dividends\": 0, \"qualified_dividends\": 0, \"age65_or_blind_boxes\": 0, \"can_be_claimed_as_dependent\": false}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 739, "output_tokens": 63, "latency_s": 0.63, "cached": false}

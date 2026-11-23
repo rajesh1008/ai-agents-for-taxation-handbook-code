@@ -1,0 +1,176 @@
+{
+ "pooling": [
+  {
+   "calls": 10,
+   "load": 4.7,
+   "agents": 8,
+   "occ": 0.583,
+   "asa": 31.0,
+   "sl": 0.903
+  },
+  {
+   "calls": 25,
+   "load": 11.7,
+   "agents": 16,
+   "occ": 0.729,
+   "asa": 33.0,
+   "sl": 0.875
+  },
+  {
+   "calls": 50,
+   "load": 23.3,
+   "agents": 28,
+   "occ": 0.833,
+   "asa": 47.6,
+   "sl": 0.81
+  },
+  {
+   "calls": 100,
+   "load": 46.7,
+   "agents": 53,
+   "occ": 0.881,
+   "asa": 36.3,
+   "sl": 0.826
+  },
+  {
+   "calls": 200,
+   "load": 93.3,
+   "agents": 101,
+   "occ": 0.924,
+   "asa": 36.4,
+   "sl": 0.808
+  },
+  {
+   "calls": 287,
+   "load": 133.9,
+   "agents": 143,
+   "occ": 0.937,
+   "asa": 31.1,
+   "sl": 0.825
+  },
+  {
+   "calls": 574,
+   "load": 267.9,
+   "agents": 279,
+   "occ": 0.96,
+   "asa": 29.4,
+   "sl": 0.824
+  }
+ ],
+ "checks": [
+  {
+   "case": "Erlang C assumptions",
+   "calls": 287,
+   "agents": 143,
+   "erlang_sl": 0.825,
+   "erlang_asa": 31.1,
+   "sim_sl": 0.828,
+   "sim_asa": 31.332,
+   "sim_abandon": 0.0
+  },
+  {
+   "case": "handle times less variable (cv 0.5)",
+   "calls": 287,
+   "agents": 143,
+   "erlang_sl": 0.825,
+   "erlang_asa": 31.1,
+   "sim_sl": 0.87,
+   "sim_asa": 20.621,
+   "sim_abandon": 0.0
+  },
+  {
+   "case": "handle times more variable (cv 1.5)",
+   "calls": 287,
+   "agents": 143,
+   "erlang_sl": 0.825,
+   "erlang_asa": 31.1,
+   "sim_sl": 0.81,
+   "sim_asa": 39.531,
+   "sim_abandon": 0.0
+  },
+  {
+   "case": "callers hang up (mean patience 5 min)",
+   "calls": 287,
+   "agents": 143,
+   "erlang_sl": 0.825,
+   "erlang_asa": 31.1,
+   "sim_sl": 0.967,
+   "sim_asa": 4.631,
+   "sim_abandon": 0.017
+  },
+  {
+   "case": "10% more calls than forecast",
+   "calls": 316,
+   "agents": 143,
+   "erlang_sl": 0.0,
+   "erlang_asa": null,
+   "sim_sl": 0.0,
+   "sim_asa": 27268.753,
+   "sim_abandon": 0.0
+  },
+  {
+   "case": "10% more calls, callers hang up",
+   "calls": 316,
+   "agents": 143,
+   "erlang_sl": 0.0,
+   "erlang_asa": null,
+   "sim_sl": 0.856,
+   "sim_asa": 17.462,
+   "sim_abandon": 0.06
+  }
+ ],
+ "curves": {
+  "720": [
+   0.04,
+   0.66,
+   0.89,
+   0.97,
+   0.99,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0,
+   1.0
+  ],
+  "840": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.17,
+   0.68,
+   0.89,
+   0.96,
+   0.99,
+   1.0,
+   1.0
+  ],
+  "960": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.27,
+   0.7,
+   0.88
+  ]
+ },
+ "agents": [
+  115,
+  120,
+  125,
+  130,
+  135,
+  140,
+  145,
+  150,
+  155,
+  160,
+  165
+ ]
+}

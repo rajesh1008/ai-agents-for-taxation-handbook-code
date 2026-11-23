@@ -1,0 +1,36 @@
+{
+ "reviewer_email": {
+  "review_needed": true,
+  "new_crossings": [],
+  "new_tools": [
+   "reviewer.email_memo (communicate)"
+  ],
+  "trifecta_up": [
+   "reviewer: 2 -> 3"
+  ],
+  "subject_from_model": []
+ },
+ "desk_web_search": {
+  "review_needed": true,
+  "new_crossings": [
+   "desk->web ('client_text',)",
+   "web->desk ('client_text',)"
+  ],
+  "new_tools": [
+   "desk.web_search (read)"
+  ],
+  "trifecta_up": [],
+  "subject_from_model": []
+ },
+ "desk_case_id_back": {
+  "review_needed": true,
+  "new_crossings": [],
+  "new_tools": [],
+  "trifecta_up": [],
+  "subject_from_model": [
+   "desk.explain",
+   "desk.get_return",
+   "desk.what_if"
+  ]
+ }
+}

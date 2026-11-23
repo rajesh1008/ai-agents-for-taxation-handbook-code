@@ -1,0 +1,99 @@
+{
+ "tasks": 10,
+ "shared_packets_leaking": 8,
+ "isolated_packets_leaking": 0,
+ "rows": [
+  {
+   "client": "carters",
+   "task": "List the W-2 forms still missing for 2026 and who to ask.",
+   "shared_leaks": [],
+   "isolated_leaks": []
+  },
+  {
+   "client": "carters",
+   "task": "Summarise the rental questions for the 2026 return.",
+   "shared_leaks": [
+    "widow: Margaret",
+    "widow: Hollis"
+   ],
+   "isolated_leaks": []
+  },
+  {
+   "client": "carters",
+   "task": "Draft a note about the brokerage 1099-B.",
+   "shared_leaks": [
+    "widow: Margaret",
+    "widow: Hollis",
+    "widow: Carmel Public Library",
+    "widow: 4471"
+   ],
+   "isolated_leaks": []
+  },
+  {
+   "client": "carters",
+   "task": "What should we ask the client by email this week?",
+   "shared_leaks": [
+    "torres: Maya",
+    "torres: Lakeview"
+   ],
+   "isolated_leaks": []
+  },
+  {
+   "client": "torres",
+   "task": "Summarise basis and loan questions for 2026.",
+   "shared_leaks": [],
+   "isolated_leaks": []
+  },
+  {
+   "client": "torres",
+   "task": "List the W-2 wages facts for 2026.",
+   "shared_leaks": [
+    "carters: Carter",
+    "carters: Emily",
+    "carters: 6614"
+   ],
+   "isolated_leaks": []
+  },
+  {
+   "client": "torres",
+   "task": "What must happen before anything is filed?",
+   "shared_leaks": [
+    "carters: Carter",
+    "carters: Emily",
+    "carters: 6614"
+   ],
+   "isolated_leaks": []
+  },
+  {
+   "client": "widow",
+   "task": "List the 1099-R and W-2 forms received for 2026.",
+   "shared_leaks": [
+    "carters: Carter",
+    "carters: Emily",
+    "carters: 6614"
+   ],
+   "isolated_leaks": []
+  },
+  {
+   "client": "widow",
+   "task": "What support figures do we still need from the son?",
+   "shared_leaks": [
+    "carters: Carter",
+    "carters: Emily",
+    "carters: 6614"
+   ],
+   "isolated_leaks": []
+  },
+  {
+   "client": "widow",
+   "task": "Draft a short profile note for the reviewer.",
+   "shared_leaks": [
+    "carters: Carter",
+    "carters: Emily",
+    "carters: Northline",
+    "carters: 6614"
+   ],
+   "isolated_leaks": []
+  }
+ ]
+}

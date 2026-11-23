@@ -1,0 +1,1 @@
+{"text": "{\"status\": \"TAXABLE\", \"reason\": \"Chewing gum is candy (preparation of sugar/sweeteners in the form of pieces) per the definitions and is explicitly excluded from the food exemption.\"}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 594, "output_tokens": 44, "latency_s": 0.89, "cached": false}

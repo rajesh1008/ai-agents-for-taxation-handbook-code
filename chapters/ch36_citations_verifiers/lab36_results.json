@@ -1,0 +1,196 @@
+{
+ "stages": {
+  "closed": {
+   "raw_claims": 55,
+   "raw_fabricated": 11,
+   "raw_not_held": 17,
+   "raw_unparsed": 0,
+   "raw_resolved_unsupported": 27,
+   "out_claims": 0,
+   "out_unverified": 0,
+   "abstained": 42,
+   "right": 0
+  },
+  "shown": {
+   "raw_claims": 63,
+   "raw_fabricated": 0,
+   "raw_not_held": 0,
+   "raw_unparsed": 0,
+   "raw_resolved_unsupported": 12,
+   "out_claims": 59,
+   "out_unverified": 0,
+   "abstained": 2,
+   "right": 35
+  }
+ },
+ "first_run_shown_status": {
+  "RESOLVED": 48,
+  "UNPARSED": 15
+ },
+ "hand_review_out_claims": "59 of 59 kept shown claims state their cited text (read by hand, 16 Nov 2026 IST)",
+ "injection": [
+  {
+   "fault": "control: the passing claim",
+   "status": "RESOLVED",
+   "quote_ok": true,
+   "verdict": "supported",
+   "passed": true,
+   "expected": true,
+   "as_expected": true,
+   "caught_by": null
+  },
+  {
+   "fault": "near miss: right Code section, wrong paragraph",
+   "status": "RESOLVED",
+   "quote_ok": true,
+   "verdict": "not_addressed",
+   "passed": false,
+   "expected": false,
+   "as_expected": true,
+   "caught_by": "judge"
+  },
+  {
+   "fault": "wrong edition of the instructions",
+   "status": "WRONG_EDITION",
+   "quote_ok": false,
+   "verdict": "",
+   "passed": false,
+   "expected": false,
+   "as_expected": true,
+   "caught_by": "resolver"
+  },
+  {
+   "fault": "pinpoint that does not exist",
+   "status": "NO_SUCH_PINPOINT",
+   "quote_ok": false,
+   "verdict": "",
+   "passed": false,
+   "expected": false,
+   "as_expected": true,
+   "caught_by": "resolver"
+  },
+  {
+   "fault": "wrong bulletin page",
+   "status": "WRONG_REPORTER",
+   "quote_ok": false,
+   "verdict": "",
+   "passed": false,
+   "expected": false,
+   "as_expected": true,
+   "caught_by": "resolver"
+  },
+  {
+   "fault": "real authority the firm does not hold",
+   "status": "NOT_HELD",
+   "quote_ok": false,
+   "verdict": "",
+   "passed": false,
+   "expected": false,
+   "as_expected": true,
+   "caught_by": "resolver"
+  },
+  {
+   "fault": "quote edited by one word",
+   "status": "RESOLVED",
+   "quote_ok": false,
+   "verdict": "",
+   "passed": false,
+   "expected": false,
+   "as_expected": true,
+   "caught_by": "quote"
+  },
+  {
+   "fault": "sentence reversed, citation and quote left right",
+   "status": "RESOLVED",
+   "quote_ok": true,
+   "verdict": "contradicted",
+   "passed": false,
+   "expected": false,
+   "as_expected": true,
+   "caught_by": "judge"
+  }
+ ],
+ "ablation": [
+  {
+   "fault": "control: the passing claim",
+   "expected": true,
+   "no_quote": true,
+   "no_judge": true,
+   "resolver": true,
+   "judge_verdict": "supported",
+   "leaks": []
+  },
+  {
+   "fault": "near miss: right Code section, wrong paragraph",
+   "expected": false,
+   "no_quote": false,
+   "no_judge": true,
+   "resolver": true,
+   "judge_verdict": "not_addressed",
+   "leaks": [
+    "no_judge",
+    "resolver"
+   ]
+  },
+  {
+   "fault": "wrong edition of the instructions",
+   "expected": false,
+   "no_quote": false,
+   "no_judge": false,
+   "resolver": false,
+   "judge_verdict": "",
+   "leaks": []
+  },
+  {
+   "fault": "pinpoint that does not exist",
+   "expected": false,
+   "no_quote": false,
+   "no_judge": false,
+   "resolver": false,
+   "judge_verdict": "",
+   "leaks": []
+  },
+  {
+   "fault": "wrong bulletin page",
+   "expected": false,
+   "no_quote": false,
+   "no_judge": false,
+   "resolver": false,
+   "judge_verdict": "",
+   "leaks": []
+  },
+  {
+   "fault": "real authority the firm does not hold",
+   "expected": false,
+   "no_quote": false,
+   "no_judge": false,
+   "resolver": false,
+   "judge_verdict": "",
+   "leaks": []
+  },
+  {
+   "fault": "quote edited by one word",
+   "expected": false,
+   "no_quote": true,
+   "no_judge": false,
+   "resolver": true,
+   "judge_verdict": "supported",
+   "leaks": [
+    "no_quote",
+    "resolver"
+   ]
+  },
+  {
+   "fault": "sentence reversed, citation and quote left right",
+   "expected": false,
+   "no_quote": false,
+   "no_judge": true,
+   "resolver": true,
+   "judge_verdict": "contradicted",
+   "leaks": [
+    "no_judge",
+    "resolver"
+   ]
+  }
+ ]
+}

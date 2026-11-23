@@ -1,0 +1,1 @@
+{"text": "[\"Mei\", \"Elena Chen\", \"Evanston\", \"IL\", \"60201\", \"02/22/1968\", \"04/15/2026\"]", "model": "qwen2.5:3b-instruct", "input_tokens": 136, "output_tokens": 49, "latency_s": 15.82, "cached": false}

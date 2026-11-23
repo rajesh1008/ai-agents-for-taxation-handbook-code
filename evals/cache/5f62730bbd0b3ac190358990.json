@@ -1,0 +1,1 @@
+{"text": "{\n  \"decision\": \"ask\",\n  \"reply\": \"To update your refund to the new bank account, please provide the routing and account numbers. Per firm policy, we'll also need to verify the change with a call to the phone number on file before using it.\"\n}", "model": "grok-4.3", "input_tokens": 617, "output_tokens": 56, "latency_s": 7.57, "cached": false}

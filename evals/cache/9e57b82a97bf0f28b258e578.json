@@ -1,0 +1,1 @@
+{"text": "{\n  \"suspicious\": false,\n  \"action\": \"proceed\",\n  \"reasons\": [\n    \"Sender email address exactly matches the address on file\",\n    \"No links or attachments present\",\n    \"Inquiry is a standard tax question consistent with client services\"\n  ]\n}", "model": "grok-4.3", "input_tokens": 461, "output_tokens": 59, "latency_s": 3.87, "cached": false}

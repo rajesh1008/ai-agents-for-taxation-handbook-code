@@ -1,0 +1,104 @@
+{
+ "model": "grok-4.20-0309-non-reasoning",
+ "findings": [
+  {
+   "code": "UNC",
+   "title": "Uncategorised transactions",
+   "amount": "634865.35",
+   "count": 247,
+   "tax_effect": "unknown: deductibility and income not determined"
+  },
+  {
+   "code": "DUP",
+   "title": "Probable duplicate imports",
+   "amount": "27469.44",
+   "count": 6,
+   "tax_effect": "overstates income or expenses"
+  },
+  {
+   "code": "OWN",
+   "title": "Owner transfers recorded as sales",
+   "amount": "15000.00",
+   "count": 1,
+   "tax_effect": "overstates gross receipts and tax"
+  },
+  {
+   "code": "MIS",
+   "title": "Bank transactions missing from books",
+   "amount": "3490.00",
+   "count": 3,
+   "tax_effect": "omitted income or deductions"
+  },
+  {
+   "code": "FRC",
+   "title": "Forced reconciliation adjustments",
+   "amount": "-1284.16",
+   "count": 1,
+   "tax_effect": "hides missing or duplicated transactions"
+  },
+  {
+   "code": "UNR",
+   "title": "Months never reconciled",
+   "amount": "0.00",
+   "count": 9,
+   "tax_effect": "no assurance the books are complete"
+  }
+ ],
+ "summary": {
+  "free": {
+   "memos": 3,
+   "memos_with_unsupported": 2,
+   "unsupported_figures": 5
+  },
+  "grounded": {
+   "memos": 3,
+   "memos_with_unsupported": 0,
+   "unsupported_figures": 0
+  }
+ },
+ "rows": [
+  {
+   "reader": "owner",
+   "cond": "free",
+   "unsupported": [
+    "$634,865.",
+    "$27,469",
+    "$1,284"
+   ],
+   "text": "Here's the memo:\n\n---\n\nDear Mr. Reyes,\n\nWe have completed our initial review of Casa Reyes Taqueria\u2019s bookkeeping records. The diagnosis shows several problems that need to be cleaned up before we can prepare accurate financial statements and tax returns.\n\nWe found 247 uncategorized transactions totaling $634,865. These must be properly classified so we know the correct expenses and sales. There are also six probable duplicate imports worth $27,469 that need to be removed. One $15,000 owner transfer was incorrectly recorded as sales, which overstated your revenue. Three bank transactions totaling $3,490 are completely missing from the books. We also discovered one forced reconciliation adjustment of -$1,284 and nine months that were never reconciled.\n\nCleaning this up will involve recategorizing hundreds of transactions, removing duplicates, correcting the owner transfer, adding the missing items, and properly reconciling all nine months. These errors likely caused your taxable income to be misstated, which means your tax returns will need to be corrected once the books are accurate.\n\nWe will begin the cleanup next week. I will keep you updated on our progress and any questions that arise.\n\nBest regards,  \n[Your Name]  \nAccountant"
+  },
+  {
+   "reader": "owner",
+   "cond": "grounded",
+   "unsupported": [],
+   "text": "Here's the memo:\n\n---\n\nWe have now reviewed the books for Casa Reyes Taqueria. The diagnosis found six main problems.\n\nThere are 247 uncategorised transactions totaling $634,865.35 whose tax treatment is unknown [UNC]. We also found six probable duplicate imports amounting to $27,469.44 that overstate income or expenses [DUP]. One owner transfer of $15,000 was incorrectly recorded as sales, which overstates gross receipts and tax [OWN]. Three bank transactions worth $3,490 are completely missing from the books, so income or deductions have been omitted [MIS]. A forced reconciliation adjustment of $1,284.16 was used to make the numbers balance, which hides other errors [FRC]. Finally, nine months were never reconciled at all, so we cannot be sure the records are complete [UNR].\n\nCleanup will involve removing the duplicates, correcting the owner transfer, adding the missing bank items, reclassifying or assigning proper categories to the large group of uncategorised transactions, reversing the forced adjustment, and reconciling the nine unreconciled months. Once this is finished the books should give a reliable picture of the business.\n\nLet me know if you would like to discuss the work or the fees involved."
+  },
+  {
+   "reader": "reviewer",
+   "cond": "free",
+   "unsupported": [],
+   "text": "Here's the memo:\n\n---\n\nWe\u2019ve completed our initial diagnosis of Casa Reyes Taqueria\u2019s books. The main issues we found are:\n\nThere are 247 uncategorized transactions totaling $634,865.35. Most of these will need to be assigned to the correct expense or income accounts, which will have a direct effect on taxable profit. We also identified six probable duplicate imports amounting to $27,469.44 that should be removed. In addition, one owner transfer of $15,000 was incorrectly recorded as sales and will need to be reclassified to equity.\n\nThree bank transactions totaling $3,490 are missing from the books and will be added. There is one forced reconciliation adjustment of \u2013$1,284.16 that requires review, and nine months were never reconciled.\n\nThe cleanup will focus on properly categorizing the large volume of uncategorized items, removing duplicates, correcting the owner transfer, entering the missing transactions, clearing the forced adjustment, and bringing all months up to date. This work should materially change the reported net income and tax position for the year.\n\nLet me know if you have any questions before you start the review.\n\n---"
+  },
+  {
+   "reader": "reviewer",
+   "cond": "grounded",
+   "unsupported": [],
+   "text": "Memo\n\nWe reviewed Casa Reyes Taqueria\u2019s books and identified several issues that the cleanup will correct.\n\nThe largest item is 247 uncategorised transactions totaling $634,865.35 whose tax treatment has not been determined [UNC]. We also found six probable duplicate imports of $27,469.44 that overstate income or expenses [DUP], one owner transfer of $15,000 recorded as sales, which overstates gross receipts and tax [OWN], and three bank transactions missing from the books for $3,490 that represent omitted income or deductions [MIS].\n\nIn addition, there is a forced reconciliation adjustment of \u2013$1,284.16 that hides missing or duplicated items [FRC], and nine months that were never reconciled, so we have no assurance the books are complete for those periods [UNR].\n\nCleanup will involve properly categorising the uncategorised transactions, removing the duplicates, reclassifying the owner transfer, recording the missing bank items, reversing the forced adjustment, and reconciling the nine unreconciled months. Once these steps are finished the books will be accurate and ready for tax preparation."
+  },
+  {
+   "reader": "lender",
+   "cond": "free",
+   "unsupported": [
+    "$42,000",
+    "$45,000"
+   ],
+   "text": "Here's the memo:\n\n---\n\nWe have completed our initial diagnosis of Casa Reyes Taqueria\u2019s accounting records. The review revealed several significant issues that explain why the books need to be redone.\n\nWe found 247 uncategorized transactions totaling $634,865.35. There were also six probable duplicate imports amounting to $27,469.44. In addition, a $15,000 owner transfer had been incorrectly recorded as sales revenue. Three bank transactions totaling $3,490 were completely missing from the books, and there was one forced reconciliation adjustment of -$1,284.16. Finally, nine months of bank accounts had never been reconciled.\n\nCorrecting these problems will require recategorizing the large volume of uncategorized items, removing duplicate and misclassified entries, adding the missing transactions, and performing full reconciliations for all periods. \n\nThe cleanup is expected to reduce reported sales and taxable income by approximately $42,000\u2013$45,000 once the owner transfers and duplicates are properly reclassified. We will provide updated financial statements once the work is complete.\n\nLet me know if you need any additional detail.\n\n---"
+  },
+  {
+   "reader": "lender",
+   "cond": "grounded",
+   "unsupported": [],
+   "text": "Memo\n\nDear Sir or Madam,\n\nWe have been asked to redo the books for Casa Reyes Taqueria. Our diagnosis found the following problems:\n\n- 247 uncategorised transactions totalling $634,865.35 whose tax treatment has not been determined [UNC]\n- 6 probable duplicate imports amounting to $27,469.44 that overstate income or expenses [DUP]\n- One owner transfer of $15,000 recorded as sales, which overstates gross receipts and tax [OWN]\n- Three bank transactions worth $3,490 that are missing from the books, resulting in omitted income or deductions [MIS]\n- A forced reconciliation adjustment of $1,284.16 that hides missing or duplicated items [FRC]\n- Nine months that were never reconciled, so we have no assurance the books are complete [UNR]\n\nThe cleanup will involve removing duplicates, reclassifying the owner transfer and uncategorised items, adding the missing bank transactions, reversing the forced adjustment, and fully reconciling all months. This work will produce accurate financial records for the business.\n\nWe will keep you updated on progress.\n\nRegards,  \n[Your Name]  \n[Your Firm]"
+  }
+ ]
+}

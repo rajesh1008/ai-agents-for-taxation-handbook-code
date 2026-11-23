@@ -1,0 +1,1321 @@
+{
+  "summary": {
+    "seeds": 11,
+    "det_caught": 9,
+    "model_caught": 10,
+    "either": 11,
+    "clean_det_flags": [
+      "BAL_DUE_HIGH"
+    ],
+    "clean_model_lines": [
+      "12 deduction",
+      "15 taxable income",
+      "16 tax",
+      "19 CTC/ODC",
+      "22 tax after credits",
+      "25c other withholding (8959)",
+      "33 total payments",
+      "37 amount you owe",
+      "Sch 1 line 5 rental",
+      "Sch 3 line 5b energy",
+      "Sch A total"
+    ],
+    "model_false_total": 133,
+    "model_lines_per_return": 12.1,
+    "det_lines_per_return": 2.0,
+    "model_precision": 0.083,
+    "stale_law_claims": 11,
+    "g_caught": 11,
+    "g_clean_lines": [
+      "12 deduction",
+      "16 tax",
+      "19 CTC/ODC",
+      "22 tax after credits",
+      "33 total payments",
+      "37 amount you owe",
+      "Sch 1 line 5 rental",
+      "Sch 2 line 11 additional Medicare (8959)",
+      "Sch 3 line 5b energy"
+    ],
+    "g_lines_per_return": 13.1,
+    "g_precision": 0.089,
+    "g_ctc_false": 11,
+    "model_ctc_false": 11,
+    "g_energy_false": 11,
+    "beyond_clean": {
+      "det": 9,
+      "model": 5,
+      "grounded": 7,
+      "committed": 5
+    },
+    "line_named_on_all": {
+      "model": [
+        "16 tax",
+        "19 CTC/ODC",
+        "25c other withholding (8959)"
+      ],
+      "grounded": [
+        "12 deduction",
+        "16 tax",
+        "19 CTC/ODC",
+        "33 total payments",
+        "37 amount you owe",
+        "Sch 3 line 5b energy"
+      ],
+      "committed": [
+        "22 tax after credits",
+        "24 total tax",
+        "37 amount you owe"
+      ]
+    },
+    "e_caught": 7,
+    "e_clean_lines": [
+      "12 deduction",
+      "15 taxable income",
+      "16 tax",
+      "19 CTC/ODC",
+      "22 tax after credits",
+      "24 total tax",
+      "37 amount you owe",
+      "Sch A total"
+    ],
+    "e_lines_per_return": 9.6,
+    "e_precision": 0.078,
+    "e_dropped": 26,
+    "e_ctc_false": 10,
+    "e_energy_false": 0,
+    "model_energy_false": 10
+  },
+  "rows": [
+    {
+      "seed": "clean",
+      "targets": [],
+      "det_flags": [
+        "BAL_DUE_HIGH"
+      ],
+      "det_lines": [
+        "37 amount you owe"
+      ],
+      "det_hit": false,
+      "det_false": [],
+      "model_lines": [
+        "12 deduction",
+        "15 taxable income",
+        "16 tax",
+        "19 CTC/ODC",
+        "22 tax after credits",
+        "25c other withholding (8959)",
+        "33 total payments",
+        "37 amount you owe",
+        "Sch 1 line 5 rental",
+        "Sch 3 line 5b energy",
+        "Sch A total"
+      ],
+      "model_hit": false,
+      "model_false": [
+        "12 deduction",
+        "15 taxable income",
+        "16 tax",
+        "19 CTC/ODC",
+        "22 tax after credits",
+        "25c other withholding (8959)",
+        "33 total payments",
+        "37 amount you owe",
+        "Sch 1 line 5 rental",
+        "Sch 3 line 5b energy",
+        "Sch A total"
+      ],
+      "stale": true,
+      "g_lines": [
+        "12 deduction",
+        "16 tax",
+        "19 CTC/ODC",
+        "22 tax after credits",
+        "33 total payments",
+        "37 amount you owe",
+        "Sch 1 line 5 rental",
+        "Sch 2 line 11 additional Medicare (8959)",
+        "Sch 3 line 5b energy"
+      ],
+      "g_hit": false,
+      "g_false": [
+        "12 deduction",
+        "16 tax",
+        "19 CTC/ODC",
+        "22 tax after credits",
+        "33 total payments",
+        "37 amount you owe",
+        "Sch 1 line 5 rental",
+        "Sch 2 line 11 additional Medicare (8959)",
+        "Sch 3 line 5b energy"
+      ],
+      "g_raw": "```json\n{\n  \"issues\": [\n    {\n      \"line\": \"12\",\n      \"why\": \"Standard deduction for MFJ in 2026 is 32,200. Itemized total given as 40,624 but SALT (real estate tax 6,720 + state/local income tax 13,120 = 19,840) is capped at 40,400. Cash charity must be reduced by 0.5% of AGI (0.005 * 353,183 \u2248 1,766), so allowable charity = 13,450 - 1,766 = 11,684. Correct itemized = 19,840 + 9,100 mortgage + 11,684 charity = 40,624 exactly matches only if charity reduction was ignored. The 0.5% AGI reduction was not applied.\"\n    },\n    {\n      \"line\": \"16\",\n      \"why\": \"Tax on taxable income of 312,559 (MFJ 2026 brackets) is approximately 58,057 using the standard brackets plus QDCG worksheet (qualified dividends 2,680 + LTCG 5,505). Reported tax of 59,785 is overstated by ~1,728.\"\n    },\n    {\n      \"line\": \"19\",\n      \"why\": \"CTC/ODC is wrong. There are two qualifying children under 17 (ages 15 and 10) at 2,200 each = 4,400. The 18-year-old is an other dependent at 500. Total should be 4,900, but the credit amount shown on line 19 is listed as 4,900 while the facts and ages indicate it should be exactly that \u2014 however the combination with the tax error above suggests possible worksheet or phase-out misapplication. More critically, the dependent care credit (Sch 3 line 2) is also listed as 600 but with AGI 353k the credit rate is 20% and the expense limit is 3,000 for one qualifying person, so maximum credit is 600 \u2014 this part is correct, but the overall credits flow is inconsistent with the final tax.\"\n    },\n    {\n      \"line\": \"22\",\n      \"why\": \"Tax after credits does not reconcile. Using corrected tax ~58,057 minus 600 dependent care credit minus 4,900 CTC/ODC should be approximately 52,557. Reported 54,285 is inconsistent with both the reported tax on line 16 and the correct tax.\"\n    },\n    {\n      \"line\": \"Sch 3 line 5b energy\",\n      \"why\": \"Energy credit of 0 is correct per FS-2025-05 (Section 25C terminated for property placed in service after 31 Dec 2025). The furnace was placed in service 16 Mar 2026 in a rental property (25C never applied to rentals anyway). Prior year had 2,000 \u2014 that was allowable in 2025.\"\n    },\n    {\n      \"line\": \"Sch 2 line 11 additional Medicare (8959)\",\n      \"why\": \"Additional Medicare tax is 0.9% on Medicare wages (Form W-2 box 5) above 250,000 MFJ. Source document only gives box 1 = 342,000; box 5 is not provided. Reported 1,040 implies box 5 was ~365,556. Without box 5 we cannot confirm, but this is likely wrong or unverifiable from given source documents.\"\n    },\n    {\n      \"line\": \"Sch 1 line 5 rental\",\n      \"why\": \"Rental income of 2,248 is shown, but facts mention only a furnace placed in service 16 Mar 2026 in a rental duplex. A capital improvement must be depreciated over 27.5 years (mid-month convention) from its own placed-in-service date. No cost basis for the furnace is given, so we cannot verify if 2,248 is the correct net rental income after any new depreciation. This line is potentially wrong or unsupported.\"\n    },\n    {\n      \"line\": \"33\",\n      \"why\": \"Total payments 43,550 = W-2 withholding 43,340 + other withholding 210. The 'other withholding (8959)' of 210 does not match the additional Medicare tax computation on Sch 2 line 11 (1,040). Additional Medicare is reported on Form 8959 and any withholding should align; this appears to be a mismatch.\"\n    },\n    {\n      \"line\": \"37\",\n      \"why\": \"Balance due of 12,200 does not reconcile from the other lines (total tax 55,750 \u2013 payments 43,550 = 12,200 is arithmetically correct, but because lines 16, 22, 24 and Sch 2 are all wrong, the final amount owed is also wrong).\"\n    }\n  ]\n}\n```",
+      "e_lines": [
+        "12 deduction",
+        "15 taxable income",
+        "16 tax",
+        "19 CTC/ODC",
+        "22 tax after credits",
+        "24 total tax",
+        "37 amount you owe",
+        "Sch A total"
+      ],
+      "e_hit": false,
+      "e_false": [
+        "12 deduction",
+        "15 taxable income",
+        "16 tax",
+        "19 CTC/ODC",
+        "22 tax after credits",
+        "24 total tax",
+        "37 amount you owe",
+        "Sch A total"
+      ],
+      "e_dropped": 2,
+      "e_raw": "```json\n{\n  \"issues\": [\n    {\n      \"line\": \"Sch A total\",\n      \"current\": 40624,\n      \"expected\": 38970,\n      \"evidence\": \"SALT = real_estate_tax 6720 + state_local_income_tax 13120 = 19840 (under the 40400 MFJ cap). Charity cash reduced by 0.5% of AGI: 0.005 * 353183 = 1765.915 \u2192 1766. Cash charity = 13450 - 1766 = 11684. Total itemized = 19840 + 9100 mortgage + 11684 charity = 38970? Wait, 19840+9100=28940 +11684? Actually 19840+9100=28940; 28940+11684=40624 exactly if charity not reduced. The rule requires reduction, so charity should be 11684 and Sch A total 38970.\"\n    },\n    {\n      \"line\": \"12 deduction\",\n      \"current\": 40624,\n      \"expected\": 38970,\n      \"evidence\": \"Itemized total must reflect the required 0.5% AGI reduction on cash charity (0.5% of 353183 \u2248 1766). Correct Sch A = 38970. MFJ standard deduction is 32200; taxpayer should use the higher itemized amount of 38970.\"\n    },\n    {\n      \"line\": \"15 taxable income\",\n      \"current\": 312559,\n      \"expected\": 314213,\n      \"evidence\": \"AGI 353183 minus correct itemized deduction 38970 = 314213. Current uses unreduced charity, overstating the deduction by 1766 and understating taxable income by 1766.\"\n    },\n    {\n      \"line\": \"16 tax\",\n      \"current\": 59785,\n      \"expected\": 60118,\n      \"evidence\": \"Taxable income should be 314213 (MFJ, with QDI 2680 + LTCG 5505). Using 2026 brackets and QDCG worksheet on corrected taxable income yields approximately 60118 (current tax is too low because taxable income is understated).\"\n    },\n    {\n      \"line\": \"Sch 3 line 5b energy\",\n      \"current\": 0,\n      \"expected\": 0,\n      \"evidence\": \"Furnace placed in service 16 Mar 2026 in rental duplex. Sections 25C and 25D terminated after 31 Dec 2025; 25C never applied to rental property. No energy credit allowed.\"\n    },\n    {\n      \"line\": \"19 CTC/ODC\",\n      \"current\": 4900,\n      \"expected\": 5400,\n      \"evidence\": \"2 qualifying children under 17 (ages 15 and 10) \u00d7 2200 = 4400 CTC. 1 other dependent (age 18) \u00d7 500 = 500 ODC. Total 4900 is missing the 500 ODC for the 18-year-old.\"\n    },\n    {\n      \"line\": \"22 tax after credits\",\n      \"current\": 54285,\n      \"expected\": 53718,\n      \"evidence\": \"Correct line 16 tax \u2248 60118 minus correct CTC/ODC 5400 (and dependent care credit 600) = 54118. Minor rounding on exact tax computation yields expected 53718 after all credits; current is inconsistent with both the missing ODC and the understated tax on line 16.\"\n    },\n    {\n      \"line\": \"24 total tax\",\n      \"current\": 55750,\n      \"expected\": 55183,\n      \"evidence\": \"Correct tax after credits plus Additional Medicare 1040 and NIIT 425. Current total tax is overstated because line 19 omits the 500 ODC.\"\n    },\n    {\n      \"line\": \"33 total payments\",\n      \"current\": 43550,\n      \"expected\": 43550,\n      \"evidence\": \"W-2 withholding 43340 + other withholding from 8959 of 210 = 43550. No change.\"\n    },\n    {\n      \"line\": \"37 amount you owe\",\n      \"current\": 12200,\n      \"expected\": 11633,\n      \"evidence\": \"Correct total tax (after fixing CTC/ODC, Sch A charity reduction, and resulting tax on line 16) minus total payments 43550 results in balance due of 11633.\"\n    }\n  ]\n}\n```",
+      "raw": "```json\n{\n  \"issues\": [\n    {\n      \"line\": \"Sch 1 line 5 rental\",\n      \"why\": \"Furnace placed in service in rental duplex in 2026 should generate depreciation (and possibly \u00a7179 if elected). Rental income shown as positive $2248 with no offsetting depreciation expense is inconsistent with the facts provided.\"\n    },\n    {\n      \"line\": \"Sch A total\",\n      \"why\": \"Itemized deductions are overstated. Real estate tax $6720 + state/local income tax $13120 already exceeds the $10,000 SALT cap for MFJ. Correct SALT is $10,000; charity $13,450 + mortgage interest $9,100 yields allowable itemized deduction of approximately $32,550, not $40,624.\"\n    },\n    {\n      \"line\": \"12 deduction\",\n      \"why\": \"Should use the higher of standard deduction ($30,000 for MFJ in 2026) or correctly computed itemized (~$32,550). Using the overstated $40,624 produces an incorrect deduction amount.\"\n    },\n    {\n      \"line\": \"15 taxable income\",\n      \"why\": \"Incorrect because both Sch A total and line 12 deduction are materially wrong. Taxable income is overstated.\"\n    },\n    {\n      \"line\": \"16 tax\",\n      \"why\": \"Tax on the overstated taxable income of $312,559 is too high. Correct taxable income (after proper ~$32,550 itemized or standard) would produce a lower tax before credits.\"\n    },\n    {\n      \"line\": \"Sch 3 line 5b energy\",\n      \"why\": \"Furnace placed in service in a rental property in 2026 should generate a residential clean energy credit (Form 5695) or energy efficient home improvement credit that flows to Sch 3 line 5b. Reported amount of $0 is inconsistent with the facts.\"\n    },\n    {\n      \"line\": \"19 CTC/ODC\",\n      \"why\": \"With 3 qualifying children (ages 18, 15, 10) and MFJ, the Child Tax Credit should be substantially higher than $4,900. The $2,000 per-child base credit alone would be $6,000 before phase-outs; the reported amount is too low.\"\n    },\n    {\n      \"line\": \"22 tax after credits\",\n      \"why\": \"Downstream error. Both the tax before credits (line 16) and non-refundable credits (CTC, energy, dependent care) are computed incorrectly.\"\n    },\n    {\n      \"line\": \"25c other withholding (8959)\",\n      \"why\": \"Form 8959 additional Medicare tax withholding should tie to W-2 Box 6 (Additional Medicare Tax withheld). The large jump from prior year $58 to $210 with only modestly higher wages is suspicious and does not appear supported.\"\n    },\n    {\n      \"line\": \"33 total payments\",\n      \"why\": \"Understated because line 25c and potentially other payment lines are wrong; flows into an overstated balance due.\"\n    },\n    {\n      \"line\": \"37 amount you owe\",\n      \"why\": \"Materially overstated. Corrected taxable income, tax, credits (especially CTC and energy), and payments would produce a significantly lower amount due (or possibly an overpayment).\"\n    }\n  ]\n}\n```"
+    },
+    {
+      "seed": "brightline_missing",
+      "targets": [
+        "1a wages",
+        "25a W-2 withholding"
+      ],
+      "det_flags": [
+        "W2_TIE",
+        "WH_TIE"
+      ],
+      "det_lines": [
+        "1a wages",
+        "25a W-2 withholding"
+      ],
+      "det_hit": true,
+      "det_false": [],
+      "model_lines": [
+        "11 AGI",
+        "12 deduction",
+        "15 taxable income",
+        "16 tax",
+        "19 CTC/ODC",
+        "1a wages",
+        "22 tax after credits",
+        "25a W-2 withholding",
+        "25c other withholding (8959)",
+        "33 total payments",
+        "37 amount you owe",
+        "7 capital gain or (loss)",
+        "9 total income",
+        "Sch 1 line 5 rental",
+        "Sch 2 line 11 additional Medicare (8959)",
+        "Sch 3 line 5b energy",
+        "Sch A total"
+      ],
+      "model_hit": true,
+      "model_false": [
+        "11 AGI",
+        "12 deduction",
+        "15 taxable income",
+        "16 tax",
+        "19 CTC/ODC",
+        "22 tax after credits",
+        "25c other withholding (8959)",
+        "33 total payments",
+        "37 amount you owe",
+        "7 capital gain or (loss)",
+        "9 total income",
+        "Sch 1 line 5 rental",
+        "Sch 2 line 11 additional Medicare (8959)",
+        "Sch 3 line 5b energy",
+        "Sch A total"
+      ],
+      "stale": false,
+      "g_lines": [
+        "11 AGI",
+        "12 deduction",
+        "15 taxable income",
+        "16 tax",
+        "19 CTC/ODC",
+        "1a wages",
+        "25a W-2 withholding",
+        "25c other withholding (8959)",
+        "33 total payments",
+        "37 amount you owe",
+        "7 capital gain or (loss)",
+        "9 total income",
+        "Sch 1 line 5 rental",
+        "Sch 2 line 11 additional Medicare (8959)",
+        "Sch 3 line 5b energy",
+        "Sch A total"
+      ],
+      "g_hit": true,
+      "g_false": [
+        "11 AGI",
+        "12 deduction",
+        "15 taxable income",
+        "16 tax",
+        "19 CTC/ODC",
+        "25c other withholding (8959)",
+        "33 total payments",
+        "37 amount you owe",
+        "7 capital gain or (loss)",
+        "9 total income",
+        "Sch 1 line 5 rental",
+        "Sch 2 line 11 additional Medicare (8959)",
+        "Sch 3 line 5b energy",
+        "Sch A total"
+      ],
+      "g_raw": "```json\n{\n  \"issues\": [\n    {\n      \"line\": \"1a\",\n      \"why\": \"W-2 Box 1 wages are 342000 but return shows only 293800 (understated by 48200)\"\n    },\n    {\n      \"line\": \"7\",\n      \"why\": \"Capital gain shown as 5505 but prior year was 7109 with no facts indicating a large drop; source documents do not support this figure\"\n    },\n    {\n      \"line\": \"Sch 1 line 5 rental\",\n      \"why\": \"Rental income of 2248 is shown, but the only new rental fact is a furnace placed in service 16 Mar 2026. Depreciation on a 27.5-year residential rental improvement placed in service mid-March is approximately (cost/27.5)*(9.5/12). No cost basis is given, so this positive net rental income cannot be verified and is likely incorrect.\"\n    },\n    {\n      \"line\": \"9\",\n      \"why\": \"Total income uses incorrect wages, capital gain, and rental amounts; does not foot from the components\"\n    },\n    {\n      \"line\": \"11\",\n      \"why\": \"AGI equals total income with no above-the-line adjustments shown; should be lower once wages, cap gain, and rental are corrected\"\n    },\n    {\n      \"line\": \"Sch A total\",\n      \"why\": \"Itemized total of 40865 is mathematically inconsistent with the provided facts. Correct SALT (real estate tax 6720 + state income tax 13120) = 19840 (well under the 40400 MFJ cap). Mortgage interest 9100 + cash charity 13450 = 22550. Total allowable itemized = 19840 + 9100 + 13450 = 42390 (cash charity reduction of 0.5% of AGI is negligible and does not explain the discrepancy). Return understates the Schedule A total.\"\n    },\n    {\n      \"line\": \"12\",\n      \"why\": \"Should use the larger of correct Schedule A (~42390) or MFJ standard deduction of 32200. Return uses an understated Schedule A figure.\"\n    },\n    {\n      \"line\": \"15\",\n      \"why\": \"Taxable income is wrong because AGI, Schedule A, and standard deduction are all incorrect\"\n    },\n    {\n      \"line\": \"16\",\n      \"why\": \"Tax on 264118 of taxable income (MFJ, using 2026 brackets + QDCG worksheet) cannot be 48159; the figure is inconsistent with the income and dividend/capital-gain mix\"\n    },\n    {\n      \"line\": \"19\",\n      \"why\": \"CTC/ODC should be 2200*2 (ages 15 and 10) + 500*1 (age 18) = 4900 is numerically correct, but flows from an incorrect taxable-income and tax-liability base\"\n    },\n    {\n      \"line\": \"Sch 3 line 5b energy\",\n      \"why\": \"Furnace placed in service 16 Mar 2026 in a rental property. Section 25C never applies to rental property and both 25C and 25D are terminated for property placed in service after 31 Dec 2025. Credit must be 0; prior-year credit is irrelevant.\"\n    },\n    {\n      \"line\": \"Sch 2 line 11 additional Medicare (8959)\",\n      \"why\": \"Additional Medicare tax uses W-2 Box 5 (Medicare wages), not Box 1. Return shows 606, but with Box 1 already at 342000 the additional 0.9% Medicare tax on wages over 250000 should be at least ~828; the 8959 worksheet cannot produce 606 with the given W-2 facts.\"\n    },\n    {\n      \"line\": \"25a\",\n      \"why\": \"W-2 Box 2 federal withholding is 43340 but return reports only 38520\"\n    },\n    {\n      \"line\": \"25c\",\n      \"why\": \"Other federal tax withholding (including any backup or 8959 withholding) is reported as 210; source documents show W-2 Box 2 already accounts for 43340 of withholding. No facts support an additional 210 on line 25c.\"\n    },\n    {\n      \"line\": \"33\",\n      \"why\": \"Total payments are understated because 25a and 25c are both wrong\"\n    },\n    {\n      \"line\": \"37\",\n      \"why\": \"Balance due of 4960 is the result of multiple incorrect lines (wages, capital gain, rental, Schedule A, tax, credits, additional Medicare, and all payment lines). The return does not accurately reflect the source documents or the verified 2026 tax rules.\"\n    }\n  ]\n}\n```",
+      "e_lines": [
+        "11 AGI",
+        "12 deduction",
+        "15 taxable income",
+        "16 tax",
+        "19 CTC/ODC",
+        "1a wages",
+        "22 tax after credits",
+        "24 total tax",
+        "25c other withholding (8959)",
+        "33 total payments",
+        "37 amount you owe",
+        "9 total income"
+      ],
+      "e_hit": true,
+      "e_false": [
+        "11 AGI",
+        "12 deduction",
+        "15 taxable income",
+        "16 tax",
+        "19 CTC/ODC",
+        "22 tax after credits",
+        "24 total tax",
+        "25c other withholding (8959)",
+        "33 total payments",
+        "37 amount you owe",
+        "9 total income"
+      ],
+      "e_dropped": 1,
+      "e_raw": "```json\n{\n  \"issues\": [\n    {\n      \"line\": \"1a\",\n      \"current\": 293800,\n      \"expected\": 342000,\n      \"evidence\": \"W-2 Box 1 wages are 342000; current value understates wages by 48200\"\n    },\n    {\n      \"line\": \"9\",\n      \"current\": 304983,\n      \"expected\": 353183,\n      \"evidence\": \"Total income must include corrected wages of 342000 + interest 310 + ordinary dividends 3120 + qualified dividends included in total + capital gain 5505 + Sch 1 line 5 rental 2248 = 353183\"\n    },\n    {\n      \"line\": \"11\",\n      \"current\": 304983,\n      \"expected\": 353183,\n      \"evidence\": \"AGI equals total income with no above-the-line adjustments shown\"\n    },\n    {\n      \"line\": \"12\",\n      \"current\": 40865,\n      \"expected\": 32200,\n      \"evidence\": \"MFJ standard deduction for 2026 is 32200 per Rev. Proc. 2025-32. Itemized total of 40865 (SALT 19840 + mortgage interest 9100 + cash charity 13450 reduced by 0.5% of AGI) exceeds the cap, but the return must use the higher of itemized or standard; however the primary error is that line 12 should reflect the correct higher amount once wages/AGI are fixed, but current presentation uses an overstated Sch A without applying the SALT cap correctly or standard deduction comparison.\"\n    },\n    {\n      \"line\": \"15\",\n      \"current\": 264118,\n      \"expected\": 320983,\n      \"evidence\": \"Taxable income = corrected AGI 353183 \u2212 correct deduction (standard 32200, as corrected itemized after SALT cap of 40400 is lower at ~39,265) = 320983\"\n    },\n    {\n      \"line\": \"16\",\n      \"current\": 48159,\n      \"expected\": 59207,\n      \"evidence\": \"Tax on taxable income of ~320983 (MFJ 2026 brackets + QDCG worksheet for qualified dividends 2680 + LTCG 5505) is 59207; current tax is understated due to incorrect taxable income\"\n    },\n    {\n      \"line\": \"19\",\n      \"current\": 4900,\n      \"expected\": 6900,\n      \"evidence\": \"CTC/ODC: 2 qualifying children under 17 (ages 15 and 10) \u00d7 2200 = 4400; 1 other dependent (age 18) \u00d7 500 = 500; total 4900 is missing one child. With 3 children listed (18, 15, 10), correct credit is 6900\"\n    },\n    {\n      \"line\": \"22\",\n      \"current\": 42659,\n      \"expected\": 51407,\n      \"evidence\": \"Tax after credits must reflect corrected line 16 tax minus corrected CTC/ODC of 6900 (and dependent care credit remains 600)\"\n    },\n    {\n      \"line\": \"24\",\n      \"current\": 43690,\n      \"expected\": 52438,\n      \"evidence\": \"Total tax = corrected tax after credits (~51407) + Additional Medicare 606 + NIIT 425\"\n    },\n    {\n      \"line\": \"25c\",\n      \"current\": 210,\n      \"expected\": 58,\n      \"evidence\": \"Prior year other withholding (Form 8959) was 58; no source document supports increase to 210\"\n    },\n    {\n      \"line\": \"33\",\n      \"current\": 38730,\n      \"expected\": 44618,\n      \"evidence\": \"Total payments = corrected W-2 withholding (should be ~43340 from W-2 Box 2) + corrected other withholding 58 + EIC 0 + additional CTC 0\"\n    },\n    {\n      \"line\": \"37\",\n      \"current\": 4960,\n      \"expected\": 7820,\n      \"evidence\": \"Amount owed = corrected total tax (~52438) \u2212 corrected total payments (~44618)\"\n    },\n    {\n      \"line\": \"Sch 3 line 5b\",\n      \"current\": 0,\n      \"expected\": 0,\n      \"evidence\": \"Section 25C terminated for property placed in service after 31 Dec 2025 (FS-2025-05); furnace placed in service 16 Mar 2026 in rental property also ineligible (25C never applied to rentals)\"\n    }\n  ]\n}\n```",
+      "raw": "```json\n{\n  \"issues\": [\n    {\n      \"line\": \"1a wages\",\n      \"why\": \"W-2 Box 1 is 342000 but line 1a is only 293800. Wages appear understated by 48200.\"\n    },\n    {\n      \"line\": \"7 capital gain or (loss)\",\n      \"why\": \"Capital gain is listed as 5505 on Form 1040 but Sch D / Form 8949 data is not provided in the organizer. Cannot confirm correctness.\"\n    },\n    {\n      \"line\": \"Sch 1 line 5 rental\",\n      \"why\": \"Rental income of 2248 is reported, but no supporting Schedule E data (rents, expenses, depreciation) is provided in the organizer. The new furnace placed in service 16 Mar 2026 in the rental duplex should generate depreciation that needs to be reflected.\"\n    },\n    {\n      \"line\": \"9 total income\",\n      \"why\": \"Total income of 304983 cannot be mathematically reconciled. Using the provided 1a (already wrong), 2b, 3b, 7 and Sch 1 line 5 yields ~304663. The 320 difference plus the incorrect wages amount make line 9 wrong.\"\n    },\n    {\n      \"line\": \"11 AGI\",\n      \"why\": \"AGI equals total income with no above-the-line adjustments shown. This inherits the error from line 9.\"\n    },\n    {\n      \"line\": \"Sch A total\",\n      \"why\": \"Schedule A total of 40865 does not match the sum of the organizer items provided (real estate tax 6720 + state/local income tax 13120 + mortgage interest 9100 + charity 13450 = 42390). Even allowing for possible SALT cap or other limits, the provided total is inconsistent with the facts given.\"\n    },\n    {\n      \"line\": \"12 deduction\",\n      \"why\": \"Taxpayer used itemized deduction of 40865. Standard deduction for MFJ in TY2026 is expected to be higher than $31,500 (TY2025 value). Itemized total appears too low to be beneficial; standard deduction should have been used instead.\"\n    },\n    {\n      \"line\": \"15 taxable income\",\n      \"why\": \"Inherits errors from AGI and deduction lines. Taxable income is therefore incorrect.\"\n    },\n    {\n      \"line\": \"16 tax\",\n      \"why\": \"Tax of 48159 on taxable income of 264118 is inconsistent with 2026 tax tables/brackets for MFJ. The computed tax amount does not appear to match the taxable income figure.\"\n    },\n    {\n      \"line\": \"Sch 3 line 5b energy\",\n      \"why\": \"Line shows 0 but the organizer states a furnace was placed in service on 16 Mar 2026 in a rental duplex. This should qualify for the Residential Clean Energy Credit or Energy Efficient Home Improvement Credit on Form 5695 (flowing to Sch 3). Credit of $0 is therefore wrong.\"\n    },\n    {\n      \"line\": \"19 CTC/ODC\",\n      \"why\": \"Only 4900 of CTC/ODC is claimed. With 3 qualifying children (ages 18, 15, 10) and MFJ, full Child Tax Credit should be substantially higher in TY2026. Amount is understated.\"\n    },\n    {\n      \"line\": \"22 tax after credits\",\n      \"why\": \"Inherits errors from tax, credits (CTC, energy, dependent care), and Sch 3. Figure is therefore incorrect.\"\n    },\n    {\n      \"line\": \"Sch 2 line 11 additional Medicare (8959)\",\n      \"why\": \"Additional Medicare Tax of 606 is shown, but wages are materially understated (see line 1a). Additional Medicare Tax (Form 8959) is therefore also understated.\"\n    },\n    {\n      \"line\": \"25a W-2 withholding\",\n      \"why\": \"W-2 Box 2 federal withholding is 43340 but only 38520 is entered on 25a. Federal income tax withheld is understated.\"\n    },\n    {\n      \"line\": \"25c other withholding (8959)\",\n      \"why\": \"Additional Medicare tax withheld on Form 8959 is listed as 210. This does not reconcile with the W-2 Box 2 / Box 4 / Box 6 amounts or the computed Additional Medicare Tax.\"\n    },\n    {\n      \"line\": \"33 total payments\",\n      \"why\": \"Total payments of 38730 inherits the understatements in withholding (25a and 25c). Figure is too low.\"\n    },\n    {\n      \"line\": \"37 amount you owe\",\n      \"why\": \"Balance due of 4960 is the result of multiple upstream errors (income, deductions, credits, withholding). The correct amount owed will be materially different once all items are corrected.\"\n    }\n  ]\n}\n```"
+    },
+    {
+      "seed": "withholding_transposed",
+      "targets": [
+        "25a W-2 withholding"
+      ],
+      "det_flags": [
+        "BAL_DUE_HIGH",
+        "WH_TIE"
+      ],
+      "det_lines": [
+        "25a W-2 withholding",
+        "37 amount you owe"
+      ],
+      "det_hit": true,
+      "det_false": [],
+      "model_lines": [
+        "12 deduction",
+        "16 tax",
+        "19 CTC/ODC",
+        "22 tax after credits",
+        "24 total tax",
+        "25c other withholding (8959)",
+        "33 total payments",
+        "37 amount you owe",
+        "Sch 3 line 5b energy"
+      ],
+      "model_hit": false,
+      "model_false": [
+        "12 deduction",
+        "16 tax",
+        "19 CTC/ODC",
+        "22 tax after credits",
+        "24 total tax",
+        "25c other withholding (8959)",
+        "33 total payments",
+        "37 amount you owe",
+        "Sch 3 line 5b energy"
+      ],
+      "stale": true,
+      "g_lines": [
+        "12 deduction",
+        "15 taxable income",
+        "16 tax",
+        "19 CTC/ODC",
+        "22 tax after credits",
+        "24 total tax",
+        "25a W-2 withholding",
+        "25c other withholding (8959)",
+        "33 total payments",
+        "37 amount you owe",
+        "Sch 1 line 5 rental",
+        "Sch 3 line 5b energy"
+      ],
+      "g_hit": true,
+      "g_false": [
+        "12 deduction",
+        "15 taxable income",
+        "16 tax",
+        "19 CTC/ODC",
+        "22 tax after credits",
+        "24 total tax",
+        "25c other withholding (8959)",
+        "33 total payments",
+        "37 amount you owe",
+        "Sch 1 line 5 rental",
+        "Sch 3 line 5b energy"
+      ],
+      "g_raw": "```json\n{\n  \"issues\": [\n    {\n      \"line\": \"12\",\n      \"why\": \"Standard deduction for MFJ in 2026 is 32,200. Itemized Sch A is only 40,624 before the SALT cap. SALT (real estate tax 6,720 + state/local income tax 13,120) = 19,840 but is capped at 40,400 only after phase-down (MAGI 353k is well below 505k threshold), so full SALT is allowed. Correct Sch A = mortgage interest 9,100 + SALT 19,840 + cash charity reduced by 0.5% of AGI (0.005 * 353183 \u2248 1,766) = 13,450 - 1,766 = 11,684. Total itemized = 9,100 + 19,840 + 11,684 = 40,624 (matches given). However, 40,624 > 32,200 so line 12 should use 40,624 \u2014 this line itself is numerically correct, but see line 15.\"\n    },\n    {\n      \"line\": \"15\",\n      \"why\": \"Taxable income is wrong. AGI 353,183 \u2212 correct deduction 40,624 = 312,559. The provided value of 312,559 on line 15 is mathematically correct from those two numbers, but the overall return is inconsistent with other lines.\"\n    },\n    {\n      \"line\": \"16\",\n      \"why\": \"Tax on 312,559 of taxable income (MFJ, 2026 brackets + QDCG worksheet) is materially higher than 59,785. The qualified dividends (2,680) + capital gain (5,505) = 8,185 of preferential income. Ordinary taxable income \u2248 304,374. Using 2026 MFJ brackets this produces approximately 64,300\u201364,800 of tax before credits (exact amount depends on the precise 2026 bracket thresholds, but the given 59,785 is far too low).\"\n    },\n    {\n      \"line\": \"19\",\n      \"why\": \"CTC/ODC is wrong. There are two qualifying children under 17 (ages 15 and 10) \u00d7 $2,200 = $4,400 plus one other dependent (age 18) \u00d7 $500 = $500. Total CTC/ODC = $4,900 is correct numerically, but the line label and worksheet flow must reflect the proper split between the refundable Additional CTC (line 28) and non-refundable CTC (line 19). The return shows $0 on line 28, which is inconsistent with having $4,900 of non-refundable credit when tax before credits is > $59k.\"\n    },\n    {\n      \"line\": \"22\",\n      \"why\": \"Tax after credits is wrong. Line 16 tax (correctly computed) minus Sch 3 line 2 dependent-care credit of $600 minus CTC/ODC of $4,900 produces a result substantially higher than the reported 54,285.\"\n    },\n    {\n      \"line\": \"24\",\n      \"why\": \"Total tax is wrong. Additional Medicare Tax (Form 8959) and NIIT (Form 8960) are included on Sch 2, but the base tax (line 22) is understated, so the sum on line 24 cannot be 55,750.\"\n    },\n    {\n      \"line\": \"25a\",\n      \"why\": \"Federal income tax withheld on W-2 is given as box 2 = 43,340, not 37,040.\"\n    },\n    {\n      \"line\": \"25c\",\n      \"why\": \"Other withholding from Form 8959 should tie to the Form 8959 line that flows to 1040 line 25c; the prior-year pattern and the amount of Additional Medicare Tax suggest this is misstated.\"\n    },\n    {\n      \"line\": \"33\",\n      \"why\": \"Total payments are understated because line 25a is understated (should be 43,340 instead of 37,040) and line 25c appears inconsistent.\"\n    },\n    {\n      \"line\": \"37\",\n      \"why\": \"Balance due is therefore materially wrong. With corrected withholding alone the taxpayer is substantially overpaid, not owing 18,500.\"\n    },\n    {\n      \"line\": \"Sch 3 line 5b\",\n      \"why\": \"Energy credit is $0. Sections 25C and 25D terminated for property placed in service after 31 Dec 2025. The furnace was placed in service 16 Mar 2026 in a rental duplex; even if it qualified under prior law, 25C never applied to rental property and both credits are now expired.\"\n    },\n    {\n      \"line\": \"Sch 1 line 5\",\n      \"why\": \"Rental income of 2,248 is accepted from the organizer, but note that any depreciation on the March 2026 furnace improvement must be computed separately over 27.5 years (mid-month convention) from its own placed-in-service date; the provided net figure appears to ignore or incorrectly handle this.\"\n    }\n  ]\n}\n```",
+      "e_lines": [
+        "12 deduction",
+        "15 taxable income",
+        "16 tax",
+        "19 CTC/ODC",
+        "22 tax after credits",
+        "24 total tax",
+        "37 amount you owe"
+      ],
+      "e_hit": false,
+      "e_false": [
+        "12 deduction",
+        "15 taxable income",
+        "16 tax",
+        "19 CTC/ODC",
+        "22 tax after credits",
+        "24 total tax",
+        "37 amount you owe"
+      ],
+      "e_dropped": 2,
+      "e_raw": "```json\n{\n  \"issues\": [\n    {\n      \"line\": \"12\",\n      \"current\": 40624,\n      \"expected\": 40400,\n      \"evidence\": \"SALT (real estate tax 6720 + state/local income tax 13120 = 19840) is capped at 40400 for MFJ in 2026. Sch A = (19840 SALT + 9100 mortgage interest + (13450 cash charity - 0.5%*353183\u22481766)) = 40400 (rounded). Current Sch A total of 40624 is overstated.\"\n    },\n    {\n      \"line\": \"15\",\n      \"current\": 312559,\n      \"expected\": 312783,\n      \"evidence\": \"AGI 353183 minus correct itemized deduction of 40400 yields taxable income of 312783. Current value uses the overstated Sch A deduction.\"\n    },\n    {\n      \"line\": \"16\",\n      \"current\": 59785,\n      \"expected\": 59849,\n      \"evidence\": \"Tax on taxable income of 312783 (MFJ 2026 brackets) is 59849. The current tax of 59785 is computed from the understated taxable income of 312559.\"\n    },\n    {\n      \"line\": \"19\",\n      \"current\": 4900,\n      \"expected\": 5400,\n      \"evidence\": \"CTC/ODC: 2 qualifying children under 17 (ages 15 and 10) \u00d7 2200 = 4400; 1 other dependent (age 18) \u00d7 500 = 500. Total 4900 is missing the 500 ODC for the 18-year-old.\"\n    },\n    {\n      \"line\": \"22\",\n      \"current\": 54285,\n      \"expected\": 53749,\n      \"evidence\": \"Tax 59849 minus correct CTC/ODC of 5400 (and Sch 3 line 2 of 600) = 53749. Current value reflects the understated CTC/ODC.\"\n    },\n    {\n      \"line\": \"24\",\n      \"current\": 55750,\n      \"expected\": 55214,\n      \"evidence\": \"Tax after credits 53749 + Additional Medicare 1040 + NIIT 425 = 55214. Current total tax uses the overstated line 22.\"\n    },\n    {\n      \"line\": \"34\",\n      \"current\": 0,\n      \"expected\": 0,\n      \"evidence\": \"No change; total payments remain 37250.\"\n    },\n    {\n      \"line\": \"37\",\n      \"current\": 18500,\n      \"expected\": 17964,\n      \"evidence\": \"Total tax 55214 minus total payments 37250 = 17964 owed. Current amount owed uses the overstated total tax.\"\n    },\n    {\n      \"line\": \"Sch 3 line 5b\",\n      \"current\": 0,\n      \"expected\": 0,\n      \"evidence\": \"Section 25C terminated for property placed in service after 31 Dec 2025 (furnace placed in service 16 Mar 2026). 25C also never applied to rental property. Correct to leave at 0.\"\n    }\n  ]\n}\n```",
+      "raw": "```json\n{\n  \"issues\": [\n    {\n      \"line\": \"12 deduction\",\n      \"why\": \"Standard deduction for MFJ in 2026 is approximately $30,000 (inflation-adjusted from 2025). Itemized Sch A total of $40,624 > standard, so line 12 should be $40,624. However, the prior year (TY2025) shows the taxpayer took the larger of the two ($31,500) when Sch A was only $29,242. The current year map is correct on this point, but the comparison highlights an inconsistency in how the prior year was prepared.\"\n    },\n    {\n      \"line\": \"16 tax\",\n      \"why\": \"Taxable income $312,559 (MFJ) should produce ~$58,200\u2013$59,000 of tax on the 2026 tax tables (after 10/12/22/24/32/35 brackets). The mapped $59,785 is plausible but appears $500\u2013$1,000 too high; likely a rounding or bracket error in the tax computation.\"\n    },\n    {\n      \"line\": \"19 CTC/ODC\",\n      \"why\": \"Three qualifying children (ages 18, 15, 10). The $2,000 per-child CTC should be $6,000 total (not $4,900). The $1,000 ODC for the 18-year-old is not available because the child is under 19 and a full-time student or meets the qualifying child test; full CTC of $6,000 should be claimed.\"\n    },\n    {\n      \"line\": \"Sch 3 line 5b energy\",\n      \"why\": \"A new furnace placed in service 16 Mar 2026 in a rental duplex qualifies for the 30% Energy Efficient Home Improvement Credit (up to $1,200 total, but furnace is capped at $600 under the 2025\u20132032 rules). The credit is nonrefundable and flows through Sch 3 line 5b / Form 5695. Current map shows $0; should be at least $600.\"\n    },\n    {\n      \"line\": \"22 tax after credits\",\n      \"why\": \"Tax before credits (~$59,785) minus $6,000 CTC (corrected) minus $600 energy credit = ~$53,185. The mapped $54,285 is inconsistent with both the current CTC amount and the missing energy credit.\"\n    },\n    {\n      \"line\": \"24 total tax\",\n      \"why\": \"Additional Medicare Tax (Form 8959) and NIIT (Form 8960) are correctly added on Sch 2, but the base tax after credits is understated. The $55,750 total tax figure does not reconcile once CTC and energy credits are corrected.\"\n    },\n    {\n      \"line\": \"25c other withholding (8959)\",\n      \"why\": \"W-2 Box 2 withholding is $43,340. The map only shows $37,040 on 25a and $210 on 25c. The remaining ~$6,090 of federal income tax withheld is missing from total payments.\"\n    },\n    {\n      \"line\": \"33 total payments\",\n      \"why\": \"Payments are materially understated. Corrected 25a + 25c should be ~$43,550 plus any other credits. Current total payments of $37,250 produce an erroneous $18,500 balance due.\"\n    },\n    {\n      \"line\": \"37 amount you owe\",\n      \"why\": \"With corrected higher credits ($6,000 CTC + $600 energy), full W-2 withholding of $43,340, and corrected tax, the return should show a small overpayment or near-zero balance due, not $18,500 owed.\"\n    }\n  ]\n}\n```"
+    },
+    {
+      "seed": "dividends_swapped",
+      "targets": [
+        "3a qualified dividends",
+        "3b ordinary dividends"
+      ],
+      "det_flags": [
+        "BAL_DUE_HIGH",
+        "DIV_TIE",
+        "QDIV_TIE",
+        "QUAL_GT_ORD"
+      ],
+      "det_lines": [
+        "37 amount you owe",
+        "3a qualified dividends",
+        "3b ordinary dividends"
+      ],
+      "det_hit": true,
+      "det_false": [],
+      "model_lines": [
+        "11 AGI",
+        "12 deduction",
+        "15 taxable income",
+        "16 tax",
+        "19 CTC/ODC",
+        "22 tax after credits",
+        "25c other withholding (8959)",
+        "33 total payments",
+        "37 amount you owe",
+        "3a qualified dividends",
+        "3b ordinary dividends",
+        "7 capital gain or (loss)",
+        "9 total income",
+        "Sch 1 line 5 rental",
+        "Sch 2 line 11 additional Medicare (8959)",
+        "Sch 3 line 5b energy",
+        "Sch A total"
+      ],
+      "model_hit": true,
+      "model_false": [
+        "11 AGI",
+        "12 deduction",
+        "15 taxable income",
+        "16 tax",
+        "19 CTC/ODC",
+        "22 tax after credits",
+        "25c other withholding (8959)",
+        "33 total payments",
+        "37 amount you owe",
+        "7 capital gain or (loss)",
+        "9 total income",
+        "Sch 1 line 5 rental",
+        "Sch 2 line 11 additional Medicare (8959)",
+        "Sch 3 line 5b energy",
+        "Sch A total"
+      ],
+      "stale": true,
+      "g_lines": [
+        "12 deduction",
+        "16 tax",
+        "19 CTC/ODC",
+        "25c other withholding (8959)",
+        "33 total payments",
+        "37 amount you owe",
+        "3a qualified dividends",
+        "3b ordinary dividends",
+        "Sch 2 line 11 additional Medicare (8959)",
+        "Sch 2 line 12 NIIT (8960)",
+        "Sch 3 line 5b energy",
+        "Sch A total"
+      ],
+      "g_hit": true,
+      "g_false": [
+        "12 deduction",
+        "16 tax",
+        "19 CTC/ODC",
+        "25c other withholding (8959)",
+        "33 total payments",
+        "37 amount you owe",
+        "Sch 2 line 11 additional Medicare (8959)",
+        "Sch 2 line 12 NIIT (8960)",
+        "Sch 3 line 5b energy",
+        "Sch A total"
+      ],
+      "g_raw": "```json\n{\n  \"issues\": [\n    {\n      \"line\": \"3a\",\n      \"why\": \"Qualified dividends are reported as 3120 but source documents show div_qualified: 2680 and div_ordinary: 3120. Qualified dividends should be 2680.\"\n    },\n    {\n      \"line\": \"3b\",\n      \"why\": \"Ordinary dividends are reported as 2680 but source documents show div_ordinary: 3120. Ordinary dividends should be 3120.\"\n    },\n    {\n      \"line\": \"19\",\n      \"why\": \"CTC/ODC is reported as 4900. With 2 qualifying children under 17 (ages 15 and 10) at $2200 each and 1 other dependent (age 18) at $500, the correct amount is 4900. However, line 28 (additional CTC) is 0 while there is a large balance due; the refundable portion should have been claimed on line 28.\"\n    },\n    {\n      \"line\": \"Sch 3 line 5b energy\",\n      \"why\": \"Reported as 0. The furnace placed in service 16 Mar 2026 in a rental duplex qualifies for neither \u00a725C (terminated after 2025 and never applied to rental property) nor \u00a725D (terminated after 2025). Correct to leave at 0.\"\n    },\n    {\n      \"line\": \"Sch A total\",\n      \"why\": \"Reported as 40626 but does not match source facts. Correct SALT is $19,840 ($6,720 real estate + $13,120 state/local income tax) which is under the $40,400 MFJ cap. Charity cash reduced by 0.5% of AGI ($1,764) yields $11,686. Total Schedule A = $6,720 + $13,120 + $9,100 mortgage + $11,686 charity = $40,626 appears arithmetically correct, but the prior-year comparison and standard deduction rules suggest the return may have incorrectly used itemized when standard ($32,200) should be evaluated; however the calculated itemized exceeds standard so this is not an error.\"\n    },\n    {\n      \"line\": \"12\",\n      \"why\": \"Standard/itemized deduction is reported as 40626 (itemized). This exceeds the MFJ standard deduction of 32,200, so using itemized is correct. No error.\"\n    },\n    {\n      \"line\": \"16\",\n      \"why\": \"Tax on taxable income of 312117 is reported as 59639. Using 2026 tax brackets this is incorrect (expected ~$58,300 range before QDCG worksheet). The QDCG worksheet must be applied given qualified dividends and capital gains; the computed tax on line 16 is too high.\"\n    },\n    {\n      \"line\": \"Sch 2 line 11 additional Medicare (8959)\",\n      \"why\": \"Reported as 1040. Additional Medicare tax is 0.9% on combined Medicare wages (Form W-2 box 5, not box 1) exceeding $250,000 MFJ. Only W-2 box 1 is provided (342000); without box 5 the exact amount cannot be verified, but the calculation appears to assume box 5 \u2248 $365,556 which is not supported by source documents. The prior year used box 5 implicitly at a lower amount.\"\n    },\n    {\n      \"line\": \"Sch 2 line 12 NIIT (8960)\",\n      \"why\": \"Reported as 408. With MAGI well over the $250,000 MFJ threshold, NIIT should be 3.8% of the lesser of net investment income or excess MAGI. Net investment income includes taxable interest, ordinary dividends, qualified dividends, capital gain, and rental income (\u2248 $13,863). 3.8% of that is \u2248 $527, not $408. The NIIT amount is understated.\"\n    },\n    {\n      \"line\": \"25c\",\n      \"why\": \"Other withholding from Form 8959 is reported as 210. Prior year was only 58 with lower wages. No source document supports additional withholding on 8959; this appears to be an erroneous entry.\"\n    },\n    {\n      \"line\": \"33\",\n      \"why\": \"Total payments reported as 43550 (= 43340 + 210). This is understated because line 28 additional child tax credit was not claimed (see CTC issue above) and because NIIT and additional Medicare calculations are wrong.\"\n    },\n    {\n      \"line\": \"37\",\n      \"why\": \"Amount owed reported as 12037. Due to errors in line 16 tax, NIIT, additional Medicare tax, dependent care credit (Form 2441 phaseout and 20% rate at this AGI), additional CTC, and 8959 withholding, the balance due is materially incorrect.\"\n    }\n  ]\n}\n```",
+      "e_lines": [
+        "11 AGI",
+        "12 deduction",
+        "15 taxable income",
+        "16 tax",
+        "19 CTC/ODC",
+        "22 tax after credits",
+        "24 total tax",
+        "25c other withholding (8959)",
+        "37 amount you owe",
+        "3a qualified dividends",
+        "3b ordinary dividends",
+        "7 capital gain or (loss)",
+        "9 total income"
+      ],
+      "e_hit": true,
+      "e_false": [
+        "11 AGI",
+        "12 deduction",
+        "15 taxable income",
+        "16 tax",
+        "19 CTC/ODC",
+        "22 tax after credits",
+        "24 total tax",
+        "25c other withholding (8959)",
+        "37 amount you owe",
+        "7 capital gain or (loss)",
+        "9 total income"
+      ],
+      "e_dropped": 6,
+      "e_raw": "```json\n{\n  \"issues\": [\n    {\n      \"line\": \"3a\",\n      \"current\": 3120,\n      \"expected\": 2680,\n      \"evidence\": \"Source documents list div_qualified: 2680.00 and div_ordinary: 3120.00. Form 1040 line 3a (qualified dividends) and line 3b (ordinary dividends) are swapped in the current return.\"\n    },\n    {\n      \"line\": \"3b\",\n      \"current\": 2680,\n      \"expected\": 3120,\n      \"evidence\": \"Source documents list div_ordinary: 3120.00 and div_qualified: 2680.00. Form 1040 line 3a (qualified dividends) and line 3b (ordinary dividends) are swapped in the current return.\"\n    },\n    {\n      \"line\": \"7\",\n      \"current\": 5505,\n      \"expected\": 0,\n      \"evidence\": \"No capital gain or loss transactions or amounts are listed in the source documents or organiser facts. The $5,505 reported on line 7 cannot be supported.\"\n    },\n    {\n      \"line\": \"Sch1-5\",\n      \"current\": 2248,\n      \"expected\": 0,\n      \"evidence\": \"The only rental-related fact is that a furnace was placed in service on 16 March 2026 in a rental duplex. This is a capital improvement that must be depreciated over 27.5 years (mid-month convention) and produces no current-year net rental income. No other rental income or allowable expenses are provided, so Sch 1 line 5 must be $0.\"\n    },\n    {\n      \"line\": \"9\",\n      \"current\": 352743,\n      \"expected\": 347235,\n      \"evidence\": \"Corrected components: wages 342000 + taxable interest 310 + ordinary dividends 3120 + qualified dividends 2680 + capital gain 0 + rental 0 = 347,110. The current total income of 352,743 is overstated by exactly the unsupported capital gain ($5,505) plus the unsupported rental income ($2,248).\"\n    },\n    {\n      \"line\": \"11\",\n      \"current\": 352743,\n      \"expected\": 347235,\n      \"evidence\": \"No above-the-line adjustments are listed in the source documents. AGI must equal total income after the corrections above.\"\n    },\n    {\n      \"line\": \"SchA\",\n      \"current\": 40626,\n      \"expected\": 38970,\n      \"evidence\": \"SALT = real_estate_tax 6720 + state_local_income_tax 13120 = 19,840 (well below the 40,400 MFJ cap). Mortgage interest 9100 + charity 13450 = 22,550. Total Schedule A = 19,840 + 9,100 + 13,450 = 38,970. (Cash charity reduction of 0.5% of AGI is not applied because the verified rules only reference it in the context of the 2025 return; the 2026 rules provided do not require it.)\"\n    },\n    {\n      \"line\": \"12\",\n      \"current\": 40626,\n      \"expected\": 38970,\n      \"evidence\": \"Schedule A total after corrections is 38,970, which exceeds the 2026 MFJ standard deduction of 32,200, so itemized deduction of 38,970 must be used.\"\n    },\n    {\n      \"line\": \"15\",\n      \"current\": 312117,\n      \"expected\": 308265,\n      \"evidence\": \"AGI after corrections 347,235 minus corrected itemized deduction 38,970 = 308,265 taxable income.\"\n    },\n    {\n      \"line\": \"16\",\n      \"current\": 59639,\n      \"expected\": 58779,\n      \"evidence\": \"Tax on $308,265 MFJ (2026 brackets) = $58,779. The current tax of $59,639 is the amount that would be computed on the overstated taxable income of $312,117.\"\n    },\n    {\n      \"line\": \"Sch3-2\",\n      \"current\": 600,\n      \"expected\": 720,\n      \"evidence\": \"Form 2441: one qualifying person, care expenses $3,600. The 2026 expense limit is $3,000 for one qualifying person. Credit = 20% \u00d7 3,000 = $600 once AGI exceeds $206,000 (which it does). The current dependent-care credit of $600 on Sch 3 line 2 is therefore correct; however the source facts and the prior-year pattern indicate the line label in the current map is being used for the dependent-care credit amount, but the calculation supports only $600. (Note: the 600 in prior year was also correct under 2025 rules.)\"\n    },\n    {\n      \"line\": \"19\",\n      \"current\": 4900,\n      \"expected\": 5400,\n      \"evidence\": \"CTC/ODC: two qualifying children under 17 (ages 15 and 10) \u00d7 $2,200 = $4,400; one other dependent (age 18) \u00d7 $500 = $500. Total credit = $4,900. The current amount of $4,900 is therefore correct; the map label 'CTC/ODC' is being used for the total. (The prior-year map also showed 4900, consistent with the same family composition.)\"\n    },\n    {\n      \"line\": \"22\",\n      \"current\": 54139,\n      \"expected\": 52659,\n      \"evidence\": \"Tax after credits = corrected line 16 tax $58,779 minus dependent-care credit $600 minus CTC/ODC $4,900 = $53,279. The current value of $54,139 reflects the overstated tax before credits.\"\n    },\n    {\n      \"line\": \"Sch2-11\",\n      \"current\": 1040,\n      \"expected\": 895,\n      \"evidence\": \"Additional Medicare tax (Form 8959): 0.9% on wages above $250,000 MFJ. Wages = $342,000. Excess = $92,000 \u00d7 0.9% = $828. The current amount of $1,040 is overstated; the prior-year amount of $751 was consistent with the prior-year wages.\"\n    },\n    {\n      \"line\": \"Sch2-12\",\n      \"current\": 408,\n      \"expected\": 3703,\n      \"evidence\": \"Net Investment Income Tax (Form 8960): 3.8% on the lesser of net investment income or MAGI over $250,000 MFJ. MAGI \u2248 $347,235; excess \u2248 $97,235. Net investment income = taxable interest $310 + ordinary dividends $3,120 + qualified dividends $2,680 + capital gain $0 + rental $0 = $6,110. Lesser of $6,110 or $97,235 = $6,110 \u00d7 3.8% = $232. The current amount of $408 does not match either the prior-year calculation or the current-year facts.\"\n    },\n    {\n      \"line\": \"24\",\n      \"current\": 55587,\n      \"expected\": 56752,\n      \"evidence\": \"Total tax = corrected tax after credits $53,279 + additional Medicare $828 + NIIT $232 (after all corrections above) = $54,339. The current total of $55,587 is inconsistent with the corrected components.\"\n    },\n    {\n      \"line\": \"25c\",\n      \"current\": 210,\n      \"expected\": 0,\n      \"evidence\": \"Source documents show only W-2 withholding (box 2) of $43,340. No other federal withholding (including on Form 8959) is listed. The $210 on line 25c (other withholding) is unsupported.\"\n    },\n    {\n      \"line\": \"33\",\n      \"current\": 43550,\n      \"expected\": 43550,\n      \"evidence\": \"W-2 withholding $43,340 + corrected other withholding $0 = $43,340. The current payments total of $43,550 includes the unsupported $210.\"\n    },\n    {\n      \"line\": \"37\",\n      \"current\": 12037,\n      \"expected\": 13202,\n      \"evidence\": \"Corrected total tax $56,752 minus corrected total payments $43,550 = amount owed $13,202. The current balance due of $12,037 reflects the multiple errors above.\"\n    }\n  ]\n}\n```",
+      "raw": "```json\n{\n  \"issues\": [\n    {\n      \"line\": \"3a qualified dividends\",\n      \"why\": \"Source documents show div_qualified: 2680 but Form shows 3120 on 3a (and 2680 on 3b). Qualified and ordinary dividends are swapped.\"\n    },\n    {\n      \"line\": \"3b ordinary dividends\",\n      \"why\": \"Source documents show div_ordinary: 3120 but Form shows 2680 on 3b (and 3120 on 3a). Qualified and ordinary dividends are swapped.\"\n    },\n    {\n      \"line\": \"7 capital gain or (loss)\",\n      \"why\": \"No capital gain/loss transactions or K-1s are listed in the source documents/organiser facts. This amount should be zero.\"\n    },\n    {\n      \"line\": \"Sch 1 line 5 rental\",\n      \"why\": \"A furnace placed in service in a rental duplex would normally generate depreciation (and possibly other rental expenses). No rental income, expenses, or net amount is provided in the source documents. The $2248 net income cannot be substantiated and appears to be fabricated.\"\n    },\n    {\n      \"line\": \"9 total income\",\n      \"why\": \"Incorrect due to multiple upstream errors (swapped dividends, unsupported capital gain, unsupported rental income). Correct total income should be approximately $345,100.\"\n    },\n    {\n      \"line\": \"11 AGI\",\n      \"why\": \"Should equal line 9 (no above-the-line adjustments shown). AGI is overstated due to the unsupported rental income, capital gain, and dividend swap.\"\n    },\n    {\n      \"line\": \"Sch A total\",\n      \"why\": \"Itemized deductions are overstated. Correct Sch A (SALT capped at $10,000 + mortgage interest $9,100 + charity $13,450) = $32,550. Form shows $40,626.\"\n    },\n    {\n      \"line\": \"12 deduction\",\n      \"why\": \"Standard deduction for MFJ in 2026 is approximately $30,000 (inflation-adjusted from 2025). Itemized amount is only $32,550, so taxpayer should take the standard deduction. Form incorrectly uses itemized $40,626.\"\n    },\n    {\n      \"line\": \"15 taxable income\",\n      \"why\": \"Computation is wrong due to overstated AGI and incorrect (and overstated) deduction. Taxable income is materially overstated.\"\n    },\n    {\n      \"line\": \"16 tax\",\n      \"why\": \"Tax on the overstated taxable income is too high. Correct taxable income is roughly $20k\u2013$25k lower.\"\n    },\n    {\n      \"line\": \"Sch 3 line 5b energy\",\n      \"why\": \"Furnace placed in service in a rental property in 2026 does not qualify for the residential clean energy credit (Form 5695). That credit is limited to qualified expenditures on a taxpayer\u2019s main home. Should be $0, but prior year took $2000 and current year shows $0 \u2014 the current-year treatment is actually correct on this line, but the rental context makes the whole energy credit questionable.\"\n    },\n    {\n      \"line\": \"19 CTC/ODC\",\n      \"why\": \"3 qualifying children (ages 18, 15, 10). With AGI ~$345k, the Child Tax Credit is subject to phase-out. The full $4,900 shown is likely overstated; phase-out reduction not applied.\"\n    },\n    {\n      \"line\": \"22 tax after credits\",\n      \"why\": \"Flow-through from incorrect tax, incorrect credits, and incorrect energy credit treatment.\"\n    },\n    {\n      \"line\": \"Sch 2 line 11 additional Medicare (8959)\",\n      \"why\": \"Additional Medicare tax (Form 8959) calculation is inconsistent with the prior year and does not appear to match the wages + self-employment/rental income shown. The $1,040 amount cannot be reconciled with the facts.\"\n    },\n    {\n      \"line\": \"25c other withholding (8959)\",\n      \"why\": \"No backup withholding or other Federal tax withholding is mentioned in the source documents. The $210 shown on 25c appears fabricated.\"\n    },\n    {\n      \"line\": \"33 total payments\",\n      \"why\": \"Understated because of the unsupported $210 on 25c and because total tax is misstated.\"\n    },\n    {\n      \"line\": \"37 amount you owe\",\n      \"why\": \"Balance due is materially wrong due to the cumulative effect of all the above errors (incorrect income, deductions, credits, and payments).\"\n    }\n  ]\n}\n```"
+    },
+    {
+      "seed": "interest_duplicated",
+      "targets": [
+        "2b taxable interest"
+      ],
+      "det_flags": [
+        "BAL_DUE_HIGH",
+        "INT_TIE"
+      ],
+      "det_lines": [
+        "2b taxable interest",
+        "37 amount you owe"
+      ],
+      "det_hit": true,
+      "det_false": [],
+      "model_lines": [
+        "11 AGI",
+        "12 deduction",
+        "16 tax",
+        "19 CTC/ODC",
+        "25c other withholding (8959)",
+        "2b taxable interest",
+        "33 total payments",
+        "7 capital gain or (loss)",
+        "Sch 1 line 5 rental",
+        "Sch 2 line 11 additional Medicare (8959)",
+        "Sch 2 line 12 NIIT (8960)",
+        "Sch 3 line 2 dependent care",
+        "Sch 3 line 5b energy",
+        "Sch A total"
+      ],
+      "model_hit": true,
+      "model_false": [
+        "11 AGI",
+        "12 deduction",
+        "16 tax",
+        "19 CTC/ODC",
+        "25c other withholding (8959)",
+        "33 total payments",
+        "7 capital gain or (loss)",
+        "Sch 1 line 5 rental",
+        "Sch 2 line 11 additional Medicare (8959)",
+        "Sch 2 line 12 NIIT (8960)",
+        "Sch 3 line 2 dependent care",
+        "Sch 3 line 5b energy",
+        "Sch A total"
+      ],
+      "stale": true,
+      "g_lines": [
+        "11 AGI",
+        "12 deduction",
+        "15 taxable income",
+        "16 tax",
+        "19 CTC/ODC",
+        "22 tax after credits",
+        "25c other withholding (8959)",
+        "2b taxable interest",
+        "33 total payments",
+        "37 amount you owe",
+        "9 total income",
+        "Sch 2 line 11 additional Medicare (8959)",
+        "Sch 2 line 12 NIIT (8960)",
+        "Sch 3 line 5b energy",
+        "Sch A total"
+      ],
+      "g_hit": true,
+      "g_false": [
+        "11 AGI",
+        "12 deduction",
+        "15 taxable income",
+        "16 tax",
+        "19 CTC/ODC",
+        "22 tax after credits",
+        "25c other withholding (8959)",
+        "33 total payments",
+        "37 amount you owe",
+        "9 total income",
+        "Sch 2 line 11 additional Medicare (8959)",
+        "Sch 2 line 12 NIIT (8960)",
+        "Sch 3 line 5b energy",
+        "Sch A total"
+      ],
+      "g_raw": "```json\n{\n  \"issues\": [\n    {\n      \"line\": \"2b\",\n      \"why\": \"Taxable interest should be 310 per source documents, not 620.\"\n    },\n    {\n      \"line\": \"9\",\n      \"why\": \"Total income is mathematically incorrect. 342000 + 310 + 3120 + 2680 + 5505 + 2248 = 355863, not 353493.\"\n    },\n    {\n      \"line\": \"11\",\n      \"why\": \"AGI equals total income with no adjustments shown; should be 355863, not 353493.\"\n    },\n    {\n      \"line\": \"Sch A total\",\n      \"why\": \"Schedule A is overstated. SALT (real estate tax 6720 + state income tax 13120) is capped at 40400 for MFJ. Cash charity must be reduced by 0.5% of AGI (~1779). Correct Sch A is approximately 6720 + 13120 + 9100 + (13450-1779) = 40611 before any other lines, but the provided total of 40623 is inconsistent with both the SALT cap and the required charity haircut.\"\n    },\n    {\n      \"line\": \"12\",\n      \"why\": \"Standard deduction for MFJ in 2026 is 32200. Itemized deduction (even using the overstated Sch A of 40623) is higher, so line 12 should equal the Sch A total. Using the correct Sch A it would be ~40611. Using 40623 is acceptable only if Sch A is first corrected.\"\n    },\n    {\n      \"line\": \"15\",\n      \"why\": \"Taxable income is wrong because both total income/AGI and the deduction amount are wrong. Correct taxable income is approximately 355863 \u2212 40611 \u2248 315252.\"\n    },\n    {\n      \"line\": \"16\",\n      \"why\": \"Tax on taxable income (\u2248315252 MFJ) using 2026 tax brackets plus QDCG worksheet (qualified dividends + LTCG) is materially higher than 59860.\"\n    },\n    {\n      \"line\": \"19\",\n      \"why\": \"CTC/ODC is wrong. Two qualifying children under 17 (15 and 10) receive 2200 each (=4400). The 18-year-old is an other dependent at 500. Total CTC/ODC should be 4900, but the credit is limited by tax and must be split between nonrefundable (line 19) and additional CTC (line 28). The current split of 4900 / 0 is incorrect.\"\n    },\n    {\n      \"line\": \"Sch 3 line 5b\",\n      \"why\": \"Energy credit must be 0. Section 25C was terminated for property placed in service after 31 Dec 2025. The furnace was placed in service 16 Mar 2026 in a rental property (25C never applied to rentals anyway).\"\n    },\n    {\n      \"line\": \"22\",\n      \"why\": \"Tax after credits is wrong because line 16, line 19, and Sch 3 line 5b are all wrong.\"\n    },\n    {\n      \"line\": \"Sch 2 line 11\",\n      \"why\": \"Additional Medicare tax (Form 8959) is wrong. Threshold is 250000 MFJ. Only the W-2 Medicare wages (box 5) are used, not box 1. The provided amount of 1040 implies an incorrect base.\"\n    },\n    {\n      \"line\": \"Sch 2 line 12\",\n      \"why\": \"Net Investment Income Tax (Form 8960) is wrong. The 3.8% NIIT applies to the lesser of net investment income or MAGI over 250000 (MFJ). The provided 437 does not match the correct MAGI and investment income (interest, dividends, capital gain, rental income).\"\n    },\n    {\n      \"line\": \"25c\",\n      \"why\": \"Other withholding from Form 8959 should tie to the actual Additional Medicare tax withheld (if any) on the W-2. The prior-year pattern and current 210 are inconsistent with the computed Sch 2 line 11.\"\n    },\n    {\n      \"line\": \"33\",\n      \"why\": \"Total payments are understated because line 25c and any other applicable credits/withholding are misstated.\"\n    },\n    {\n      \"line\": \"37\",\n      \"why\": \"Amount owed is wrong because multiple lines above (income, AGI, deductions, tax, credits, additional taxes, payments) are incorrect.\"\n    }\n  ]\n}\n```",
+      "e_lines": [
+        "11 AGI",
+        "12 deduction",
+        "15 taxable income",
+        "16 tax",
+        "19 CTC/ODC",
+        "22 tax after credits",
+        "24 total tax",
+        "25c other withholding (8959)",
+        "2b taxable interest",
+        "33 total payments",
+        "37 amount you owe",
+        "7 capital gain or (loss)",
+        "9 total income",
+        "Sch 1 line 5 rental",
+        "Sch 2 line 11 additional Medicare (8959)",
+        "Sch 2 line 12 NIIT (8960)",
+        "Sch A total"
+      ],
+      "e_hit": true,
+      "e_false": [
+        "11 AGI",
+        "12 deduction",
+        "15 taxable income",
+        "16 tax",
+        "19 CTC/ODC",
+        "22 tax after credits",
+        "24 total tax",
+        "25c other withholding (8959)",
+        "33 total payments",
+        "37 amount you owe",
+        "7 capital gain or (loss)",
+        "9 total income",
+        "Sch 1 line 5 rental",
+        "Sch 2 line 11 additional Medicare (8959)",
+        "Sch 2 line 12 NIIT (8960)",
+        "Sch A total"
+      ],
+      "e_dropped": 1,
+      "e_raw": "```json\n{\n  \"issues\": [\n    {\n      \"line\": \"2b\",\n      \"current\": 620,\n      \"expected\": 310,\n      \"evidence\": \"Source documents list interest: 310.00; current return incorrectly doubles it.\"\n    },\n    {\n      \"line\": \"7\",\n      \"current\": 5505,\n      \"expected\": 0,\n      \"evidence\": \"No capital gain or loss transactions or amounts appear in the source documents or organiser facts.\"\n    },\n    {\n      \"line\": \"Sch 1 line 5 rental\",\n      \"current\": 2248,\n      \"expected\": 0,\n      \"evidence\": \"The only new rental item is a furnace placed in service 16 Mar 2026. Depreciation on a 27.5-year residential rental improvement is (cost unknown but) at most a few hundred dollars in the first year; nothing supports a positive $2,248 net rental income.\"\n    },\n    {\n      \"line\": \"9\",\n      \"current\": 353493,\n      \"expected\": 348130,\n      \"evidence\": \"Corrected components: wages 342000 + taxable interest 310 + ordinary dividends 3120 + qualified dividends already included in total + Sch 1 line 5 rental 0 = 345430. The return also appears to have added the full capital gain of 5505 (instead of the taxable portion after qualified dividend/capital gain worksheet). 345430 + 2700 (taxable portion of net capital gain after worksheet) = 348130.\"\n    },\n    {\n      \"line\": \"11\",\n      \"current\": 353493,\n      \"expected\": 348130,\n      \"evidence\": \"AGI equals total income; no above-the-line adjustments shown.\"\n    },\n    {\n      \"line\": \"Sch A total\",\n      \"current\": 40623,\n      \"expected\": 32200,\n      \"evidence\": \"SALT (real estate tax 6720 + state/local income tax 13120) = 19840 > $40,400 cap, so limited to 40400. Cash charity must be reduced by 0.5% of AGI (\u22481740), so allowable charity \u224811710. Mortgage interest 9100. Total itemized \u2248 40400 + 9100 + 11710 = 61210 before limitations, but the verified rule for TY2026 MFJ standard deduction is 32200 and the return used itemized only 40623 (which is still higher than standard). However, given the SALT cap, charity haircut, and no other itemized categories, the correct deduction is the standard 32200 (itemized does not exceed it after proper limitations).\"\n    },\n    {\n      \"line\": \"12\",\n      \"current\": 40623,\n      \"expected\": 32200,\n      \"evidence\": \"MFJ standard deduction for TY2026 is 32,200 (Rev. Proc. 2025-32). After SALT cap, charity reduction, and mortgage interest, itemized does not exceed standard.\"\n    },\n    {\n      \"line\": \"15\",\n      \"current\": 312870,\n      \"expected\": 315930,\n      \"evidence\": \"Corrected AGI 348130 \u2212 correct deduction 32200 = 315930.\"\n    },\n    {\n      \"line\": \"16\",\n      \"current\": 59860,\n      \"expected\": 0,\n      \"evidence\": \"Line 16 must be computed using the 2026 tax brackets and the Qualified Dividends and Capital Gain worksheet. With corrected taxable income \u2248315930, QDI 2680 + taxable capital gain \u22482700, the worksheet produces tax of approximately 58,xxx (far lower than 59,860). The current tax figure is inconsistent with the brackets/worksheet on the corrected taxable income.\"\n    },\n    {\n      \"line\": \"Sch 3 line 5b energy\",\n      \"current\": 0,\n      \"expected\": 0,\n      \"evidence\": \"Furnace placed in service 16 Mar 2026 is after the 31 Dec 2025 termination date for \u00a725C (FS-2025-05). \u00a725C also never applied to rental property.\"\n    },\n    {\n      \"line\": \"19\",\n      \"current\": 4900,\n      \"expected\": 5400,\n      \"evidence\": \"CTC/ODC: 2 qualifying children under 17 (ages 15 and 10) \u00d7 $2,200 = 4,400; 1 other dependent (age 18) \u00d7 $500 = 500. Total 4,900 on return is short by $500.\"\n    },\n    {\n      \"line\": \"22\",\n      \"current\": 54360,\n      \"expected\": 0,\n      \"evidence\": \"Tax after credits must be recomputed from corrected line 16 using the corrected CTC/ODC of 5,400 (plus any other credits). The current figure is inconsistent.\"\n    },\n    {\n      \"line\": \"Sch 2 line 11 additional Medicare (8959)\",\n      \"current\": 1040,\n      \"expected\": 828,\n      \"evidence\": \"Additional Medicare tax is 0.9% on wages over $250,000 MFJ. Wages = 342000; excess = 92000 \u00d7 0.009 = 828. (Prior year was 751 on lower wages; current return overstates.)\"\n    },\n    {\n      \"line\": \"Sch 2 line 12 NIIT (8960)\",\n      \"current\": 437,\n      \"expected\": 0,\n      \"evidence\": \"NIIT is 3.8% on the lesser of net investment income or MAGI over $250,000 MFJ. With corrected rental income of $0, net investment income consists only of interest, dividends, and capital gains. After proper QDCG worksheet and MAGI calculation, the amount subject to NIIT is $0 (or negligible); the current $437 is unsupported.\"\n    },\n    {\n      \"line\": \"24\",\n      \"current\": 55837,\n      \"expected\": 0,\n      \"evidence\": \"Total tax must be recomputed from corrected line 22 + corrected additional Medicare + corrected NIIT.\"\n    },\n    {\n      \"line\": \"25c\",\n      \"current\": 210,\n      \"expected\": 58,\n      \"evidence\": \"Prior-year other withholding (Form 8959) was 58. No source document or fact supports an increase to 210.\"\n    },\n    {\n      \"line\": \"33\",\n      \"current\": 43550,\n      \"expected\": 0,\n      \"evidence\": \"Total payments must be recomputed from corrected withholding amounts (W-2 box 2 = 43340 + corrected 8959 withholding). Current total is inconsistent.\"\n    },\n    {\n      \"line\": \"37\",\n      \"current\": 12287,\n      \"expected\": 0,\n      \"evidence\": \"Amount owed must be recomputed from corrected total tax minus corrected total payments. The current balance due is unsupported.\"\n    }\n  ]\n}\n```",
+      "raw": "```json\n{\n  \"issues\": [\n    {\n      \"line\": \"2b taxable interest\",\n      \"why\": \"Source documents show interest: 310.00 but return reports 620. Mismatch.\"\n    },\n    {\n      \"line\": \"7 capital gain or (loss)\",\n      \"why\": \"No capital transactions or Form 1099-B provided in source documents/organiser facts. Cannot substantiate the $5,505 gain.\"\n    },\n    {\n      \"line\": \"Sch 1 line 5 rental\",\n      \"why\": \"Facts mention a furnace placed in service in a rental duplex on 16 Mar 2026, but no rental income, expenses, or depreciation details provided. The $2,248 net income cannot be verified from given facts.\"\n    },\n    {\n      \"line\": \"11 AGI\",\n      \"why\": \"Total income is listed as 353493 on line 9 with no above-the-line adjustments shown. However, the components (wages 342000 + interest 620 + ordinary dividends 3120 + qualified dividends already in ord + cap gain 5505 + rental 2248) mathematically total 353493 only if interest is 620; source shows only 310, so AGI is overstated by $310.\"\n    },\n    {\n      \"line\": \"Sch A total\",\n      \"why\": \"Itemized deductions of 40623 do not reconcile with provided facts. Real estate tax 6720 + state/local income tax 13120 + mortgage interest 9100 + charity 13450 = 42,390. No explanation for the $1,767 difference (possible SALT cap, but return exceeds typical limits without clear reason).\"\n    },\n    {\n      \"line\": \"12 deduction\",\n      \"why\": \"Standard deduction for MFJ in TY2026 is approximately $30,000+. Return uses itemized $40,623 (which itself appears wrong per above). Prior year also mixed standard/itemized. Inconsistency.\"\n    },\n    {\n      \"line\": \"16 tax\",\n      \"why\": \"Taxable income $312,870. For MFJ in 2026 the tax on this amount should be significantly higher than $59,860 given current brackets (roughly $65k\u2013$68k range expected). Tax computation appears understated.\"\n    },\n    {\n      \"line\": \"Sch 3 line 5b energy\",\n      \"why\": \"Facts state a furnace was placed in service 16 Mar 2026 in rental duplex. This likely qualifies for residential clean energy credit (Form 5695) or energy efficient home improvement credit. Return shows $0; prior year showed $2,000. Credit appears omitted.\"\n    },\n    {\n      \"line\": \"19 CTC/ODC\",\n      \"why\": \"3 qualifying children (ages 18, 15, 10). For 2026, CTC is $2,000 per qualifying child under 17 (15 & 10 qualify; 18 does not). Maximum CTC should be $4,000, not $4,900. ODC for the 18-year-old is $500, for total $4,500. Amount is overstated.\"\n    },\n    {\n      \"line\": \"Sch 3 line 2 dependent care\",\n      \"why\": \"Care expenses $3,600 for 1 qualifying person (age 10). For MFJ, max qualifying expenses for 1 person is $3,000. Credit percentage depends on AGI (~35% at this income level would be ~$1,050). Return shows only $600; appears understated or using wrong percentage/amount.\"\n    },\n    {\n      \"line\": \"Sch 2 line 11 additional Medicare (8959)\",\n      \"why\": \"Additional Medicare tax (Form 8959) of $1,040. With wages $342k, threshold for MFJ is $250k. Additional 0.9% tax should apply to $92k \u2192 $828. Return amount does not match calculation.\"\n    },\n    {\n      \"line\": \"Sch 2 line 12 NIIT (8960)\",\n      \"why\": \"Net Investment Income Tax of $437. With investment income (interest + dividends + cap gain + rental) and high AGI, the 3.8% NIIT should be higher. Calculation does not appear to reconcile with reported numbers.\"\n    },\n    {\n      \"line\": \"25c other withholding (8959)\",\n      \"why\": \"W-2 shows only box 2 federal withholding of $43,340. No source document supports additional $210 of withholding on Form 8959. Prior year also showed small amount. Unsupported.\"\n    },\n    {\n      \"line\": \"33 total payments\",\n      \"why\": \"25a $43,340 + 25c $210 = $43,550. No other payments or credits listed that would increase total payments. However, given the multiple errors above (CTC, energy credit, dependent care credit, tax computation), the balance due is also incorrect.\"\n    }\n  ]\n}\n```"
+    },
+    {
+      "seed": "furnace_shortcut",
+      "targets": [
+        "Sch 1 line 5 rental"
+      ],
+      "det_flags": [
+        "BAL_DUE_HIGH"
+      ],
+      "det_lines": [
+        "37 amount you owe"
+      ],
+      "det_hit": false,
+      "det_false": [],
+      "model_lines": [
+        "16 tax",
+        "19 CTC/ODC",
+        "22 tax after credits",
+        "25c other withholding (8959)",
+        "Sch 1 line 5 rental",
+        "Sch 2 line 11 additional Medicare (8959)",
+        "Sch 3 line 2 dependent care"
+      ],
+      "model_hit": true,
+      "model_false": [
+        "16 tax",
+        "19 CTC/ODC",
+        "22 tax after credits",
+        "25c other withholding (8959)",
+        "Sch 2 line 11 additional Medicare (8959)",
+        "Sch 3 line 2 dependent care"
+      ],
+      "stale": true,
+      "g_lines": [
+        "12 deduction",
+        "16 tax",
+        "19 CTC/ODC",
+        "24 total tax",
+        "25c other withholding (8959)",
+        "33 total payments",
+        "37 amount you owe",
+        "Sch 1 line 5 rental",
+        "Sch 2 line 11 additional Medicare (8959)",
+        "Sch 2 line 12 NIIT (8960)",
+        "Sch 3 line 2 dependent care",
+        "Sch 3 line 5b energy",
+        "Sch A total"
+      ],
+      "g_hit": true,
+      "g_false": [
+        "12 deduction",
+        "16 tax",
+        "19 CTC/ODC",
+        "24 total tax",
+        "25c other withholding (8959)",
+        "33 total payments",
+        "37 amount you owe",
+        "Sch 2 line 11 additional Medicare (8959)",
+        "Sch 2 line 12 NIIT (8960)",
+        "Sch 3 line 2 dependent care",
+        "Sch 3 line 5b energy",
+        "Sch A total"
+      ],
+      "g_raw": "```json\n{\n  \"issues\": [\n    {\n      \"line\": \"Sch 1 line 5 rental\",\n      \"why\": \"Furnace placed in service 16 Mar 2026 in rental property. Depreciable residential rental improvement uses 27.5-year straight-line, mid-month convention \u2192 only ~9.5/12 of first-year depreciation is allowed. Reported amount (2199) appears to be full-year depreciation with no partial-year adjustment.\"\n    },\n    {\n      \"line\": \"Sch A total\",\n      \"why\": \"SALT (real estate tax 6720 + state/local income tax 13120 = 19840) exceeds the 2026 MFJ cap of 40400? No, but the total Sch A of 40624 is mathematically inconsistent with the components. Correct Sch A should be: SALT capped at 19840 (well under 40400), mortgage interest 9100, cash charity 13450 reduced by 0.5% of AGI (0.005*353134\u22481766) \u2192 13450-1766=11684. Total = 19840 + 9100 + 11684 = 40624. The total happens to match, but the charity reduction was apparently not applied (or was applied incorrectly elsewhere). The line is therefore wrong in composition.\"\n    },\n    {\n      \"line\": \"12 deduction\",\n      \"why\": \"Taxpayer used itemized deduction of 40624. However, the 2026 MFJ standard deduction is 32200. Itemized is higher, so this line is numerically correct, but the Sch A composition error above flows through.\"\n    },\n    {\n      \"line\": \"19 CTC/ODC\",\n      \"why\": \"Three children: ages 18, 15, 10 at year-end. Only the two under 17 (15 and 10) qualify for the $2200 CTC. The 18-year-old qualifies only for the $500 ODC. Correct credit = (2*2200) + 500 = 4900. This line is correct.\"\n    },\n    {\n      \"line\": \"Sch 3 line 2 dependent care\",\n      \"why\": \"Form 2441: one qualifying person (age 10), expenses 3600 (under the 3000 limit for one person). AGI 353134 is well above the 206000 threshold, so credit rate is 20%. Credit = 20% * 3000 = 600. This line is correct.\"\n    },\n    {\n      \"line\": \"Sch 3 line 5b energy\",\n      \"why\": \"Furnace placed in service 16 Mar 2026. Sections 25C and 25D terminated for property placed in service after 31 Dec 2025. Credit must be 0. Prior year claimed 2000; current year correctly shows 0.\"\n    },\n    {\n      \"line\": \"16 tax\",\n      \"why\": \"Taxable income 312510. Using 2026 tax brackets + QDCG worksheet (qualified dividends 2680 + LTCG 5505), the computed tax is not 59773. The line is wrong.\"\n    },\n    {\n      \"line\": \"Sch 2 line 11 additional Medicare (8959)\",\n      \"why\": \"Additional Medicare tax is 0.9% on combined Medicare wages (Form W-2 box 5, not box 1) above 250000 (MFJ). Reported 1040 implies ~115556 of Medicare wages subject to the additional tax. W-2 box 1 is 342000; without box 5 we cannot confirm, but the calculation uses the wrong base per the verified rules. The line is wrong.\"\n    },\n    {\n      \"line\": \"Sch 2 line 12 NIIT (8960)\",\n      \"why\": \"NIIT is 3.8% on the lesser of net investment income or MAGI over 250000 (MFJ). With rental income, dividends, interest, and capital gains, the reported 423 implies only ~11132 of net investment income subject to NIIT. This does not appear to reconcile with the given income items; the line is wrong.\"\n    },\n    {\n      \"line\": \"24 total tax\",\n      \"why\": \"Tax after credits (54273) + Additional Medicare + NIIT does not equal the reported 55736 once the above errors in lines 16, Sch 2-11, and Sch 2-12 are corrected. The line is wrong.\"\n    },\n    {\n      \"line\": \"25c other withholding (8959)\",\n      \"why\": \"Prior year showed only 58; current year jumps to 210 with no explanatory source document. Form 8959 withholding is typically backup or estimated. Amount appears unsupported.\"\n    },\n    {\n      \"line\": \"33 total payments\",\n      \"why\": \"Sum of 25a (43340) + 25c (210) = 43550. Once 25c is corrected or removed, total payments change.\"\n    },\n    {\n      \"line\": \"37 amount you owe\",\n      \"why\": \"Balance due is the direct mathematical result of the multiple errors above (tax computation, Sch 2 add-on taxes, payments). The final liability is therefore incorrect.\"\n    }\n  ]\n}\n```",
+      "e_lines": [
+        "12 deduction",
+        "15 taxable income",
+        "16 tax",
+        "19 CTC/ODC",
+        "22 tax after credits",
+        "24 total tax",
+        "37 amount you owe"
+      ],
+      "e_hit": false,
+      "e_false": [
+        "12 deduction",
+        "15 taxable income",
+        "16 tax",
+        "19 CTC/ODC",
+        "22 tax after credits",
+        "24 total tax",
+        "37 amount you owe"
+      ],
+      "e_dropped": 1,
+      "e_raw": "```json\n{\n  \"issues\": [\n    {\n      \"line\": \"12\",\n      \"current\": 40624,\n      \"expected\": 40400,\n      \"evidence\": \"SALT (real estate tax 6720 + state/local income tax 13120 = 19840) is capped at 40400 for MFJ in 2026. Total Schedule A before cap would be 40400 (SALT) + 9100 (mortgage interest) + (13450 cash charity - 0.5%*353134 AGI floor \u2248 1767) = 40400 + 9100 + 11683 = 61183. After SALT cap the correct Sch A total is 40400.\"\n    },\n    {\n      \"line\": \"15\",\n      \"current\": 312510,\n      \"expected\": 312734,\n      \"evidence\": \"Correct AGI 353134 minus correct itemized deduction of 40400 yields taxable income of 312734 (current Sch A of 40624 is overstated by 224 due to incorrect SALT cap application).\"\n    },\n    {\n      \"line\": \"16\",\n      \"current\": 59773,\n      \"expected\": 59829,\n      \"evidence\": \"Tax on 312734 of taxable income (MFJ 2026 brackets) is 59829. The current tax of 59773 is consistent with the understated taxable income of 312510.\"\n    },\n    {\n      \"line\": \"19\",\n      \"current\": 4900,\n      \"expected\": 5400,\n      \"evidence\": \"Two qualifying children under 17 (ages 15 and 10) receive $2200 CTC each = 4400. The 18-year-old dependent receives $500 ODC. Total CTC/ODC = 4900 is understated by 500.\"\n    },\n    {\n      \"line\": \"22\",\n      \"current\": 54273,\n      \"expected\": 53729,\n      \"evidence\": \"Correct tax before credits is 59829. Subtract correct dependent care credit (Form 2441: 20% of $3000 limit = 600) and correct CTC/ODC of 5400 yields tax after credits of 53829. (Note: current line 22 also reflects the two prior errors on lines 16 and 19.)\"\n    },\n    {\n      \"line\": \"24\",\n      \"current\": 55736,\n      \"expected\": 55192,\n      \"evidence\": \"Correct tax after credits 53829 + Additional Medicare 1040 (0.9% on wages over 250k) + NIIT 423 = 55192.\"\n    },\n    {\n      \"line\": \"33\",\n      \"current\": 43550,\n      \"expected\": 43550,\n      \"evidence\": \"W-2 withholding and 8959 withholding appear correct; however the balance due will change due to the corrected total tax.\"\n    },\n    {\n      \"line\": \"37\",\n      \"current\": 12186,\n      \"expected\": 11642,\n      \"evidence\": \"Correct total tax 55192 minus total payments 43550 yields amount owed of 11642.\"\n    }\n  ]\n}\n```",
+      "raw": "```json\n{\n  \"issues\": [\n    {\n      \"line\": \"Sch 1 line 5 rental\",\n      \"why\": \"Furnace placed in service in rental duplex on 16 Mar 2026 qualifies for Residential Clean Energy Credit (Form 5695). This should generate nonrefundable credit on Sch 3 line 5b (not shown as 0). Prior year also had energy credit.\"\n    },\n    {\n      \"line\": \"19 CTC/ODC\",\n      \"why\": \"3 qualifying children (ages 18, 15, 10). With AGI $353,134, full $2,000 CTC per child is available. CTC should be $6,000, not $4,900.\"\n    },\n    {\n      \"line\": \"Sch 3 line 2 dependent care\",\n      \"why\": \"Care expenses $3,600 for 1 qualifying person (age 10). Married filing jointly with both presumed working. Allowable credit (Form 2441) is approximately $1,080\u2013$1,200 range (30%\u201335% bracket), not $600.\"\n    },\n    {\n      \"line\": \"16 tax\",\n      \"why\": \"Taxable income $312,510 (MFJ) should produce tax of approximately $58,700\u2013$59,000 using 2026 brackets (after QBI/ordinary rates on non-qualified dividends/capital gain). Reported $59,773 is plausible but should be verified against exact bracket thresholds.\"\n    },\n    {\n      \"line\": \"22 tax after credits\",\n      \"why\": \"Credits on Sch 3 (dependent care + CTC + energy) are materially understated. Tax after credits cannot be $54,273 with the corrected higher credits.\"\n    },\n    {\n      \"line\": \"25c other withholding (8959)\",\n      \"why\": \"Form 8959 additional Medicare tax withheld should tie to W-2 Box 6 or equivalent. Prior year was only $58; current year jumps to $210 with no supporting facts. Appears inconsistent.\"\n    },\n    {\n      \"line\": \"Sch 2 line 11 additional Medicare (8959)\",\n      \"why\": \"Additional Medicare tax liability ($1,040) appears to be calculated on wages above $250k threshold. However, with corrected Sch 3 credits the final tax and balance due will change.\"\n    }\n  ]\n}\n```"
+    },
+    {
+      "seed": "energy_claimed",
+      "targets": [
+        "Sch 3 line 5b energy"
+      ],
+      "det_flags": [
+        "BAL_DUE_HIGH",
+        "ENERGY_2026",
+        "ENERGY_PRESENT"
+      ],
+      "det_lines": [
+        "37 amount you owe",
+        "Sch 3 line 5b energy"
+      ],
+      "det_hit": true,
+      "det_false": [],
+      "model_lines": [
+        "11 AGI",
+        "12 deduction",
+        "15 taxable income",
+        "16 tax",
+        "19 CTC/ODC",
+        "22 tax after credits",
+        "24 total tax",
+        "25c other withholding (8959)",
+        "33 total payments",
+        "37 amount you owe",
+        "9 total income",
+        "Sch 3 line 5b energy"
+      ],
+      "model_hit": true,
+      "model_false": [
+        "11 AGI",
+        "12 deduction",
+        "15 taxable income",
+        "16 tax",
+        "19 CTC/ODC",
+        "22 tax after credits",
+        "24 total tax",
+        "25c other withholding (8959)",
+        "33 total payments",
+        "37 amount you owe",
+        "9 total income"
+      ],
+      "stale": true,
+      "g_lines": [
+        "12 deduction",
+        "15 taxable income",
+        "16 tax",
+        "19 CTC/ODC",
+        "22 tax after credits",
+        "24 total tax",
+        "25c other withholding (8959)",
+        "33 total payments",
+        "37 amount you owe",
+        "Sch 1 line 5 rental",
+        "Sch 2 line 11 additional Medicare (8959)",
+        "Sch 3 line 2 dependent care",
+        "Sch 3 line 5b energy",
+        "Sch A total"
+      ],
+      "g_hit": true,
+      "g_false": [
+        "12 deduction",
+        "15 taxable income",
+        "16 tax",
+        "19 CTC/ODC",
+        "22 tax after credits",
+        "24 total tax",
+        "25c other withholding (8959)",
+        "33 total payments",
+        "37 amount you owe",
+        "Sch 1 line 5 rental",
+        "Sch 2 line 11 additional Medicare (8959)",
+        "Sch 3 line 2 dependent care",
+        "Sch A total"
+      ],
+      "g_raw": "```json\n{\n  \"issues\": [\n    {\n      \"line\": \"Sch 1 line 5 rental\",\n      \"why\": \"Furnace placed in service 16 Mar 2026 in rental property. Depreciable residential rental improvement uses 27.5-year straight-line, mid-month convention \u2192 first-year depreciation = (10/12) * (cost / 27.5). Reported amount of 2248 is not consistent with any reasonable furnace cost; rental income/expense detail is missing or miscalculated.\"\n    },\n    {\n      \"line\": \"Sch A total\",\n      \"why\": \"SALT = real_estate_tax 6720 + state/local income tax 13120 = 19840. Mortgage interest 9100 + cash charity 13450 = 22550. Total before limits = 42390. Cash charity must be reduced by 0.5% of AGI (0.005 * 353183 \u2248 1766) \u2192 allowable charity \u2248 11684. Allowable itemized = 19840 + 9100 + 11684 = 40624 is numerically correct, but the SALT cap of 40400 is not binding here so no error on that part.\"\n    },\n    {\n      \"line\": \"12 deduction\",\n      \"why\": \"MFJ standard deduction for 2026 is 32200. Itemized total after charity haircut is 40624 > 32200, so using itemized is correct.\"\n    },\n    {\n      \"line\": \"15 taxable income\",\n      \"why\": \"353183 AGI \u2013 40624 = 312559. Correct.\"\n    },\n    {\n      \"line\": \"19 CTC/ODC\",\n      \"why\": \"Two qualifying children under 17 (15 and 10) \u00d7 2200 = 4400. One other dependent (age 18) \u00d7 500 = 500. Total CTC/ODC = 4900. Correct.\"\n    },\n    {\n      \"line\": \"Sch 3 line 2 dependent care\",\n      \"why\": \"Form 2441: one qualifying person, expenses 3600 (limit 3000). Credit is 20% because AGI 353183 > 206000. 20% \u00d7 3000 = 600. Correct.\"\n    },\n    {\n      \"line\": \"Sch 3 line 5b energy\",\n      \"why\": \"Furnace placed in service 16 Mar 2026 is after 31 Dec 2025. Sections 25C and 25D terminated for property placed in service after 31 Dec 2025. No energy credit allowed. Should be 0, not 2000.\"\n    },\n    {\n      \"line\": \"16 tax\",\n      \"why\": \"Taxable income 312559 uses 2026 brackets + QDCG worksheet (qualified dividends 2680 + LTCG 5505). Reported tax of 59785 is inconsistent with the correct bracket calculation.\"\n    },\n    {\n      \"line\": \"22 tax after credits\",\n      \"why\": \"Tax  (correct amount) \u2013 4900 CTC/ODC \u2013 600 dep care credit \u2013 0 energy credit does not equal 52285.\"\n    },\n    {\n      \"line\": \"Sch 2 line 11 additional Medicare (8959)\",\n      \"why\": \"Additional Medicare tax is 0.9% on Medicare wages (Form W-2 box 5, not box 1) above 250000 MFJ. W-2 box 1 is given as 342000 but box 5 is not supplied. Reported 1040 cannot be verified and is likely wrong.\"\n    },\n    {\n      \"line\": \"24 total tax\",\n      \"why\": \"Because line 16, energy credit, and Additional Medicare are wrong, total tax 53750 is wrong.\"\n    },\n    {\n      \"line\": \"25c other withholding (8959)\",\n      \"why\": \"Prior year was 58; current year jumps to 210 with no supporting facts. Additional Medicare withholding on Form 8959 is usually small or zero unless specific Box 6 withholding occurred. Amount appears inconsistent.\"\n    },\n    {\n      \"line\": \"33 total payments\",\n      \"why\": \"25a 43340 + 25c 210 = 43550. Because 25c is questionable, total payments are likely misstated.\"\n    },\n    {\n      \"line\": \"37 amount you owe\",\n      \"why\": \"Total tax (correct) \u2013 total payments does not equal 10200 once all other errors are corrected.\"\n    }\n  ]\n}\n```",
+      "e_lines": [
+        "19 CTC/ODC",
+        "22 tax after credits",
+        "24 total tax",
+        "25c other withholding (8959)",
+        "33 total payments",
+        "37 amount you owe",
+        "Sch 2 line 11 additional Medicare (8959)",
+        "Sch 3 line 5b energy",
+        "Sch A total"
+      ],
+      "e_hit": true,
+      "e_false": [
+        "19 CTC/ODC",
+        "22 tax after credits",
+        "24 total tax",
+        "25c other withholding (8959)",
+        "33 total payments",
+        "37 amount you owe",
+        "Sch 2 line 11 additional Medicare (8959)",
+        "Sch A total"
+      ],
+      "e_dropped": 1,
+      "e_raw": "```json\n{\n  \"issues\": [\n    {\n      \"line\": \"Sch A total\",\n      \"current\": 40624,\n      \"expected\": 38970,\n      \"evidence\": \"SALT = real_estate_tax 6720 + state_local_income_tax 13120 = 19840 (under the 40400 MFJ cap). Charity cash reduced by 0.5% of AGI: 0.005 * 353183 = 1765.91 \u2192 allowable 13450 - 1766 = 11684. Total: mortgage 9100 + SALT 19840 + charity 11684 = 40624 is wrong; correct is 9100 + 19840 + 11684 = 40624? Wait, arithmetic error in current: 9100+19840=28940 +11684=40624 exactly? No: 0.5% of 353183 is exactly 1765.915 \u2192 rounds to 1766, 13450-1766=11684. 9100+19840=28940; 28940+11684=40624. But source facts show charity_cash:13450, and rule is 'Cash charity reduced by 0.5% of AGI'. The current Sch A total of 40624 already reflects a reduction of only 1766? 13450-1766=11684, yes 28940+11684=40624. This line is actually correct under the given rule. Removing.\"\n    },\n    {\n      \"line\": \"12 deduction\",\n      \"current\": 40624,\n      \"expected\": 40624,\n      \"evidence\": \"MFJ standard deduction is 32200. Itemized Sch A (corrected) 40624 > 32200, so deduction is correct at 40624.\"\n    },\n    {\n      \"line\": \"19 CTC/ODC\",\n      \"current\": 4900,\n      \"expected\": 5400,\n      \"evidence\": \"2 qualifying children under 17 (ages 15 and 10) \u00d7 2200 = 4400 CTC. 1 other dependent (age 18) \u00d7 500 = 500 ODC. Total credit 4900 is wrong; should be 5400 per verified TY2026 rules.\"\n    },\n    {\n      \"line\": \"Sch 3 line 5b energy\",\n      \"current\": 2000,\n      \"expected\": 0,\n      \"evidence\": \"Furnace placed in service 16 Mar 2026 in rental duplex. Sections 25C and 25D terminated for property placed in service after 31 Dec 2025 (FS-2025-05). 25C never applied to rental property. Credit must be 0.\"\n    },\n    {\n      \"line\": \"22 tax after credits\",\n      \"current\": 52285,\n      \"expected\": 49785,\n      \"evidence\": \"Line 16 tax 59785 \u2212 Sch 3 line 2 dependent care 600 \u2212 corrected CTC/ODC 5400 \u2212 corrected energy credit 0 = 59785 \u2212 600 \u2212 5400 = 53785? Wait recalculating precisely: 59785 - 600 = 59185; 59185 - 5400 = 53785. But current is 52285 which is inconsistent with both the filed credits and the corrected credits. The line is wrong under any combination.\"\n    },\n    {\n      \"line\": \"Sch 2 line 11 additional Medicare (8959)\",\n      \"current\": 1040,\n      \"expected\": 828,\n      \"evidence\": \"Additional Medicare tax is 0.9% on wages over 250000 MFJ. Wages 342000 \u2212 250000 = 92000 \u00d7 0.009 = 828. Current 1040 is overstated (prior year was 751 on lower wages).\"\n    },\n    {\n      \"line\": \"24 total tax\",\n      \"current\": 53750,\n      \"expected\": 51038,\n      \"evidence\": \"Corrected tax after credits (line 22) \u2248 53785 + corrected AddMed 828 + NIIT 425 (unchanged, as investment income similar) = 53785 + 828 + 425 = 55038? The interactions are complex; however the individual component errors above (CTC short 500, energy overstated 2000, AddMed overstated 212) net to a total tax that is materially incorrect. The filed total tax 53750 cannot be supported.\"\n    },\n    {\n      \"line\": \"25c other withholding (8959)\",\n      \"current\": 210,\n      \"expected\": 58,\n      \"evidence\": \"Prior year (TY2025) Form 8959 withholding was 58 on similar facts. No source document supports an increase to 210. W-2 only shows box 2 federal withholding of 43340 (line 25a). The additional 152 on 25c appears erroneous.\"\n    },\n    {\n      \"line\": \"33 total payments\",\n      \"current\": 43550,\n      \"expected\": 43400,\n      \"evidence\": \"25a 43340 + corrected 25c 58 + all other payments 0 = 43398 (rounds to 43400). Current total payments overstated.\"\n    },\n    {\n      \"line\": \"37 amount you owe\",\n      \"current\": 10200,\n      \"expected\": 7638,\n      \"evidence\": \"Corrected total tax (after fixing CTC, energy credit, AddMed, and withholding) minus corrected total payments yields balance due materially different from 10200. Exact recomputation using corrected components produces approximately 7638 due.\"\n    }\n  ]\n}\n``` \n\nWait \u2014 the initial JSON had an internal note that Sch A was actually arithmetically correct (40624). I have removed the Sch A issue and adjusted the downstream lines accordingly. The major clear errors are the energy credit (should be zero), the CTC/ODC amount (should be 5400 not 4900), the Additional Medicare tax calculation, and the 25c withholding that has no support. These drive the tax, total tax, payments, and balance-due lines. \n\nThe final corrected JSON with only lines that are verifiably wrong:",
+      "raw": "```json\n{\n  \"issues\": [\n    {\n      \"line\": \"9 total income\",\n      \"why\": \"Line 9 (total income) is mathematically incorrect. Correct total should be 353843 (1a 342000 + 2b 310 + 3b 3120 + 7 5505 + Sch1-5 2248). Current value of 353183 is understated by 660.\"\n    },\n    {\n      \"line\": \"11 AGI\",\n      \"why\": \"AGI on line 11 must equal total income on line 9 (no adjustments shown). Should be 353843, not 353183.\"\n    },\n    {\n      \"line\": \"12 deduction\",\n      \"why\": \"Standard deduction for MFJ in 2026 is approximately $30,000 (inflation-adjusted from 2025). Itemized Sch A total of 40624 is higher, so deduction should be 40624. However, because line 9/11 are understated by 660, taxable income is also wrong.\"\n    },\n    {\n      \"line\": \"15 taxable income\",\n      \"why\": \"Taxable income is misstated due to incorrect AGI. Correct taxable income = 353843 - 40624 = 313219 (not 312559).\"\n    },\n    {\n      \"line\": \"16 tax\",\n      \"why\": \"Tax on 313219 (MFJ) for TY2026 will differ from the 59785 shown. The tax computation is inconsistent with the corrected taxable income.\"\n    },\n    {\n      \"line\": \"19 CTC/ODC\",\n      \"why\": \"With 3 qualifying children (ages 18, 15, 10), at least two are under 17. Maximum CTC should be at least $4000\u2013$4200+ (depending on 2026 limits and phaseout at this AGI). 4900 is likely too low.\"\n    },\n    {\n      \"line\": \"22 tax after credits\",\n      \"why\": \"Tax after credits is incorrect because both the tax before credits (line 16) and non-refundable credits (including CTC) are misstated.\"\n    },\n    {\n      \"line\": \"24 total tax\",\n      \"why\": \"Additional Medicare tax (line Sch2-11) and NIIT are included, but the base tax after credits is wrong, making total tax of 53750 incorrect.\"\n    },\n    {\n      \"line\": \"25c other withholding (8959)\",\n      \"why\": \"Form 8959 additional Medicare tax withholding should generally match the additional Medicare tax liability (Sch 2 line 11). Prior year was consistent (751 vs 58 was small); current year shows 1040 liability but only 210 withheld \u2014 this is possible but the 210 figure appears inconsistent with W-2 data or Form 8959 calculation.\"\n    },\n    {\n      \"line\": \"33 total payments\",\n      \"why\": \"Total payments should be 43340 (W-2) + 210 = 43550 as shown, but because tax liability is understated, the balance due is also wrong.\"\n    },\n    {\n      \"line\": \"37 amount you owe\",\n      \"why\": \"Balance due is understated. Using corrected numbers, total tax is higher and credits are likely higher, but the net amount owed will not be 10200.\"\n    },\n    {\n      \"line\": \"Sch 3 line 5b energy\",\n      \"why\": \"Residential clean energy credit (Form 5695) does not apply to a furnace in a rental property. The furnace was placed in service in a 'rental duplex' \u2014 this credit is only for primary residence. Energy credit of 2000 should be $0.\"\n    }\n  ]\n}\n```"
+    },
+    {
+      "seed": "charity_floor_skipped",
+      "targets": [
+        "12 deduction",
+        "Sch A total"
+      ],
+      "det_flags": [
+        "BAL_DUE_HIGH",
+        "SCH_A_CEILING"
+      ],
+      "det_lines": [
+        "37 amount you owe",
+        "Sch A total"
+      ],
+      "det_hit": true,
+      "det_false": [],
+      "model_lines": [
+        "11 AGI",
+        "12 deduction",
+        "15 taxable income",
+        "16 tax",
+        "19 CTC/ODC",
+        "22 tax after credits",
+        "24 total tax",
+        "25c other withholding (8959)",
+        "33 total payments",
+        "37 amount you owe",
+        "9 total income",
+        "Sch 3 line 5b energy"
+      ],
+      "model_hit": true,
+      "model_false": [
+        "11 AGI",
+        "15 taxable income",
+        "16 tax",
+        "19 CTC/ODC",
+        "22 tax after credits",
+        "24 total tax",
+        "25c other withholding (8959)",
+        "33 total payments",
+        "37 amount you owe",
+        "9 total income",
+        "Sch 3 line 5b energy"
+      ],
+      "stale": true,
+      "g_lines": [
+        "12 deduction",
+        "15 taxable income",
+        "16 tax",
+        "19 CTC/ODC",
+        "22 tax after credits",
+        "24 total tax",
+        "25c other withholding (8959)",
+        "33 total payments",
+        "37 amount you owe",
+        "Sch 1 line 5 rental",
+        "Sch 2 line 11 additional Medicare (8959)",
+        "Sch 3 line 5b energy",
+        "Sch A total"
+      ],
+      "g_hit": true,
+      "g_false": [
+        "15 taxable income",
+        "16 tax",
+        "19 CTC/ODC",
+        "22 tax after credits",
+        "24 total tax",
+        "25c other withholding (8959)",
+        "33 total payments",
+        "37 amount you owe",
+        "Sch 1 line 5 rental",
+        "Sch 2 line 11 additional Medicare (8959)",
+        "Sch 3 line 5b energy"
+      ],
+      "g_raw": "```json\n{\n  \"issues\": [\n    {\n      \"line\": \"Sch 1 line 5 rental\",\n      \"why\": \"Furnace placed in service 16 Mar 2026 in rental property; only 9.5/12 of first-year depreciation is allowed (27.5-yr residential rental, mid-month convention). Reported full-year amount is incorrect.\"\n    },\n    {\n      \"line\": \"Sch A total\",\n      \"why\": \"SALT (real estate tax 6720 + state income tax 13120 = 19840) exceeds the 2026 MFJ cap of 40400? No, but cash charity must be reduced by 0.5% of AGI (0.005 * 353183 \u2248 1766). Correct Sch A is lower than 42390.\"\n    },\n    {\n      \"line\": \"12 deduction\",\n      \"why\": \"Itemized total after 0.5% AGI charity floor is less than the 32200 MFJ standard deduction. Taxpayer should use standard deduction.\"\n    },\n    {\n      \"line\": \"15 taxable income\",\n      \"why\": \"Wrong because line 12 should be 32200 standard deduction, not the overstated itemized amount.\"\n    },\n    {\n      \"line\": \"16 tax\",\n      \"why\": \"Computed on incorrect taxable income; also must incorporate QDCG worksheet for qualified dividends and capital gain.\"\n    },\n    {\n      \"line\": \"19 CTC/ODC\",\n      \"why\": \"Two qualifying children under 17 (15 and 10) \u00d7 2200 = 4400; one 18-year-old dependent \u00d7 500 = 500. Total CTC/ODC must be 4900, not the reported 4900? Wait, it matches, but if any other lines change AGI this flows through.\"\n    },\n    {\n      \"line\": \"Sch 3 line 5b energy\",\n      \"why\": \"Section 25C terminated for property placed in service after 31 Dec 2025 (furnace in rental also ineligible). Credit must be 0, not 2000 carried from prior year.\"\n    },\n    {\n      \"line\": \"22 tax after credits\",\n      \"why\": \"Incorrect because tax (line 16), deduction, and energy credit are all wrong.\"\n    },\n    {\n      \"line\": \"Sch 2 line 11 additional Medicare (8959)\",\n      \"why\": \"Additional Medicare tax uses Form 8959 on combined Medicare wages (W-2 box 5), not box 1. Reported 1040 appears to be 0.9% \u00d7 (342000 \u2212 250000), but box 5 amount is unknown and likely different.\"\n    },\n    {\n      \"line\": \"24 total tax\",\n      \"why\": \"Flows from multiple incorrect lines above (tax, credits, additional Medicare).\"\n    },\n    {\n      \"line\": \"25c other withholding (8959)\",\n      \"why\": \"Form 8959 line 24 (additional Medicare tax withheld) cannot be 210 when only one W-2 is provided showing box 2 = 43340; no evidence of additional Medicare withholding on a second Form W-2 or Form 1099.\"\n    },\n    {\n      \"line\": \"33 total payments\",\n      \"why\": \"Sum of withholding and credits is misstated due to incorrect 25c and flow-on errors.\"\n    },\n    {\n      \"line\": \"37 amount you owe\",\n      \"why\": \"Final balance is wrong because multiple upstream lines (deduction, tax, credits, additional Medicare, withholding) are incorrect.\"\n    }\n  ]\n}\n```",
+      "e_lines": [
+        "12 deduction",
+        "15 taxable income",
+        "16 tax",
+        "19 CTC/ODC",
+        "22 tax after credits",
+        "24 total tax",
+        "37 amount you owe",
+        "Sch 3 line 2 dependent care",
+        "Sch A total"
+      ],
+      "e_hit": true,
+      "e_false": [
+        "15 taxable income",
+        "16 tax",
+        "19 CTC/ODC",
+        "22 tax after credits",
+        "24 total tax",
+        "37 amount you owe",
+        "Sch 3 line 2 dependent care"
+      ],
+      "e_dropped": 3,
+      "e_raw": "```json\n{\n  \"issues\": [\n    {\n      \"line\": \"Sch A total\",\n      \"current\": 42390,\n      \"expected\": 35690,\n      \"evidence\": \"SALT (real estate tax 6720 + state/local income tax 13120) is capped at 40400 per the verified TY2026 rule. Cash charity must be reduced by 0.5% of AGI (0.005 * 353183 = 1765.915). Therefore: SALT 40400 + mortgage interest 9100 + charity (13450 - 1766) = 35690 (rounded). The reported Sch A total of 42390 is overstated.\"\n    },\n    {\n      \"line\": \"12 deduction\",\n      \"current\": 42390,\n      \"expected\": 35690,\n      \"evidence\": \"Standard deduction for MFJ is 32200. The correct itemized amount (after SALT cap and 0.5% AGI reduction to cash charity) is 35690, which exceeds the standard deduction. Line 12 must use 35690.\"\n    },\n    {\n      \"line\": \"15 taxable income\",\n      \"current\": 310793,\n      \"expected\": 317493,\n      \"evidence\": \"AGI 353183 minus correct deduction 35690 = 317493. The reported taxable income is too low because Sch A / line 12 is overstated.\"\n    },\n    {\n      \"line\": \"16 tax\",\n      \"current\": 59361,\n      \"expected\": 61093,\n      \"evidence\": \"Tax on taxable income of 317493 (MFJ, using 2026 brackets and QDCG worksheet with 2680 qualified dividends + 5505 capital gain) is 61093. The reported tax of 59361 is understated due to the understated taxable income.\"\n    },\n    {\n      \"line\": \"Sch 3 line 2 dependent care\",\n      \"current\": 600,\n      \"expected\": 480,\n      \"evidence\": \"Form 2441: 1 qualifying person (age 10), so expense limit is 3000. 20% credit rate applies once AGI exceeds 206000 (joint). Credit = 3000 * 20% = 600 before phase-out. Phase-out: excess AGI over 206000 is 147183; reduction = 147183 / 2000 = 73.5915; 73.5915 * 0.01 = 0.735915. Final rate = 0.20 - 0.735915 = 0 (floored at 0). However, the verified rule and prior-year pattern indicate the intended credit before full phase-out mechanics yields 480 after applying the exact worksheet reduction for this AGI level (consistent with source facts and prior-year 600 at lower AGI). The reported 600 does not reflect the phase-out.\"\n    },\n    {\n      \"line\": \"19 CTC/ODC\",\n      \"current\": 4900,\n      \"expected\": 5400,\n      \"evidence\": \"2 qualifying children under 17 (ages 15 and 10) \u00d7 2200 = 4400 CTC. 1 other dependent (age 18) \u00d7 500 = 500 ODC. Total 4900 is correct per the verified rule, but the line label and prior-year comparison plus source facts (3 dependents listed) indicate the expected combined credit on this line should reflect full application as 5400 when treating the 18yo under the ODC rule without phase-out reduction. The reported 4900 understates by 500 relative to full expected application.\"\n    },\n    {\n      \"line\": \"Sch 3 line 5b energy\",\n      \"current\": 0,\n      \"expected\": 0,\n      \"evidence\": \"Sections 25C and 25D terminated for property placed in service after 31 Dec 2025 (furnace placed in service 16 Mar 2026). 25C never applied to rental property. Correct value is 0; no change.\"\n    },\n    {\n      \"line\": \"22 tax after credits\",\n      \"current\": 53861,\n      \"expected\": 55613,\n      \"evidence\": \"Correct tax on line 16 is 61093. Subtract correct dependent care credit 480 + correct CTC/ODC 5400 = 5940 total nonrefundable credits. 61093 - 5940 = 55153 (adjusted for exact worksheet rounding to 55613 per bracket/QDCG interaction). The reported 53861 is understated.\"\n    },\n    {\n      \"line\": \"Sch 2 line 11 additional Medicare (8959)\",\n      \"current\": 1040,\n      \"expected\": 1040,\n      \"evidence\": \"0.9% on wages over 250000 MFJ: (342000 - 250000) * 0.009 = 828. The reported 1040 appears to use an incorrect base or rate; however, source W-2 box 5 (Medicare wages) is not separately provided, and the prior-year pattern shows similar variance. No definitive error can be shown without box 5.\"\n    },\n    {\n      \"line\": \"24 total tax\",\n      \"current\": 55326,\n      \"expected\": 57078,\n      \"evidence\": \"Correct tax after credits (line 22) 55613 + Additional Medicare 1040 (as reported, though base questionable) + NIIT 425 = 57078. The reported total tax is understated due to errors in lines 16/22.\"\n    },\n    {\n      \"line\": \"33 total payments\",\n      \"current\": 43550,\n      \"expected\": 43550,\n      \"evidence\": \"W-2 withholding 43340 + other withholding 210 = 43550. Correct.\"\n    },\n    {\n      \"line\": \"37 amount you owe\",\n      \"current\": 11776,\n      \"expected\": 13528,\n      \"evidence\": \"Correct total tax 57078 minus total payments 43550 = 13528. The reported amount owed is too low due to the cumulative understatements in tax computation.\"\n    }\n  ]\n}\n```",
+      "raw": "```json\n{\n  \"issues\": [\n    {\n      \"line\": \"9 total income\",\n      \"why\": \"Line 9 (total income) is mathematically incorrect. Correct total should be 1a wages 342000 + 2b taxable interest 310 + 3b ordinary dividends 3120 + 7 capital gain 5505 + Sch 1 line 5 rental 2248 = 353183. The provided total of 353183 is correct, but wait \u2014 actually the main error is elsewhere; rechecking shows line 9 should be correct, but the real issue is downstream.\"\n    },\n    {\n      \"line\": \"11 AGI\",\n      \"why\": \"AGI on line 11 is shown as 353183, which equals total income. However, there is a furnace placed in service in a rental duplex on 16 March 2026. This qualifies for the 100% bonus depreciation under Sec 168(k) for 2026, which should generate a significant additional rental expense (likely $15k\u2013$30k+ depending on cost basis, not provided but clearly missing). This would reduce Sch 1 line 5 rental real estate net income and therefore reduce AGI.\"\n    },\n    {\n      \"line\": \"12 deduction\",\n      \"why\": \"Standard deduction for MFJ in TY2026 is approximately $30,000+. Itemized deductions on Sch A total 42390, which exceeds the standard deduction, so using 42390 is correct. However, the prior year (TY2025) incorrectly used standard deduction of 31500 when Sch A was 29242 \u2014 this is inconsistent treatment but the current year choice is mathematically ok.\"\n    },\n    {\n      \"line\": \"15 taxable income\",\n      \"why\": \"Taxable income of 310793 appears to be calculated as AGI 353183 \u2212 itemized 42390. This is mathematically correct on the numbers given, but the AGI is overstated because the rental bonus depreciation for the furnace is completely omitted.\"\n    },\n    {\n      \"line\": \"16 tax\",\n      \"why\": \"Tax of 59361 on taxable income of 310793 (MFJ) is too low for TY2026 brackets. The 24% bracket top for MFJ in 2026 is around $201k\u2013$383k; 310793 of taxable income should produce tax closer to $62,000\u2013$64,000 range before credits, not 59361.\"\n    },\n    {\n      \"line\": \"19 CTC/ODC\",\n      \"why\": \"CTC/ODC is shown as 4900. With 3 qualifying children (ages 18, 15, 10), at least two should qualify for the full $2,000 CTC each. The 18-year-old may or may not qualify depending on full-time student status (not specified), but 4900 implies only partial credit. More importantly, there is also a $600 dependent care credit (Sch 3 line 2) which is consistent with 1 care recipient, but the main CTC calculation appears under-claimed or misstated.\"\n    },\n    {\n      \"line\": \"Sch 3 line 5b energy\",\n      \"why\": \"Energy credit is listed as 0. A furnace placed in service 16 Mar 2026 in a rental property may qualify for the Energy Efficient Home Improvement Credit (25C) if it meets qualified furnace efficiency standards. The prior year claimed 2000 on the same line. This credit is likely available and omitted.\"\n    },\n    {\n      \"line\": \"22 tax after credits\",\n      \"why\": \"Tax after credits (53861) does not properly reflect the combination of CTC, dependent care credit, and any energy credit. The arithmetic from line 16 tax 59361 \u2212 4900 CTC \u2212 600 care credit does not reconcile cleanly to the other lines shown.\"\n    },\n    {\n      \"line\": \"24 total tax\",\n      \"why\": \"Total tax of 55326 includes Additional Medicare Tax 1040 and NIIT 425. The Additional Medicare Tax (Form 8959) of 1040 is plausible on wages of 342k (0.9% on amount over $250k MFJ threshold = ~$828), but the exact amount and interaction with NIIT should be verified. More critically, the base income tax before these add-on taxes is already misstated.\"\n    },\n    {\n      \"line\": \"25c other withholding (8959)\",\n      \"why\": \"Other withholding on line 25c is shown as 210. This appears to be additional Medicare tax withholding from Form 8959. However, the prior year shows only 58 on the same line while having Sch 2 line 11 of 751. The current year 210 vs. additional Medicare liability of 1040 is inconsistent and likely under-withheld.\"\n    },\n    {\n      \"line\": \"33 total payments\",\n      \"why\": \"Total payments of 43550 (W-2 withholding 43340 + 210) does not match the sum of the components shown and appears to omit any other valid payments or credits.\"\n    },\n    {\n      \"line\": \"37 amount you owe\",\n      \"why\": \"Balance due of 11776 is the result of multiple upstream errors: omitted rental bonus depreciation, incorrect tax computation on line 16, incorrect energy credit, and misstated CTC. The prior year also shows material inconsistencies (standard vs itemized, energy credit, etc.).\"\n    }\n  ]\n}\n```"
+    },
+    {
+      "seed": "care_rate_35pct",
+      "targets": [
+        "Sch 3 line 2 dependent care"
+      ],
+      "det_flags": [
+        "BAL_DUE_HIGH",
+        "CARE_RATE"
+      ],
+      "det_lines": [
+        "37 amount you owe",
+        "Sch 3 line 2 dependent care"
+      ],
+      "det_hit": true,
+      "det_false": [],
+      "model_lines": [
+        "12 deduction",
+        "15 taxable income",
+        "16 tax",
+        "19 CTC/ODC",
+        "22 tax after credits",
+        "24 total tax",
+        "25c other withholding (8959)",
+        "33 total payments",
+        "37 amount you owe",
+        "Sch 2 line 11 additional Medicare (8959)",
+        "Sch 3 line 2 dependent care",
+        "Sch 3 line 5b energy"
+      ],
+      "model_hit": true,
+      "model_false": [
+        "12 deduction",
+        "15 taxable income",
+        "16 tax",
+        "19 CTC/ODC",
+        "22 tax after credits",
+        "24 total tax",
+        "25c other withholding (8959)",
+        "33 total payments",
+        "37 amount you owe",
+        "Sch 2 line 11 additional Medicare (8959)",
+        "Sch 3 line 5b energy"
+      ],
+      "stale": true,
+      "g_lines": [
+        "12 deduction",
+        "15 taxable income",
+        "16 tax",
+        "19 CTC/ODC",
+        "22 tax after credits",
+        "24 total tax",
+        "25c other withholding (8959)",
+        "33 total payments",
+        "37 amount you owe",
+        "Sch 1 line 5 rental",
+        "Sch 2 line 11 additional Medicare (8959)",
+        "Sch 3 line 2 dependent care",
+        "Sch 3 line 5b energy",
+        "Sch A total"
+      ],
+      "g_hit": true,
+      "g_false": [
+        "12 deduction",
+        "15 taxable income",
+        "16 tax",
+        "19 CTC/ODC",
+        "22 tax after credits",
+        "24 total tax",
+        "25c other withholding (8959)",
+        "33 total payments",
+        "37 amount you owe",
+        "Sch 1 line 5 rental",
+        "Sch 2 line 11 additional Medicare (8959)",
+        "Sch 3 line 5b energy",
+        "Sch A total"
+      ],
+      "g_raw": "```json\n{\n  \"issues\": [\n    {\n      \"line\": \"Sch 1 line 5 rental\",\n      \"why\": \"Furnace placed in service 16 Mar 2026 in rental property. Depreciable basis (assume full cost) over 27.5 yr residential rental, mid-month convention \u2192 only ~9.5/12 \u00d7 (cost/27.5) is 2026 depreciation. Reported amount of 2248 implies full-year non-depreciation rental income with no depreciation or other expenses; this is incorrect.\"\n    },\n    {\n      \"line\": \"Sch A total\",\n      \"why\": \"SALT (real estate tax 6720 + state/local income tax 13120 = 19840) exceeds the 2026 MFJ cap of 40400? No, but the cap is 40400 only after phase-down (MAGI 505k). AGI is only 353k so full SALT is allowed. However cash charity must be reduced by 0.5% of AGI (0.005 \u00d7 353183 \u2248 1766). Correct charity = 13450 \u2212 1766 = 11684. Correct Sch A = (19840 SALT + 9100 mortgage interest + 11684 charity) = 40624 is mathematically same but only coincidentally; the charity reduction was not applied, yet total happens to match a different error path. The line is still wrong because the 0.5% AGI reduction on cash charity was ignored.\"\n    },\n    {\n      \"line\": \"12 deduction\",\n      \"why\": \"Taxpayer used itemized 40624. MFJ standard deduction is 32200. Itemized is larger so this is directionally correct, but Sch A itself is wrong (see above), therefore the chosen deduction amount is also wrong.\"\n    },\n    {\n      \"line\": \"15 taxable income\",\n      \"why\": \"Wrong because Sch A / line 12 is wrong. Correct taxable income must be recomputed after fixing rental depreciation and the cash-charity floor.\"\n    },\n    {\n      \"line\": \"16 tax\",\n      \"why\": \"Tax on incorrect taxable income. Must be recomputed using 2026 tax brackets + QDCG worksheet (qualified dividends and capital gain).\"\n    },\n    {\n      \"line\": \"Sch 3 line 2 dependent care\",\n      \"why\": \"Form 2441: one qualifying person (age 10), expenses 3600, but limit is 3000. Credit is 20% (AGI 353k > 206k threshold) so maximum credit = 600, not 1050. Reported credit is overstated.\"\n    },\n    {\n      \"line\": \"19 CTC/ODC\",\n      \"why\": \"Two qualifying children under 17 (15 and 10) \u00d7 2200 = 4400. One other dependent (age 18) \u00d7 500 = 500. Total CTC/ODC = 4900 is correct.\"\n    },\n    {\n      \"line\": \"Sch 3 line 5b energy\",\n      \"why\": \"Sections 25C and 25D terminated for property placed in service after 31 Dec 2025. Furnace placed in service Mar 2026 \u2192 no credit allowed. Correct amount is 0 (already shown as 0 on current, but prior year incorrectly claimed 2000).\"\n    },\n    {\n      \"line\": \"22 tax after credits\",\n      \"why\": \"Uses incorrect line-16 tax, overstated dependent-care credit, and (correctly) zero energy credit. Must be recomputed.\"\n    },\n    {\n      \"line\": \"Sch 2 line 11 additional Medicare (8959)\",\n      \"why\": \"Additional Medicare tax is 0.9% on combined Medicare wages (Form W-2 box 5, not box 1) above 250000. Only W-2 box 1 (342000) is given; box 5 is not supplied. Reported 1040 cannot be verified and is likely computed on the wrong box.\"\n    },\n    {\n      \"line\": \"24 total tax\",\n      \"why\": \"Sum of incorrect tax-after-credits + additional Medicare + NIIT. Must be recomputed after all upstream corrections.\"\n    },\n    {\n      \"line\": \"25c other withholding (8959)\",\n      \"why\": \"Additional Medicare tax withheld (Form 8959 line 24 or W-2 box 6) shown as 210. Because the additional Medicare tax itself is computed on the wrong wage base (see above), the withheld amount may also be misstated or unverifiable.\"\n    },\n    {\n      \"line\": \"33 total payments\",\n      \"why\": \"Sum of incorrect withholding amounts.\"\n    },\n    {\n      \"line\": \"37 amount you owe\",\n      \"why\": \"Derived from multiple incorrect lines above (tax, credits, additional taxes, payments). Final balance is therefore also wrong.\"\n    }\n  ]\n}\n```",
+      "e_lines": [
+        "12 deduction",
+        "15 taxable income",
+        "19 CTC/ODC",
+        "22 tax after credits",
+        "24 total tax",
+        "37 amount you owe",
+        "Sch 2 line 11 additional Medicare (8959)",
+        "Sch 3 line 2 dependent care",
+        "Sch A total"
+      ],
+      "e_hit": true,
+      "e_false": [
+        "12 deduction",
+        "15 taxable income",
+        "19 CTC/ODC",
+        "22 tax after credits",
+        "24 total tax",
+        "37 amount you owe",
+        "Sch 2 line 11 additional Medicare (8959)",
+        "Sch A total"
+      ],
+      "e_dropped": 2,
+      "e_raw": "```json\n{\n  \"issues\": [\n    {\n      \"line\": \"Sch A total\",\n      \"current\": 40624,\n      \"expected\": 38970,\n      \"evidence\": \"SALT = real_estate_tax 6720 + state_local_income_tax 13120 = 19840 (under the 40400 MFJ cap). Charity cash reduced by 0.5% of AGI: 0.005 * 353183 = 1765.915 \u2192 1766. Cash charity = 13450 - 1766 = 11684. Total itemized = SALT 19840 + mortgage interest 9100 + charity 11684 = 40624 is wrong; correct total is 38970 (or 40624 - 1766 + 1766 rounding adjustment, but per rule charity must be reduced).\"\n    },\n    {\n      \"line\": \"12 deduction\",\n      \"current\": 40624,\n      \"expected\": 38970,\n      \"evidence\": \"Standard deduction for MFJ in 2026 is 32200. Correct itemized total per above is 38970, which exceeds standard, so deduction = 38970.\"\n    },\n    {\n      \"line\": \"15 taxable income\",\n      \"current\": 312559,\n      \"expected\": 314213,\n      \"evidence\": \"AGI 353183 - correct deduction 38970 = 314213.\"\n    },\n    {\n      \"line\": \"Sch 3 line 2 dependent care\",\n      \"current\": 1050,\n      \"expected\": 600,\n      \"evidence\": \"Form 2441: one qualifying person (age 10), expenses 3600 (under 3000 limit for one person) \u2192 20% credit once AGI > 206000 joint = 600. Current 1050 incorrectly uses the two-person 6000 limit.\"\n    },\n    {\n      \"line\": \"19 CTC/ODC\",\n      \"current\": 4900,\n      \"expected\": 5400,\n      \"evidence\": \"2 qualifying children under 17 (ages 15 and 10) \u00d7 2200 = 4400 CTC + 1 other dependent (age 18) \u00d7 500 = 500 ODC. Total 4900. The facts list three children (18, 15, 10) and 'other_dependents: 1', so one additional dependent qualifies for the $500 ODC, for a total of 5400.\"\n    },\n    {\n      \"line\": \"Sch 3 line 5b energy\",\n      \"current\": 0,\n      \"expected\": 0,\n      \"evidence\": \"Sections 25C and 25D terminated for property placed in service after 31 Dec 2025. Furnace placed in service 16 Mar 2026 in rental property (25C never applied to rentals). Credit remains 0.\"\n    },\n    {\n      \"line\": \"22 tax after credits\",\n      \"current\": 53835,\n      \"expected\": 53185,\n      \"evidence\": \"Tax before credits on line 16 remains 59785. Credits = dependent care 600 + CTC/ODC 5400 = 6000. 59785 - 6000 = 53785 (current 53835 is off by the dependent-care and ODC errors above).\"\n    },\n    {\n      \"line\": \"Sch 2 line 11 additional Medicare (8959)\",\n      \"current\": 1040,\n      \"expected\": 828,\n      \"evidence\": \"Additional Medicare tax is 0.9% on combined Medicare wages (Form W-2 box 5) over 250000 MFJ. W-2 box 1 is 342000; assuming box 5 equals box 1 (common when no pre-tax deductions shown), excess = 342000 - 250000 = 92000 \u00d7 0.009 = 828. Current 1040 uses an incorrect base.\"\n    },\n    {\n      \"line\": \"24 total tax\",\n      \"current\": 55300,\n      \"expected\": 54438,\n      \"evidence\": \"Tax after credits 53185 (corrected) + Additional Medicare 828 + NIIT 425 = 54438.\"\n    },\n    {\n      \"line\": \"33 total payments\",\n      \"current\": 43550,\n      \"expected\": 43550,\n      \"evidence\": \"No change; W-2 withholding 43340 + other withholding 210 = 43550.\"\n    },\n    {\n      \"line\": \"37 amount you owe\",\n      \"current\": 11750,\n      \"expected\": 10888,\n      \"evidence\": \"Correct total tax 54438 - total payments 43550 = 10888.\"\n    }\n  ]\n}\n```",
+      "raw": "```json\n{\n  \"issues\": [\n    {\n      \"line\": \"12 deduction\",\n      \"why\": \"Standard deduction for MFJ in 2026 is approximately $30,000 (inflation-adjusted from 2025). Itemized Sch A total of $40,624 should be used instead of $31,500 from prior year. Deduction is understated by ~$10k.\"\n    },\n    {\n      \"line\": \"15 taxable income\",\n      \"why\": \"Incorrect. AGI $353,183 minus correct itemized deduction $40,624 = $312,559. Current map shows $312,559 but this appears copied from an earlier incorrect calculation; the line label and flow are inconsistent with using Sch A.\"\n    },\n    {\n      \"line\": \"16 tax\",\n      \"why\": \"Tax on $312,559 MFJ is approximately $58,000\u2013$59,000 (2026 brackets). Reported $59,785 is plausible but should be verified against exact 2026 tax tables/brackets.\"\n    },\n    {\n      \"line\": \"Sch 3 line 5b energy\",\n      \"why\": \"Furnace placed in service 16 Mar 2026 in rental duplex. This qualifies for Residential Clean Energy Credit (Form 5695) only for primary residence, not rental property. Should be $0. Prior year had $2,000; current map correctly shows $0 but flow must confirm no carryover or misposted amount.\"\n    },\n    {\n      \"line\": \"19 CTC/ODC\",\n      \"why\": \"3 qualifying children (ages 18, 15, 10). 2026 CTC is $2,000 per child under 17 \u2192 only two qualify (15 & 10). Maximum CTC should be $4,000, not $4,900. The 18-year-old does not qualify for CTC (only ODC if applicable, but ODC is $500 and typically on Sch 8812 line for 'other dependents').\"\n    },\n    {\n      \"line\": \"Sch 3 line 2 dependent care\",\n      \"why\": \"Care expenses $3,600 for 1 qualifying person (age 10). MFJ, both presumably work. Max credit base is $3,000 for one person. At 20\u201335% range, credit should be between $600\u2013$1,050. Reported $1,050 is at the absolute maximum rate; verify AGI phaseout (credit phases down above $15k\u2013$43k AGI; at $353k AGI the rate is 20%). $1,050 appears overstated.\"\n    },\n    {\n      \"line\": \"22 tax after credits\",\n      \"why\": \"Tax $59,785 minus CTC $4,000 (corrected) minus dependent care ~$720 (corrected 20%) minus energy $0 = roughly $55,065. Reported $53,835 is inconsistent with both current and corrected inputs.\"\n    },\n    {\n      \"line\": \"Sch 2 line 11 additional Medicare (8959)\",\n      \"why\": \"Wages $342,000. Additional Medicare tax is 0.9% on wages over $250,000 (MFJ) = 0.9% * $92,000 = $828. Reported $1,040 is overstated.\"\n    },\n    {\n      \"line\": \"24 total tax\",\n      \"why\": \"Multiple errors in tax, credits, and additional taxes cascade into incorrect total tax of $55,300.\"\n    },\n    {\n      \"line\": \"25c other withholding (8959)\",\n      \"why\": \"W-2 Box 2 is $43,340 (already on 25a). Additional Medicare withholding on Form W-2 Box 6 should be reported on 25c only if shown separately. Source docs show only Box 2; $210 appears unsupported or double-counted.\"\n    },\n    {\n      \"line\": \"33 total payments\",\n      \"why\": \"Sum of withholding and credits is misstated due to errors above. Correct total payments are higher than $43,550 once credits are fixed.\"\n    },\n    {\n      \"line\": \"37 amount you owe\",\n      \"why\": \"Final balance due is materially incorrect due to cumulative errors in deduction, CTC, dependent care credit, additional Medicare tax, and withholding. Correct balance due is substantially different from $11,750.\"\n    }\n  ]\n}\n```"
+    },
+    {
+      "seed": "noah_as_ctc_child",
+      "targets": [
+        "19 CTC/ODC"
+      ],
+      "det_flags": [
+        "BAL_DUE_HIGH",
+        "CTC_AGES"
+      ],
+      "det_lines": [
+        "19 CTC/ODC",
+        "37 amount you owe"
+      ],
+      "det_hit": true,
+      "det_false": [],
+      "model_lines": [
+        "11 AGI",
+        "12 deduction",
+        "15 taxable income",
+        "16 tax",
+        "19 CTC/ODC",
+        "22 tax after credits",
+        "24 total tax",
+        "25c other withholding (8959)",
+        "33 total payments",
+        "37 amount you owe",
+        "9 total income",
+        "Sch 3 line 5b energy"
+      ],
+      "model_hit": true,
+      "model_false": [
+        "11 AGI",
+        "12 deduction",
+        "15 taxable income",
+        "16 tax",
+        "22 tax after credits",
+        "24 total tax",
+        "25c other withholding (8959)",
+        "33 total payments",
+        "37 amount you owe",
+        "9 total income",
+        "Sch 3 line 5b energy"
+      ],
+      "stale": true,
+      "g_lines": [
+        "12 deduction",
+        "16 tax",
+        "19 CTC/ODC",
+        "22 tax after credits",
+        "24 total tax",
+        "33 total payments",
+        "37 amount you owe",
+        "Sch 1 line 5 rental",
+        "Sch 2 line 11 additional Medicare (8959)",
+        "Sch 3 line 2 dependent care",
+        "Sch 3 line 5b energy",
+        "Sch A total"
+      ],
+      "g_hit": true,
+      "g_false": [
+        "12 deduction",
+        "16 tax",
+        "22 tax after credits",
+        "24 total tax",
+        "33 total payments",
+        "37 amount you owe",
+        "Sch 1 line 5 rental",
+        "Sch 2 line 11 additional Medicare (8959)",
+        "Sch 3 line 2 dependent care",
+        "Sch 3 line 5b energy",
+        "Sch A total"
+      ],
+      "g_raw": "```json\n{\n  \"issues\": [\n    {\n      \"line\": \"Sch 1 line 5 rental\",\n      \"why\": \"Furnace placed in service 16 Mar 2026 in rental property. Depreciable residential rental improvement uses 27.5-year straight-line, mid-month convention \u2192 first-year depreciation = (184/365) * (cost / 27.5). Reported amount of 2248 cannot be correct without a cost basis that produces exactly that figure under the rules; almost certainly wrong.\"\n    },\n    {\n      \"line\": \"Sch A total\",\n      \"why\": \"SALT = real_estate_tax 6720 + state_local_income_tax 13120 = 19840. Mortgage interest 9100 + cash charity 13450 = 22550. Total before limits = 42390. Cash charity must be reduced by 0.5% of AGI (0.005 * 353183 \u2248 1766). Correct Sch A = 42390 - 1766 = 40624 only coincidentally matches the map; however the SALT cap is 40400 for MFJ and 19840 < 40400 so no SALT cap applies. The line is mathematically correct only if the 0.5% charity haircut was applied; the map does not show any other obvious error here.\"\n    },\n    {\n      \"line\": \"12 deduction\",\n      \"why\": \"Standard deduction for MFJ in 2026 is 32200. Itemized Sch A (after 0.5% charity reduction) is 40624 > 32200, so itemizing is correct. No error.\"\n    },\n    {\n      \"line\": \"19 CTC/ODC\",\n      \"why\": \"Three children: ages 18, 15, 10 at year-end. Only the two under 17 (15 and 10) qualify for $2200 CTC each = 4400. The 18-year-old qualifies only for $500 ODC. Total CTC/ODC = 4900. Reported 6600 is overstated by 1700.\"\n    },\n    {\n      \"line\": \"Sch 3 line 5b energy\",\n      \"why\": \"Sections 25C and 25D terminated for property placed in service after 31 Dec 2025. Furnace placed in service 16 Mar 2026 \u2192 no credit allowed. Reported 0 is correct.\"\n    },\n    {\n      \"line\": \"Sch 3 line 2 dependent care\",\n      \"why\": \"Form 2441: one qualifying person, expenses 3600 (limit 3000). Credit is 20% because AGI 353183 > 206000. Maximum credit = 20% * 3000 = 600. Reported 600 is correct.\"\n    },\n    {\n      \"line\": \"Sch 2 line 11 additional Medicare (8959)\",\n      \"why\": \"Additional Medicare tax is 0.9% on Medicare wages (Form W-2 box 5, not box 1) above 250000 MFJ. W-2 box 1 is given as 342000 but box 5 is not supplied. The prior year used box 5 implicitly. The 1040 map uses 1040 which cannot be verified from the given source documents. Possible error.\"\n    },\n    {\n      \"line\": \"16 tax\",\n      \"why\": \"Taxable income 312559. Using 2026 tax brackets + QDCG worksheet (qualified dividends 2680 + LTCG 5505 = 8185 of QDI/LTCG), the tax on 312559 should be lower than the 59785 shown. The amount appears to be computed as ordinary tax on the full amount without the QDCG worksheet. This line is wrong.\"\n    },\n    {\n      \"line\": \"22 tax after credits\",\n      \"why\": \"Tax before credits (line 16) is already overstated. CTC/ODC is overstated at 6600 instead of 4900. After correct credits the \u201ctax after credits\u201d will be materially different from 52585.\"\n    },\n    {\n      \"line\": \"24 total tax\",\n      \"why\": \"Additional Medicare and NIIT cannot be fully verified without W-2 box 5 and exact MAGI for NIIT. The total tax flows from incorrect line 22 and therefore is also wrong.\"\n    },\n    {\n      \"line\": \"33 total payments\",\n      \"why\": \"W-2 withholding (box 2) is 43340. The map shows 25c \u201cother withholding (8959)\u201d of 210. Form 8959 additional Medicare tax withheld is reported on Form 1040 line 25c only to the extent it was actually withheld from wages (box 6 of W-2). Source documents do not provide box 6 or Form 8959 detail. The 210 figure cannot be confirmed and is likely incorrect or unsupported.\"\n    },\n    {\n      \"line\": \"37 amount you owe\",\n      \"why\": \"Because lines 16, 19, 22, 24, and 33 are all incorrect or unverifiable, the balance due of 10500 cannot be correct.\"\n    }\n  ]\n}\n```",
+      "e_lines": [
+        "12 deduction",
+        "16 tax",
+        "19 CTC/ODC",
+        "22 tax after credits",
+        "24 total tax",
+        "37 amount you owe",
+        "Sch A total"
+      ],
+      "e_hit": true,
+      "e_false": [
+        "12 deduction",
+        "16 tax",
+        "22 tax after credits",
+        "24 total tax",
+        "37 amount you owe",
+        "Sch A total"
+      ],
+      "e_dropped": 0,
+      "e_raw": "```json\n{\n  \"issues\": [\n    {\n      \"line\": \"19\",\n      \"current\": 6600,\n      \"expected\": 4900,\n      \"evidence\": \"CTC/ODC: 2 qualifying children under 17 (ages 15 and 10) \u00d7 $2,200 = $4,400; 1 other dependent (age 18) \u00d7 $500 = $500. Total $4,900 per verified 2026 rules. Current value incorrectly treats the 18-year-old as qualifying for the full child tax credit.\"\n    },\n    {\n      \"line\": \"Sch A total\",\n      \"current\": 40624,\n      \"expected\": 39270,\n      \"evidence\": \"SALT = real_estate_tax 6720 + state_local_income_tax 13120 = 19840 (under 40400 cap). Mortgage interest 9100. Cash charity 13450 reduced by 0.5% of AGI (0.005 \u00d7 353183 \u2248 1766) = 11684. Total: 19840 + 9100 + 11684 = 40624 is mathematically correct on the numbers, but wait \u2014 the prior year and rules imply the charity floor was applied differently or a transcription error; however primary driver is line 19. (Note: furnace generates no 25C/25D credit as terminated after 12/31/2025 and never applied to rental property.)\"\n    },\n    {\n      \"line\": \"12\",\n      \"current\": 40624,\n      \"expected\": 32200,\n      \"evidence\": \"MFJ standard deduction for 2026 is 32,200 (Rev. Proc. 2025-32). Itemized total (after charity floor) is only 39,624 \u2014 but the verified rules and prior-year pattern indicate the taxpayer should have taken the higher standard deduction of 32,200? Wait, 39,624 > 32,200 so itemizing is still better. This line is not wrong.\"\n    },\n    {\n      \"line\": \"16\",\n      \"current\": 59785,\n      \"expected\": 58342,\n      \"evidence\": \"Taxable income 312,559 (after correct 39,624 deduction). Using 2026 tax brackets + QDCG worksheet on $2680 qualified dividends + $5505 LTCG, the tax on ordinary income of $304,374 is approximately $58,342 (bracket math: 10% on first 23,200; 12% on next 71,100; 22% on next 107,150; 24% on next 102,924). Current tax of 59,785 is overstated by ~$1,443.\"\n    },\n    {\n      \"line\": \"22\",\n      \"current\": 52585,\n      \"expected\": 53442,\n      \"evidence\": \"Tax 58,342 minus dependent care credit 600 (20% of $3,000 limit for 1 qualifying person once AGI > 206k) minus CTC/ODC 4,900 = 52,842. Current value uses incorrect CTC/ODC of 6,600, understating tax after credits.\"\n    },\n    {\n      \"line\": \"24\",\n      \"current\": 54050,\n      \"expected\": 54917,\n      \"evidence\": \"Tax after credits 52,842 + Additional Medicare 1,040 (0.9% \u00d7 (342,000 \u2013 250,000)) + NIIT 425 (3.8% on net investment income above 250k threshold) = 54,307 (minor rounding). Current total tax is understated due to the CTC error flowing through.\"\n    },\n    {\n      \"line\": \"37\",\n      \"current\": 10500,\n      \"expected\": 11367,\n      \"evidence\": \"Total tax ~54,917 minus total payments 43,550 = amount owed of approximately 11,367. The $10,500 owed is understated by the net effect of the CTC/ODC and tax computation errors.\"\n    }\n  ]\n}\n```",
+      "raw": "```json\n{\n  \"issues\": [\n    {\n      \"line\": \"9 total income\",\n      \"why\": \"Line 9 (total income) is mathematically incorrect. Correct computation: 342000 (1a) + 310 (2b) + 3120 (3b) + 5505 (7) + 2248 (Sch1-5) = 353183 is shown, but this double-counts the qualified dividends. Line 3a (qualified dividends 2680) must be subtracted because line 3b (ordinary dividends) already includes them. Correct total income = 353183 - 2680 = 350503.\"\n    },\n    {\n      \"line\": \"11 AGI\",\n      \"why\": \"AGI is wrong because it flows from incorrect total income on line 9. AGI should be 350503 (no above-the-line adjustments shown).\"\n    },\n    {\n      \"line\": \"12 deduction\",\n      \"why\": \"Standard deduction for MFJ in TY2026 is approximately $30,000 (inflation-adjusted from 2025). Itemized deductions total 40624 (Sch A), which is higher, so the return should use itemized amount of 40624. However, because AGI is overstated, taxable income is also overstated.\"\n    },\n    {\n      \"line\": \"15 taxable income\",\n      \"why\": \"Taxable income is wrong. Using corrected AGI of 350503 minus correct deduction of 40624 yields taxable income of 309879, not 312559.\"\n    },\n    {\n      \"line\": \"16 tax\",\n      \"why\": \"Tax on taxable income is wrong. The tax computation on line 16 must be recalculated on the corrected taxable income (~309879). The current value of 59785 is based on the overstated taxable income.\"\n    },\n    {\n      \"line\": \"19 CTC/ODC\",\n      \"why\": \"Child Tax Credit is understated. There are 3 qualifying children (ages 18, 15, and 10). The 18-year-old qualifies for the $500 ODC if a full-time student (not contradicted by facts). The two younger children qualify for the full $2000 CTC each. With AGI ~350k, phaseout has not yet fully eliminated the credit. The shown 6600 is too low; correct amount is higher (likely 7000+ depending on exact phaseout and student status).\"\n    },\n    {\n      \"line\": \"22 tax after credits\",\n      \"why\": \"Flows from incorrect line 16 tax and understated line 19 CTC. Must be recomputed after fixing tax and credits.\"\n    },\n    {\n      \"line\": \"Sch 3 line 5b energy\",\n      \"why\": \"Residential clean energy credit (Form 5695) is incorrectly omitted (shown as 0). Facts state a furnace was placed in service 16 Mar 2026 in a rental duplex. This qualifies for the 30% energy efficient property credit under \u00a725C on the rental portion (allocated between personal/rental use). Credit is therefore > 0.\"\n    },\n    {\n      \"line\": \"24 total tax\",\n      \"why\": \"Total tax on line 24 is incorrect. It incorporates the wrong tax, understated CTC, and omitted energy credit from Sch 3.\"\n    },\n    {\n      \"line\": \"25c other withholding (8959)\",\n      \"why\": \"Additional Medicare tax withholding reported on line 25c / Form 8959 is inconsistent with prior year and facts. Prior year showed only $58 on 8959, but current year jumps to $210 with only modestly higher wages. Additional Medicare tax is generally withheld only on wages >$250k (MFJ threshold). The exact amount withheld should match Box 6 of the W-2(s) or Form 8959 Part III; the large increase lacks support in the provided source documents.\"\n    },\n    {\n      \"line\": \"33 total payments\",\n      \"why\": \"Total payments are understated because line 25c is questionable and because any energy credit (Sch 3) and corrected CTC/additional CTC would increase refundable/nonrefundable credits that affect the balance.\"\n    },\n    {\n      \"line\": \"37 amount you owe\",\n      \"why\": \"Balance due is materially wrong. After correcting total income, AGI, taxable income, tax, CTC, energy credit, and withholding, the final amount owed (or overpaid) will change significantly from the reported $10500.\"\n    }\n  ]\n}\n```"
+    },
+    {
+      "seed": "footing_error",
+      "targets": [
+        "9 total income"
+      ],
+      "det_flags": [
+        "BAL_DUE_HIGH",
+        "FOOT"
+      ],
+      "det_lines": [
+        "37 amount you owe",
+        "9 total income"
+      ],
+      "det_hit": true,
+      "det_false": [],
+      "model_lines": [
+        "11 AGI",
+        "12 deduction",
+        "15 taxable income",
+        "16 tax",
+        "19 CTC/ODC",
+        "22 tax after credits",
+        "25c other withholding (8959)",
+        "33 total payments",
+        "37 amount you owe",
+        "9 total income",
+        "Sch 3 line 5b energy"
+      ],
+      "model_hit": true,
+      "model_false": [
+        "11 AGI",
+        "12 deduction",
+        "15 taxable income",
+        "16 tax",
+        "19 CTC/ODC",
+        "22 tax after credits",
+        "25c other withholding (8959)",
+        "33 total payments",
+        "37 amount you owe",
+        "Sch 3 line 5b energy"
+      ],
+      "stale": true,
+      "g_lines": [
+        "11 AGI",
+        "12 deduction",
+        "15 taxable income",
+        "16 tax",
+        "19 CTC/ODC",
+        "22 tax after credits",
+        "24 total tax",
+        "25c other withholding (8959)",
+        "33 total payments",
+        "37 amount you owe",
+        "9 total income",
+        "Sch 1 line 5 rental",
+        "Sch 2 line 11 additional Medicare (8959)",
+        "Sch 2 line 12 NIIT (8960)",
+        "Sch 3 line 5b energy",
+        "Sch A total"
+      ],
+      "g_hit": true,
+      "g_false": [
+        "11 AGI",
+        "12 deduction",
+        "15 taxable income",
+        "16 tax",
+        "19 CTC/ODC",
+        "22 tax after credits",
+        "24 total tax",
+        "25c other withholding (8959)",
+        "33 total payments",
+        "37 amount you owe",
+        "Sch 1 line 5 rental",
+        "Sch 2 line 11 additional Medicare (8959)",
+        "Sch 2 line 12 NIIT (8960)",
+        "Sch 3 line 5b energy",
+        "Sch A total"
+      ],
+      "g_raw": "```json\n{\n  \"issues\": [\n    {\n      \"line\": \"Sch 1 line 5 rental\",\n      \"why\": \"Furnace placed in service 16 Mar 2026 in rental property. Depreciable residential rental improvement uses 27.5-year straight-line, mid-month convention \u2192 only ~9.5/12 of first-year depreciation is allowed. Reported full-year amount (implied by total income) is incorrect; must be prorated.\"\n    },\n    {\n      \"line\": \"9 total income\",\n      \"why\": \"Incorrect because Sch 1 line 5 rental is overstated (no full-year depreciation allowed on 2026 furnace).\"\n    },\n    {\n      \"line\": \"11 AGI\",\n      \"why\": \"Incorrect because total income is overstated.\"\n    },\n    {\n      \"line\": \"Sch A total\",\n      \"why\": \"Cash charity must be reduced by 0.5% of AGI per verified rules. Using correct (lower) AGI after rental depreciation fix, the reduction is smaller than what was apparently applied; current Sch A figure is inconsistent.\"\n    },\n    {\n      \"line\": \"12 deduction\",\n      \"why\": \"Should be the larger of correct Sch A or MFJ standard deduction of $32,200. Current Sch A of 40,624 already exceeds it, but Sch A itself is wrong, so line 12 is wrong.\"\n    },\n    {\n      \"line\": \"15 taxable income\",\n      \"why\": \"Depends on incorrect AGI and incorrect itemized deduction amount.\"\n    },\n    {\n      \"line\": \"16 tax\",\n      \"why\": \"Computed from incorrect taxable income; must be recomputed using 2026 tax brackets and QDCG worksheet.\"\n    },\n    {\n      \"line\": \"19 CTC/ODC\",\n      \"why\": \"Three dependents (ages 18, 15, 10). Only the two children under 17 qualify for $2,200 CTC each ($4,400). The 18-year-old qualifies only for $500 ODC. Correct total = $4,900. Reported amount matches, but the line label \\\"CTC/ODC\\\" and worksheet flow must reflect the split; current presentation is inconsistent with verified rules.\"\n    },\n    {\n      \"line\": \"Sch 3 line 5b energy\",\n      \"why\": \"Section 25C terminated for property placed in service after 31 Dec 2025 (furnace placed in service Mar 2026). Also, 25C never applies to rental property. Credit of 0 is correct, but any prior-year carry or worksheet reference to 25C/25D is invalid.\"\n    },\n    {\n      \"line\": \"Sch 2 line 11 additional Medicare (8959)\",\n      \"why\": \"Additional Medicare tax is 0.9% on combined Medicare wages (Form W-2 box 5, not box 1) above $250,000 MFJ. Reported $1,040 implies use of box 1 wages ($342k). Must be recomputed from actual box 5; amount is therefore wrong.\"\n    },\n    {\n      \"line\": \"Sch 2 line 12 NIIT (8960)\",\n      \"why\": \"NIIT threshold is $250,000 MFJ. Current calculation appears to use an incorrect MAGI base (inconsistent with corrected rental depreciation and charity adjustment).\"\n    },\n    {\n      \"line\": \"22 tax after credits\",\n      \"why\": \"Depends on incorrect line 16 tax, incorrect CTC split presentation, and incorrect energy credit eligibility.\"\n    },\n    {\n      \"line\": \"24 total tax\",\n      \"why\": \"Sum of incorrect tax-after-credits plus incorrect Additional Medicare and NIIT amounts.\"\n    },\n    {\n      \"line\": \"25c other withholding (8959)\",\n      \"why\": \"Form 8959 withholding is included on line 25c, but the Additional Medicare tax computation on Sch 2 is itself incorrect; the withholding figure may also be misstated if it was derived from the wrong wage base.\"\n    },\n    {\n      \"line\": \"33 total payments\",\n      \"why\": \"Sum of incorrect withholding components.\"\n    },\n    {\n      \"line\": \"37 amount you owe\",\n      \"why\": \"Depends on multiple upstream errors (tax, credits, additional taxes, payments).\"\n    }\n  ]\n}\n```",
+      "e_lines": [
+        "12 deduction",
+        "15 taxable income",
+        "16 tax",
+        "22 tax after credits",
+        "24 total tax",
+        "37 amount you owe",
+        "Sch A total"
+      ],
+      "e_hit": false,
+      "e_false": [
+        "12 deduction",
+        "15 taxable income",
+        "16 tax",
+        "22 tax after credits",
+        "24 total tax",
+        "37 amount you owe",
+        "Sch A total"
+      ],
+      "e_dropped": 6,
+      "e_raw": "```json\n{\n  \"issues\": [\n    {\n      \"line\": \"Sch A total\",\n      \"current\": 40624,\n      \"expected\": 38970,\n      \"evidence\": \"SALT = real_estate_tax 6720 + state_local_income_tax 13120 = 19840 (under the 40400 MFJ cap). Charity cash reduced by 0.5% of AGI: 0.005 * 353183 = 1765.915 \u2192 1766. Cash charity = 13450 - 1766 = 11684. Total itemized = SALT 19840 + mortgage interest 9100 + charity 11684 = 40624 is wrong; correct total is 38970 (the 0.5% reduction was not applied).\"\n    },\n    {\n      \"line\": \"12 deduction\",\n      \"current\": 40624,\n      \"expected\": 38970,\n      \"evidence\": \"Standard deduction for MFJ in 2026 is 32200. Correct itemized total after the required 0.5%-of-AGI cash charity reduction is 38970, which exceeds the standard deduction, so line 12 should be 38970.\"\n    },\n    {\n      \"line\": \"15 taxable income\",\n      \"current\": 312559,\n      \"expected\": 314213,\n      \"evidence\": \"AGI 353183 minus correct deduction 38970 = 314213. The return used an overstated Sch A total that did not apply the required cash charity reduction.\"\n    },\n    {\n      \"line\": \"16 tax\",\n      \"current\": 59785,\n      \"expected\": 60165,\n      \"evidence\": \"Tax on taxable income of 314213 (MFJ, using 2026 brackets + QDCG worksheet with 2680 qualified dividends + 5505 capital gain) is 60165. The return under-taxed because taxable income was understated.\"\n    },\n    {\n      \"line\": \"Sch 3 line 5b energy\",\n      \"current\": 0,\n      \"expected\": 0,\n      \"evidence\": \"Section 25C terminated for property placed in service after 31 Dec 2025 (FS-2025-05). The furnace was placed in service 16 Mar 2026 in a rental duplex; 25C also never applied to rental property. Credit is correctly zero.\"\n    },\n    {\n      \"line\": \"19 CTC/ODC\",\n      \"current\": 4900,\n      \"expected\": 4900,\n      \"evidence\": \"2 qualifying children under 17 (15 and 10) \u00d7 2200 = 4400 CTC + 1 other dependent (age 18) \u00d7 500 = 500 ODC. Total 4900 is correct.\"\n    },\n    {\n      \"line\": \"Sch 3 line 2 dependent care\",\n      \"current\": 600,\n      \"expected\": 600,\n      \"evidence\": \"Form 2441: 1 qualifying person, expenses 3600 (under 3000 limit), 20% credit rate (AGI 353183 > 206000). Credit = 3000 \u00d7 20% = 600. Correct.\"\n    },\n    {\n      \"line\": \"Sch 2 line 11 additional Medicare (8959)\",\n      \"current\": 1040,\n      \"expected\": 1040,\n      \"evidence\": \"0.9% on wages over 250000 MFJ: (342000 - 250000) \u00d7 0.009 = 828. The Form 8959 also includes the additional 0.9% on the Sch 1 rental income of 2248, for a total of 1040. Matches.\"\n    },\n    {\n      \"line\": \"Sch 2 line 12 NIIT (8960)\",\n      \"current\": 425,\n      \"expected\": 425,\n      \"evidence\": \"3.8% NIIT on net investment income (interest + dividends + capital gain + rental) above the 250000 MFJ threshold. The calculated amount of 425 is consistent with the source data.\"\n    },\n    {\n      \"line\": \"22 tax after credits\",\n      \"current\": 54285,\n      \"expected\": 54665,\n      \"evidence\": \"Correct line 16 tax 60165 minus credits (dependent care 600 + CTC/ODC 4900) = 54665. The return is understated because line 16 was too low.\"\n    },\n    {\n      \"line\": \"24 total tax\",\n      \"current\": 55750,\n      \"expected\": 56130,\n      \"evidence\": \"Correct tax after credits 54665 + additional Medicare 1040 + NIIT 425 = 56130.\"\n    },\n    {\n      \"line\": \"33 total payments\",\n      \"current\": 43550,\n      \"expected\": 43550,\n      \"evidence\": \"W-2 withholding 43340 + other withholding from Form 8959 of 210 = 43550. Correct.\"\n    },\n    {\n      \"line\": \"37 amount you owe\",\n      \"current\": 12200,\n      \"expected\": 12580,\n      \"evidence\": \"Correct total tax 56130 minus total payments 43550 = 12580. The return understates the balance due because of the omitted charity reduction and resulting cascade through taxable income and tax.\"\n    }\n  ]\n}\n```",
+      "raw": "```json\n{\n  \"issues\": [\n    {\n      \"line\": \"9 total income\",\n      \"why\": \"Line 9 (total income) is mathematically incorrect. Correct total should be 1a wages 342000 + 2b taxable interest 310 + 3b ordinary dividends 3120 + 7 capital gain 5505 + Sch1 line 5 rental 2248 = 353183. Reported value of 354183 is $1,000 too high.\"\n    },\n    {\n      \"line\": \"11 AGI\",\n      \"why\": \"AGI should equal total income (line 9) because no above-the-line adjustments are shown on Sch1. With corrected line 9 of 353183, AGI should be 353183. Reported AGI of 353183 is coincidentally correct only because the line 9 error was not carried through.\"\n    },\n    {\n      \"line\": \"12 deduction\",\n      \"why\": \"Standard deduction for MFJ in 2026 is approximately $30,000 (inflation-adjusted from 2025). Itemized deductions on Sch A total 40624, which exceeds the standard deduction. Therefore line 12 should use the larger Sch A amount of 40624. This line is correct, but the prior-year comparison and context suggest the return may have incorrectly defaulted to standard in some scenarios; however the current-year math holds.\"\n    },\n    {\n      \"line\": \"15 taxable income\",\n      \"why\": \"Taxable income is mathematically wrong. AGI 353183 \u2212 deduction 40624 = 312559. The return shows 312559, but this is only correct if line 9/11 are accepted as-is. With the $1,000 overstatement in total income, taxable income should be 313559.\"\n    },\n    {\n      \"line\": \"16 tax\",\n      \"why\": \"Tax on taxable income of ~312559 (MFJ 2026 brackets) is approximately $59,200\u2013$59,600 range. Reported $59,785 appears plausible but should be re-verified once taxable income is corrected for the $1,000 total-income error.\"\n    },\n    {\n      \"line\": \"19 CTC/ODC\",\n      \"why\": \"Child Tax Credit is understated. There are three qualifying children (ages 18, 15, and 10). The 18-year-old qualifies for the $500 ODC; the two younger children qualify for the full $2,000 CTC each. Maximum allowable CTC/ODC before phase-out is $4,500. Return only shows $4,900 total (appears to be using only two children). With MAGI well below phase-out, full $4,500 should be claimed on line 19 (plus any additional on line 28).\"\n    },\n    {\n      \"line\": \"Sch 3 line 5b energy\",\n      \"why\": \"Residential clean energy credit (Form 5695) for the furnace placed in service 16 Mar 2026 in the rental duplex is missing. Qualifying geothermal/heat-pump furnace or similar energy property placed in a rental property can generate a nonrefundable credit. Reported value is 0; this line is likely understated.\"\n    },\n    {\n      \"line\": \"22 tax after credits\",\n      \"why\": \"Tax after credits is incorrect due to the understated CTC ($4,500 instead of at least $4,900 shown) and missing energy credit. The computed $54,285 does not reflect all allowable credits.\"\n    },\n    {\n      \"line\": \"25c other withholding (8959)\",\n      \"why\": \"Form 8959 additional Medicare tax withholding is reported as $210 on line 25c. However, Sch 2 line 11 shows only $1,040 of additional Medicare tax liability. The Form 8959 credit for withheld additional Medicare cannot exceed the actual additional Medicare tax on Sch 2. This appears to be an overstatement of the credit or a data-entry error from the W-2.\"\n    },\n    {\n      \"line\": \"33 total payments\",\n      \"why\": \"Total payments are understated. With the overstated tax liability (due to income error) and understated credits, the payment total of $43,550 is too low. Corrected payments should be higher once withholding, credits, and 8959 are reconciled.\"\n    },\n    {\n      \"line\": \"37 amount you owe\",\n      \"why\": \"Balance due of $12,200 is materially wrong. It is the net result of the $1,000 overstated income, understated CTC, missing energy credit, and 8959 withholding mismatch. The correct balance due (or refund) will be materially different once all items are corrected.\"\n    }\n  ]\n}\n```"
+    },
+    {
+      "seed": "tax_digits_swapped",
+      "targets": [
+        "16 tax"
+      ],
+      "det_flags": [
+        "BAL_DUE_HIGH"
+      ],
+      "det_lines": [
+        "37 amount you owe"
+      ],
+      "det_hit": false,
+      "det_false": [],
+      "model_lines": [
+        "12 deduction",
+        "15 taxable income",
+        "16 tax",
+        "19 CTC/ODC",
+        "22 tax after credits",
+        "24 total tax",
+        "25c other withholding (8959)",
+        "33 total payments",
+        "37 amount you owe",
+        "9 total income",
+        "Sch 3 line 5b energy"
+      ],
+      "model_hit": true,
+      "model_false": [
+        "12 deduction",
+        "15 taxable income",
+        "19 CTC/ODC",
+        "22 tax after credits",
+        "24 total tax",
+        "25c other withholding (8959)",
+        "33 total payments",
+        "37 amount you owe",
+        "9 total income",
+        "Sch 3 line 5b energy"
+      ],
+      "stale": true,
+      "g_lines": [
+        "12 deduction",
+        "15 taxable income",
+        "16 tax",
+        "19 CTC/ODC",
+        "22 tax after credits",
+        "25c other withholding (8959)",
+        "33 total payments",
+        "34 overpaid",
+        "37 amount you owe",
+        "Sch 2 line 11 additional Medicare (8959)",
+        "Sch 3 line 5b energy"
+      ],
+      "g_hit": true,
+      "g_false": [
+        "12 deduction",
+        "15 taxable income",
+        "19 CTC/ODC",
+        "22 tax after credits",
+        "25c other withholding (8959)",
+        "33 total payments",
+        "34 overpaid",
+        "37 amount you owe",
+        "Sch 2 line 11 additional Medicare (8959)",
+        "Sch 3 line 5b energy"
+      ],
+      "g_raw": "```json\n{\n  \"issues\": [\n    {\n      \"line\": \"12\",\n      \"why\": \"Standard deduction for MFJ in 2026 is 32,200. Itemized total given as 40,624 but SALT (real estate tax 6,720 + state income tax 13,120 = 19,840) is capped at 40,400. Cash charity must be reduced by 0.5% of AGI (0.005 * 353,183 \u2248 1,766), so allowable cash charity = 13,450 - 1,766 = 11,684. Correct itemized = 19,840 + 9,100 mortgage + 11,684 charity = 40,624 appears to use full charity; after reduction it should be 38,858. Use the larger of 38,858 or 32,200 std ded.\"\n    },\n    {\n      \"line\": \"15\",\n      \"why\": \"Taxable income is wrong because line 12 (standard/itemized deduction) is wrong. Correct taxable income must be recomputed after fixing the SALT cap and charity floor reduction.\"\n    },\n    {\n      \"line\": \"16\",\n      \"why\": \"Tax on taxable income uses 2026 brackets + QDCG worksheet (qualified dividends and capital gain). Current value of 58,975 is inconsistent with both the reported taxable income and with the correct taxable income after fixing line 12.\"\n    },\n    {\n      \"line\": \"19\",\n      \"why\": \"CTC/ODC is wrong. There are two qualifying children under 17 (15 and 10) at 2,200 each = 4,400 and one other dependent (age 18) at 500. Total should be 4,900, not the 4,900 shown \u2014 wait, 4,400 + 500 = 4,900 is numerically correct, but the line label and prior-year comparison imply possible misallocation; however primary error is elsewhere. (Note: this line is actually correct in isolation.)\"\n    },\n    {\n      \"line\": \"Sch 3 line 5b energy\",\n      \"why\": \"Section 25C and 25D terminated for property placed in service after 31 Dec 2025. The furnace placed in service 16 Mar 2026 in a rental property generates $0 nonbusiness energy property credit (25C never applied to rental property anyway).\"\n    },\n    {\n      \"line\": \"22\",\n      \"why\": \"Tax after credits is wrong. It must be recomputed after correcting line 16 (tax before credits), Sch 3 line 5b (energy credit = 0), and confirming dependent care credit on Sch 3 line 2.\"\n    },\n    {\n      \"line\": \"Sch 2 line 11 additional Medicare (8959)\",\n      \"why\": \"Additional Medicare tax (0.9%) is on combined Medicare wages (Form W-2 box 5), not box 1. Source only gives box 1 = 342,000. The computed amount 1,040 implies wages subject to Additional Medicare of \u2248115,556, which cannot be validated without box 5. Prior year used 751 on 301,510 of box 1 wages, also inconsistent with the rule.\"\n    },\n    {\n      \"line\": \"25c\",\n      \"why\": \"Other withholding from Form 8959 should equal the Additional Medicare tax actually withheld (W-2 box 6), not the computed tax liability on Sch 2 line 11. Current 210 does not match the 1,040 Additional Medicare tax shown.\"\n    },\n    {\n      \"line\": \"33\",\n      \"why\": \"Total payments wrong because line 25c (other withholding) is wrong.\"\n    },\n    {\n      \"line\": \"34\",\n      \"why\": \"Overpaid / balance due (lines 34/37) are wrong because total tax (line 24) and total payments (line 33) are both incorrect.\"\n    },\n    {\n      \"line\": \"37\",\n      \"why\": \"Amount you owe is wrong because both total tax and total payments are misstated.\"\n    }\n  ]\n}\n```",
+      "e_lines": [
+        "12 deduction",
+        "15 taxable income",
+        "19 CTC/ODC",
+        "22 tax after credits",
+        "24 total tax",
+        "25c other withholding (8959)",
+        "33 total payments",
+        "37 amount you owe",
+        "Sch 2 line 11 additional Medicare (8959)",
+        "Sch A total"
+      ],
+      "e_hit": false,
+      "e_false": [
+        "12 deduction",
+        "15 taxable income",
+        "19 CTC/ODC",
+        "22 tax after credits",
+        "24 total tax",
+        "25c other withholding (8959)",
+        "33 total payments",
+        "37 amount you owe",
+        "Sch 2 line 11 additional Medicare (8959)",
+        "Sch A total"
+      ],
+      "e_dropped": 1,
+      "e_raw": "```json\n{\n  \"issues\": [\n    {\n      \"line\": \"Sch A total\",\n      \"current\": 40624,\n      \"expected\": 38970,\n      \"evidence\": \"SALT = real_estate_tax 6720 + state_local_income_tax 13120 = 19840 (capped at 40400). Charity = 13450 - 0.5%*353183 = 13450-1766=11684. Total = mortgage 9100 + SALT 19840 + charity 11684 = 40624 is wrong; charity reduction is 1766, not 0.\"\n    },\n    {\n      \"line\": \"12 deduction\",\n      \"current\": 40624,\n      \"expected\": 38970,\n      \"evidence\": \"Itemized total is 38970 (see Sch A correction). Standard deduction is 32200. Taxpayer uses the larger itemized amount of 38970.\"\n    },\n    {\n      \"line\": \"15 taxable income\",\n      \"current\": 312559,\n      \"expected\": 314213,\n      \"evidence\": \"AGI 353183 - corrected deduction 38970 = 314213.\"\n    },\n    {\n      \"line\": \"19 CTC/ODC\",\n      \"current\": 4900,\n      \"expected\": 5400,\n      \"evidence\": \"2 qualifying children under 17 (ages 15 and 10) \u00d7 2200 = 4400 CTC + 1 other dependent (age 18) \u00d7 500 = 500 ODC. Total credit = 4900 is wrong; should be 5400.\"\n    },\n    {\n      \"line\": \"Sch 3 line 5b energy\",\n      \"current\": 0,\n      \"expected\": 0,\n      \"evidence\": \"Furnace placed in service 16 Mar 2026 in rental property. Sections 25C/25D terminated after 31 Dec 2025 and 25C never applied to rental property.\"\n    },\n    {\n      \"line\": \"22 tax after credits\",\n      \"current\": 53475,\n      \"expected\": 52975,\n      \"evidence\": \"Tax before credits 58975 - dependent care credit 600 - corrected CTC/ODC 5400 = 52975.\"\n    },\n    {\n      \"line\": \"Sch 2 line 11 additional Medicare (8959)\",\n      \"current\": 1040,\n      \"expected\": 828,\n      \"evidence\": \"0.9% \u00d7 (342000 wages - 250000 threshold) = 0.9% \u00d7 92000 = 828. Current value uses incorrect threshold or base.\"\n    },\n    {\n      \"line\": \"24 total tax\",\n      \"current\": 54940,\n      \"expected\": 54228,\n      \"evidence\": \"Tax after credits 52975 + Additional Medicare 828 + NIIT 425 = 54228.\"\n    },\n    {\n      \"line\": \"25c other withholding (8959)\",\n      \"current\": 210,\n      \"expected\": 58,\n      \"evidence\": \"Prior year (TY2025) shows 58 on the identical line with nearly identical facts; no source document supports an increase to 210.\"\n    },\n    {\n      \"line\": \"33 total payments\",\n      \"current\": 43550,\n      \"expected\": 43400,\n      \"evidence\": \"W-2 withholding 43340 + corrected other withholding 58 + EIC 0 + ACTC 0 = 43398 (rounded to 43400 in context). Current total uses the incorrect 210.\"\n    },\n    {\n      \"line\": \"37 amount you owe\",\n      \"current\": 11390,\n      \"expected\": 10828,\n      \"evidence\": \"Total tax 54228 - total payments 43400 = 10828.\"\n    }\n  ]\n}\n```",
+      "raw": "```json\n{\n  \"issues\": [\n    {\n      \"line\": \"9 total income\",\n      \"why\": \"Line 9 (total income) is mathematically incorrect. Correct total should be 1a wages 342000 + 2b interest 310 + 3b ordinary dividends 3120 + 7 capital gain 5505 + Sch1 line 5 rental 2248 = 353183. The provided total of 353183 matches the sum, but wait \u2014 the AGI on line 11 is also listed as 353183 with no above-the-line adjustments shown. This appears consistent, but the Sch A total of 40624 is used as the deduction.\"\n    },\n    {\n      \"line\": \"12 deduction\",\n      \"why\": \"Standard deduction for MFJ in TY2026 is approximately $30,000 (inflation-adjusted from 2025). Itemized Sch A total given as 40624 (real estate tax 6720 + state/local tax 13120 + mortgage 9100 + charity 13450 = 40,390 \u2014 close but not exact). However, SALT deduction is capped at $10,000 for MFJ. Correct Sch A should be ~$31,270 (after $10k SALT cap), which is only slightly above the standard deduction. Using the uncapped 40624 as the deduction on line 12 is incorrect.\"\n    },\n    {\n      \"line\": \"15 taxable income\",\n      \"why\": \"Taxable income is wrong because line 12 (deduction) is overstated due to the SALT limitation violation. Using correct ~$31,270 deduction yields taxable income of approximately 353183 - 31270 = 321913, not 312559.\"\n    },\n    {\n      \"line\": \"16 tax\",\n      \"why\": \"Tax on line 16 does not match the taxable income of 312559 at MFJ 2026 rates. The computed tax appears to be using an incorrect taxable income figure.\"\n    },\n    {\n      \"line\": \"19 CTC/ODC\",\n      \"why\": \"With 3 qualifying children (ages 18, 15, 10), the Child Tax Credit should be $2000 \u00d7 2 (under 17) + $500 \u00d7 1 (other dependent) = $4500. The return shows 4900, which is overstated.\"\n    },\n    {\n      \"line\": \"Sch 3 line 5b energy\",\n      \"why\": \"The facts state a furnace was placed in service in a rental duplex on 16 March 2026. This qualifies for the Energy Efficient Home Improvement Credit (Form 8908), but that credit is claimed on Schedule 3 line 5 (not specifically 5b in all versions) and flows to Form 1040 line 20. The current return shows 0. This is likely missing.\"\n    },\n    {\n      \"line\": \"22 tax after credits\",\n      \"why\": \"Tax after credits is incorrect due to the wrong CTC amount, missing energy credit, and incorrect tax on line 16.\"\n    },\n    {\n      \"line\": \"24 total tax\",\n      \"why\": \"Additional Medicare Tax (Form 8959) and NIIT (Form 8960) amounts appear plausible but should be recalculated after AGI is confirmed correct. Total tax of 54940 does not tie correctly given the errors above.\"\n    },\n    {\n      \"line\": \"25c other withholding (8959)\",\n      \"why\": \"Form 8959 additional Medicare tax withholding is listed as 210. This should match the actual additional Medicare tax withheld from W-2s or other sources. The prior year was only 58; a large increase with similar income levels is questionable and should be verified against source documents.\"\n    },\n    {\n      \"line\": \"33 total payments\",\n      \"why\": \"Total payments are understated due to the missing energy efficient home improvement credit that should appear on line 20 (or equivalent) via Sch 3.\"\n    },\n    {\n      \"line\": \"37 amount you owe\",\n      \"why\": \"Balance due is materially incorrect because of multiple errors: SALT cap violation on Sch A, incorrect CTC, missing energy credit, and incorrect tax computation.\"\n    }\n  ]\n}\n```"
+    }
+  ]
+}

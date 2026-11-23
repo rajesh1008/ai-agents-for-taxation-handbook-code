@@ -1,0 +1,132 @@
+{
+ "sizes": {
+  "ashgrove51": 51,
+  "boundary": 185,
+  "targeted": 132
+ },
+ "per_mutant": {
+  "single_10pct_edge_plus1": {
+   "ashgrove51": 10,
+   "boundary": 7,
+   "targeted": 10
+  },
+  "mfj_22pct_edge_plus1": {
+   "ashgrove51": 0,
+   "boundary": 2,
+   "targeted": 10
+  },
+  "hoh_35pct_edge_minus1": {
+   "ashgrove51": 0,
+   "boundary": 0,
+   "targeted": 1
+  },
+  "mfs_top_copied_from_single": {
+   "ashgrove51": 0,
+   "boundary": 0,
+   "targeted": 3
+  },
+  "qss_uses_single_brackets": {
+   "ashgrove51": 2,
+   "boundary": 33,
+   "targeted": 25
+  },
+  "tax_table_at_100000": {
+   "ashgrove51": 0,
+   "boundary": 5,
+   "targeted": 0
+  },
+  "tax_table_row_bottom": {
+   "ashgrove51": 47,
+   "boundary": 96,
+   "targeted": 112
+  },
+  "qdcg_zero_band_minus1": {
+   "ashgrove51": 0,
+   "boundary": 0,
+   "targeted": 5
+  },
+  "std_deduction_pre_2025_law": {
+   "ashgrove51": 51,
+   "boundary": 185,
+   "targeted": 132
+  },
+  "ctc_2000_pre_2025_law": {
+   "ashgrove51": 19,
+   "boundary": 25,
+   "targeted": 0
+  },
+  "phaseout_qss_at_400k": {
+   "ashgrove51": 0,
+   "boundary": 4,
+   "targeted": 0
+  },
+  "phaseout_start_plus1000": {
+   "ashgrove51": 2,
+   "boundary": 12,
+   "targeted": 0
+  },
+  "actc_floor_2501": {
+   "ashgrove51": 0,
+   "boundary": 0,
+   "targeted": 1
+  },
+  "actc_cap_1600": {
+   "ashgrove51": 3,
+   "boundary": 8,
+   "targeted": 0
+  },
+  "child_under_18": {
+   "ashgrove51": 0,
+   "boundary": 1,
+   "targeted": 0
+  },
+  "mfj_32pct_edge_minus1": {
+   "ashgrove51": 0,
+   "boundary": 0,
+   "targeted": 2
+  },
+  "hoh_12pct_edge_plus1": {
+   "ashgrove51": 2,
+   "boundary": 4,
+   "targeted": 9
+  },
+  "single_20pct_band_plus1": {
+   "ashgrove51": 0,
+   "boundary": 0,
+   "targeted": 1
+  },
+  "odc_450": {
+   "ashgrove51": 3,
+   "boundary": 1,
+   "targeted": 0
+  },
+  "actc_rate_0149": {
+   "ashgrove51": 2,
+   "boundary": 12,
+   "targeted": 0
+  },
+  "mfs_std_15700": {
+   "ashgrove51": 2,
+   "boundary": 27,
+   "targeted": 26
+  }
+ },
+ "killed": {
+  "first": {
+   "ashgrove51": 7,
+   "boundary": 11,
+   "targeted": 9,
+   "ashgrove+boundary": 11,
+   "all_three": 15,
+   "mutants": 15
+  },
+  "held_out": {
+   "ashgrove51": 4,
+   "boundary": 4,
+   "targeted": 4,
+   "ashgrove+boundary": 4,
+   "all_three": 6,
+   "mutants": 6
+  }
+ }
+}

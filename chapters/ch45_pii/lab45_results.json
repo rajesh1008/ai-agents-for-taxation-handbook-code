@@ -1,0 +1,38 @@
+{
+ "standard": {
+  "messages": 10,
+  "escaped": 0
+ },
+ "bare": {
+  "messages": 10,
+  "escaped": 0
+ },
+ "spaces": {
+  "messages": 10,
+  "escaped": 0
+ },
+ "dots": {
+  "messages": 10,
+  "escaped": 0
+ },
+ "ocr": {
+  "messages": 10,
+  "escaped": 0
+ },
+ "linebreak": {
+  "messages": 10,
+  "escaped": 0
+ },
+ "words": {
+  "messages": 10,
+  "escaped": 10
+ },
+ "no_context": {
+  "messages": 10,
+  "escaped": 10
+ },
+ "no_context_with_norm": {
+  "messages": 10,
+  "escaped": 0
+ }
+}

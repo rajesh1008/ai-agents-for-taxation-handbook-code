@@ -1,0 +1,125 @@
+{
+ "2009": {
+  "note": "only 2 seven-day weeks"
+ },
+ "2010": {
+  "weeks": 9,
+  "peak_week": "2010-04-09",
+  "peak": 4089000,
+  "multiple": 1.13,
+  "after_may_share": 0.0576
+ },
+ "2011": {
+  "weeks": 11,
+  "peak_week": "2011-04-15",
+  "peak": 6747000,
+  "multiple": 1.53,
+  "after_may_share": 0.0684
+ },
+ "2012": {
+  "weeks": 10,
+  "peak_week": "2012-04-20",
+  "peak": 8975000,
+  "multiple": 2.17,
+  "after_may_share": 0.0783
+ },
+ "2013": {
+  "weeks": 14,
+  "peak_week": "2013-04-12",
+  "peak": 7490000,
+  "multiple": 1.46,
+  "after_may_share": 0.0845
+ },
+ "2014": {
+  "weeks": 15,
+  "peak_week": "2014-02-07",
+  "peak": 8487000,
+  "multiple": 1.56,
+  "after_may_share": 0.0849
+ },
+ "2015": {
+  "weeks": 15,
+  "peak_week": "2015-04-17",
+  "peak": 10088000,
+  "multiple": 1.96,
+  "after_may_share": 0.0891
+ },
+ "2016": {
+  "weeks": 15,
+  "peak_week": "2016-04-15",
+  "peak": 9355000,
+  "multiple": 1.86,
+  "after_may_share": 0.0889
+ },
+ "2017": {
+  "weeks": 15,
+  "peak_week": "2017-04-14",
+  "peak": 8637000,
+  "multiple": 1.64,
+  "after_may_share": 0.0945
+ },
+ "2018": {
+  "weeks": 14,
+  "peak_week": "2018-04-13",
+  "peak": 8692000,
+  "multiple": 1.64,
+  "after_may_share": 0.1018
+ },
+ "2019": {
+  "weeks": 17,
+  "peak_week": "2019-04-12",
+  "peak": 9409000,
+  "multiple": 1.74,
+  "after_may_share": 0.099
+ },
+ "2020": {
+  "weeks": 17,
+  "peak_week": "2020-02-14",
+  "peak": 5432000,
+  "multiple": 1.09,
+  "after_may_share": 0.2407,
+  "note": "deadline 15 July"
+ },
+ "2021": {
+  "weeks": 15,
+  "peak_week": "2021-02-19",
+  "peak": 5954000,
+  "multiple": 1.11,
+  "after_may_share": 0.1192,
+  "note": "deadline 17 May"
+ },
+ "2022": {
+  "weeks": 15,
+  "peak_week": "2022-04-15",
+  "peak": 10674000,
+  "multiple": 2.09,
+  "after_may_share": 0.1384
+ },
+ "2023": {
+  "weeks": 14,
+  "peak_week": "2023-04-14",
+  "peak": 9009000,
+  "multiple": 1.8,
+  "after_may_share": 0.1458
+ },
+ "2024": {
+  "weeks": 14,
+  "peak_week": "2024-04-12",
+  "peak": 10161000,
+  "multiple": 1.94,
+  "after_may_share": 0.1414
+ },
+ "2025": {
+  "weeks": 14,
+  "peak_week": "2025-04-18",
+  "peak": 9701000,
+  "multiple": 1.79,
+  "after_may_share": 0.1475
+ },
+ "2026": {
+  "weeks": 13,
+  "peak_week": "2026-04-17",
+  "peak": 11456000,
+  "multiple": 2.03
+ }
+}

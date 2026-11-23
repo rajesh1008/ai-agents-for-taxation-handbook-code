@@ -1,0 +1,1 @@
+{"text": "{\n  \"verdict\": \"contradicted\",\n  \"quote\": \"For earnings in 2027, this base is $192,300.\"\n}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 431, "output_tokens": 32, "latency_s": 0.6, "cached": false}

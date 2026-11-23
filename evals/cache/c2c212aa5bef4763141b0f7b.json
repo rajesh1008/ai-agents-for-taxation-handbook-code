@@ -1,0 +1,1 @@
+{"text": "{\"code\": \"R_PROD\", \"evidence\": \"Manufactures industrial drives and motors sold under the Shivalik brand to distributors and end users.\"}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 357, "output_tokens": 32, "latency_s": 0.57, "cached": false}

@@ -1,0 +1,1 @@
+{"text": "{\n  \"w2_wages_total\": \"126150\",\n  \"estimated_payments\": \"6000\",\n  \"dependents_count\": \"2\",\n  \"filing_status\": \"Married Filing Jointly\",\n  \"hsa_contributions\": \"0\"\n}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 386, "output_tokens": 54, "latency_s": 0.82, "cached": false}

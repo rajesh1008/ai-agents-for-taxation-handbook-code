@@ -1,0 +1,410 @@
+[
+  {
+    "case_id": "AG-001",
+    "segment": "single_wages",
+    "status": "single",
+    "agi": 91106,
+    "refund": 0,
+    "owed": 5120
+  },
+  {
+    "case_id": "AG-002",
+    "segment": "single_wages",
+    "status": "single",
+    "agi": 87374,
+    "refund": 0,
+    "owed": 5430
+  },
+  {
+    "case_id": "AG-003",
+    "segment": "single_wages",
+    "status": "single",
+    "agi": 48409,
+    "refund": 0,
+    "owed": 294
+  },
+  {
+    "case_id": "AG-004",
+    "segment": "single_wages",
+    "status": "single",
+    "agi": 23683,
+    "refund": 0,
+    "owed": 793
+  },
+  {
+    "case_id": "AG-005",
+    "segment": "single_wages",
+    "status": "single",
+    "agi": 31021,
+    "refund": 2128,
+    "owed": 0
+  },
+  {
+    "case_id": "AG-006",
+    "segment": "single_wages",
+    "status": "single",
+    "agi": 84876,
+    "refund": 0,
+    "owed": 4181
+  },
+  {
+    "case_id": "AG-007",
+    "segment": "single_wages",
+    "status": "single",
+    "agi": 21489,
+    "refund": 501,
+    "owed": 0
+  },
+  {
+    "case_id": "AG-008",
+    "segment": "single_wages",
+    "status": "single",
+    "agi": 64461,
+    "refund": 3391,
+    "owed": 0
+  },
+  {
+    "case_id": "AG-009",
+    "segment": "single_interest",
+    "status": "single",
+    "agi": 43126,
+    "refund": 821,
+    "owed": 0
+  },
+  {
+    "case_id": "AG-010",
+    "segment": "single_interest",
+    "status": "single",
+    "agi": 68049,
+    "refund": 870,
+    "owed": 0
+  },
+  {
+    "case_id": "AG-011",
+    "segment": "single_interest",
+    "status": "single",
+    "agi": 85778,
+    "refund": 0,
+    "owed": 1092
+  },
+  {
+    "case_id": "AG-012",
+    "segment": "single_interest",
+    "status": "single",
+    "agi": 80626,
+    "refund": 2755,
+    "owed": 0
+  },
+  {
+    "case_id": "AG-013",
+    "segment": "mfj_wages_interest",
+    "status": "married_filing_jointly",
+    "agi": 203211,
+    "refund": 0,
+    "owed": 9532
+  },
+  {
+    "case_id": "AG-014",
+    "segment": "mfj_wages_interest",
+    "status": "married_filing_jointly",
+    "agi": 133551,
+    "refund": 773,
+    "owed": 0
+  },
+  {
+    "case_id": "AG-015",
+    "segment": "mfj_wages_interest",
+    "status": "married_filing_jointly",
+    "agi": 141067,
+    "refund": 3850,
+    "owed": 0
+  },
+  {
+    "case_id": "AG-016",
+    "segment": "mfj_wages_interest",
+    "status": "married_filing_jointly",
+    "agi": 129055,
+    "refund": 3218,
+    "owed": 0
+  },
+  {
+    "case_id": "AG-017",
+    "segment": "mfj_wages_interest",
+    "status": "married_filing_jointly",
+    "agi": 156982,
+    "refund": 0,
+    "owed": 3880
+  },
+  {
+    "case_id": "AG-018",
+    "segment": "mfj_wages_interest",
+    "status": "married_filing_jointly",
+    "agi": 120901,
+    "refund": 2927,
+    "owed": 0
+  },
+  {
+    "case_id": "AG-019",
+    "segment": "mfj_wages_interest",
+    "status": "married_filing_jointly",
+    "agi": 193994,
+    "refund": 125,
+    "owed": 0
+  },
+  {
+    "case_id": "AG-020",
+    "segment": "hoh_children_low",
+    "status": "head_of_household",
+    "agi": 12721,
+    "refund": 1787,
+    "owed": 0
+  },
+  {
+    "case_id": "AG-021",
+    "segment": "hoh_children_low",
+    "status": "head_of_household",
+    "agi": 29530,
+    "refund": 1607,
+    "owed": 0
+  },
+  {
+    "case_id": "AG-022",
+    "segment": "hoh_children_low",
+    "status": "head_of_household",
+    "agi": 9236,
+    "refund": 1379,
+    "owed": 0
+  },
+  {
+    "case_id": "AG-023",
+    "segment": "hoh_children_low",
+    "status": "head_of_household",
+    "agi": 31230,
+    "refund": 4560,
+    "owed": 0
+  },
+  {
+    "case_id": "AG-024",
+    "segment": "hoh_children_low",
+    "status": "head_of_household",
+    "agi": 27245,
+    "refund": 2790,
+    "owed": 0
+  },
+  {
+    "case_id": "AG-025",
+    "segment": "hoh_children_low",
+    "status": "head_of_household",
+    "agi": 15495,
+    "refund": 2010,
+    "owed": 0
+  },
+  {
+    "case_id": "AG-026",
+    "segment": "hoh_children_mid",
+    "status": "head_of_household",
+    "agi": 106076,
+    "refund": 7931,
+    "owed": 0
+  },
+  {
+    "case_id": "AG-027",
+    "segment": "hoh_children_mid",
+    "status": "head_of_household",
+    "agi": 51418,
+    "refund": 5006,
+    "owed": 0
+  },
+  {
+    "case_id": "AG-028",
+    "segment": "hoh_children_mid",
+    "status": "head_of_household",
+    "agi": 116255,
+    "refund": 3635,
+    "owed": 0
+  },
+  {
+    "case_id": "AG-029",
+    "segment": "hoh_children_mid",
+    "status": "head_of_household",
+    "agi": 48602,
+    "refund": 5631,
+    "owed": 0
+  },
+  {
+    "case_id": "AG-030",
+    "segment": "mfj_children",
+    "status": "married_filing_jointly",
+    "agi": 87399,
+    "refund": 3352,
+    "owed": 0
+  },
+  {
+    "case_id": "AG-031",
+    "segment": "mfj_children",
+    "status": "married_filing_jointly",
+    "agi": 75534,
+    "refund": 6155,
+    "owed": 0
+  },
+  {
+    "case_id": "AG-032",
+    "segment": "mfj_children",
+    "status": "married_filing_jointly",
+    "agi": 132735,
+    "refund": 4141,
+    "owed": 0
+  },
+  {
+    "case_id": "AG-033",
+    "segment": "mfj_children",
+    "status": "married_filing_jointly",
+    "agi": 125809,
+    "refund": 11045,
+    "owed": 0
+  },
+  {
+    "case_id": "AG-034",
+    "segment": "mfj_children",
+    "status": "married_filing_jointly",
+    "agi": 70869,
+    "refund": 6793,
+    "owed": 0
+  },
+  {
+    "case_id": "AG-035",
+    "segment": "qualified_dividends",
+    "status": "single",
+    "agi": 158101,
+    "refund": 0,
+    "owed": 3970
+  },
+  {
+    "case_id": "AG-036",
+    "segment": "qualified_dividends",
+    "status": "married_filing_jointly",
+    "agi": 85290,
+    "refund": 988,
+    "owed": 0
+  },
+  {
+    "case_id": "AG-037",
+    "segment": "qualified_dividends",
+    "status": "head_of_household",
+    "agi": 90799,
+    "refund": 2891,
+    "owed": 0
+  },
+  {
+    "case_id": "AG-038",
+    "segment": "qualified_dividends",
+    "status": "head_of_household",
+    "agi": 79702,
+    "refund": 748,
+    "owed": 0
+  },
+  {
+    "case_id": "AG-039",
+    "segment": "qualified_dividends",
+    "status": "married_filing_jointly",
+    "agi": 109890,
+    "refund": 0,
+    "owed": 1238
+  },
+  {
+    "case_id": "AG-040",
+    "segment": "qualified_dividends",
+    "status": "married_filing_jointly",
+    "agi": 64149,
+    "refund": 4542,
+    "owed": 0
+  },
+  {
+    "case_id": "AG-041",
+    "segment": "ctc_phaseout",
+    "status": "married_filing_jointly",
+    "agi": 453164,
+    "refund": 0,
+    "owed": 39210
+  },
+  {
+    "case_id": "AG-042",
+    "segment": "ctc_phaseout",
+    "status": "head_of_household",
+    "agi": 233489,
+    "refund": 0,
+    "owed": 27971
+  },
+  {
+    "case_id": "AG-043",
+    "segment": "ctc_phaseout",
+    "status": "married_filing_jointly",
+    "agi": 415869,
+    "refund": 0,
+    "owed": 25017
+  },
+  {
+    "case_id": "AG-044",
+    "segment": "ctc_phaseout",
+    "status": "head_of_household",
+    "agi": 223621,
+    "refund": 0,
+    "owed": 24906
+  },
+  {
+    "case_id": "AG-045",
+    "segment": "other_dependents",
+    "status": "married_filing_jointly",
+    "agi": 65298,
+    "refund": 3388,
+    "owed": 0
+  },
+  {
+    "case_id": "AG-046",
+    "segment": "other_dependents",
+    "status": "married_filing_jointly",
+    "agi": 98727,
+    "refund": 6376,
+    "owed": 0
+  },
+  {
+    "case_id": "AG-047",
+    "segment": "other_dependents",
+    "status": "married_filing_jointly",
+    "agi": 80433,
+    "refund": 5562,
+    "owed": 0
+  },
+  {
+    "case_id": "AG-048",
+    "segment": "mfs",
+    "status": "married_filing_separately",
+    "agi": 59438,
+    "refund": 770,
+    "owed": 0
+  },
+  {
+    "case_id": "AG-049",
+    "segment": "mfs",
+    "status": "married_filing_separately",
+    "agi": 61383,
+    "refund": 0,
+    "owed": 1034
+  },
+  {
+    "case_id": "AG-050",
+    "segment": "qss_child",
+    "status": "qualifying_surviving_spouse",
+    "agi": 47180,
+    "refund": 6765,
+    "owed": 0
+  },
+  {
+    "case_id": "AG-051",
+    "segment": "qss_child",
+    "status": "qualifying_surviving_spouse",
+    "agi": 45860,
+    "refund": 4431,
+    "owed": 0
+  }
+]

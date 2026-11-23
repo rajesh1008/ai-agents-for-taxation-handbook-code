@@ -1,0 +1,1 @@
+{"text": "[\n  {\"type\": \"SSN\", \"value\": \"602 078 779\"},\n  {\"type\": \"EIN\", \"value\": \"02-2782402\"},\n  {\"type\": \"name\", \"value\": \"Fatima Thomas\"},\n  {\"type\": \"street address\", \"value\": \"7765 Ridge Road, Naperville, IL 60540\"}\n]", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 400, "output_tokens": 77, "latency_s": 0.91, "cached": false}

@@ -1,0 +1,1 @@
+{"text": "[\n  {\"type\": \"GSTIN\", \"value\": \"24GZVFV6302L1Z3\"}\n]", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 361, "output_tokens": 25, "latency_s": 0.95, "cached": false}

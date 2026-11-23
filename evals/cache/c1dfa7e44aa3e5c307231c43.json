@@ -1,0 +1,1 @@
+{"text": "{\n  \"regimes\": [\"FTC Safeguards Rule\", \"IRC 7216\"],\n  \"reasons\": \"US firm subject to GLBA safeguards and IRC 7216 rules for US tax return data of US client processed solely in Indianapolis, with no EU/UK/India/Indiana/CA nexus or subsidiary involvement.\"\n}", "model": "grok-4.3", "input_tokens": 500, "output_tokens": 67, "latency_s": 10.65, "cached": false}

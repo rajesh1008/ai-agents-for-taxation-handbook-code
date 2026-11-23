@@ -1,0 +1,70 @@
+{
+ "clients": 4950,
+ "variants": 11,
+ "top_variants": [
+  [
+   "signatures",
+   2309
+  ],
+  [
+   "(base)",
+   1898
+  ],
+  [
+   "consent_model",
+   424
+  ],
+  [
+   "consent_pune+consent_model",
+   137
+  ],
+  [
+   "co_admt+signatures",
+   73
+  ],
+  [
+   "co_admt",
+   45
+  ],
+  [
+   "gdpr_notice+signatures",
+   22
+  ],
+  [
+   "consent_pune",
+   17
+  ]
+ ],
+ "clause_counts": {
+  "scope": 4950,
+  "responsibilities": 4950,
+  "ai_use": 4950,
+  "signatures": 2410,
+  "co_admt": 118,
+  "gdpr_notice": 38,
+  "ukgdpr_notice": 9,
+  "consent_model": 561,
+  "consent_pune": 154
+ },
+ "consent_docs": 7512,
+ "consent_docs_2027": 9900,
+ "joint_second_signer_missing_2027": 2196,
+ "non1040_separate_forms_2027": 1300,
+ "clients_no_separate_consent": 1024,
+ "co_notice": 118,
+ "ai_use_texts": 16,
+ "ai_use_top": [
+  [
+   "systems used on this engagement: S01, S02, S03, S05; a professional reviews every output",
+   1317
+  ],
+  [
+   "systems used on this engagement: S01, S02, S03, S05, S09; a professional reviews every output",
+   923
+  ],
+  [
+   "systems used on this engagement: S01, S02, S05; a professional reviews every output",
+   795
+  ]
+ ]
+}

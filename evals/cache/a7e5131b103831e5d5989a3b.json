@@ -1,0 +1,1 @@
+{"text": "{\"question\": \"How much money did you get from social security last year? We ask to include it correctly on your taxes. It is fine to say you are not sure.\"}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 313, "output_tokens": 37, "latency_s": 0.71, "cached": false}

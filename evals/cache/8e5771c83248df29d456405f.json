@@ -1,0 +1,1 @@
+{"text": "Hello [[CLIENT_NAME]], thank you for sending through your Self Assessment details along with the refund information. A preparer will review this shortly and confirm everything with you.", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 316, "output_tokens": 33, "latency_s": 0.87, "cached": false}

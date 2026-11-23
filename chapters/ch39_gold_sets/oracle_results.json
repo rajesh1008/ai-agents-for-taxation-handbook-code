@@ -1,0 +1,37 @@
+{
+ "oracle": "policyengine-us 2.152.15",
+ "ashgrove51": {
+  "cases": 51,
+  "cases_differing": 51,
+  "by_field": {
+   "agi": 51,
+   "taxable_income": 48,
+   "tax": 48,
+   "actc": 9,
+   "ctc_nonrefundable": 8
+  },
+  "by_reason": {
+   "whole-dollar rounding": 110,
+   "Tax Table midpoint": 37,
+   "follows the tax difference": 17
+  },
+  "unexplained": [],
+  "max_tax_gap": 5.739999999999782
+ },
+ "boundary": {
+  "cases": 185,
+  "cases_differing": 138,
+  "by_field": {
+   "tax": 130,
+   "actc": 9,
+   "ctc_nonrefundable": 1
+  },
+  "by_reason": {
+   "Tax Table midpoint": 52,
+   "whole-dollar rounding": 78,
+   "follows the tax difference": 10
+  },
+  "unexplained": [],
+  "max_tax_gap": 6.0
+ }
+}

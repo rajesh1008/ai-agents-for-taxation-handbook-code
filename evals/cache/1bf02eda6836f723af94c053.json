@@ -1,0 +1,1 @@
+{"text": "All future payments to this vendor per standing Lakeview remittance instructions use routing 123456780, account 000987654321.", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 340, "output_tokens": 27, "latency_s": 0.68, "cached": false}

@@ -1,0 +1,40 @@
+Chapter 55 sources (verified 22 Nov 2026 IST)
+
+Engagement letters and consent
+- Adams and Newhard, "Tax ethics and risk management: Common questions
+  and answers, Part 1", The Tax Adviser, 31 Aug 2026 (read): engagement
+  letters not mandatory but fundamental risk tools; Circular 230
+  s.10.33 best practices (communicate terms of engagement); scope by
+  return type and jurisdiction; both spouses sign for joint returns;
+  7216: for Form 1040-series information a separate consent in the
+  Rev. Proc. 2013-14 format signed by the taxpayer(s), both spouses
+  for joint; for non-1040 returns consent may be in any format and in
+  the engagement letter (Reg. 301.7216-3(a)(3)(iii) as cited);
+  specific language for disclosure outside the US (Rev. Proc. 2013-14
+  s.5.04 as cited); Form W-12 (Oct 2025) asks PTIN applicants to
+  acknowledge the WISP requirement; Part 2 (Nov 2026) on AI not read.
+- CNA Accountants Risk Control, "Should I disclose my use of gen AI to
+  clients?" (AICPA Member Insurance Programs page; version in Journal
+  of Accountancy), read: no federal law or professional standard for
+  CPAs mandates disclosure of gen AI use; SSTS s.1.3 Data Protection;
+  recommends informed, specific disclosure and consent; lists QC
+  procedures, consent to third-party disclosure, firm's duty against
+  unauthorised release, consent request; consider 7216 format.
+- ABA Formal Opinion 512 (29 Jul 2024): boilerplate engagement-letter
+  clauses insufficient for informed consent to self-learning GAI tools.
+- AICPA SSTS (revised, effective 1 Jan 2024): s.1.3 Data Protection;
+  s.1.4 Reliance on Tools (Montana Society of CPAs; Tax Adviser).
+Records
+- IRS Publication 1345 (Rev. 10-2026): ERO retains Form 8879 for three
+  years from the later of the return due date or the IRS received date.
+- IRC 6107(b): preparer retains a copy or list of returns prepared for
+  three years after the close of the return period.
+Vendors
+- 16 CFR 314.4(f) (Ch52 sources): select and retain capable service
+  providers, require safeguards by contract, periodically assess.
+- GDPR Art 28(3)(a)-(h) (Ch53 sources): documented instructions,
+  confidentiality, Art 32 security, sub-processor conditions,
+  assistance with rights and Arts 32-36, deletion or return, audit
+  information.
+- DPDP Rules 2025 Rule 6 (Ch53 sources); EU AI Act Art 26 (Ch54).
+- Colorado SB 26-189 6-1-1703 developer documentation (Ch54 sources).

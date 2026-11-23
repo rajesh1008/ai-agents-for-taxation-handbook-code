@@ -1,0 +1,1 @@
+{"text": "{\"status\": \"TAXABLE\", \"reason\": \"Fruit roll-ups are a processed snack food with added sugars and are not considered a basic grocery staple under Indiana rules.\"}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 246, "output_tokens": 36, "latency_s": 0.75, "cached": false}

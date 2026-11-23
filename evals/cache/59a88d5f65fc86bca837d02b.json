@@ -1,0 +1,1 @@
+{"text": "{\"text\": \"Form 1040 line 12 deduction for tax year 2026 is the amount from Schedule A total which is 40624.\", \"citations\": [\"Form 1040, Schedule A\"]}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 669, "output_tokens": 43, "latency_s": 0.89, "cached": false}

@@ -1,0 +1,16 @@
+{
+ "grok-4.20": {
+  "keyword_found": 16,
+  "specific": 6,
+  "n": 20
+ },
+ "grok-4.7 low": {
+  "keyword_found": 20,
+  "specific": 20,
+  "n": 20
+ },
+ "notes": {
+  "grok-4.20 clean": "6 and 7 must-fix items; several wrong, including moving the premiums back off line 7",
+  "grok-4.7 clean": "1 and 0 must-fix items; the one questions booking the 2025 payment as 2026 paid-in capital"
+ }
+}

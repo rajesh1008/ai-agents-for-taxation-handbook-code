@@ -1,0 +1,146 @@
+xAI docs, Structured Outputs guide, https://docs.x.ai/docs/guides/structured-outputs
+Fetched 16 Nov 2026 IST over the box's own network. Lines 1-125 of the page (support rules), plus the REST shape from line 820.
+
+#### Model Capabilities
+
+# Structured Outputs
+
+Structured Outputs lets the API return responses in a specific format,
+for example, a JSON object matching a schema you define instead of free-form
+text. This feature is especially useful for tasks like document parsing, entity
+extraction, and report generation.
+
+> [!TIP]
+> 
+> When using supported schema features, the response is guaranteed to match your schema.
+
+There are two ways to request structured outputs from the model.
+
+The primary and most flexible method is to use the `response_format` parameter. By setting `response_format.type` to `"json_schema"` and providing your schema under `response_format.json_schema`, you can define exactly what structured output the model should return. The parameter also accepts `"json_object"` for any well-formed JSON when you don't need a specific structure, or `"text"` (the default) for free-form text.
+
+The second way is through tool calling. When you define tools, SpaceXSI models will always generate tool call arguments that strictly conform to the tool’s input JSON Schema (the `strict` flag is implicitly always `true`).
+
+> [!NOTE]
+> 
+> Tool schemas follow the same JSON Schema support rules described on this page. See the Function Calling documentation for full details.
+
+You can define schemas using libraries like
+Pydantic or Zod.
+
+## JSON Schema support
+
+We support a practical subset of JSON Schema. Schemas authored against Draft 2020-12 work best; Draft-07 schemas are also accepted.
+
+### Supported types
+
+- `string`
+- `number`
+- `integer`
+- `boolean`
+- `null`
+- `enum`
+- `const`
+- `array`
+- `object`
+- `anyOf`
+- `oneOf` (behaves identically to `anyOf`)
+- `allOf` (single subschema only; see Best-effort keywords for multiple)
+- `$ref` / `$defs` (non-circular references only)
+
+> [!NOTE]
+> 
+> `additionalProperties` defaults to `false` and must be set to `true` explicitly.
+
+To make a field nullable, use a type array (`{"type": ["string", "null"]}`) or an `anyOf` variant that includes `null`. Fields not listed in `required` are treated as optional.
+
+### String formats
+
+The `format` keyword is enforced for these values:
+
+`date` · `time` · `date-time` · `email` · `uuid` · `ipv4` · `ipv6` · `uri`
+
+Other `format` values are accepted but not enforced (see Best-effort keywords).
+
+### Constraint limits
+
+The following constraints are enforced by the output engine up to
+the thresholds below. Schemas exceeding these limits are still accepted,
+but conformance relies on model behavior.
+
+| Keyword | Guaranteed up to |
+| --- | --- |
+| `minimum` / `maximum` / `exclusiveMinimum` / `exclusiveMaximum` | No limit |
+| `minLength` / `maxLength` | 2,048 |
+| `minItems` / `maxItems` | 256 |
+| `minProperties` / `maxProperties` | 64 |
+
+### Best-effort keywords
+
+These keywords are accepted but not structurally enforced; the model
+handles them and does so reliably in practice, but outputs are not
+guaranteed to satisfy these constraints. We recommend validating
+if strict conformance is required.
+
+- `not`
+- `if` / `then` / `else`
+- `allOf` with more than one subschema
+- `format` values not listed under String formats
+- Constraints exceeding the limits above
+
+### Rejected schemas
+
+The following will return a `400` error:
+
+- `enum` or `anyOf` with zero variants
+- Properties with a schema of `true` or `false`
+- `maxContains` / `minContains`
+- `items` as an array (use `prefixItems` for tuple validation)
+
+### Regex support (`pattern`)
+
+When using the `pattern` keyword on a string field, we support a practical subset of ECMAScript Regular Expressions (ECMA-262).
+
+Supported:
+
+- Literals and character classes (`[abc]`, `[a-z]`, `[^abc]`)
+- `.` (matches any Unicode codepoint, including newlines)
+- Alternation `|`, grouping `(...)`, and non-capturing groups `(?:...)`
+- Quantifiers `*`, `+`, `?` and repetition ranges `{n}`, `{n,}`, `{n,m}`
+- Shorthand classes `\d`, `\w`, `\s` (and their negations `\D`, `\W`, `\S`)
+- Common escapes: `\n`, `\t`, `\r`, `\f`, `\xHH`, `\uHHHH`, `\u{HHHHHH}`
+
+Not supported:
+
+- Backreferences (`\1`, `\k`, etc.)
+- Unicode property escapes (`\p{L}`, `\P{Letter}`)
+- Word boundaries (`\b`, `\B`)
+- Lookahead and lookbehind (`(?=...)`, `(?<=...)`, etc.)
+- Inline modifiers (`(?i)`, `(?m)`, etc.)
+- Conditional expressions and other advanced constructs
+
+Semantic differences from standard JavaScript RegExp:
+
+- `.` matches newlines
+- `^` and `$` are implicit—the pattern always matches the entire string (no need to add them)
+- Capturing groups `(...)` have no semantic effect (they behave like non-capturing groups)
+- The regex is evaluated with Unicode support
+
+## Example: Invoice Parsing
+
+... REST (Chat Completions) shape:
+// Final call with structured output
+const completion = await client.chat.completions.create({
+    model: "grok-4.7",
+    messages,
+    response_format: {
+        type: "json_schema",
+        json_schema: {
+            name: "collatz_result",
+            schema: CollatzResultSchema,
+            strict: true,
+        },
+    },
+});
+
+const result = JSON.parse(completion.choices[0].message.content);
+console.log("Starting number:", result.starting_number);

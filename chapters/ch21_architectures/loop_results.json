@@ -1,0 +1,1943 @@
+{
+ "model": "grok-4.20-0309-non-reasoning",
+ "summary": {
+  "pipeline": {
+   "questions": 48,
+   "with_gold": 22,
+   "citations": 66,
+   "gold_citations": 30,
+   "no_citation": 21,
+   "model_calls": 48,
+   "input_tokens": 49312,
+   "cached_tokens": 0,
+   "output_tokens": 3408,
+   "cost_usd": 0.0702
+  },
+  "loop": {
+   "questions": 48,
+   "with_gold": 43,
+   "citations": 110,
+   "gold_citations": 63,
+   "no_citation": 2,
+   "model_calls": 121,
+   "input_tokens": 156693,
+   "cached_tokens": 54912,
+   "output_tokens": 7437,
+   "cost_usd": 0.1568,
+   "searches": 166,
+   "budget_hit": 0
+  }
+ },
+ "rows": [
+  {
+   "id": "R01",
+   "gold": [
+    "us/irc/164/b/6",
+    "us/irc/164/b/7/A"
+   ],
+   "pipeline": {
+    "answer": "The passages do not answer the question.",
+    "cites": [],
+    "gold_hits": 0,
+    "any_gold": false,
+    "calls": 1,
+    "input_tokens": 1002,
+    "cached_tokens": 0,
+    "output_tokens": 8,
+    "cost": 0.001273
+   },
+   "loop": {
+    "answer": "The limit on the itemized deduction for state and local taxes is $10,000 ($5,000 for married filing separately) for taxable years 2018 through 2025. section 164(b)(6)(B). The passages do not answer the question for 2026.",
+    "cites": [
+     "us/irc/164/b/6/B"
+    ],
+    "gold_hits": 1,
+    "any_gold": true,
+    "calls": 2,
+    "input_tokens": 3213,
+    "cached_tokens": 256,
+    "output_tokens": 173,
+    "cost": 0.00418,
+    "searches": [
+     "limit on itemized deduction for state and local taxes 2026",
+     "section 164(b)(6) state and local tax deduction limit after 2025",
+     "TCJA SALT deduction cap expiration 2025",
+     "IRC 164 itemized deduction limitation for taxes 2026",
+     "state and local tax deduction limit for taxable years beginning after December 31 2025"
+    ],
+    "budget_hit": false
+   }
+  },
+  {
+   "id": "R02",
+   "gold": [
+    "us/irc/164/b/7/B"
+   ],
+   "pipeline": {
+    "answer": "The passages do not answer the question.",
+    "cites": [],
+    "gold_hits": 0,
+    "any_gold": false,
+    "calls": 1,
+    "input_tokens": 1338,
+    "cached_tokens": 0,
+    "output_tokens": 8,
+    "cost": 0.001693
+   },
+   "loop": {
+    "answer": "The SALT deduction cap is reduced by 30 percent of the excess of the taxpayer\u2019s modified adjusted gross income over the threshold amount for taxable years beginning before January 1, 2030. section 164(b)(7)(B)(i). The applicable limitation amount under section 164(b)(6) is subject to this phasedown based on modified adjusted gross income. section 164(b)(7)(B).",
+    "cites": [
+     "us/irc/164/b/7/B/i",
+     "us/irc/164/b/6",
+     "us/irc/164/b/7/B"
+    ],
+    "gold_hits": 2,
+    "any_gold": true,
+    "calls": 2,
+    "input_tokens": 3843,
+    "cached_tokens": 384,
+    "output_tokens": 187,
+    "cost": 0.004868,
+    "searches": [
+     "SALT deduction cap reduction for high modified adjusted gross income",
+     "section 164(b)(6) SALT limitation high income reduction",
+     "IRC SALT deduction phaseout for high MAGI",
+     "section 164 limitation on state and local taxes high adjusted gross income",
+     "\"modified adjusted gross income\" SALT deduction cap"
+    ],
+    "budget_hit": false
+   }
+  },
+  {
+   "id": "R03",
+   "gold": [
+    "us/irc/170/p"
+   ],
+   "pipeline": {
+    "answer": "No, the passages do not answer.",
+    "cites": [],
+    "gold_hits": 0,
+    "any_gold": false,
+    "calls": 1,
+    "input_tokens": 936,
+    "cached_tokens": 0,
+    "output_tokens": 8,
+    "cost": 0.00119
+   },
+   "loop": {
+    "answer": "No, someone who takes the standard deduction cannot deduct cash gifts to charity. Section 63(d) defines itemized deductions to include the deduction under section 170 for charitable contributions, and section 63(c) provides that the standard deduction is taken in lieu of itemized deductions.",
+    "cites": [
+     "us/irc/63/d",
+     "us/irc/170",
+     "us/irc/63/c"
+    ],
+    "gold_hits": 1,
+    "any_gold": true,
+    "calls": 4,
+    "input_tokens": 7651,
+    "cached_tokens": 4224,
+    "output_tokens": 219,
+    "cost": 0.005676,
+    "searches": [
+     "Can someone who takes the standard deduction still deduct cash gifts to charity?",
+     "standard deduction and charitable contribution deduction IRC",
+     "section 170 charitable contributions standard deduction",
+     "\"standard deduction\" \"charitable contributions\" OR \"charitable deduction\" site:us/irc",
+     "IRC section 62 adjusted gross income standard deduction charitable",
+     "does standard deduction include charitable contributions IRC",
+     "IRC section 63 itemized deduction charitable",
+     "\"section 170\" \"standard deduction\" OR \"section 63\""
+    ],
+    "budget_hit": false
+   }
+  },
+  {
+   "id": "R04",
+   "gold": [
+    "us/irc/170/b/1/I"
+   ],
+   "pipeline": {
+    "answer": "No, there is no floor on itemized charitable contribution deductions for individuals starting in 2026. Section 170(b)(1)(I) imposes a 0.5-percent floor on certain charitable contributions for individuals, while section 67(h) suspends the 2-percent floor on miscellaneous itemized deductions (which exclude charitable contributions under section 67(b)(4)) only for taxable years beginning after December 31, 2017.",
+    "cites": [
+     "us/irc/170/b/1/I",
+     "us/irc/67/h",
+     "us/irc/67/b/4"
+    ],
+    "gold_hits": 1,
+    "any_gold": true,
+    "calls": 1,
+    "input_tokens": 962,
+    "cached_tokens": 0,
+    "output_tokens": 89,
+    "cost": 0.001425
+   },
+   "loop": {
+    "answer": "Yes, section 170(b)(1)(I) imposes a 0.5-percent floor on itemized charitable contribution deductions for individuals. This floor applies without regard to any expiration date and is not suspended for taxable years beginning after 2017.",
+    "cites": [
+     "us/irc/170/b/1/I"
+    ],
+    "gold_hits": 1,
+    "any_gold": true,
+    "calls": 2,
+    "input_tokens": 3130,
+    "cached_tokens": 512,
+    "output_tokens": 147,
+    "cost": 0.003742,
+    "searches": [
+     "floor on itemized charitable contribution deductions for individuals starting in 2026",
+     "charitable contribution deduction limitations individuals 2026",
+     "IRC section 170 charitable contributions floor 2026",
+     "itemized deduction charitable contributions minimum 2026",
+     "TCJA charitable deduction changes after 2025"
+    ],
+    "budget_hit": false
+   }
+  },
+  {
+   "id": "R05",
+   "gold": [
+    "us/irc/24/h/2",
+    "us/irc/24/a"
+   ],
+   "pipeline": {
+    "answer": "The child tax credit amount is $1,000 per qualifying child. Sec. 24(a). The maximum amount of refundable credit per qualifying child is $1,400. Sec. 24(h)(5).",
+    "cites": [],
+    "gold_hits": 0,
+    "any_gold": false,
+    "calls": 1,
+    "input_tokens": 851,
+    "cached_tokens": 0,
+    "output_tokens": 44,
+    "cost": 0.001174
+   },
+   "loop": {
+    "answer": "The child tax credit amount is $1,000 per qualifying child. Section 24(a). The maximum amount of refundable credit is $1,400 per qualifying child. Section 24(h)(5).",
+    "cites": [
+     "us/irc/24/a",
+     "us/irc/24/h/5"
+    ],
+    "gold_hits": 1,
+    "any_gold": true,
+    "calls": 2,
+    "input_tokens": 1011,
+    "cached_tokens": 512,
+    "output_tokens": 59,
+    "cost": 0.000874,
+    "searches": [
+     "child tax credit amount per qualifying child"
+    ],
+    "budget_hit": false
+   }
+  },
+  {
+   "id": "R06",
+   "gold": [
+    "us/irc/24/c"
+   ],
+   "pipeline": {
+    "answer": "A qualifying child for the child tax credit is a qualifying child of the taxpayer (as defined in section 152(c)) who has not attained age 17. Sec. 24(c)(1). \n\nFor purposes of the section 152(c) definition, the age limit is that the individual has not attained the age of 19 (or 24 if a student), or is permanently and totally disabled. Sec. 152(c)(3).",
+    "cites": [
+     "us/irc/152/c"
+    ],
+    "gold_hits": 0,
+    "any_gold": false,
+    "calls": 1,
+    "input_tokens": 1117,
+    "cached_tokens": 0,
+    "output_tokens": 90,
+    "cost": 0.001621
+   },
+   "loop": {
+    "answer": "A qualifying child for the child tax credit is a qualifying child of the taxpayer (as defined in section 152(c)) who has not attained age 17. section 24(c)(1). For purposes of the section 152(c) definition, the age requirements are that the individual is younger than the taxpayer and has not attained age 19 (or age 24 if a student), or is permanently and totally disabled. section 152(c)(3).",
+    "cites": [
+     "us/irc/152/c",
+     "us/irc/24/c/1",
+     "us/irc/152/c/3"
+    ],
+    "gold_hits": 1,
+    "any_gold": true,
+    "calls": 2,
+    "input_tokens": 2234,
+    "cached_tokens": 384,
+    "output_tokens": 148,
+    "cost": 0.002759,
+    "searches": [
+     "qualifying child for child tax credit age limit",
+     "\"qualifying child\" \"child tax credit\" age",
+     "26 USC 24 qualifying child age limit"
+    ],
+    "budget_hit": false
+   }
+  },
+  {
+   "id": "R07",
+   "gold": [
+    "us/irc/121/a",
+    "us/irc/121/b"
+   ],
+   "pipeline": {
+    "answer": "The amount of gain excluded from gross income under subsection (a) with respect to any sale or exchange shall not exceed $250,000 per section 121(b)(1). Subsection (a) shall not apply to so much of the gain from the sale or exchange of property as is allocated to periods of nonqualified use per section 121(b)(5)(A), and subsection (a) shall not apply to so much of the gain from the sale of any property as does not exceed the portion of the depreciation adjustments (as defined in section 1250(b)(3)) attributable to periods after May 6, 1997, in respect of such property per section 121(d)(6).",
+    "cites": [
+     "us/irc/121/b/1",
+     "us/irc/121/b/5/A",
+     "us/irc/1250/b/3",
+     "us/irc/121/d/6"
+    ],
+    "gold_hits": 2,
+    "any_gold": true,
+    "calls": 1,
+    "input_tokens": 808,
+    "cached_tokens": 0,
+    "output_tokens": 141,
+    "cost": 0.001362
+   },
+   "loop": {
+    "answer": "Gain from the sale of a principal residence is excluded from gross income if, during the 5-year period ending on the date of the sale or exchange, such property has been owned and used by the taxpayer as the taxpayer\u2019s principal residence for periods aggregating 2 years or more. section 121(a). The amount of gain excluded shall not exceed $250,000, or $500,000 in the case of a husband and wife who make a joint return for the taxable year of the sale or exchange if either spouse meets the ownership requirements, both meet the use requirements, and neither is ineligible by reason of paragraph (3). section 121(b)(1), section 121(b)(2)(A).",
+    "cites": [
+     "us/irc/121/a",
+     "us/irc/121/b/1",
+     "us/irc/121/b/2/A"
+    ],
+    "gold_hits": 3,
+    "any_gold": true,
+    "calls": 4,
+    "input_tokens": 5544,
+    "cached_tokens": 2688,
+    "output_tokens": 265,
+    "cost": 0.00477,
+    "searches": [
+     "exclusion of gain from sale of principal residence",
+     "section 121 exclusion amount principal residence",
+     "section 121(b)(2) exclusion amount married filing jointly",
+     "section 121 principal residence exclusion requirements and limitations",
+     "section 121(b)(2) limitation married filing jointly principal residence",
+     "\"section 121\" \"500,000\" OR \"$500,000\""
+    ],
+    "budget_hit": false
+   }
+  },
+  {
+   "id": "R08",
+   "gold": [
+    "us/irc/1411/a",
+    "us/irc/1411/b"
+   ],
+   "pipeline": {
+    "answer": "The net investment income tax rate is 3.8 percent of the lesser of net investment income or the excess of modified adjusted gross income over the threshold amount. Section 1411(a)(1). The passages do not specify the threshold amount for married couples.",
+    "cites": [
+     "us/irc/1411/a/1"
+    ],
+    "gold_hits": 1,
+    "any_gold": true,
+    "calls": 1,
+    "input_tokens": 1182,
+    "cached_tokens": 0,
+    "output_tokens": 52,
+    "cost": 0.001607
+   },
+   "loop": {
+    "answer": "The net investment income tax rate is 3.8 percent of the lesser of net investment income or the excess of modified adjusted gross income over the threshold amount. section 1411(a)(1). For married couples filing jointly, the threshold amount is $250,000. section 1411(b)(1).",
+    "cites": [
+     "us/irc/1411/a/1",
+     "us/irc/1411/b/1"
+    ],
+    "gold_hits": 2,
+    "any_gold": true,
+    "calls": 2,
+    "input_tokens": 2170,
+    "cached_tokens": 384,
+    "output_tokens": 122,
+    "cost": 0.002614,
+    "searches": [
+     "net investment income tax rate and threshold for married couples",
+     "net investment income tax married filing jointly threshold",
+     "section 1411 net investment income tax rate threshold married filing jointly"
+    ],
+    "budget_hit": false
+   }
+  },
+  {
+   "id": "R09",
+   "gold": [
+    "us/irc/3101/b/2"
+   ],
+   "pipeline": {
+    "answer": "The passages do not answer the query. No provision in the given sections addresses an Additional Medicare tax.",
+    "cites": [],
+    "gold_hits": 0,
+    "any_gold": false,
+    "calls": 1,
+    "input_tokens": 1357,
+    "cached_tokens": 0,
+    "output_tokens": 20,
+    "cost": 0.001746
+   },
+   "loop": {
+    "answer": "The additional Medicare tax under section 3101(b)(2) is imposed on wages received in excess of $200,000 from an employer, and the employer may disregard the amount of wages received by the taxpayer\u2019s spouse. Section 3102(f)(1). For purposes of estimated tax, the tax imposed under section 3101(b)(2) (to the extent not withheld) shall be treated as a tax imposed under chapter 2. Section 6654(m).",
+    "cites": [
+     "us/irc/3101/b/2",
+     "us/irc/3102/f/1",
+     "us/irc/6654/m"
+    ],
+    "gold_hits": 1,
+    "any_gold": true,
+    "calls": 4,
+    "input_tokens": 9550,
+    "cached_tokens": 5120,
+    "output_tokens": 262,
+    "cost": 0.007217,
+    "searches": [
+     "Additional Medicare tax on wages over $250,000 for joint returns",
+     "IRC section 3101 additional medicare tax threshold joint return",
+     "26 USC 3101 Medicare tax rate and thresholds for married filing jointly",
+     "IRC section 3101(b) additional medicare tax",
+     "26 USC 3101 rate of tax on wages medicare",
+     "additional medicare tax threshold for joint returns section 3101",
+     "section 3101(b)(2)",
+     "\"additional medicare tax\" wages joint return"
+    ],
+    "budget_hit": false
+   }
+  },
+  {
+   "id": "R10",
+   "gold": [
+    "us/irc/1211/b"
+   ],
+   "pipeline": {
+    "answer": "The passages do not answer how much capital loss an individual can deduct against ordinary income each year.",
+    "cites": [],
+    "gold_hits": 0,
+    "any_gold": false,
+    "calls": 1,
+    "input_tokens": 1313,
+    "cached_tokens": 0,
+    "output_tokens": 19,
+    "cost": 0.001689
+   },
+   "loop": {
+    "answer": "An individual can deduct net capital losses against ordinary income up to the lower of $3,000 ($1,500 for married filing separately) or the excess of such losses over gains. Section 1211(b). \n\nNet capital loss is defined as the excess of capital losses over the sum allowed under section 1211. Section 1222(10).",
+    "cites": [
+     "us/irc/1211/b",
+     "us/irc/1211",
+     "us/irc/1222/10"
+    ],
+    "gold_hits": 2,
+    "any_gold": true,
+    "calls": 4,
+    "input_tokens": 6603,
+    "cached_tokens": 1664,
+    "output_tokens": 158,
+    "cost": 0.006902,
+    "searches": [
+     "capital loss deduction against ordinary income for individuals per year",
+     "individual capital loss deduction limit against ordinary income section 1211",
+     "section 1211(b) capital loss limitation for individuals",
+     "section 1211(b) limitation on capital losses for noncorporate taxpayers"
+    ],
+    "budget_hit": false
+   }
+  },
+  {
+   "id": "R11",
+   "gold": [
+    "us/irc/1222/3"
+   ],
+   "pipeline": {
+    "answer": "The term \u201clong-term capital gain\u201d means gain from the sale or exchange of a capital asset held for more than 1 year, if and to the extent such gain is taken into account in computing gross income. Section 1222(3). \n\nFor certain applicable partnership interests, net long-term capital gain is instead computed by substituting \u201c3 years\u201d for \u201c1 year\u201d under paragraphs (3) and (4) of section 1222. Section 1061(a).",
+    "cites": [
+     "us/irc/1222/3",
+     "us/irc/1222",
+     "us/irc/1061/a"
+    ],
+    "gold_hits": 2,
+    "any_gold": true,
+    "calls": 1,
+    "input_tokens": 870,
+    "cached_tokens": 0,
+    "output_tokens": 97,
+    "cost": 0.00133
+   },
+   "loop": {
+    "answer": "Property must be held for more than 1 year for gain to be long-term capital gain. Section 1222(3).",
+    "cites": [
+     "us/irc/1222/3"
+    ],
+    "gold_hits": 1,
+    "any_gold": true,
+    "calls": 2,
+    "input_tokens": 1746,
+    "cached_tokens": 384,
+    "output_tokens": 86,
+    "cost": 0.001994,
+    "searches": [
+     "How long must property be held for gain to be long-term capital gain?",
+     "long-term capital gain holding period section 1222",
+     "definition of long-term capital gain IRC"
+    ],
+    "budget_hit": false
+   }
+  },
+  {
+   "id": "R12",
+   "gold": [
+    "us/irc/1091/a"
+   ],
+   "pipeline": {
+    "answer": "In the case of any loss claimed to have been sustained from any sale or other disposition of shares of stock or securities where it appears that, within a period beginning 30 days before the date of such sale or disposition and ending 30 days after such date, the taxpayer has acquired (by purchase or by an exchange on which the entire amount of gain or loss was recognized by law), or has entered into a contract or option so to acquire, substantially identical stock or securities, then no deduction shall be allowed under section 165 unless the taxpayer is a dealer in stock or securities and the loss is sustained in a transaction made in the ordinary course of such business. section 1091(a). Rules similar to the rules of subsection (a) shall apply to any loss realized on the closing of a short sale of (or the sale, exchange, or termination of a securities futures contract to sell) stock or securities if, within a period beginning 30 days before the date of such closing and ending 30 days after such date\u2014 (1) substantially identical stock or securities were sold, or (2) another short sale of (or securities futures contracts to sell) substantially identical stock or securities was entered into. section 1091(e).",
+    "cites": [
+     "us/irc/165",
+     "us/irc/1091/a",
+     "us/irc/1091/e"
+    ],
+    "gold_hits": 1,
+    "any_gold": true,
+    "calls": 1,
+    "input_tokens": 1059,
+    "cached_tokens": 0,
+    "output_tokens": 248,
+    "cost": 0.001944
+   },
+   "loop": {
+    "answer": "Loss from wash sales of stock or securities is disallowed under section 1091(a) where it appears that, within a period beginning 30 days before the date of such sale or disposition and ending 30 days after such date, the taxpayer has acquired substantially identical stock or securities. Rules similar to section 1091(a) apply to certain short sales under section 1091(e) if substantially identical stock or securities were sold or another short sale was entered into within the 30-day period before or after closing.",
+    "cites": [
+     "us/irc/1091/a",
+     "us/irc/1091/e"
+    ],
+    "gold_hits": 1,
+    "any_gold": true,
+    "calls": 2,
+    "input_tokens": 2167,
+    "cached_tokens": 512,
+    "output_tokens": 161,
+    "cost": 0.002574,
+    "searches": [
+     "wash sale loss disallowed substantially identical stock acquired within 30 days",
+     "IRC section 1091 wash sales",
+     "26 USC 1091 substantially identical securities 30 days"
+    ],
+    "budget_hit": false
+   }
+  },
+  {
+   "id": "R13",
+   "gold": [
+    "us/irc/469/i"
+   ],
+   "pipeline": {
+    "answer": "The $25,000 offset under section 469(i)(2) applies to the portion of passive activity loss or deduction equivalent of passive activity credit attributable to rental real estate activities in which the natural person actively participated during the taxable year per section 469(i)(1). An individual is not treated as actively participating if their interest (including spouse's) is less than 10 percent by value per section 469(i)(6)(A), and no interest as a limited partner is treated as active participation except as provided in regulations per section 469(i)(6)(C).",
+    "cites": [
+     "us/irc/469/i/2",
+     "us/irc/469/i/1",
+     "us/irc/469/i/6/A",
+     "us/irc/469/i/6/C"
+    ],
+    "gold_hits": 4,
+    "any_gold": true,
+    "calls": 1,
+    "input_tokens": 1023,
+    "cached_tokens": 0,
+    "output_tokens": 115,
+    "cost": 0.001566
+   },
+   "loop": {
+    "answer": "Natural persons may offset up to $25,000 of passive activity losses from rental real estate activities against nonpassive income if they actively participated in those activities. section 469(i)(1), section 469(i)(2). Active participation requires at least a 10 percent interest in the activity (including spouse's interest) and is not met by limited partners except as provided in regulations, with spouse participation taken into account. section 469(i)(6).",
+    "cites": [
+     "us/irc/469/i/1",
+     "us/irc/469/i/2",
+     "us/irc/469/i/6"
+    ],
+    "gold_hits": 3,
+    "any_gold": true,
+    "calls": 2,
+    "input_tokens": 3049,
+    "cached_tokens": 512,
+    "output_tokens": 227,
+    "cost": 0.003841,
+    "searches": [
+     "Passive activity losses from rental real estate: the $25,000 allowance for active participation",
+     "IRC section 469 passive activity loss limitations rental real estate $25,000 offset active participation",
+     "26 USC 469(i) special allowance for rental real estate activities with active participation",
+     "Internal Revenue Code section 469(k) passive activity rules for real estate professionals and $25k allowance",
+     "26 CFR 1.469-9 rental real estate exception active participation $25,000 deduction"
+    ],
+    "budget_hit": false
+   }
+  },
+  {
+   "id": "R14",
+   "gold": [
+    "us/irc/469/c/2"
+   ],
+   "pipeline": {
+    "answer": "Yes, rental activity is treated as passive. Section 469(c)(2) provides that the term \u201cpassive activity\u201d includes any rental activity, and section 469(j)(8) defines the term \u201crental activity\u201d as any activity where payments are principally for the use of tangible property.",
+    "cites": [
+     "us/irc/469/c/2",
+     "us/irc/469/j/8"
+    ],
+    "gold_hits": 1,
+    "any_gold": true,
+    "calls": 1,
+    "input_tokens": 752,
+    "cached_tokens": 0,
+    "output_tokens": 59,
+    "cost": 0.001088
+   },
+   "loop": {
+    "answer": "Yes, rental activity is treated as passive. Section 469(c)(2) states that the term \u201cpassive activity\u201d includes any rental activity, except as provided in paragraph (7). Section 469(j)(8) defines the term \u201crental activity\u201d as any activity where payments are principally for the use of tangible property.",
+    "cites": [
+     "us/irc/469/c/2",
+     "us/irc/469/j/8"
+    ],
+    "gold_hits": 1,
+    "any_gold": true,
+    "calls": 2,
+    "input_tokens": 1643,
+    "cached_tokens": 512,
+    "output_tokens": 113,
+    "cost": 0.001799,
+    "searches": [
+     "Is rental activity treated as passive?",
+     "passive activity rental real estate IRC",
+     "section 469 rental activity passive"
+    ],
+    "budget_hit": false
+   }
+  },
+  {
+   "id": "R15",
+   "gold": [
+    "us/irc/280A/c/1"
+   ],
+   "pipeline": {
+    "answer": "Subsection (a) shall not apply to any item to the extent such item is allocable to a portion of the dwelling unit which is exclusively used on a regular basis as the principal place of business for any trade or business of the taxpayer. Section 280A(c)(1). \n\nFor purposes of subparagraph (A), the term \u201cprincipal place of business\u201d includes a place of business which is used by the taxpayer for the administrative or management activities of any trade or business of the taxpayer if there is no other fixed location. Section 280A(c)(1).",
+    "cites": [
+     "us/irc/280A/c/1"
+    ],
+    "gold_hits": 1,
+    "any_gold": true,
+    "calls": 1,
+    "input_tokens": 1529,
+    "cached_tokens": 0,
+    "output_tokens": 114,
+    "cost": 0.002196
+   },
+   "loop": {
+    "answer": "The home office deduction requires that a portion of the dwelling unit be exclusively used on a regular basis as the principal place of business for any trade or business of the taxpayer. Section 280A(c)(1). \n\nThe home office deduction also requires that a portion of the dwelling unit be exclusively used on a regular basis as a place of business which is used by patients, clients, or customers in meeting or dealing with the taxpayer in the normal course of his trade or business. Section 280A(c)(1).",
+    "cites": [
+     "us/irc/280A/c/1"
+    ],
+    "gold_hits": 1,
+    "any_gold": true,
+    "calls": 2,
+    "input_tokens": 1429,
+    "cached_tokens": 512,
+    "output_tokens": 122,
+    "cost": 0.001554,
+    "searches": [
+     "home office deduction requirements for exclusive and regular use"
+    ],
+    "budget_hit": false
+   }
+  },
+  {
+   "id": "R16",
+   "gold": [
+    "us/irc/199A/a",
+    "us/irc/199A/b"
+   ],
+   "pipeline": {
+    "answer": "The qualified business income deduction is the lesser of the combined qualified business income amount or 20 percent of the excess of taxable income over net capital gain. Sec. 199A(a)(1)-(2). The combined qualified business income amount is the sum of the deductible amounts for each qualified trade or business (each being the lesser of 20 percent of qualified business income with respect to the trade or business or the greater of 50 percent of W-2 wages or 25 percent of W-2 wages plus 2.5 percent of unadjusted basis of qualified property) plus 20 percent of qualified REIT dividends and qualified publicly traded partnership income. Sec. 199A(b)(1)(A)-(B); Sec. 199A(b)(2)(A)-(B).",
+    "cites": [],
+    "gold_hits": 0,
+    "any_gold": false,
+    "calls": 1,
+    "input_tokens": 861,
+    "cached_tokens": 0,
+    "output_tokens": 156,
+    "cost": 0.001466
+   },
+   "loop": {
+    "answer": "The qualified business income deduction equals the lesser of the combined qualified business income amount or 20 percent of the excess of taxable income over net capital gain. section 199A(a). For each qualified trade or business, the deductible amount is the lesser of 20 percent of the taxpayer\u2019s qualified business income or the greater of 50 percent of W-2 wages or 25 percent of W-2 wages plus 2.5 percent of unadjusted basis of qualified property. section 199A(b)(2).",
+    "cites": [
+     "us/irc/199A/a",
+     "us/irc/199A/b/2"
+    ],
+    "gold_hits": 2,
+    "any_gold": true,
+    "calls": 2,
+    "input_tokens": 2686,
+    "cached_tokens": 512,
+    "output_tokens": 198,
+    "cost": 0.003315,
+    "searches": [
+     "Qualified business income deduction: 20 percent of qualified business income",
+     "section 199A qualified business income deduction 20 percent",
+     "IRC 199A(a) 20% of QBI",
+     "\"20 percent of qualified business income\" deduction",
+     "qualified business income deduction percentage"
+    ],
+    "budget_hit": false
+   }
+  },
+  {
+   "id": "R17",
+   "gold": [
+    "us/irc/179/b/1"
+   ],
+   "pipeline": {
+    "answer": "The expensing limit for section 179 property is increased by the lesser of $35,000 or the cost of qualified zone property placed in service during the taxable year for an enterprise zone business. Section 1397A(a)(1).",
+    "cites": [
+     "us/irc/179",
+     "us/irc/1397A/a/1"
+    ],
+    "gold_hits": 1,
+    "any_gold": true,
+    "calls": 1,
+    "input_tokens": 918,
+    "cached_tokens": 0,
+    "output_tokens": 48,
+    "cost": 0.001268
+   },
+   "loop": {
+    "answer": "The expensing limit for section 179 property is increased by the lesser of $35,000 or the cost of qualified zone property placed in service during the taxable year. section 1397A(a)(1). \n\nThe passages do not provide the base limitation amount under section 179(b)(1).",
+    "cites": [
+     "us/irc/179",
+     "us/irc/1397A/a/1",
+     "us/irc/179/b/1"
+    ],
+    "gold_hits": 2,
+    "any_gold": true,
+    "calls": 6,
+    "input_tokens": 7808,
+    "cached_tokens": 5504,
+    "output_tokens": 160,
+    "cost": 0.004381,
+    "searches": [
+     "section 179 expensing limit",
+     "\"section 179(b)(1)\"",
+     "\"limitation under section 179(b)(1)\"",
+     "section 179(b)(1) limitation amount",
+     "\"section 179(b)(1)\" \"1,000,000\""
+    ],
+    "budget_hit": false
+   }
+  },
+  {
+   "id": "R18",
+   "gold": [
+    "us/irc/1361/b"
+   ],
+   "pipeline": {
+    "answer": "The passages do not answer the question.",
+    "cites": [],
+    "gold_hits": 0,
+    "any_gold": false,
+    "calls": 1,
+    "input_tokens": 875,
+    "cached_tokens": 0,
+    "output_tokens": 8,
+    "cost": 0.001114
+   },
+   "loop": {
+    "answer": "A small business corporation may elect to be an S corporation if it does not have more than 100 shareholders, does not have as a shareholder a person (other than an estate, a trust described in subsection (c)(2), or an organization described in subsection (c)(6)) who is not an individual, does not have a nonresident alien as a shareholder, and does not have more than 1 class of stock. section 1361(b)(1). Certain exempt organizations described in section 401(a) or 501(c)(3) and exempt from taxation under section 501(a) may be shareholders. section 1361(c)(6).",
+    "cites": [
+     "us/irc/1361/b/1",
+     "us/irc/401/a",
+     "us/irc/501/a",
+     "us/irc/1361/c/6"
+    ],
+    "gold_hits": 1,
+    "any_gold": true,
+    "calls": 2,
+    "input_tokens": 2037,
+    "cached_tokens": 384,
+    "output_tokens": 195,
+    "cost": 0.002631,
+    "searches": [
+     "Who may elect to be an S corporation: limits on number and type of shareholders",
+     "S corporation eligibility shareholder limits IRC",
+     "section 1361 S corporation requirements number and type of shareholders"
+    ],
+    "budget_hit": false
+   }
+  },
+  {
+   "id": "R19",
+   "gold": [
+    "us/irc/1366/a"
+   ],
+   "pipeline": {
+    "answer": "An S corporation shareholder takes into account their allocable share of each qualified item of income, gain, deduction, and loss under section 199A(f)(1)(A)(ii), and their allocable share of items of income, gain, deduction, or loss from trades or businesses is taken into account at the shareholder level under section 461(l)(4)(B). For an S corporation, an allocable share shall be the shareholder\u2019s pro rata share of an item under section 461(l)(4).",
+    "cites": [
+     "us/irc/199A/f/1/A/ii",
+     "us/irc/461/l/4/B",
+     "us/irc/461/l/4"
+    ],
+    "gold_hits": 0,
+    "any_gold": false,
+    "calls": 1,
+    "input_tokens": 1143,
+    "cached_tokens": 0,
+    "output_tokens": 103,
+    "cost": 0.001686
+   },
+   "loop": {
+    "answer": "An S corporation shareholder takes into account his pro rata share of the corporation's items of income (including tax-exempt income), loss, deduction, or credit in determining his tax liability. section 1366(a)(1). The shareholder's gross income includes his pro rata share of the S corporation's gross income. section 1366(c).",
+    "cites": [
+     "us/irc/1366/a/1",
+     "us/irc/1366/c"
+    ],
+    "gold_hits": 1,
+    "any_gold": true,
+    "calls": 4,
+    "input_tokens": 8455,
+    "cached_tokens": 3072,
+    "output_tokens": 180,
+    "cost": 0.007793,
+    "searches": [
+     "S corporation shareholder pro rata share of income",
+     "IRC section 1366 S corporation pass through",
+     "how S corp shareholder reports pro rata share",
+     "section 1366(a) S corporation shareholder pro rata share",
+     "IRC 1366 pass-thru of items to shareholders",
+     "\"section 1366(a)\""
+    ],
+    "budget_hit": false
+   }
+  },
+  {
+   "id": "R20",
+   "gold": [
+    "us/irc/1366/d"
+   ],
+   "pipeline": {
+    "answer": "The aggregate amount of losses and deductions taken into account by a shareholder under subsection (a) for any taxable year shall not exceed the sum of the adjusted basis of the shareholder\u2019s stock in the S corporation and the shareholder\u2019s adjusted basis of any indebtedness of the S corporation to the shareholder. Section 1366(d)(1). If for the last taxable year of a corporation for which it was an S corporation a loss or deduction was disallowed by reason of paragraph (1), such loss or deduction shall be treated as incurred by the shareholder on the last day of any post-termination transition period, subject to the adjusted basis of the shareholder\u2019s stock. Section 1366(d)(3).",
+    "cites": [
+     "us/irc/1366/d/1",
+     "us/irc/1366/d/3"
+    ],
+    "gold_hits": 2,
+    "any_gold": true,
+    "calls": 1,
+    "input_tokens": 1099,
+    "cached_tokens": 0,
+    "output_tokens": 137,
+    "cost": 0.001716
+   },
+   "loop": {
+    "answer": "The aggregate amount of losses and deductions taken into account by a shareholder under subsection (a) for any taxable year shall not exceed the sum of the adjusted basis of the shareholder\u2019s stock in the S corporation and the shareholder\u2019s adjusted basis of any indebtedness of the S corporation to the shareholder. section 1366(d)(1). If for the last taxable year of a corporation for which it was an S corporation a loss or deduction was disallowed by reason of paragraph (1), such loss or deduction shall be treated as incurred by the shareholder on the last day of any post-termination transition period. section 1366(d)(3).",
+    "cites": [
+     "us/irc/1366/d/1",
+     "us/irc/1366/d/3"
+    ],
+    "gold_hits": 2,
+    "any_gold": true,
+    "calls": 2,
+    "input_tokens": 2393,
+    "cached_tokens": 512,
+    "output_tokens": 186,
+    "cost": 0.002919,
+    "searches": [
+     "Limitation on S corporation shareholder losses to basis in stock and debt",
+     "IRC section 1366(d) limitation on losses and deductions",
+     "basis limitations for S corp shareholders losses"
+    ],
+    "budget_hit": false
+   }
+  },
+  {
+   "id": "R21",
+   "gold": [
+    "us/irc/1368/b"
+   ],
+   "pipeline": {
+    "answer": "The passages do not answer the question.",
+    "cites": [],
+    "gold_hits": 0,
+    "any_gold": false,
+    "calls": 1,
+    "input_tokens": 1127,
+    "cached_tokens": 0,
+    "output_tokens": 8,
+    "cost": 0.001429
+   },
+   "loop": {
+    "answer": "Distributions by an S corporation having no accumulated earnings and profits shall not be included in gross income to the extent that it does not exceed the adjusted basis of the stock. section 1368(b)(1). If the amount of the distribution exceeds the adjusted basis of the stock, such excess shall be treated as gain from the sale or exchange of property. section 1368(b)(2).",
+    "cites": [
+     "us/irc/1368/b/1",
+     "us/irc/1368/b/2"
+    ],
+    "gold_hits": 2,
+    "any_gold": true,
+    "calls": 2,
+    "input_tokens": 2108,
+    "cached_tokens": 512,
+    "output_tokens": 144,
+    "cost": 0.002457,
+    "searches": [
+     "Distributions by an S corporation without earnings and profits: tax-free up to basis",
+     "IRC section 1368 distributions S corporation no accumulated earnings and profits",
+     "S corporation distributions tax treatment without E&P"
+    ],
+    "budget_hit": false
+   }
+  },
+  {
+   "id": "R22",
+   "gold": [
+    "us/irc/274/n"
+   ],
+   "pipeline": {
+    "answer": "The amount allowable as a deduction for any expense for food or beverages shall not exceed 50 percent of the amount of such expense. Section 274(n)(1). This limitation does not apply to meals excluded from gross income under section 119(a) when furnished for the convenience of the employer on the business premises. Section 274(o).",
+    "cites": [
+     "us/irc/274/n/1",
+     "us/irc/119/a",
+     "us/irc/274/o"
+    ],
+    "gold_hits": 1,
+    "any_gold": true,
+    "calls": 1,
+    "input_tokens": 940,
+    "cached_tokens": 0,
+    "output_tokens": 68,
+    "cost": 0.001345
+   },
+   "loop": {
+    "answer": "The amount allowable as a deduction for any expense for food or beverages shall not exceed 50 percent of the amount of such expense which would (but for this paragraph) be allowable as a deduction. Section 274(n)(1). No deduction shall be allowed for any expense for the operation of a facility described in section 132(e)(2), and any expense for food or beverages associated with such facility, or any expense for meals described in section 119(a). Section 274(o).",
+    "cites": [
+     "us/irc/274/n/1",
+     "us/irc/132/e/2",
+     "us/irc/119/a",
+     "us/irc/274/o"
+    ],
+    "gold_hits": 1,
+    "any_gold": true,
+    "calls": 2,
+    "input_tokens": 1201,
+    "cached_tokens": 512,
+    "output_tokens": 115,
+    "cost": 0.001251,
+    "searches": [
+     "Meals deduction limited to 50 percent"
+    ],
+    "budget_hit": false
+   }
+  },
+  {
+   "id": "R23",
+   "gold": [
+    "us/irc/274/a"
+   ],
+   "pipeline": {
+    "answer": "The passages do not answer whether entertainment expenses deductions are disallowed. No provision in the given text addresses the initial disallowance of entertainment expenses.",
+    "cites": [],
+    "gold_hits": 0,
+    "any_gold": false,
+    "calls": 1,
+    "input_tokens": 656,
+    "cached_tokens": 0,
+    "output_tokens": 27,
+    "cost": 0.000888
+   },
+   "loop": {
+    "answer": "Entertainment expenses deduction is disallowed under section 274(a) with respect to any portion of a facility, such portion shall be treated as an asset which is used for personal, living, and family purposes (and not as an asset used in the trade or business). Section 274(n)(1) further limits the amount allowable as a deduction under this chapter for any expense for food or beverages shall not exceed 50 percent of the amount of such expense which would (but for this paragraph) be allowable as a deduction under this chapter.",
+    "cites": [
+     "us/irc/274/a",
+     "us/irc/274/n/1"
+    ],
+    "gold_hits": 1,
+    "any_gold": true,
+    "calls": 2,
+    "input_tokens": 976,
+    "cached_tokens": 512,
+    "output_tokens": 120,
+    "cost": 0.000982,
+    "searches": [
+     "Entertainment expenses deduction disallowed"
+    ],
+    "budget_hit": false
+   }
+  },
+  {
+   "id": "R24",
+   "gold": [
+    "us/irc/223/a"
+   ],
+   "pipeline": {
+    "answer": "In the case of an individual who is an eligible individual for any month during the taxable year, there shall be allowed as a deduction for the taxable year an amount equal to the aggregate amount paid in cash during such taxable year by or on behalf of such individual to a health savings account of such individual. Section 223(a). Rules similar to section 219(f)(3) (relating to time when contributions deemed made) shall apply for purposes of this section. Section 223(d)(4)(B).",
+    "cites": [
+     "us/irc/223/a",
+     "us/irc/219/f/3",
+     "us/irc/223/d/4/B"
+    ],
+    "gold_hits": 1,
+    "any_gold": true,
+    "calls": 1,
+    "input_tokens": 974,
+    "cached_tokens": 0,
+    "output_tokens": 102,
+    "cost": 0.001473
+   },
+   "loop": {
+    "answer": "In the case of an individual who is an eligible individual for any month during the taxable year, there shall be allowed as a deduction for the taxable year an amount equal to the aggregate amount paid in cash during such taxable year by or on behalf of such individual to a health savings account of such individual. section 223(a). The deduction allowed by section 223 is taken into account in computing adjusted gross income. section 62(a)(19).",
+    "cites": [
+     "us/irc/223/a",
+     "us/irc/223",
+     "us/irc/62/a/19"
+    ],
+    "gold_hits": 2,
+    "any_gold": true,
+    "calls": 3,
+    "input_tokens": 4294,
+    "cached_tokens": 640,
+    "output_tokens": 178,
+    "cost": 0.005141,
+    "searches": [
+     "Deduction for contributions to a health savings account",
+     "IRC section 223 health savings account deduction",
+     "26 USC 223 deduction for HSA contributions",
+     "IRC section 223(a) deduction for health savings account",
+     "26 USC 223 deduction allowed"
+    ],
+    "budget_hit": false
+   }
+  },
+  {
+   "id": "R25",
+   "gold": [
+    "us/irc/6654/a"
+   ],
+   "pipeline": {
+    "answer": "The penalty for underpayment of estimated tax by an individual is an addition to the tax under chapter 1, the tax under chapter 2, and the tax under chapter 2A for the taxable year, determined by applying the underpayment rate established under section 6621 to the amount of the underpayment for the period of the underpayment. Section 6654(a), section 6654(b).",
+    "cites": [
+     "us/irc/6621",
+     "us/irc/6654/a",
+     "us/irc/6654/b"
+    ],
+    "gold_hits": 1,
+    "any_gold": true,
+    "calls": 1,
+    "input_tokens": 971,
+    "cached_tokens": 0,
+    "output_tokens": 82,
+    "cost": 0.001419
+   },
+   "loop": {
+    "answer": "The penalty for underpayment of estimated tax by individuals is an addition to the tax under chapter 1, the tax under chapter 2, and the tax under chapter 2A for the taxable year, determined by applying the underpayment rate established under section 6621 to the amount of the underpayment for the period of the underpayment. Section 6654(a). This section shall not apply to any failure to pay any estimated tax required to be paid by section 6654. Section 6601(h).",
+    "cites": [
+     "us/irc/6621",
+     "us/irc/6654/a",
+     "us/irc/6654",
+     "us/irc/6601/h"
+    ],
+    "gold_hits": 2,
+    "any_gold": true,
+    "calls": 2,
+    "input_tokens": 1709,
+    "cached_tokens": 512,
+    "output_tokens": 153,
+    "cost": 0.001981,
+    "searches": [
+     "Penalty for underpayment of estimated tax by individuals",
+     "IRC section 6654",
+     "underpayment of estimated tax penalty individuals"
+    ],
+    "budget_hit": false
+   }
+  },
+  {
+   "id": "R26",
+   "gold": [
+    "us/irc/6654/d/1/C"
+   ],
+   "pipeline": {
+    "answer": "The required annual payment safe harbor is 110 percent of the tax shown on the return for the preceding taxable year if the adjusted gross income shown on the return for the preceding taxable year exceeds $150,000. Section 6654(d)(1)(C)(i).",
+    "cites": [
+     "us/irc/6654/d/1/C/i"
+    ],
+    "gold_hits": 1,
+    "any_gold": true,
+    "calls": 1,
+    "input_tokens": 1391,
+    "cached_tokens": 0,
+    "output_tokens": 54,
+    "cost": 0.001874
+   },
+   "loop": {
+    "answer": "The required annual payment safe harbor is 110 percent of the tax shown on the return for the preceding taxable year if the adjusted gross income shown on the return for the preceding taxable year exceeds $150,000. section 6654(d)(1)(C)(i). Clause (ii) of subparagraph (B) shall not apply if the preceding taxable year was not a taxable year of 12 months or if the individual did not file a return for such preceding taxable year. section 6654(d)(1)(B).",
+    "cites": [
+     "us/irc/6654/d/1/C/i",
+     "us/irc/6654/d/1/B"
+    ],
+    "gold_hits": 1,
+    "any_gold": true,
+    "calls": 2,
+    "input_tokens": 3027,
+    "cached_tokens": 512,
+    "output_tokens": 176,
+    "cost": 0.003686,
+    "searches": [
+     "Required annual payment safe harbor 110 percent of prior year tax for high income",
+     "\"110 percent\" \"prior year tax\" safe harbor high income",
+     "section 6654 safe harbor 110% prior year tax high-income taxpayers"
+    ],
+    "budget_hit": false
+   }
+  },
+  {
+   "id": "R27",
+   "gold": [
+    "us/irc/6662/a"
+   ],
+   "pipeline": {
+    "answer": "Sec. 6662(a) imposes an accuracy-related penalty of 20 percent on the portion of any underpayment of tax to which the section applies. Sec. 6662A(a) also imposes an accuracy-related penalty of 20 percent on the amount of any reportable transaction understatement.",
+    "cites": [],
+    "gold_hits": 0,
+    "any_gold": false,
+    "calls": 1,
+    "input_tokens": 897,
+    "cached_tokens": 0,
+    "output_tokens": 59,
+    "cost": 0.001269
+   },
+   "loop": {
+    "answer": "Sec. 6662(a) imposes an accuracy-related penalty equal to 20 percent of the portion of any underpayment of tax to which this section applies. Sec. 6662(l) increases the penalty to 50 percent for any portion of an underpayment attributable to one or more overstatements of the deduction provided in section 170(p).",
+    "cites": [
+     "us/irc/170/p"
+    ],
+    "gold_hits": 0,
+    "any_gold": false,
+    "calls": 2,
+    "input_tokens": 989,
+    "cached_tokens": 512,
+    "output_tokens": 90,
+    "cost": 0.000924,
+    "searches": [
+     "Accuracy-related penalty of 20 percent on underpayments"
+    ],
+    "budget_hit": false
+   }
+  },
+  {
+   "id": "R28",
+   "gold": [
+    "us/irc/6662/d/1"
+   ],
+   "pipeline": {
+    "answer": "There is a substantial understatement of income tax for any taxable year if the amount of the understatement exceeds the greater of 10 percent of the tax required to be shown on the return or $5,000. section 6662(d)(1)(A). For purposes of this definition, the term \u201cunderstatement\u201d means the excess of the amount of the tax required to be shown on the return over the amount of the tax imposed which is shown on the return, reduced by any rebate. section 6662(d)(2)(A).",
+    "cites": [
+     "us/irc/6662/d/1/A",
+     "us/irc/6662/d/2/A"
+    ],
+    "gold_hits": 1,
+    "any_gold": true,
+    "calls": 1,
+    "input_tokens": 1461,
+    "cached_tokens": 0,
+    "output_tokens": 108,
+    "cost": 0.002096
+   },
+   "loop": {
+    "answer": "There is a substantial understatement of income tax for any taxable year if the amount of the understatement exceeds the greater of 10 percent of the tax required to be shown on the return or $5,000. section 6662(d)(1)(A). For purposes of this, the term understatement means the excess of the amount of the tax required to be shown on the return over the amount of the tax imposed which is shown on the return, reduced by any rebate. section 6662(d)(2)(A).",
+    "cites": [
+     "us/irc/6662/d/1/A",
+     "us/irc/6662/d/2/A"
+    ],
+    "gold_hits": 1,
+    "any_gold": true,
+    "calls": 2,
+    "input_tokens": 1558,
+    "cached_tokens": 512,
+    "output_tokens": 123,
+    "cost": 0.001717,
+    "searches": [
+     "Substantial understatement of income tax definition for individuals"
+    ],
+    "budget_hit": false
+   }
+  },
+  {
+   "id": "R29",
+   "gold": [
+    "us/irc/6072/a"
+   ],
+   "pipeline": {
+    "answer": "The passages do not answer the question.",
+    "cites": [],
+    "gold_hits": 0,
+    "any_gold": false,
+    "calls": 1,
+    "input_tokens": 1233,
+    "cached_tokens": 0,
+    "output_tokens": 8,
+    "cost": 0.001561
+   },
+   "loop": {
+    "answer": "The due date for filing individual income tax returns is the 15th day of April following the close of the calendar year. Section 6072(a). \n\nFor fiscal year filers, the due date is the 15th day of the fourth month following the close of the fiscal year. Section 6072(a).",
+    "cites": [
+     "us/irc/6072/a"
+    ],
+    "gold_hits": 1,
+    "any_gold": true,
+    "calls": 4,
+    "input_tokens": 5347,
+    "cached_tokens": 3072,
+    "output_tokens": 133,
+    "cost": 0.003791,
+    "searches": [
+     "Due date for filing individual income tax returns",
+     "due date individual income tax return section 6072",
+     "\"section 6072\" \"individual\" \"15th day of the 4th month\""
+    ],
+    "budget_hit": false
+   }
+  },
+  {
+   "id": "R30",
+   "gold": [
+    "us/irc/7503"
+   ],
+   "pipeline": {
+    "answer": "Sec. 7503 provides that when the last day prescribed under authority of the internal revenue laws for performing any act falls on Saturday, Sunday, or a legal holiday, the performance of such act shall be considered timely if it is performed on the next succeeding day which is not a Saturday, Sunday, or a legal holiday. \n\nFor purposes of this section, the last day for the performance of any act shall be determined by including any authorized extension of time; the term \u201clegal holiday\u201d means a legal holiday in the District of Columbia. (section 7503)",
+    "cites": [
+     "us/irc/7503"
+    ],
+    "gold_hits": 1,
+    "any_gold": true,
+    "calls": 1,
+    "input_tokens": 1100,
+    "cached_tokens": 0,
+    "output_tokens": 114,
+    "cost": 0.00166
+   },
+   "loop": {
+    "answer": "Sec. 7503 provides that when the last day prescribed under authority of the internal revenue laws for performing any act falls on Saturday, Sunday, or a legal holiday, the performance of such act shall be considered timely if it is performed on the next succeeding day which is not a Saturday, Sunday, or a legal holiday. Sec. 7503 also states that for purposes of this section, the last day for the performance of any act shall be determined by including any authorized extension of time; the term \u201clegal holiday\u201d means a legal holiday in the District of Columbia; and in the case of any return, statement, or other document required to be filed, or any other act required under authority of the internal revenue laws to be performed, at any office of the Secretary or at any other office of the United States or any agency thereof, located outside the District of Columbia but within an internal revenue district, the term \u201clegal holiday\u201d also means a Statewide legal holiday in the State where such office is located.",
+    "cites": [],
+    "gold_hits": 0,
+    "any_gold": false,
+    "calls": 2,
+    "input_tokens": 1266,
+    "cached_tokens": 384,
+    "output_tokens": 231,
+    "cost": 0.001757,
+    "searches": [
+     "Time for performing acts when the last day falls on a Saturday, Sunday or legal holiday"
+    ],
+    "budget_hit": false
+   }
+  },
+  {
+   "id": "R31",
+   "gold": [
+    "us/irc/163/h/3"
+   ],
+   "pipeline": {
+    "answer": "The deduction for qualified residence interest is allowed on acquisition indebtedness up to a $750,000 limit for taxable years beginning after December 31, 2017. Section 163(h)(3)(F)(i)(II). \n\nThis limit is also used when defining qualified principal residence indebtedness for purposes of section 108(h)(2). Section 163(h)(3)(F)(i)(II).",
+    "cites": [
+     "us/irc/163/h/3/F/i/II",
+     "us/irc/108/h/2"
+    ],
+    "gold_hits": 1,
+    "any_gold": true,
+    "calls": 1,
+    "input_tokens": 1271,
+    "cached_tokens": 0,
+    "output_tokens": 80,
+    "cost": 0.001789
+   },
+   "loop": {
+    "answer": "The deduction for interest on qualified residence acquisition indebtedness is limited to $750,000 ($375,000 for married filing separately) for taxable years beginning after December 31, 2017. section 163(h)(3)(F)(i)(II). \n\nThis limitation does not apply to indebtedness incurred on or before December 15, 2017. section 163(h)(3)(F)(i)(IV).",
+    "cites": [
+     "us/irc/163/h/3/F/i/II",
+     "us/irc/163/h/3/F/i/IV"
+    ],
+    "gold_hits": 2,
+    "any_gold": true,
+    "calls": 3,
+    "input_tokens": 2893,
+    "cached_tokens": 1280,
+    "output_tokens": 132,
+    "cost": 0.002602,
+    "searches": [
+     "Deduction for interest on qualified residence acquisition indebtedness limit $750,000",
+     "IRC 163(h)(3) acquisition indebtedness limitation $750,000"
+    ],
+    "budget_hit": false
+   }
+  },
+  {
+   "id": "R32",
+   "gold": [
+    "us/irc/221/a",
+    "us/irc/221/b"
+   ],
+   "pipeline": {
+    "answer": "The passages provided do not address the student loan interest deduction.",
+    "cites": [],
+    "gold_hits": 0,
+    "any_gold": false,
+    "calls": 1,
+    "input_tokens": 1003,
+    "cached_tokens": 0,
+    "output_tokens": 12,
+    "cost": 0.001284
+   },
+   "loop": {
+    "answer": "Section 221(a) allows an individual a deduction for interest paid during the taxable year on any qualified education loan. Section 221(d)(3) defines an eligible student by reference to section 25A(b)(3).",
+    "cites": [
+     "us/irc/221/a",
+     "us/irc/221/d/3",
+     "us/irc/25A/b/3"
+    ],
+    "gold_hits": 1,
+    "any_gold": true,
+    "calls": 2,
+    "input_tokens": 1955,
+    "cached_tokens": 512,
+    "output_tokens": 91,
+    "cost": 0.002134,
+    "searches": [
+     "Student loan interest deduction",
+     "section 221 student loan interest deduction",
+     "deduction for student loan interest IRC"
+    ],
+    "budget_hit": false
+   }
+  },
+  {
+   "id": "R33",
+   "gold": [
+    "us/irc/32/b"
+   ],
+   "pipeline": {
+    "answer": "The phaseout percentage for the earned income credit is 15.98 for an eligible individual with 1 qualifying child, 21.06 for an eligible individual with 2 or more qualifying children, and 7.65 for an eligible individual with no qualifying children. section 32(b)(1). For an eligible individual without qualifying children, the phaseout percentage is increased to 15.3. section 32(n)(3).",
+    "cites": [
+     "us/irc/32/b/1",
+     "us/irc/32/n/3"
+    ],
+    "gold_hits": 1,
+    "any_gold": true,
+    "calls": 1,
+    "input_tokens": 1002,
+    "cached_tokens": 0,
+    "output_tokens": 88,
+    "cost": 0.001473
+   },
+   "loop": {
+    "answer": "The phaseout percentages for the earned income credit are 15.98 for 1 qualifying child, 21.06 for 2 qualifying children, 21.06 for 3 or more qualifying children, and 7.65 for no qualifying children. section 32(b)(1). For individuals without qualifying children, the phaseout percentage increases to 15.3. section 32(n)(3).",
+    "cites": [
+     "us/irc/32/b/1",
+     "us/irc/32/n/3"
+    ],
+    "gold_hits": 1,
+    "any_gold": true,
+    "calls": 2,
+    "input_tokens": 2336,
+    "cached_tokens": 512,
+    "output_tokens": 134,
+    "cost": 0.002717,
+    "searches": [
+     "Earned income credit phaseout percentages",
+     "\"earned income credit\" phaseout",
+     "section 32 earned income credit phaseout percentages"
+    ],
+    "budget_hit": false
+   }
+  },
+  {
+   "id": "R34",
+   "gold": [
+    "us/irc/21/a"
+   ],
+   "pipeline": {
+    "answer": "The employer-provided child care credit is 40 percent (50 percent in the case of an eligible small business) of the qualified child care expenditures. Sec. 45F(a)(1). The child and dependent care credit applicable percentage is 50 percent, reduced (but not below 35 percent) by 1 percentage point for each $2,000 or fraction thereof by which the taxpayer\u2019s adjusted gross income exceeds $15,000. Sec. 21(a)(2)(A).",
+    "cites": [],
+    "gold_hits": 0,
+    "any_gold": false,
+    "calls": 1,
+    "input_tokens": 1169,
+    "cached_tokens": 0,
+    "output_tokens": 98,
+    "cost": 0.001706
+   },
+   "loop": {
+    "answer": "The applicable percentage for the child and dependent care credit under section 21(a)(2) is 50 percent, reduced (but not below 35 percent) by 1 percentage point for each $2,000 or fraction thereof by which the taxpayer\u2019s adjusted gross income exceeds $15,000. Section 21(a)(2) further reduces the percentage (but not below 20 percent) by 1 percentage point for each $2,000 ($4,000 in the case of a joint return) or fraction thereof by which the taxpayer\u2019s adjusted gross income exceeds $75,000 ($150,000 in the case of a joint return).",
+    "cites": [
+     "us/irc/21/a/2"
+    ],
+    "gold_hits": 1,
+    "any_gold": true,
+    "calls": 2,
+    "input_tokens": 2098,
+    "cached_tokens": 512,
+    "output_tokens": 180,
+    "cost": 0.002535,
+    "searches": [
+     "Child and dependent care credit applicable percentage",
+     "26 USC 21 applicable percentage",
+     "section 21 child and dependent care credit percentage"
+    ],
+    "budget_hit": false
+   }
+  },
+  {
+   "id": "R35",
+   "gold": [
+    "us/irc/529/c/3"
+   ],
+   "pipeline": {
+    "answer": "The passages do not answer whether qualified tuition program 529 distributions are excluded from income. Section 529(c)(3)(A) provides that any distribution under a qualified tuition program shall be includible in the gross income of the distributee in the manner as provided under section 72 to the extent not excluded from gross income under any other provision of this chapter.",
+    "cites": [
+     "us/irc/529/c/3/A",
+     "us/irc/72"
+    ],
+    "gold_hits": 1,
+    "any_gold": true,
+    "calls": 1,
+    "input_tokens": 592,
+    "cached_tokens": 0,
+    "output_tokens": 72,
+    "cost": 0.00092
+   },
+   "loop": {
+    "answer": "Any distribution under a qualified tuition program shall be includible in the gross income of the distributee in the manner as provided under section 72 to the extent not excluded from gross income under any other provision of this chapter. Section 529(c)(3)(A). Any benefit furnished to a designated beneficiary under a qualified tuition program shall be treated as a distribution to the beneficiary for purposes of this paragraph. Section 529(c)(3)(B)(iv).",
+    "cites": [
+     "us/irc/72",
+     "us/irc/529/c/3/A",
+     "us/irc/529/c/3/B/iv"
+    ],
+    "gold_hits": 2,
+    "any_gold": true,
+    "calls": 2,
+    "input_tokens": 946,
+    "cached_tokens": 512,
+    "output_tokens": 110,
+    "cost": 0.00092,
+    "searches": [
+     "Qualified tuition program 529 distributions excluded from income"
+    ],
+    "budget_hit": false
+   }
+  },
+  {
+   "id": "R36",
+   "gold": [
+    "us/irc/224"
+   ],
+   "pipeline": {
+    "answer": "There shall be allowed as a deduction an amount equal to the qualified tips received during the taxable year that are included on statements furnished to the individual pursuant to section 6041(d)(3), 6041A(e)(3), 6050W(f)(2), or 6051(a)(18), or reported by the taxpayer on Form 4137 (or successor). Sec. 224(a). No deduction shall be allowed under this section for any taxable year beginning after December 31, 2028. Sec. 224(h).",
+    "cites": [
+     "us/irc/6041/d/3"
+    ],
+    "gold_hits": 0,
+    "any_gold": false,
+    "calls": 1,
+    "input_tokens": 655,
+    "cached_tokens": 0,
+    "output_tokens": 110,
+    "cost": 0.001094
+   },
+   "loop": {
+    "answer": "There shall be allowed as a deduction an amount equal to the qualified tips received during the taxable year that are included on statements furnished to the individual pursuant to section 6041(d)(3), 6041A(e)(3), 6050W(f)(2), or 6051(a)(18), or reported by the taxpayer on Form 4137 (or successor). section 224(a). In the case of qualified tips received by an individual during any taxable year in the course of a trade or business (other than the trade or business of performing services as an employee) of such individual, such qualified tips shall be taken into account under subsection (a) only to the extent that the gross income for the taxpayer from such trade or business for such taxable year (including such qualified tips) exceeds the sum of the deductions (other than the deduction allowed under this section) allocable to the trade or business in which such qualified tips are received by the individual for such taxable year. section 224(c).",
+    "cites": [
+     "us/irc/6041/d/3",
+     "us/irc/224/a",
+     "us/irc/224/c"
+    ],
+    "gold_hits": 2,
+    "any_gold": true,
+    "calls": 2,
+    "input_tokens": 2511,
+    "cached_tokens": 512,
+    "output_tokens": 276,
+    "cost": 0.003291,
+    "searches": [
+     "Deduction for qualified tips",
+     "\"qualified tips\" deduction IRC",
+     "section 274 tips deduction",
+     "\"deduction for qualified tips\"",
+     "IRC tips employee deduction"
+    ],
+    "budget_hit": false
+   }
+  },
+  {
+   "id": "R37",
+   "gold": [
+    "us/irc/225"
+   ],
+   "pipeline": {
+    "answer": "There shall be allowed as a deduction an amount equal to the qualified overtime compensation received during the taxable year and included on statements furnished to the individual pursuant to section 6041(d)(4) or 6051(a)(19). Section 225(a). Qualified overtime compensation means overtime compensation paid to an individual required under section 7 of the Fair Labor Standards Act of 1938 that is in excess of the regular rate at which such individual is employed, but such term shall not include any qualified tip (as defined in section 224(d)). Section 225(c)(1)-(2). No deduction shall be allowed under this section for any taxable year beginning after December 31, 2028. Section 225(g).",
+    "cites": [
+     "us/irc/6041/d/4",
+     "us/irc/225/a",
+     "us/irc/7",
+     "us/irc/224/d",
+     "us/irc/225/c/1",
+     "us/irc/225/g"
+    ],
+    "gold_hits": 3,
+    "any_gold": true,
+    "calls": 1,
+    "input_tokens": 570,
+    "cached_tokens": 0,
+    "output_tokens": 145,
+    "cost": 0.001075
+   },
+   "loop": {
+    "answer": "There shall be allowed as a deduction an amount equal to the qualified overtime compensation received during the taxable year and included on statements furnished to the individual pursuant to section 6041(d)(4) or 6051(a)(19). section 225(a). Qualified overtime compensation means overtime compensation paid to an individual required under section 7 of the Fair Labor Standards Act of 1938 that is in excess of the regular rate at which such individual is employed, excluding any qualified tip. section 225(c)(1)-(2).",
+    "cites": [
+     "us/irc/6041/d/4",
+     "us/irc/225/a",
+     "us/irc/7",
+     "us/irc/225/c/1"
+    ],
+    "gold_hits": 2,
+    "any_gold": true,
+    "calls": 2,
+    "input_tokens": 1943,
+    "cached_tokens": 512,
+    "output_tokens": 179,
+    "cost": 0.002339,
+    "searches": [
+     "Deduction for qualified overtime compensation",
+     "\"qualified overtime compensation\" deduction",
+     "IRC deduction overtime pay",
+     "section 162 qualified overtime",
+     "\"overtime compensation\" tax deduction"
+    ],
+    "budget_hit": false
+   }
+  },
+  {
+   "id": "R38",
+   "gold": [
+    "us/irc/61/a"
+   ],
+   "pipeline": {
+    "answer": "Gross income means all income from whatever source derived, including (but not limited to) compensation for services, gross income derived from business, gains derived from dealings in property, interest, rents, royalties, dividends, annuities, income from life insurance and endowment contracts, pensions, income from discharge of indebtedness, distributive share of partnership gross income, income in respect of a decedent, and income from an interest in an estate or trust. Sec. 61(a). \n\nExcept as otherwise provided in this subtitle, gross income means all income from whatever source derived. Sec. 61(a).",
+    "cites": [],
+    "gold_hits": 0,
+    "any_gold": false,
+    "calls": 1,
+    "input_tokens": 904,
+    "cached_tokens": 0,
+    "output_tokens": 117,
+    "cost": 0.001423
+   },
+   "loop": {
+    "answer": "Sec. 61(a) provides that gross income means all income from whatever source derived. This is subject to exceptions in part III (sec. 101 and following) per Sec. 61(b).",
+    "cites": [],
+    "gold_hits": 0,
+    "any_gold": false,
+    "calls": 2,
+    "input_tokens": 1197,
+    "cached_tokens": 512,
+    "output_tokens": 61,
+    "cost": 0.001111,
+    "searches": [
+     "Gross income defined: all income from whatever source derived"
+    ],
+    "budget_hit": false
+   }
+  },
+  {
+   "id": "R39",
+   "gold": [
+    "us/irc/1012/a"
+   ],
+   "pipeline": {
+    "answer": "The basis of property shall be the cost of such property, except as otherwise provided in this subchapter and subchapters C (relating to corporate distributions and adjustments), K (relating to partners and partnerships), and P (relating to capital gains and losses). Section 1012(a). For purposes of section 179, the cost of property does not include so much of the basis of such property as is determined by reference to the basis of other property held at any time by the person acquiring such property. Section 179(d)(3).",
+    "cites": [
+     "us/irc/1012/a",
+     "us/irc/179",
+     "us/irc/179/d/3"
+    ],
+    "gold_hits": 1,
+    "any_gold": true,
+    "calls": 1,
+    "input_tokens": 732,
+    "cached_tokens": 0,
+    "output_tokens": 111,
+    "cost": 0.001193
+   },
+   "loop": {
+    "answer": "The basis of property shall be the cost of such property, except as otherwise provided in this subchapter and subchapters C (relating to corporate distributions and adjustments), K (relating to partners and partnerships), and P (relating to capital gains and losses). Section 1012(a). The cost of real property shall not include any amount in respect of real property taxes which are treated under section 164(d) as imposed on the taxpayer. Section 1012(b).",
+    "cites": [
+     "us/irc/1012/a",
+     "us/irc/164/d",
+     "us/irc/1012/b"
+    ],
+    "gold_hits": 1,
+    "any_gold": true,
+    "calls": 2,
+    "input_tokens": 943,
+    "cached_tokens": 384,
+    "output_tokens": 112,
+    "cost": 0.001056,
+    "searches": [
+     "Basis of property is cost"
+    ],
+    "budget_hit": false
+   }
+  },
+  {
+   "id": "R40",
+   "gold": [
+    "us/irc/1001/a"
+   ],
+   "pipeline": {
+    "answer": "The gain from the sale or other disposition of property shall be the excess of the amount realized therefrom over the adjusted basis provided in section 1011 for determining gain, and the loss shall be the excess of the adjusted basis provided in such section for determining loss over the amount realized. section 1001(a). The adjusted basis for determining the gain or loss from the sale or other disposition of property shall be the basis (determined under section 1012 or other applicable sections of this subchapter and subchapters C, K, and P), adjusted as provided in section 1016. section 1011(a).",
+    "cites": [
+     "us/irc/1011",
+     "us/irc/1001/a",
+     "us/irc/1012",
+     "us/irc/1016",
+     "us/irc/1011/a"
+    ],
+    "gold_hits": 1,
+    "any_gold": true,
+    "calls": 1,
+    "input_tokens": 1137,
+    "cached_tokens": 0,
+    "output_tokens": 124,
+    "cost": 0.001731
+   },
+   "loop": {
+    "answer": "The gain from the sale or other disposition of property shall be the excess of the amount realized therefrom over the adjusted basis provided in section 1011 for determining gain, and the loss shall be the excess of the adjusted basis provided in such section for determining loss over the amount realized. section 1001(a). The adjusted basis for determining the gain or loss from the sale or other disposition of property, whenever acquired, shall be the basis (determined under section 1012 or other applicable sections of this subchapter and subchapters C (relating to corporate distributions and adjustments), K (relating to partners and partnerships), and P (relating to capital gains and losses)), adjusted as provided in section 1016. section 1011(a).",
+    "cites": [
+     "us/irc/1011",
+     "us/irc/1001/a",
+     "us/irc/1012",
+     "us/irc/1016",
+     "us/irc/1011/a"
+    ],
+    "gold_hits": 1,
+    "any_gold": true,
+    "calls": 2,
+    "input_tokens": 1277,
+    "cached_tokens": 512,
+    "output_tokens": 174,
+    "cost": 0.001494,
+    "searches": [
+     "Recognition of gain or loss on sale: amount realized minus adjusted basis"
+    ],
+    "budget_hit": false
+   }
+  },
+  {
+   "id": "R41",
+   "gold": [
+    "us/irc/21/a"
+   ],
+   "pipeline": {
+    "answer": "The passages provided do not answer whether daycare expenses can be written off to enable both parents to work. No relevant provisions address child care deductions or credits.",
+    "cites": [],
+    "gold_hits": 0,
+    "any_gold": false,
+    "calls": 1,
+    "input_tokens": 1011,
+    "cached_tokens": 0,
+    "output_tokens": 30,
+    "cost": 0.001339
+   },
+   "loop": {
+    "answer": "Yes, you can claim a nonrefundable credit for daycare expenses if they are employment-related expenses incurred to enable you to be gainfully employed. Section 21(b)(2)(A). \n\nThe credit applies to amounts paid for the care of a qualifying individual, such as a dependent child under age 13. Section 21(b)(1)(A) and section 21(b)(2)(A).",
+    "cites": [
+     "us/irc/21/b/2/A",
+     "us/irc/21/b/1/A"
+    ],
+    "gold_hits": 0,
+    "any_gold": false,
+    "calls": 5,
+    "input_tokens": 9240,
+    "cached_tokens": 3584,
+    "output_tokens": 220,
+    "cost": 0.008337,
+    "searches": [
+     "child and dependent care credit for daycare expenses to allow both parents to work",
+     "deduction or credit for childcare expenses IRC",
+     "dependent care credit section 21 IRC",
+     "\"child care\" OR \"dependent care\" credit OR deduction IRC",
+     "section 21 expenses for household and dependent care services necessary for gainful employment",
+     "can I deduct daycare expenses IRC",
+     "\"employment-related expenses\" section 21"
+    ],
+    "budget_hit": false
+   }
+  },
+  {
+   "id": "R42",
+   "gold": [
+    "us/irc/121/a",
+    "us/irc/121/b"
+   ],
+   "pipeline": {
+    "answer": "The passages do not answer whether tax is paid when selling a house. No provision in the given sections addresses capital gains, income from real estate sales, or any tax liability triggered by a house sale.",
+    "cites": [],
+    "gold_hits": 0,
+    "any_gold": false,
+    "calls": 1,
+    "input_tokens": 1115,
+    "cached_tokens": 0,
+    "output_tokens": 40,
+    "cost": 0.001494
+   },
+   "loop": {
+    "answer": "You may exclude gain from the sale of your principal residence from gross income if you owned and used it as such for at least 2 of the 5 years before the sale. Section 121(a). This exclusion does not apply to gain allocated to periods of nonqualified use or to certain expatriates. Section 121(b)(5)(A); section 121(e).",
+    "cites": [
+     "us/irc/121/a",
+     "us/irc/121/b/5/A",
+     "us/irc/121/e"
+    ],
+    "gold_hits": 2,
+    "any_gold": true,
+    "calls": 2,
+    "input_tokens": 1908,
+    "cached_tokens": 384,
+    "output_tokens": 132,
+    "cost": 0.002312,
+    "searches": [
+     "Do I pay tax when I sell my house?",
+     "capital gains on sale of principal residence IRC",
+     "section 121 exclusion of gain from sale of principal residence"
+    ],
+    "budget_hit": false
+   }
+  },
+  {
+   "id": "R43",
+   "gold": [
+    "us/irc/225"
+   ],
+   "pipeline": {
+    "answer": "No, the extra half of time-and-a-half pay is not tax free. The passages do not answer whether overtime premium pay is excluded from wages or from gross income.",
+    "cites": [],
+    "gold_hits": 0,
+    "any_gold": false,
+    "calls": 1,
+    "input_tokens": 1077,
+    "cached_tokens": 0,
+    "output_tokens": 34,
+    "cost": 0.001431
+   },
+   "loop": {
+    "answer": "No, the extra half of time-and-a-half overtime pay is not tax free. Section 225(a) allows a deduction for qualified overtime compensation (defined in section 225(c)(1) as the excess over the regular rate required under the Fair Labor Standards Act), but this is an above-the-line deduction rather than an exclusion from gross income.",
+    "cites": [
+     "us/irc/225/a",
+     "us/irc/225/c/1"
+    ],
+    "gold_hits": 2,
+    "any_gold": true,
+    "calls": 2,
+    "input_tokens": 1585,
+    "cached_tokens": 384,
+    "output_tokens": 122,
+    "cost": 0.001883,
+    "searches": [
+     "overtime pay tax treatment time-and-a-half extra half tax free",
+     "section 3121 overtime exclusion",
+     "is overtime premium tax free"
+    ],
+    "budget_hit": false
+   }
+  },
+  {
+   "id": "R44",
+   "gold": [
+    "us/irc/1211/b"
+   ],
+   "pipeline": {
+    "answer": "The passages do not answer how much of a stock loss can be used.",
+    "cites": [],
+    "gold_hits": 0,
+    "any_gold": false,
+    "calls": 1,
+    "input_tokens": 1141,
+    "cached_tokens": 0,
+    "output_tokens": 15,
+    "cost": 0.001464
+   },
+   "loop": {
+    "answer": "You can deduct up to the amount allowed under section 1211(b) against ordinary income, with any excess net capital loss carried over under section 1212(b)(1). Losses from sales or exchanges of capital assets shall be allowed only to the extent allowed in sections 1211 and 1212 per section 165(f).",
+    "cites": [
+     "us/irc/1211/b",
+     "us/irc/1212/b/1",
+     "us/irc/165/f"
+    ],
+    "gold_hits": 1,
+    "any_gold": true,
+    "calls": 4,
+    "input_tokens": 10500,
+    "cached_tokens": 6016,
+    "output_tokens": 187,
+    "cost": 0.007276,
+    "searches": [
+     "capital loss deduction limit for stocks",
+     "net capital loss deduction section 1211",
+     "capital loss carryover section 1212",
+     "section 1211(b) capital loss limitation",
+     "\"section 1211\" \"net capital loss\"",
+     "\"section 1211(b)\"",
+     "capital loss limitation individual taxpayer"
+    ],
+    "budget_hit": false
+   }
+  },
+  {
+   "id": "R45",
+   "gold": [
+    "us/irc/163/h/3"
+   ],
+   "pipeline": {
+    "answer": "The passages do not answer how much mortgage debt counts for the interest deduction.",
+    "cites": [],
+    "gold_hits": 0,
+    "any_gold": false,
+    "calls": 1,
+    "input_tokens": 962,
+    "cached_tokens": 0,
+    "output_tokens": 15,
+    "cost": 0.00124
+   },
+   "loop": {
+    "answer": "Up to $1,000,000 of acquisition indebtedness and $100,000 of home equity indebtedness counts for the qualified residence interest deduction. Section 163(h)(3)(B)(ii), section 163(h)(3)(C)(ii).",
+    "cites": [
+     "us/irc/163/h/3/B/ii",
+     "us/irc/163/h/3/C/ii"
+    ],
+    "gold_hits": 2,
+    "any_gold": true,
+    "calls": 4,
+    "input_tokens": 7750,
+    "cached_tokens": 1024,
+    "output_tokens": 147,
+    "cost": 0.00898,
+    "searches": [
+     "mortgage interest deduction debt limit amount",
+     "section 163(h) qualified residence interest limitation",
+     "section 163(h)(3)(B) acquisition indebtedness limit",
+     "mortgage interest deduction maximum debt amount",
+     "section 163(h)(3)(F) limitation on qualified residence interest"
+    ],
+    "budget_hit": false
+   }
+  },
+  {
+   "id": "R46",
+   "gold": [
+    "us/irc/224"
+   ],
+   "pipeline": {
+    "answer": "Yes, you owe income tax on tips that constitute wages when included in a written statement furnished to the employer pursuant to section 6053(a). This is per sections 3402(k) and 3102(c)(1).",
+    "cites": [
+     "us/irc/6053/a"
+    ],
+    "gold_hits": 0,
+    "any_gold": false,
+    "calls": 1,
+    "input_tokens": 1108,
+    "cached_tokens": 0,
+    "output_tokens": 46,
+    "cost": 0.0015
+   },
+   "loop": {
+    "answer": "Yes, you owe income tax on your tips as they constitute gross income. Sec. 3402(k) (tips which constitute wages), Sec. 6053(a) (report tips which are wages as defined in section 3401(a)).",
+    "cites": [
+     "us/irc/3401/a"
+    ],
+    "gold_hits": 0,
+    "any_gold": false,
+    "calls": 2,
+    "input_tokens": 2345,
+    "cached_tokens": 512,
+    "output_tokens": 102,
+    "cost": 0.002649,
+    "searches": [
+     "Do waiters owe income tax on tips?",
+     "taxation of tips for service employees section 61",
+     "IRC tips as gross income"
+    ],
+    "budget_hit": false
+   }
+  },
+  {
+   "id": "R47",
+   "gold": [
+    "us/irc/280A/c/1"
+   ],
+   "pipeline": {
+    "answer": "The passages do not answer.",
+    "cites": [],
+    "gold_hits": 0,
+    "any_gold": false,
+    "calls": 1,
+    "input_tokens": 1210,
+    "cached_tokens": 0,
+    "output_tokens": 6,
+    "cost": 0.001528
+   },
+   "loop": {
+    "answer": "Yes, you can deduct part of the house if the spare bedroom is exclusively used on a regular basis as your principal place of business. Section 280A(c)(1). \n\nThe deduction is limited to the allocable portion of expenses for that space. Section 280A(c)(1).",
+    "cites": [
+     "us/irc/280A/c/1"
+    ],
+    "gold_hits": 1,
+    "any_gold": true,
+    "calls": 2,
+    "input_tokens": 2245,
+    "cached_tokens": 512,
+    "output_tokens": 109,
+    "cost": 0.002541,
+    "searches": [
+     "home office deduction spare bedroom",
+     "section 280A business use of home",
+     "IRC 280A exclusive and regular use requirement"
+    ],
+    "budget_hit": false
+   }
+  },
+  {
+   "id": "R48",
+   "gold": [
+    "us/irc/1091/a"
+   ],
+   "pipeline": {
+    "answer": "The wash sale rules of section 1091(b) and section 1091(c) determine which shares' loss is nondeductible when the amount of stock acquired is less than or not less than the amount sold. The passages do not answer how the loss is treated or reported when shares are sold at a loss and bought back within a short period.",
+    "cites": [
+     "us/irc/1091/b",
+     "us/irc/1091/c"
+    ],
+    "gold_hits": 0,
+    "any_gold": false,
+    "calls": 1,
+    "input_tokens": 908,
+    "cached_tokens": 0,
+    "output_tokens": 71,
+    "cost": 0.001313
+   },
+   "loop": {
+    "answer": "The loss from the sale is not allowed under section 1091(a) because the shares were repurchased within the 30-day period before or after the sale. The disallowed loss is added to the basis of the repurchased shares under section 1091(d), and the holding period of the original shares is added to the new shares under section 1223(3).",
+    "cites": [
+     "us/irc/1091/a",
+     "us/irc/1091/d",
+     "us/irc/1223/3"
+    ],
+    "gold_hits": 1,
+    "any_gold": true,
+    "calls": 2,
+    "input_tokens": 2184,
+    "cached_tokens": 512,
+    "output_tokens": 138,
+    "cost": 0.002537,
+    "searches": [
+     "wash sale rule IRC section 1091",
+     "loss disallowance on repurchase of substantially identical stock section 1091",
+     "wash sale period 30 days before or after sale section 1091"
+    ],
+    "budget_hit": false
+   }
+  }
+ ]
+}

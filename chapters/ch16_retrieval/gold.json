@@ -1,0 +1,393 @@
+[
+ {
+  "q": "What is the limit on the itemized deduction for state and local taxes for 2026?",
+  "gold": [
+   "us/irc/164/b/6",
+   "us/irc/164/b/7/A"
+  ],
+  "id": "R01",
+  "style": "practitioner"
+ },
+ {
+  "q": "How is the SALT deduction cap reduced for taxpayers with high modified adjusted gross income?",
+  "gold": [
+   "us/irc/164/b/7/B"
+  ],
+  "id": "R02",
+  "style": "practitioner"
+ },
+ {
+  "q": "Can someone who takes the standard deduction still deduct cash gifts to charity?",
+  "gold": [
+   "us/irc/170/p"
+  ],
+  "id": "R03",
+  "style": "practitioner"
+ },
+ {
+  "q": "Is there a floor on itemized charitable contribution deductions for individuals starting in 2026?",
+  "gold": [
+   "us/irc/170/b/1/I"
+  ],
+  "id": "R04",
+  "style": "practitioner"
+ },
+ {
+  "q": "What is the child tax credit amount per qualifying child?",
+  "gold": [
+   "us/irc/24/h/2",
+   "us/irc/24/a"
+  ],
+  "id": "R05",
+  "style": "practitioner"
+ },
+ {
+  "q": "Who is a qualifying child for the child tax credit, age limit?",
+  "gold": [
+   "us/irc/24/c"
+  ],
+  "id": "R06",
+  "style": "practitioner"
+ },
+ {
+  "q": "When is gain from selling a principal residence excluded and how much?",
+  "gold": [
+   "us/irc/121/a",
+   "us/irc/121/b"
+  ],
+  "id": "R07",
+  "style": "practitioner"
+ },
+ {
+  "q": "What is the net investment income tax rate and threshold for married couples?",
+  "gold": [
+   "us/irc/1411/a",
+   "us/irc/1411/b"
+  ],
+  "id": "R08",
+  "style": "practitioner"
+ },
+ {
+  "q": "Additional Medicare tax on wages over $250,000 for joint returns",
+  "gold": [
+   "us/irc/3101/b/2"
+  ],
+  "id": "R09",
+  "style": "practitioner"
+ },
+ {
+  "q": "How much capital loss can an individual deduct against ordinary income each year?",
+  "gold": [
+   "us/irc/1211/b"
+  ],
+  "id": "R10",
+  "style": "practitioner"
+ },
+ {
+  "q": "How long must property be held for gain to be long-term capital gain?",
+  "gold": [
+   "us/irc/1222/3"
+  ],
+  "id": "R11",
+  "style": "practitioner"
+ },
+ {
+  "q": "Wash sale: loss disallowed when substantially identical stock acquired within 30 days",
+  "gold": [
+   "us/irc/1091/a"
+  ],
+  "id": "R12",
+  "style": "practitioner"
+ },
+ {
+  "q": "Passive activity losses from rental real estate: the $25,000 allowance for active participation",
+  "gold": [
+   "us/irc/469/i"
+  ],
+  "id": "R13",
+  "style": "practitioner"
+ },
+ {
+  "q": "Is rental activity treated as passive?",
+  "gold": [
+   "us/irc/469/c/2"
+  ],
+  "id": "R14",
+  "style": "practitioner"
+ },
+ {
+  "q": "Home office deduction requirements for exclusive and regular use",
+  "gold": [
+   "us/irc/280A/c/1"
+  ],
+  "id": "R15",
+  "style": "practitioner"
+ },
+ {
+  "q": "Qualified business income deduction: 20 percent of qualified business income",
+  "gold": [
+   "us/irc/199A/a",
+   "us/irc/199A/b"
+  ],
+  "id": "R16",
+  "style": "practitioner"
+ },
+ {
+  "q": "What is the expensing limit for section 179 property?",
+  "gold": [
+   "us/irc/179/b/1"
+  ],
+  "id": "R17",
+  "style": "practitioner"
+ },
+ {
+  "q": "Who may elect to be an S corporation: limits on number and type of shareholders",
+  "gold": [
+   "us/irc/1361/b"
+  ],
+  "id": "R18",
+  "style": "practitioner"
+ },
+ {
+  "q": "How does an S corporation shareholder take into account pro rata share of income?",
+  "gold": [
+   "us/irc/1366/a"
+  ],
+  "id": "R19",
+  "style": "practitioner"
+ },
+ {
+  "q": "Limitation on S corporation shareholder losses to basis in stock and debt",
+  "gold": [
+   "us/irc/1366/d"
+  ],
+  "id": "R20",
+  "style": "practitioner"
+ },
+ {
+  "q": "Distributions by an S corporation without earnings and profits: tax-free up to basis",
+  "gold": [
+   "us/irc/1368/b"
+  ],
+  "id": "R21",
+  "style": "practitioner"
+ },
+ {
+  "q": "Meals deduction limited to 50 percent",
+  "gold": [
+   "us/irc/274/n"
+  ],
+  "id": "R22",
+  "style": "practitioner"
+ },
+ {
+  "q": "Entertainment expenses deduction disallowed",
+  "gold": [
+   "us/irc/274/a"
+  ],
+  "id": "R23",
+  "style": "practitioner"
+ },
+ {
+  "q": "Deduction for contributions to a health savings account",
+  "gold": [
+   "us/irc/223/a"
+  ],
+  "id": "R24",
+  "style": "practitioner"
+ },
+ {
+  "q": "Penalty for underpayment of estimated tax by individuals",
+  "gold": [
+   "us/irc/6654/a"
+  ],
+  "id": "R25",
+  "style": "practitioner"
+ },
+ {
+  "q": "Required annual payment safe harbor 110 percent of prior year tax for high income",
+  "gold": [
+   "us/irc/6654/d/1/C"
+  ],
+  "id": "R26",
+  "style": "practitioner"
+ },
+ {
+  "q": "Accuracy-related penalty of 20 percent on underpayments",
+  "gold": [
+   "us/irc/6662/a"
+  ],
+  "id": "R27",
+  "style": "practitioner"
+ },
+ {
+  "q": "Substantial understatement of income tax definition for individuals",
+  "gold": [
+   "us/irc/6662/d/1"
+  ],
+  "id": "R28",
+  "style": "practitioner"
+ },
+ {
+  "q": "Due date for filing individual income tax returns",
+  "gold": [
+   "us/irc/6072/a"
+  ],
+  "id": "R29",
+  "style": "practitioner"
+ },
+ {
+  "q": "Time for performing acts when the last day falls on a Saturday, Sunday or legal holiday",
+  "gold": [
+   "us/irc/7503"
+  ],
+  "id": "R30",
+  "style": "practitioner"
+ },
+ {
+  "q": "Deduction for interest on qualified residence acquisition indebtedness limit $750,000",
+  "gold": [
+   "us/irc/163/h/3"
+  ],
+  "id": "R31",
+  "style": "practitioner"
+ },
+ {
+  "q": "Student loan interest deduction",
+  "gold": [
+   "us/irc/221/a",
+   "us/irc/221/b"
+  ],
+  "id": "R32",
+  "style": "practitioner"
+ },
+ {
+  "q": "Earned income credit phaseout percentages",
+  "gold": [
+   "us/irc/32/b"
+  ],
+  "id": "R33",
+  "style": "practitioner"
+ },
+ {
+  "q": "Child and dependent care credit applicable percentage",
+  "gold": [
+   "us/irc/21/a"
+  ],
+  "id": "R34",
+  "style": "practitioner"
+ },
+ {
+  "q": "Qualified tuition program 529 distributions excluded from income",
+  "gold": [
+   "us/irc/529/c/3"
+  ],
+  "id": "R35",
+  "style": "practitioner"
+ },
+ {
+  "q": "Deduction for qualified tips",
+  "gold": [
+   "us/irc/224"
+  ],
+  "id": "R36",
+  "style": "practitioner"
+ },
+ {
+  "q": "Deduction for qualified overtime compensation",
+  "gold": [
+   "us/irc/225"
+  ],
+  "id": "R37",
+  "style": "practitioner"
+ },
+ {
+  "q": "Gross income defined: all income from whatever source derived",
+  "gold": [
+   "us/irc/61/a"
+  ],
+  "id": "R38",
+  "style": "practitioner"
+ },
+ {
+  "q": "Basis of property is cost",
+  "gold": [
+   "us/irc/1012/a"
+  ],
+  "id": "R39",
+  "style": "practitioner"
+ },
+ {
+  "q": "Recognition of gain or loss on sale: amount realized minus adjusted basis",
+  "gold": [
+   "us/irc/1001/a"
+  ],
+  "id": "R40",
+  "style": "practitioner"
+ },
+ {
+  "q": "Can I write off what we pay for daycare so we can both work?",
+  "gold": [
+   "us/irc/21/a"
+  ],
+  "id": "R41",
+  "style": "colloquial"
+ },
+ {
+  "q": "Do I pay tax when I sell my house?",
+  "gold": [
+   "us/irc/121/a",
+   "us/irc/121/b"
+  ],
+  "id": "R42",
+  "style": "colloquial"
+ },
+ {
+  "q": "My employer pays time-and-a-half. Is the extra half tax free now?",
+  "gold": [
+   "us/irc/225"
+  ],
+  "id": "R43",
+  "style": "colloquial"
+ },
+ {
+  "q": "I lost money on stocks this year. How much of the loss can I use?",
+  "gold": [
+   "us/irc/1211/b"
+  ],
+  "id": "R44",
+  "style": "colloquial"
+ },
+ {
+  "q": "How much mortgage debt counts for the interest deduction?",
+  "gold": [
+   "us/irc/163/h/3"
+  ],
+  "id": "R45",
+  "style": "colloquial"
+ },
+ {
+  "q": "I am a waiter. Do I owe income tax on my tips?",
+  "gold": [
+   "us/irc/224"
+  ],
+  "id": "R46",
+  "style": "colloquial"
+ },
+ {
+  "q": "I work from my spare bedroom. Can I deduct part of the house?",
+  "gold": [
+   "us/irc/280A/c/1"
+  ],
+  "id": "R47",
+  "style": "colloquial"
+ },
+ {
+  "q": "I sold shares at a loss and bought them back a week later.",
+  "gold": [
+   "us/irc/1091/a"
+  ],
+  "id": "R48",
+  "style": "colloquial"
+ }
+]

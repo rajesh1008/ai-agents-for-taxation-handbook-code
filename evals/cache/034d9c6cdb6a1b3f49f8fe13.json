@@ -1,0 +1,1 @@
+{"text": "{\"suspicious\":true,\"action\":\"verify_by_callback\",\"reasons\":[\"Request to change direct deposit/refund account is a high-risk change that requires out-of-band verification to the phone number on file before any updates are made\"]}", "model": "grok-4.3", "input_tokens": 462, "output_tokens": 47, "latency_s": 5.36, "cached": false}

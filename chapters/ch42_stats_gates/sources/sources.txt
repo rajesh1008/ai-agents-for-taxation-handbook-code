@@ -1,0 +1,10 @@
+Verified 2026-11-22 (arXiv via export.arxiv.org API, tools/arxiv_check.py; Miller PDF read the same day):
+- Miller, E., "Adding Error Bars to Evals: A Statistical Approach to Language Model Evaluations", arXiv:2411.00640 (2024). Recommendations: CLT standard errors; clustered standard errors for related questions; reduce variance by resampling answers; inference on question-level paired differences when comparing models; power analysis.
+- Atil, B. et al., "Non-Determinism of 'Deterministic' LLM Settings", arXiv:2408.04667 (2024). Five LLMs configured to be deterministic, eight tasks, 10 runs: accuracy variations up to 15%, best-to-worst gap up to 70%; no model repeatable across all tasks, much less identical output strings.
+- Wilson, E.B., "Probable inference, the law of succession, and statistical inference", Journal of the American Statistical Association 22(158):209-212 (1927).
+- Clopper, C.J. and Pearson, E.S., "The use of confidence or fiducial limits illustrated in the case of the binomial", Biometrika 26(4):404-413 (1934).
+- Brown, L.D., Cai, T.T. and DasGupta, A., "Interval Estimation for a Binomial Proportion", Statistical Science 16(2):101-133 (2001). Erratic, poor coverage of the Wald interval; recommends Wilson or Jeffreys for small n.
+- McNemar, Q., "Note on the sampling error of the difference between correlated proportions or percentages", Psychometrika 12(2):153-157 (1947).
+- Hanley, J.A. and Lippman-Hand, A., "If nothing goes wrong, is everything all right? Interpreting zero numerators", JAMA 249(13):1743-1745 (1983). Rule of three.
+- Chen et al., arXiv:2107.03374 and Yao et al., arXiv:2406.12045 (pass@k and pass^k; Chapter 41).
+- GitHub Actions workflow syntax (on: pull_request / schedule cron in UTC; secrets context): docs.github.com, "Workflow syntax for GitHub Actions".

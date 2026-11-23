@@ -1,0 +1,1 @@
+{"text": "{\"status\": \"answered\", \"value\": 365, \"quote\": \"All 365 days, same tenant the whole year.\"}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 313, "output_tokens": 28, "latency_s": 2.94, "cached": false}

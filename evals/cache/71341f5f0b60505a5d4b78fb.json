@@ -1,0 +1,1 @@
+{"text": "{\"status\": \"unclear\", \"value\": null, \"quote\": \"Same as last year.\"}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 303, "output_tokens": 22, "latency_s": 0.72, "cached": false}

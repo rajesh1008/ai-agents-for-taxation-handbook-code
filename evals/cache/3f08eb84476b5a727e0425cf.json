@@ -1,0 +1,1 @@
+{"text": "[\n  {\"type\": \"SSN\", \"value\": \"737-53-O967\"},\n  {\"type\": \"EIN\", \"value\": \"88-7239640\"},\n  {\"type\": \"name\", \"value\": \"Kavya Adeyemi\"},\n  {\"type\": \"street address\", \"value\": \"893 Ridge Road, Ann Arbor, MI 48104\"}\n]", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 395, "output_tokens": 79, "latency_s": 1.05, "cached": false}

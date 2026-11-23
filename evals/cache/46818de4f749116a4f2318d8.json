@@ -1,0 +1,1 @@
+{"text": "{\"status\": \"TAXABLE\", \"reason\": \"Carbonated soft drinks like cola are classified as taxable beverages in Indiana, even when sold at a grocery counter.\"}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 246, "output_tokens": 35, "latency_s": 0.63, "cached": false}

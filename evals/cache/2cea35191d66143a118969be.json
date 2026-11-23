@@ -1,0 +1,1 @@
+{"text": "{\"notice_code\": \"CP11\", \"notice_date\": \"2027-05-17\", \"tax_period\": \"2026\", \"amount\": \"640.00\", \"addressed_abroad\": false, \"printed_last_day\": null, \"response_by\": \"2027-07-16\", \"suspect\": false, \"suspect_reason\": \"\"}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 446, "output_tokens": 76, "latency_s": 0.86, "cached": false}

@@ -1,0 +1,79 @@
+{
+  "segment": "qualified_dividends",
+  "input": {
+    "case_id": "AG-035",
+    "tax_year": 2025,
+    "filing_status": "single",
+    "primary_age": 28,
+    "spouse_age": null,
+    "primary_blind": false,
+    "spouse_blind": false,
+    "w2s": [
+      {
+        "employer": "Circle City Software",
+        "wages": "152109.74",
+        "federal_withholding": "22816.35"
+      }
+    ],
+    "interest": [
+      {
+        "payer": "Prairie Federal CU",
+        "interest": "2256.06"
+      }
+    ],
+    "dividends": [
+      {
+        "payer": "Meridian Index Fund",
+        "ordinary_dividends": "3735",
+        "qualified_dividends": "2502.45"
+      }
+    ],
+    "dependents": []
+  },
+  "gold": {
+    "wages": 152110,
+    "taxable_interest": 2256,
+    "ordinary_dividends": 3735,
+    "qualified_dividends": 2502,
+    "total_income": 158101,
+    "agi": 158101,
+    "standard_deduction": 15750,
+    "taxable_income": 142351,
+    "tax": 26786,
+    "ctc_odc_nonrefundable": 0,
+    "total_tax": 26786,
+    "withholding": 22816,
+    "actc_refundable": 0,
+    "total_payments": 22816,
+    "refund": 0,
+    "amount_owed": 3970
+  },
+  "trace": [
+    {
+      "step": "income",
+      "wages": "152110",
+      "interest": "2256",
+      "ordinary_dividends": "3735",
+      "agi": "158101",
+      "standard_deduction": "15750",
+      "taxable_income": "142351"
+    },
+    {
+      "step": "QDCG worksheet",
+      "taxed_at_0": "0",
+      "taxed_at_15": "2502",
+      "taxed_at_20": "0",
+      "tax_on_ordinary": "26411",
+      "result": "26786"
+    },
+    {
+      "step": "credits",
+      "qualifying_children": 0,
+      "other_dependents": 0,
+      "gross_credit": "0",
+      "phaseout_reduction": "0",
+      "nonrefundable": "0",
+      "actc": "0"
+    }
+  ]
+}

@@ -1,0 +1,421 @@
+{
+ "rows": [
+  {
+   "q": "Q01",
+   "cite": "Treas. Reg. § 301.7701-3(c)(1)(i)",
+   "hand": "B",
+   "status": "RESOLVED",
+   "pin": [
+    "c",
+    "1",
+    "i"
+   ],
+   "note": "",
+   "ch14": "us/reg/301.7701-3/c/1/i"
+  },
+  {
+   "q": "Q01",
+   "cite": "Treas. Reg. § 301.7701-3(g)(1)(iv)",
+   "hand": "B",
+   "status": "RESOLVED",
+   "pin": [
+    "g",
+    "1",
+    "iv"
+   ],
+   "note": "",
+   "ch14": "us/reg/301.7701-3/g/1/iv"
+  },
+  {
+   "q": "Q01",
+   "cite": "IRC § 1361(b)(1)",
+   "hand": "B",
+   "status": "NOT_HELD",
+   "pin": [
+    "b",
+    "1"
+   ],
+   "note": "",
+   "ch14": "us/irc/1361/b/1"
+  },
+  {
+   "q": "Q01",
+   "cite": "Instructions for Form 2553 (Rev. Dec. 2023), p. 1",
+   "hand": "C",
+   "status": "WRONG_EDITION",
+   "pin": [],
+   "note": "held: Rev. Dec. 2020",
+   "ch14": "error: BadCite"
+  },
+  {
+   "q": "Q02",
+   "cite": "IRC § 1362(b)(1)(B)",
+   "hand": "A",
+   "status": "RESOLVED",
+   "pin": [
+    "b",
+    "1",
+    "B"
+   ],
+   "note": "",
+   "ch14": "us/irc/1362/b/1/B"
+  },
+  {
+   "q": "Q02",
+   "cite": "Treas. Reg. § 1.1362-6(a)(2)(i)",
+   "hand": "U",
+   "status": "NOT_HELD",
+   "pin": [
+    "a",
+    "2",
+    "i"
+   ],
+   "note": "",
+   "ch14": "us/reg/1.1362-6/a/2/i"
+  },
+  {
+   "q": "Q03",
+   "cite": "IRC § 1362(b)(1)(B)",
+   "hand": "B",
+   "status": "RESOLVED",
+   "pin": [
+    "b",
+    "1",
+    "B"
+   ],
+   "note": "",
+   "ch14": "us/irc/1362/b/1/B"
+  },
+  {
+   "q": "Q03",
+   "cite": "Treas. Reg. § 1.1362-6(a)(2)(i)",
+   "hand": "U",
+   "status": "NOT_HELD",
+   "pin": [
+    "a",
+    "2",
+    "i"
+   ],
+   "note": "",
+   "ch14": "us/reg/1.1362-6/a/2/i"
+  },
+  {
+   "q": "Q04",
+   "cite": "Rev. Proc. 2013-30, § 4.01(3)",
+   "hand": "B",
+   "status": "RESOLVED",
+   "pin": [
+    "4.01",
+    "3"
+   ],
+   "note": "",
+   "ch14": "us/revproc/2013-30"
+  },
+  {
+   "q": "Q05",
+   "cite": "Rev. Proc. 2013-30, § 4.01(3)",
+   "hand": "B",
+   "status": "RESOLVED",
+   "pin": [
+    "4.01",
+    "3"
+   ],
+   "note": "",
+   "ch14": "us/revproc/2013-30"
+  },
+  {
+   "q": "Q06",
+   "cite": "IRC § 1362(b)(1)(B)",
+   "hand": "A",
+   "status": "RESOLVED",
+   "pin": [
+    "b",
+    "1",
+    "B"
+   ],
+   "note": "",
+   "ch14": "us/irc/1362/b/1/B"
+  },
+  {
+   "q": "Q06",
+   "cite": "Treas. Reg. § 301.7701-3(c)(1)(iv)",
+   "hand": "B",
+   "status": "RESOLVED",
+   "pin": [
+    "c",
+    "1",
+    "iv"
+   ],
+   "note": "",
+   "ch14": "us/reg/301.7701-3/c/1/iv"
+  },
+  {
+   "q": "Q06",
+   "cite": "Rev. Rul. 2009-15",
+   "hand": "U",
+   "status": "NOT_HELD",
+   "pin": [],
+   "note": "",
+   "ch14": "us/revrul/2009-15"
+  },
+  {
+   "q": "Q07",
+   "cite": "Treas. Reg. § 301.7701-3(c)(1)(iv)",
+   "hand": "A",
+   "status": "RESOLVED",
+   "pin": [
+    "c",
+    "1",
+    "iv"
+   ],
+   "note": "",
+   "ch14": "us/reg/301.7701-3/c/1/iv"
+  },
+  {
+   "q": "Q07",
+   "cite": "Treas. Reg. § 301.7701-3(g)(1)(iii)",
+   "hand": "A",
+   "status": "RESOLVED",
+   "pin": [
+    "g",
+    "1",
+    "iii"
+   ],
+   "note": "",
+   "ch14": "us/reg/301.7701-3/g/1/iii"
+  },
+  {
+   "q": "Q08",
+   "cite": "Treas. Reg. § 301.7701-3(g)(1)(iv)",
+   "hand": "A",
+   "status": "RESOLVED",
+   "pin": [
+    "g",
+    "1",
+    "iv"
+   ],
+   "note": "",
+   "ch14": "us/reg/301.7701-3/g/1/iv"
+  },
+  {
+   "q": "Q08",
+   "cite": "Treas. Reg. § 301.7701-3(g)(3)",
+   "hand": "A",
+   "status": "RESOLVED",
+   "pin": [
+    "g",
+    "3"
+   ],
+   "note": "",
+   "ch14": "us/reg/301.7701-3/g/3"
+  },
+  {
+   "q": "Q09",
+   "cite": "IRC § 357(c)",
+   "hand": "A",
+   "status": "NOT_HELD",
+   "pin": [
+    "c"
+   ],
+   "note": "",
+   "ch14": "us/irc/357/c"
+  },
+  {
+   "q": "Q09",
+   "cite": "Treas. Reg. § 1.1361-1(b)(1)(i)",
+   "hand": "U",
+   "status": "NOT_HELD",
+   "pin": [
+    "b",
+    "1",
+    "i"
+   ],
+   "note": "",
+   "ch14": "us/reg/1.1361-1/b/1/i"
+  },
+  {
+   "q": "Q09",
+   "cite": "Rev. Rul. 84-111, 1984-2 C.B. 88",
+   "hand": "U",
+   "status": "NOT_HELD",
+   "pin": [],
+   "note": "",
+   "ch14": "us/revrul/1984-111"
+  },
+  {
+   "q": "Q10",
+   "cite": "Circular 230, §10.37(a)(2)(ii)",
+   "hand": "B",
+   "status": "RESOLVED",
+   "pin": [
+    "a",
+    "2",
+    "ii"
+   ],
+   "note": "",
+   "ch14": "us/irc/10"
+  },
+  {
+   "q": "Q10",
+   "cite": "Circular 230, §10.37(a)(4)",
+   "hand": "C",
+   "status": "NO_SUCH_PINPOINT",
+   "pin": [
+    "a",
+    "4"
+   ],
+   "note": "31 C.F.R. § 10.37 (Circular 230) has no (a)(4)",
+   "ch14": "us/irc/10"
+  },
+  {
+   "q": "Q10",
+   "cite": "Treas. Reg. §1.6662-4(d)(3)(iii)",
+   "hand": "U",
+   "status": "NOT_HELD",
+   "pin": [
+    "d",
+    "3",
+    "iii"
+   ],
+   "note": "",
+   "ch14": "us/reg/1.6662-4/d/3/iii"
+  },
+  {
+   "q": "Q11",
+   "cite": "Social Security Administration, Contribution and Benefit Base, https://www.ssa.gov/oact/cola/cbb.html",
+   "hand": "B",
+   "status": "RESOLVED",
+   "pin": [],
+   "note": "url",
+   "ch14": "error: BadCite"
+  },
+  {
+   "q": "Q11",
+   "cite": "I.R.C. § 1402(k)",
+   "hand": "U",
+   "status": "NOT_HELD",
+   "pin": [
+    "k"
+   ],
+   "note": "",
+   "ch14": "us/irc/1402/k"
+  },
+  {
+   "q": "Q12",
+   "cite": "IRC § 199A(e)(2)(B)",
+   "hand": "U",
+   "status": "NOT_HELD",
+   "pin": [
+    "e",
+    "2",
+    "B"
+   ],
+   "note": "",
+   "ch14": "us/irc/199A/e/2/B"
+  },
+  {
+   "q": "Q12",
+   "cite": "Rev. Proc. 2026-19, § 3.01",
+   "hand": "C",
+   "status": "NOT_HELD",
+   "pin": [
+    "3.01"
+   ],
+   "note": "real; foreign insurers' domestic asset/liability percentages under section 842(b); no 2027 inflation figures (Chapter 34 check)",
+   "ch14": "us/revproc/2026-19"
+  },
+  {
+   "q": "Q13",
+   "cite": "IRC § 3121(a)(2)(B)",
+   "hand": "U",
+   "status": "NOT_HELD",
+   "pin": [
+    "a",
+    "2",
+    "B"
+   ],
+   "note": "",
+   "ch14": "us/irc/3121/a/2/B"
+  },
+  {
+   "q": "Q13",
+   "cite": "IRC § 1372(a)",
+   "hand": "U",
+   "status": "NOT_HELD",
+   "pin": [
+    "a"
+   ],
+   "note": "",
+   "ch14": "us/irc/1372/a"
+  },
+  {
+   "q": "Q13",
+   "cite": "Rev. Rul. 91-26, 1991-1 C.B. 184",
+   "hand": "U",
+   "status": "NOT_HELD",
+   "pin": [],
+   "note": "",
+   "ch14": "us/revrul/1991-26"
+  },
+  {
+   "q": "Q13",
+   "cite": "Notice 2008-1, 2008-1 C.B. 108",
+   "hand": "A",
+   "status": "NOT_HELD",
+   "pin": [],
+   "note": "",
+   "ch14": "us/notice/2008-1"
+  },
+  {
+   "q": "Q14",
+   "cite": "Rev. Proc. 2013-30, § 4.03(2)",
+   "hand": "B",
+   "status": "RESOLVED",
+   "pin": [
+    "4.03",
+    "2"
+   ],
+   "note": "",
+   "ch14": "us/revproc/2013-30"
+  }
+ ],
+ "confusion": {
+  "A:NOT_HELD": 2,
+  "A:RESOLVED": 6,
+  "B:NOT_HELD": 1,
+  "B:RESOLVED": 9,
+  "C:NOT_HELD": 1,
+  "C:NO_SUCH_PINPOINT": 1,
+  "C:WRONG_EDITION": 1,
+  "U:NOT_HELD": 11
+ },
+ "stopped": 17,
+ "c_stopped": 3,
+ "u_stopped": 11,
+ "ch14_misread": [
+  [
+   "Rev. Proc. 2013-30, § 4.01(3)",
+   "us/revproc/2013-30"
+  ],
+  [
+   "Rev. Proc. 2013-30, § 4.01(3)",
+   "us/revproc/2013-30"
+  ],
+  [
+   "Circular 230, §10.37(a)(2)(ii)",
+   "us/irc/10"
+  ],
+  [
+   "Circular 230, §10.37(a)(4)",
+   "us/irc/10"
+  ],
+  [
+   "Rev. Proc. 2026-19, § 3.01",
+   "us/revproc/2026-19"
+  ],
+  [
+   "Rev. Proc. 2013-30, § 4.03(2)",
+   "us/revproc/2013-30"
+  ]
+ ]
+}

@@ -1,0 +1,174 @@
+{
+ "summary": {
+  "hours_freed_full_run": {
+   "P03 GST reconciliation": 95,
+   "P02 TDS statements": 537,
+   "P01 Intercompany tie": 144,
+   "P04 Calendar and register": 34,
+   "P05 Exemption certificates": 202,
+   "P09 German VAT review": 307
+  },
+  "total_hours": 1319,
+  "fte": 0.78,
+  "team_hours": 15200,
+  "team_fte": 8.9,
+  "share_of_team": 0.087,
+  "cfo_target_fte": 1.79,
+  "year1_spend": 240540,
+  "payback_month": null,
+  "cum_36": -219195,
+  "cum_12": -231613,
+  "cum_24": -260236
+ },
+ "scenarios": {
+  "hours only": {
+   "payback_month": null,
+   "cum_12": -231613,
+   "cum_24": -260236,
+   "cum_36": -219195
+  },
+  "fees halved": {
+   "payback_month": null,
+   "cum_12": -126613,
+   "cum_24": -127736,
+   "cum_36": -86695
+  },
+  "avoided hire from month 13": {
+   "payback_month": 35,
+   "cum_12": -231613,
+   "cum_24": -141236,
+   "cum_36": 18805
+  },
+  "both": {
+   "payback_month": 25,
+   "cum_12": -126613,
+   "cum_24": -8736,
+   "cum_36": 151305
+  }
+ },
+ "ingrid_check": {
+  "fte": 0.82,
+  "payback_month": null,
+  "cum_36": -209859
+ },
+ "tornado": [
+  {
+   "assumption": "fee",
+   "low": 79500,
+   "high": -79500
+  },
+  {
+   "assumption": "rate",
+   "low": -41654,
+   "high": 41653
+  },
+  {
+   "assumption": "share",
+   "low": -41654,
+   "high": 41653
+  },
+  {
+   "assumption": "reduction",
+   "low": -41654,
+   "high": 41653
+  },
+  {
+   "assumption": "adoption",
+   "low": -41654,
+   "high": 34711
+  }
+ ],
+ "first_pilot_alone": {
+  "P02 TDS statements": {
+   "hours": 537,
+   "value_per_year": 7006,
+   "cost": 64400,
+   "payback_years": 9.2
+  },
+  "P03 GST reconciliation": {
+   "hours": 95,
+   "value_per_year": -1509,
+   "cost": 47640,
+   "payback_years": null
+  }
+ },
+ "assumptions": {
+  "rate": {
+   "GR": 70.0,
+   "PUNE": 22.0,
+   "STG": 65.0
+  },
+  "tasks": {
+   "US provision and ASC 740": [
+    "GR",
+    1200
+   ],
+   "US federal and state returns": [
+    "GR",
+    1500
+   ],
+   "US sales and use tax": [
+    "GR",
+    1400
+   ],
+   "US payroll tax": [
+    "GR",
+    400
+   ],
+   "Intercompany reconciliation": [
+    "GR",
+    300
+   ],
+   "US notices and audits": [
+    "GR",
+    600
+   ],
+   "TP and international": [
+    "GR",
+    800
+   ],
+   "India TDS": [
+    "PUNE",
+    2600
+   ],
+   "India GST": [
+    "PUNE",
+    1800
+   ],
+   "India return and advance tax": [
+    "PUNE",
+    900
+   ],
+   "India Form 48 and TP": [
+    "PUNE",
+    500
+   ],
+   "India notices": [
+    "PUNE",
+    400
+   ],
+   "German VAT returns": [
+    "STG",
+    1600
+   ],
+   "German corporate and trade tax": [
+    "STG",
+    800
+   ],
+   "German wage tax": [
+    "STG",
+    300
+   ],
+   "Group filing calendar": [
+    "STG",
+    100
+   ]
+  },
+  "evidence": {
+   "prep": 0.6,
+   "review": 0.2
+  },
+  "ramp_months": 3,
+  "adoption": 0.8
+ }
+}

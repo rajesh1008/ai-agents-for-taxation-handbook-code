@@ -1,0 +1,1 @@
+{"text": "{\"status\": \"EXEMPT\", \"reason\": \"Spring water is food and food ingredients for human consumption and does not fall under any excluded categories such as candy, soft drinks, heated food, dietary supplements, or non-ingested items.\"}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 596, "output_tokens": 49, "latency_s": 0.88, "cached": false}

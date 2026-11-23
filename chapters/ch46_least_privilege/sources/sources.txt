@@ -1,0 +1,24 @@
+Chapter 46 sources (verified)
+
+RFC 8693, OAuth 2.0 Token Exchange (2020): delegation and
+  impersonation, the "act" claim. Local copy: rfc8693.txt
+NIST SP 800-53 Rev. 5, AC-6 Least Privilege and AC-6(9), AC-5
+  Separation of Duties. Local notes: nist_ac6_ac5_notes.txt
+16 CFR 314.4(c)(1)(ii) (FTC Safeguards Rule, access controls).
+Saltzer, J. H. and Schroeder, M. D. (1975). The Protection of
+  Information in Computer Systems. Proc. IEEE 63(9).
+Parasuraman, R. and Manzey, D. H. (2010). Complacency and Bias in
+  Human Use of Automation. Human Factors 52(3), 381-410.
+IRS, direct deposit limits (three refunds per account; later ones
+  become paper checks). Local notes: irs_direct_deposit_limits.txt
+IRS Form 8888 instructions (split refunds; accounts in the
+  taxpayer's name; preparer fees). Local notes:
+  irs_split_refund_notes.txt
+IRS Form 8879 instructions and Publication 1345 (Rev. 10-2026),
+  signature before transmission. Local notes: irs_8879_p1345_notes.txt
+Income Tax Department of India, refunds only to a pre-validated,
+  PAN-linked bank account. Local notes: india_refund_prevalidation.txt
+
+- OWASP Gen AI Security Project, LLM06:2025 Excessive Agency (root causes:
+  excessive functionality, permissions, autonomy; eight prevention strategies).
+  https://genai.owasp.org/llmrisk/llm062025-excessive-agency/

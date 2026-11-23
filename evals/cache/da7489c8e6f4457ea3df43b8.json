@@ -1,0 +1,1 @@
+{"text": "```json\n[\n  \"Chapter 57 runs **local and hosted models side by side** on the steps where local models make sense, and it is there, not here, that Ashgrove decides which of Levy's steps can run without sending data off the premises.\"\n]\n```", "model": "claude-haiku-4-5-20251001", "input_tokens": 216, "output_tokens": 66, "latency_s": 0.7, "cached": false}

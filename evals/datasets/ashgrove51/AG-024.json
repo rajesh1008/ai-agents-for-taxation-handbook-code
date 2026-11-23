@@ -1,0 +1,72 @@
+{
+  "segment": "hoh_children_low",
+  "input": {
+    "case_id": "AG-024",
+    "tax_year": 2025,
+    "filing_status": "head_of_household",
+    "primary_age": 44,
+    "spouse_age": null,
+    "primary_blind": false,
+    "spouse_blind": false,
+    "w2s": [
+      {
+        "employer": "Carmel Dental Group",
+        "wages": "27244.55",
+        "federal_withholding": "1089.76"
+      }
+    ],
+    "interest": [],
+    "dividends": [],
+    "dependents": [
+      {
+        "first_name": "Ruby",
+        "age_at_year_end": 9,
+        "has_valid_ssn": true,
+        "months_lived_with_taxpayer": 12
+      }
+    ]
+  },
+  "gold": {
+    "wages": 27245,
+    "taxable_interest": 0,
+    "ordinary_dividends": 0,
+    "qualified_dividends": 0,
+    "total_income": 27245,
+    "agi": 27245,
+    "standard_deduction": 23625,
+    "taxable_income": 3620,
+    "tax": 363,
+    "ctc_odc_nonrefundable": 363,
+    "total_tax": 0,
+    "withholding": 1090,
+    "actc_refundable": 1700,
+    "total_payments": 2790,
+    "refund": 2790,
+    "amount_owed": 0
+  },
+  "trace": [
+    {
+      "step": "income",
+      "wages": "27245",
+      "interest": "0",
+      "ordinary_dividends": "0",
+      "agi": "27245",
+      "standard_deduction": "23625",
+      "taxable_income": "3620"
+    },
+    {
+      "step": "tax",
+      "method": "Tax Table",
+      "tax": "363"
+    },
+    {
+      "step": "credits",
+      "qualifying_children": 1,
+      "other_dependents": 0,
+      "gross_credit": "2200",
+      "phaseout_reduction": "0",
+      "nonrefundable": "363",
+      "actc": "1700"
+    }
+  ]
+}

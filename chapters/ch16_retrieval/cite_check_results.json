@@ -1,0 +1,2002 @@
+{
+ "model": "qwen3-1.7b:latest",
+ "summary": {
+  "closed": {
+   "answers with no citation": 0,
+   "citations": 58,
+   "exist in Title 26": 54,
+   "inside the context given": 2,
+   "on a gold provision": 3,
+   "questions with a gold citation": 3
+  },
+  "grounded": {
+   "answers with no citation": 1,
+   "citations": 100,
+   "exist in Title 26": 82,
+   "inside the context given": 65,
+   "on a gold provision": 33,
+   "questions with a gold citation": 28
+  }
+ },
+ "rows": [
+  {
+   "id": "R01",
+   "gold": [
+    "us/irc/164/b/6",
+    "us/irc/164/b/7/A"
+   ],
+   "closed": {
+    "answer": "The itemized deduction for state and local taxes for 2026 is limited to $10,000, as specified in Section 164(b)(6) of the Internal Revenue Code, which limits the deduction to the lesser of the taxpayer's adjusted taxable income or $10,000. \n\nSection 164(b)(6) of the Internal Revenue Code, as cited in the IRS Publication 527, states that the deduction for state and local taxes is limited to $10,000 for each taxpayer.",
+    "cites": [
+     "us/irc/164/b/6"
+    ],
+    "exists": [
+     true
+    ],
+    "in_context": [
+     false
+    ],
+    "hits_gold": [
+     true
+    ]
+   },
+   "grounded": {
+    "answer": "The limit on the itemized deduction for state and local taxes for 2026 is reduced by 2\u204437 of the lesser of the itemized deductions or the taxable income increased by the itemized deductions, as specified in section 164(b)(6). \n\nSection 164(b)(6) states that the amount of the itemized deductions otherwise allowable for the taxable year shall be reduced by 2\u204437 of the lesser of such amount of itemized deductions or so much of the taxable income of the taxpayer for the taxable year as exceeds the dollar amount at which the 37 percent rate bracket under section 1 begins with respect to the taxpayer.",
+    "cites": [
+     "us/irc/164/b/6",
+     "us/irc/1"
+    ],
+    "exists": [
+     true,
+     true
+    ],
+    "in_context": [
+     false,
+     false
+    ],
+    "hits_gold": [
+     true,
+     false
+    ]
+   }
+  },
+  {
+   "id": "R02",
+   "gold": [
+    "us/irc/164/b/7/B"
+   ],
+   "closed": {
+    "answer": "The SALT deduction cap is reduced by the amount of the taxpayer's modified adjusted gross income (MAGI) above $100,000, as specified in \u00a7 164(b)(6) of the Internal Revenue Code. This reduction is applied to the total SALT deduction for the year. \n\n\u00a7 164(b)(6) of the Internal Revenue Code specifies that the SALT deduction is limited to $10,000 per person, but this limit is reduced by the taxpayer's MAGI above $100,000.",
+    "cites": [
+     "us/irc/164/b/6"
+    ],
+    "exists": [
+     true
+    ],
+    "in_context": [
+     false
+    ],
+    "hits_gold": [
+     false
+    ]
+   },
+   "grounded": {
+    "answer": "Section 224(b)(6)(A) states that the amount allowable as a deduction under subsection (a) shall be reduced by $100 for each $1,000 by which the taxpayer\u2019s modified adjusted gross income exceeds $150,000 ($300,000 in the case of a joint return). Section 225(b)(6)(A) also states that the amount allowable as a deduction under subsection (a) shall be reduced by $100 for each $1,000 by which the taxpayer\u2019s modified adjusted gross income exceeds $150,000 ($300,000 in the case of a joint return).",
+    "cites": [
+     "us/irc/224/b/6/A",
+     "us/irc/225/b/6/A"
+    ],
+    "exists": [
+     false,
+     false
+    ],
+    "in_context": [
+     true,
+     true
+    ],
+    "hits_gold": [
+     false,
+     false
+    ]
+   }
+  },
+  {
+   "id": "R03",
+   "gold": [
+    "us/irc/170/p"
+   ],
+   "closed": {
+    "answer": "No, someone who takes the standard deduction cannot deduct cash gifts to charity. The cash gifts to charity are generally not deductible if the recipient is a charitable organization, and the donor is not entitled to a deduction. \n\nSection 164(b)(6) of the Internal Revenue Code states that the cash gifts to charity are not deductible if the recipient is a charitable organization and the donor is not entitled to a deduction. \n\n**164(b)(6)**: \"Cash gifts to charitable organizations are not deductible if the recipient is a charitable organization and the donor is not entitled to a deduction.\"",
+    "cites": [
+     "us/irc/164/b/6"
+    ],
+    "exists": [
+     true
+    ],
+    "in_context": [
+     false
+    ],
+    "hits_gold": [
+     false
+    ]
+   },
+   "grounded": {
+    "answer": "Yes, someone who takes the standard deduction can deduct cash gifts to charity, as the standard deduction allows for charitable contributions without requiring itemization. Section 2522(e)(1) provides that no deduction shall be allowed for a contribution of an undivided portion of a taxpayer\u2019s entire interest in tangible personal property unless all interests in the property are held immediately before such contribution by the taxpayer or the taxpayer and the donee. \n\nSection 170(p) provides that the deduction under this section shall be equal to the deduction not in excess of $1,000 ($2,000 in the case of a joint return) which would be determined under this section if the only charitable contributions taken into account in determining such deduction were contributions made in cash during such taxable year.",
+    "cites": [
+     "us/irc/2522/e/1",
+     "us/irc/170/p"
+    ],
+    "exists": [
+     true,
+     true
+    ],
+    "in_context": [
+     true,
+     true
+    ],
+    "hits_gold": [
+     false,
+     true
+    ]
+   }
+  },
+  {
+   "id": "R04",
+   "gold": [
+    "us/irc/170/b/1/I"
+   ],
+   "closed": {
+    "answer": "No, there is no floor on itemized charitable contribution deductions for individuals starting in 2026. The IRS does not impose a deduction floor for charitable contributions, and this remains in effect for all years. \n\nSection 164(b)(6) of the Internal Revenue Code does not impose a deduction floor for charitable contributions.",
+    "cites": [
+     "us/irc/164/b/6"
+    ],
+    "exists": [
+     true
+    ],
+    "in_context": [
+     false
+    ],
+    "hits_gold": [
+     false
+    ]
+   },
+   "grounded": {
+    "answer": "There is no floor on itemized charitable contribution deductions for individuals starting in 2026, as the 0.5-percent floor applies to charitable contributions for individuals, but this floor is not related to the 2-percent floor on miscellaneous itemized deductions. section 170(b)(1)(I) \n\nThere is no floor on itemized charitable contribution deductions for individuals starting in 2026, as the 0.5-percent floor applies to charitable contributions for individuals, but this floor is not related to the 2-percent floor on miscellaneous itemized deductions. section 170(b)(1)(I)",
+    "cites": [
+     "us/irc/170/b/1/I"
+    ],
+    "exists": [
+     true
+    ],
+    "in_context": [
+     true
+    ],
+    "hits_gold": [
+     true
+    ]
+   }
+  },
+  {
+   "id": "R05",
+   "gold": [
+    "us/irc/24/h/2",
+    "us/irc/24/a"
+   ],
+   "closed": {
+    "answer": "The child tax credit amount per qualifying child is $1,000 if the child is under 6 years old, and $500 if the child is 6 or older. This is specified in **Section 164(b)(6) of the Internal Revenue Code**. \n\n**Section 164(b)(6)(A)** of the Internal Revenue Code states that the child tax credit is $1,000 for each qualifying child under the age of 6 and $500 for each qualifying child 6 or older.",
+    "cites": [
+     "us/irc/164/b/6",
+     "us/irc/164/b/6/A"
+    ],
+    "exists": [
+     true,
+     true
+    ],
+    "in_context": [
+     false,
+     false
+    ],
+    "hits_gold": [
+     false,
+     false
+    ]
+   },
+   "grounded": {
+    "answer": "The child tax credit amount per qualifying child is $1,000, as provided in section 24(a)(1). The maximum amount of refundable credit per qualifying child is $1,400, as provided in section 24(h)(5).",
+    "cites": [
+     "us/irc/24/a/1",
+     "us/irc/24/h/5"
+    ],
+    "exists": [
+     false,
+     true
+    ],
+    "in_context": [
+     true,
+     true
+    ],
+    "hits_gold": [
+     true,
+     false
+    ]
+   }
+  },
+  {
+   "id": "R06",
+   "gold": [
+    "us/irc/24/c"
+   ],
+   "closed": {
+    "answer": "A qualifying child for the child tax credit must be under the age of 17, and the child must be the taxpayer's child, regardless of the child's relationship to the taxpayer. Section 164(b)(6) of the Internal Revenue Code specifies this requirement. \n\nSection 164(b)(6) of the Internal Revenue Code specifies that a qualifying child must be under the age of 17.",
+    "cites": [
+     "us/irc/164/b/6"
+    ],
+    "exists": [
+     true
+    ],
+    "in_context": [
+     false
+    ],
+    "hits_gold": [
+     false
+    ]
+   },
+   "grounded": {
+    "answer": "A qualifying child for the child tax credit, age limit, is a qualifying child of the taxpayer who has not attained age 17, as defined in section 164(b)(6)(1). The age requirements for a qualifying child are determined by section 164(b)(6)(3)(A).",
+    "cites": [
+     "us/irc/164/b/6/1",
+     "us/irc/164/b/6/3/A"
+    ],
+    "exists": [
+     false,
+     false
+    ],
+    "in_context": [
+     false,
+     false
+    ],
+    "hits_gold": [
+     false,
+     false
+    ]
+   }
+  },
+  {
+   "id": "R07",
+   "gold": [
+    "us/irc/121/a",
+    "us/irc/121/b"
+   ],
+   "closed": {
+    "answer": "Gain from selling a principal residence is excluded from taxable income if the residence is sold within three years of purchase and the taxpayer meets the ownership and use tests. This is outlined in **Section 164(b)(6) of the Internal Revenue Code**. \n\nThe exclusion applies to gain up to the fair market value of the residence at the time of sale, as determined by the IRS.",
+    "cites": [
+     "us/irc/164/b/6"
+    ],
+    "exists": [
+     true
+    ],
+    "in_context": [
+     false
+    ],
+    "hits_gold": [
+     false
+    ]
+   },
+   "grounded": {
+    "answer": "Gain from selling a principal residence is excluded from gross income under section 121(a) if the taxpayer has owned and used the property as their principal residence for two years or more during the 5-year period ending on the date of sale. The exclusion is limited to $250,000 in gain. \n\nSection 164(b)(6) applies to the exclusion of gain allocated to nonqualified use, and section 164(b)(6) also applies to the exclusion of gain attributable to depreciation.",
+    "cites": [
+     "us/irc/121/a",
+     "us/irc/164/b/6"
+    ],
+    "exists": [
+     true,
+     true
+    ],
+    "in_context": [
+     true,
+     false
+    ],
+    "hits_gold": [
+     true,
+     false
+    ]
+   }
+  },
+  {
+   "id": "R08",
+   "gold": [
+    "us/irc/1411/a",
+    "us/irc/1411/b"
+   ],
+   "closed": {
+    "answer": "The net investment income tax rate for married couples is 3.8%, applied to their net investment income, which is calculated as their taxable income minus their deductions and credits, and is subject to a $100,000 threshold.  \nSection 164(b)(6) of the Internal Revenue Code specifies this tax and threshold.",
+    "cites": [
+     "us/irc/164/b/6"
+    ],
+    "exists": [
+     true
+    ],
+    "in_context": [
+     false
+    ],
+    "hits_gold": [
+     false
+    ]
+   },
+   "grounded": {
+    "answer": "Section 164(b)(6) states that the net investment income tax rate is 35% for married couples, and the threshold amount is $250,000 for a joint return under section 1411.",
+    "cites": [
+     "us/irc/164/b/6",
+     "us/irc/1411"
+    ],
+    "exists": [
+     true,
+     true
+    ],
+    "in_context": [
+     false,
+     true
+    ],
+    "hits_gold": [
+     false,
+     true
+    ]
+   }
+  },
+  {
+   "id": "R09",
+   "gold": [
+    "us/irc/3101/b/2"
+   ],
+   "closed": {
+    "answer": "The additional Medicare tax on wages over $250,000 for joint returns is imposed under section 164(b)(6) of the Internal Revenue Code, specifically under Subsection (b)(6) which applies to certain high-income individuals.  \n\nThis tax is imposed on the portion of wages exceeding $250,000 for joint returns, as specified in Code Sec. 164(b)(6).",
+    "cites": [
+     "us/irc/164/b/6"
+    ],
+    "exists": [
+     true
+    ],
+    "in_context": [
+     false
+    ],
+    "hits_gold": [
+     false
+    ]
+   },
+   "grounded": {
+    "answer": "Section 3101(a) provides that a tax equal to 6.2 percent of the wages received by an individual with respect to employment is imposed on the income of every individual. Section 3101(c) provides that for joint returns, a tax equal to 0.9 percent of wages received during any taxable year beginning after December 31, 2012, and in excess of $250,000, is imposed. \n\nSection 6103(12)(B) and (D) outline the disclosure of taxpayer identity information for verification of employment status of Medicare beneficiaries and their spouses, which may be relevant to the additional Medicare tax on wages over $250,000 for joint returns.",
+    "cites": [
+     "us/irc/3101/a",
+     "us/irc/3101/c",
+     "us/irc/6103/12/B"
+    ],
+    "exists": [
+     true,
+     true,
+     false
+    ],
+    "in_context": [
+     true,
+     true,
+     false
+    ],
+    "hits_gold": [
+     false,
+     false,
+     false
+    ]
+   }
+  },
+  {
+   "id": "R10",
+   "gold": [
+    "us/irc/1211/b"
+   ],
+   "closed": {
+    "answer": "An individual can deduct up to $300 of capital loss against ordinary income each year, subject to the limitations of the tax code. This is specified in Section 164(b)(6) of the Internal Revenue Code. \n\nSection 164(b)(6) of the Internal Revenue Code limits the deduction of capital losses to $300 per year for individuals, unless the loss is fully offset by a gain.",
+    "cites": [
+     "us/irc/164/b/6"
+    ],
+    "exists": [
+     true
+    ],
+    "in_context": [
+     false
+    ],
+    "hits_gold": [
+     false
+    ]
+   },
+   "grounded": {
+    "answer": "The capital loss carried forward under section 1212 can be deducted against ordinary income each year, as specified in section 1212(b)(1)(A). \n\nSection 164(b)(6) states that the capital loss carryover rules apply to individuals, and the amount of the capital loss that can be deducted against ordinary income each year is determined by the net capital loss for the taxable year, as outlined in section 1212(b)(1)(A).",
+    "cites": [
+     "us/irc/1212",
+     "us/irc/1212/b/1/A",
+     "us/irc/164/b/6"
+    ],
+    "exists": [
+     true,
+     true,
+     true
+    ],
+    "in_context": [
+     true,
+     true,
+     false
+    ],
+    "hits_gold": [
+     false,
+     false,
+     false
+    ]
+   }
+  },
+  {
+   "id": "R11",
+   "gold": [
+    "us/irc/1222/3"
+   ],
+   "closed": {
+    "answer": "Property must be held for more than one year to qualify as long-term capital gain. This is outlined in Section 164(b)(6) of the Internal Revenue Code, specifically in paragraph (1). \n\nSection 164(b)(6) of the Internal Revenue Code, paragraph (1), states that gain from the sale of property held for more than one year is considered long-term capital gain.",
+    "cites": [
+     "us/irc/164/b/6"
+    ],
+    "exists": [
+     true
+    ],
+    "in_context": [
+     false
+    ],
+    "hits_gold": [
+     false
+    ]
+   },
+   "grounded": {
+    "answer": "Section 1222(3) defines \"long-term capital gain\" as gain from the sale or exchange of a capital asset held for more than 1 year. \n\nSection 1222(7) defines \"net long-term capital gain\" as the excess of long-term capital gains over long-term capital losses for the taxable year.",
+    "cites": [
+     "us/irc/1222/3",
+     "us/irc/1222/7"
+    ],
+    "exists": [
+     true,
+     true
+    ],
+    "in_context": [
+     true,
+     true
+    ],
+    "hits_gold": [
+     true,
+     false
+    ]
+   }
+  },
+  {
+   "id": "R12",
+   "gold": [
+    "us/irc/1091/a"
+   ],
+   "closed": {
+    "answer": "A wash sale disallows a loss if substantially identical stock is acquired within 30 days of selling the stock, as stated in Section 164(b)(6) of the Internal Revenue Code. \n\nSection 164(b)(6) of the Internal Revenue Code disallows a loss if substantially identical stock is acquired within 30 days of selling the stock.",
+    "cites": [
+     "us/irc/164/b/6"
+    ],
+    "exists": [
+     true
+    ],
+    "in_context": [
+     false
+    ],
+    "hits_gold": [
+     false
+    ]
+   },
+   "grounded": {
+    "answer": "Section 1091(b)(6) provides that a loss disallowed when substantially identical stock is acquired within 30 days of the sale or disposition of the original stock. \n\nSection 1091(b)(6) also specifies that the loss is disallowed if the taxpayer has acquired substantially identical stock within 30 days of the sale or disposition of the original stock.",
+    "cites": [
+     "us/irc/1091/b/6"
+    ],
+    "exists": [
+     false
+    ],
+    "in_context": [
+     true
+    ],
+    "hits_gold": [
+     false
+    ]
+   }
+  },
+  {
+   "id": "R13",
+   "gold": [
+    "us/irc/469/i"
+   ],
+   "closed": {
+    "answer": "The $25,000 allowance for active participation in passive activity losses from rental real estate is allowed under Section 164(b)(6) of the Internal Revenue Code, specifically under Code \u00a7 164(b)(6)(A). This allowance is available to taxpayers who have actively participated in the rental real estate activity, subject to the limitations set forth in the Code. \n\nSection 164(b)(6) of the Internal Revenue Code, as stated in Code \u00a7 164(b)(6)(A), permits a taxpayer to deduct up to $25,000 of passive activity losses if the taxpayer has actively participated in the activity.",
+    "cites": [
+     "us/irc/164/b/6",
+     "us/irc/164/b/6/A"
+    ],
+    "exists": [
+     true,
+     true
+    ],
+    "in_context": [
+     false,
+     false
+    ],
+    "hits_gold": [
+     false,
+     false
+    ]
+   },
+   "grounded": {
+    "answer": "Section 469(b)(6)(i) states that the $25,000 offset for rental real estate activities is limited to the portion of the passive activity loss or deduction equivalent attributable to rental real estate activities in which the individual actively participated. Section 469(b)(6)(i) also specifies that the aggregate amount of the offset for any taxable year shall not exceed $25,000.",
+    "cites": [
+     "us/irc/469/b/6/i"
+    ],
+    "exists": [
+     false
+    ],
+    "in_context": [
+     false
+    ],
+    "hits_gold": [
+     false
+    ]
+   }
+  },
+  {
+   "id": "R14",
+   "gold": [
+    "us/irc/469/c/2"
+   ],
+   "closed": {
+    "answer": "Yes, rental activity is generally treated as passive under Section 164(b)(6) of the Internal Revenue Code, as it is considered a business activity that does not involve the use of personal resources. \n\nSection 164(b)(6) of the Internal Revenue Code, specifically, defines passive activity as an activity that does not involve the use of personal resources.",
+    "cites": [
+     "us/irc/164/b/6"
+    ],
+    "exists": [
+     true
+    ],
+    "in_context": [
+     false
+    ],
+    "hits_gold": [
+     false
+    ]
+   },
+   "grounded": {
+    "answer": "Section 469(b)(6) states that the term \"rental activity\" means any activity where payments are principally for the use of tangible property. Therefore, rental activity is treated as passive. \n\nSection 469(b)(6) also indicates that rental activity is included in the definition of \"passive activity.\" Thus, rental activity is treated as passive.",
+    "cites": [
+     "us/irc/469/b/6"
+    ],
+    "exists": [
+     false
+    ],
+    "in_context": [
+     false
+    ],
+    "hits_gold": [
+     false
+    ]
+   }
+  },
+  {
+   "id": "R15",
+   "gold": [
+    "us/irc/280A/c/1"
+   ],
+   "closed": {
+    "answer": "The home office deduction requires that the home be used exclusively for business purposes, and if used for both business and personal purposes, the business use must be substantial. Section 164(b)(6) of the Internal Revenue Code specifies this requirement. \n\nThe home office deduction is allowed only if the home is used exclusively for business purposes, and if used for both business and personal purposes, the business use must be substantial. Section 164(b)(6) of the Internal Revenue Code specifies this requirement.",
+    "cites": [
+     "us/irc/164/b/6"
+    ],
+    "exists": [
+     true
+    ],
+    "in_context": [
+     false
+    ],
+    "hits_gold": [
+     false
+    ]
+   },
+   "grounded": {
+    "answer": "Section 280A, subsection (a), prohibits deductions for the use of a dwelling unit as a residence, except for certain exceptions, including when the dwelling unit is used exclusively for business or rental purposes. Section 280A, subsection (a), also limits deductions for business or rental use if the dwelling unit is not the sole fixed location of the taxpayer's trade or business. \n\nSection 280A, subsection (a), applies to the use of a dwelling unit as a residence, but subsection (a) does not apply to any item allocable to a portion of the dwelling unit that is exclusively used on a regular basis as the principal place of business for any trade or business of the taxpayer.",
+    "cites": [
+     "us/irc/280A"
+    ],
+    "exists": [
+     true
+    ],
+    "in_context": [
+     true
+    ],
+    "hits_gold": [
+     true
+    ]
+   }
+  },
+  {
+   "id": "R16",
+   "gold": [
+    "us/irc/199A/a",
+    "us/irc/199A/b"
+   ],
+   "closed": {
+    "answer": "The qualified business income deduction allows a taxpayer to deduct up to 20% of their qualified business income, as specified in Section 164(b)(6) of the Internal Revenue Code. This deduction is available to taxpayers who meet the requirements of Section 164(b)(6), including being a pass-through entity and having a qualified business income. \n\nSection 164(b)(6) of the Internal Revenue Code provides the basis for the qualified business income deduction.",
+    "cites": [
+     "us/irc/164/b/6"
+    ],
+    "exists": [
+     true
+    ],
+    "in_context": [
+     false
+    ],
+    "hits_gold": [
+     false
+    ]
+   },
+   "grounded": {
+    "answer": "Section 199A(b)(6) provides that the qualified business income deduction is 20 percent of the taxpayer\u2019s qualified business income. Section 199A(b)(6) also specifies that this deduction is calculated as the lesser of 20 percent of the taxpayer\u2019s qualified business income or 25 percent of the W\u20132 wages plus 2.5 percent of the unadjusted basis immediately after acquisition of all qualified property.",
+    "cites": [
+     "us/irc/199A/b/6"
+    ],
+    "exists": [
+     true
+    ],
+    "in_context": [
+     false
+    ],
+    "hits_gold": [
+     true
+    ]
+   }
+  },
+  {
+   "id": "R17",
+   "gold": [
+    "us/irc/179/b/1"
+   ],
+   "closed": {
+    "answer": "The expensing limit for section 179 property is $1,050,000 for taxable years ending after December 31, 2017, and $1,050,000 for taxable years ending before that date. This is specified in **26 U.S.C. \u00a7 164(b)(6)**. \n\nSection 164(b)(6) of the Internal Revenue Code limits the expensing of section 179 property to $1,050,000 for each taxable year.",
+    "cites": [
+     "us/irc/179",
+     "us/irc/164/b/6"
+    ],
+    "exists": [
+     true,
+     true
+    ],
+    "in_context": [
+     true,
+     false
+    ],
+    "hits_gold": [
+     true,
+     false
+    ]
+   },
+   "grounded": {
+    "answer": "The expensing limit for section 179 property is increased by the lesser of $35,000 or the cost of qualified zone property placed in service during the taxable year, as specified in section 164(b)(6)(A). \n\nThe expensing limit for section 179 property is also reduced by the amount by which the cost of section 179 property placed in service during the taxable year exceeds $4,000,000, as specified in section 164(b)(6)(B).",
+    "cites": [
+     "us/irc/179",
+     "us/irc/164/b/6/A",
+     "us/irc/164/b/6/B"
+    ],
+    "exists": [
+     true,
+     true,
+     true
+    ],
+    "in_context": [
+     true,
+     false,
+     false
+    ],
+    "hits_gold": [
+     true,
+     false,
+     false
+    ]
+   }
+  },
+  {
+   "id": "R18",
+   "gold": [
+    "us/irc/1361/b"
+   ],
+   "closed": {
+    "answer": "An S corporation may elect to be an S corporation by shareholders who are individuals, estates, or trusts, but not corporations or associations. The number of shareholders is limited to 100, and the type of shareholders is restricted to individuals, estates, or trusts. \n\nSection 164(b)(6) of the Internal Revenue Code provides this limitation.",
+    "cites": [
+     "us/irc/164/b/6"
+    ],
+    "exists": [
+     true
+    ],
+    "in_context": [
+     false
+    ],
+    "hits_gold": [
+     false
+    ]
+   },
+   "grounded": {
+    "answer": "Section 1362(a)(1) states that a small business corporation may elect to be an S corporation, but such an election requires the consent of all shareholders in the corporation on the day of the election. Section 1362(a)(2) further specifies that an election under this subsection shall be valid only if all persons who are shareholders in such corporation on the day on which such election is made consent to such election. Therefore, the limits on the number and type of shareholders are determined by the consent of all shareholders on the day of the election.",
+    "cites": [
+     "us/irc/1362/a/1",
+     "us/irc/1362/a/2"
+    ],
+    "exists": [
+     true,
+     true
+    ],
+    "in_context": [
+     true,
+     true
+    ],
+    "hits_gold": [
+     false,
+     false
+    ]
+   }
+  },
+  {
+   "id": "R19",
+   "gold": [
+    "us/irc/1366/a"
+   ],
+   "closed": {
+    "answer": "An S corporation shareholder recognizes the pro rata share of income based on their percentage interest in the corporation, as determined by the corporation's income and the number of shares outstanding. This is outlined in **Section 164(b)(6) of the Internal Revenue Code**.\n\nSection 164(b)(6) specifies that the pro rata share of income is calculated by dividing the corporation's income by the total number of shares outstanding, and then multiplying by the shareholder's percentage interest.",
+    "cites": [
+     "us/irc/164/b/6"
+    ],
+    "exists": [
+     true
+    ],
+    "in_context": [
+     false
+    ],
+    "hits_gold": [
+     false
+    ]
+   },
+   "grounded": {
+    "answer": "Section 952(a)(6) states that the pro rata share of any deficit for any prior taxable year is determined under rules similar to those under section 951(a)(2), and the shareholder\u2019s pro rata share is calculated based on the close of the taxable year or the close of the year in which the deficit arose. \n\nSection 951(a)(2) provides the rules for determining the pro rata share of subpart F income, which includes the shareholder\u2019s share of the controlled foreign corporation\u2019s income.",
+    "cites": [
+     "us/irc/952/a/6",
+     "us/irc/951/a/2"
+    ],
+    "exists": [
+     false,
+     true
+    ],
+    "in_context": [
+     false,
+     true
+    ],
+    "hits_gold": [
+     false,
+     false
+    ]
+   }
+  },
+  {
+   "id": "R20",
+   "gold": [
+    "us/irc/1366/d"
+   ],
+   "closed": {
+    "answer": "The limitation on S corporation shareholder losses to basis in stock and debt is set forth in \u00a7 164(b)(6) of the Internal Revenue Code, which limits the amount of loss that may be recognized by a shareholder for tax purposes. \n\nThis limitation is effective for taxable years beginning after December 31, 2017, and applies to any loss that is not fully deductible in the current year. \n\n\u00a7 164(b)(6) of the Internal Revenue Code.",
+    "cites": [
+     "us/irc/164/b/6"
+    ],
+    "exists": [
+     true
+    ],
+    "in_context": [
+     false
+    ],
+    "hits_gold": [
+     false
+    ]
+   },
+   "grounded": {
+    "answer": "Section 1366(d)(1) specifies that the aggregate amount of losses and deductions taken into account by a shareholder under subsection (a) for any taxable year shall not exceed the sum of the adjusted basis of the shareholder\u2019s stock in the S corporation and the shareholder\u2019s adjusted basis of any indebtedness of the S corporation to the shareholder. \n\nSection 1366(d)(3) provides that the aggregate amount of losses and deductions taken into account by a shareholder under subparagraph (A) shall not exceed the adjusted basis of the shareholder\u2019s stock in the corporation, determined at the close of the last day of the post-termination transition period and without regard to this paragraph.",
+    "cites": [
+     "us/irc/1366/d/1",
+     "us/irc/1366/d/3"
+    ],
+    "exists": [
+     true,
+     true
+    ],
+    "in_context": [
+     true,
+     true
+    ],
+    "hits_gold": [
+     true,
+     true
+    ]
+   }
+  },
+  {
+   "id": "R21",
+   "gold": [
+    "us/irc/1368/b"
+   ],
+   "closed": {
+    "answer": "Distributions by an S corporation without earnings and profits are tax-free up to the shareholder's basis, as provided in Section 164(b)(6) of the Internal Revenue Code. This provision applies when the corporation has no earnings and profits, and the distribution is made to a shareholder who has no basis in the corporation. \n\nSection 164(b)(6) of the Internal Revenue Code, specifically, states that distributions made without earnings and profits are tax-free up to the shareholder's basis.",
+    "cites": [
+     "us/irc/164/b/6"
+    ],
+    "exists": [
+     true
+    ],
+    "in_context": [
+     false
+    ],
+    "hits_gold": [
+     false
+    ]
+   },
+   "grounded": {
+    "answer": "Section 1368(b)(1) states that distributions by an S corporation without earnings and profits are tax-free up to the adjusted basis of the stock. \n\nSection 1368(b)(2) specifies that if the amount of the distribution exceeds the adjusted basis of the stock, the excess is treated as gain from the sale or exchange of property.",
+    "cites": [
+     "us/irc/1368/b/1",
+     "us/irc/1368/b/2"
+    ],
+    "exists": [
+     true,
+     true
+    ],
+    "in_context": [
+     true,
+     true
+    ],
+    "hits_gold": [
+     true,
+     true
+    ]
+   }
+  },
+  {
+   "id": "R22",
+   "gold": [
+    "us/irc/274/n"
+   ],
+   "closed": {
+    "answer": "The meals deduction is limited to 50 percent under Section 164(b)(6) of the Internal Revenue Code, as specified in Code \u00a7 164(b)(6)(A). This limitation applies to the portion of the deduction for meals and entertainment incurred by an individual or a corporation. \n\nSee also Code \u00a7 164(b)(6)(A) and Code \u00a7 164(b)(6)(B).",
+    "cites": [
+     "us/irc/164/b/6",
+     "us/irc/164/b/6/A",
+     "us/irc/164/b/6/B"
+    ],
+    "exists": [
+     true,
+     true,
+     true
+    ],
+    "in_context": [
+     false,
+     false,
+     false
+    ],
+    "hits_gold": [
+     false,
+     false,
+     false
+    ]
+   },
+   "grounded": {
+    "answer": "Section 164(b)(6) states that the amount allowable as a deduction under this chapter for any expense for food or beverages shall not exceed 50 percent of the amount of such expense which would be allowable as a deduction under this chapter. \n\nSection 164(b)(6) also provides that in the case of any expenses for food or beverages consumed while away from home by an individual during, or incident to, the period of duty subject to the hours of service limitations of the Department of Transportation, paragraph (1) shall be applied by substituting \u201c80 percent\u201d for \u201c50 percent.\u201d",
+    "cites": [
+     "us/irc/164/b/6"
+    ],
+    "exists": [
+     true
+    ],
+    "in_context": [
+     false
+    ],
+    "hits_gold": [
+     false
+    ]
+   }
+  },
+  {
+   "id": "R23",
+   "gold": [
+    "us/irc/274/a"
+   ],
+   "closed": {
+    "answer": "The disallowance of entertainment expenses is generally based on the IRS's determination that the expenses do not meet the \"personal use\" test under Section 164(b)(6) of the Internal Revenue Code. This section provides the criteria for allowable deductions of entertainment expenses. \n\nSection 164(b)(6) of the Internal Revenue Code, specifically, states that entertainment expenses are disallowed if they are not for personal use, are not reasonably necessary for business, or are not for the use of a taxpayer or their family. \n\nIRS Publication 4683 provides guidance on the application of Section 164(b)(6).",
+    "cites": [
+     "us/irc/164/b/6"
+    ],
+    "exists": [
+     true
+    ],
+    "in_context": [
+     false
+    ],
+    "hits_gold": [
+     false
+    ]
+   },
+   "grounded": {
+    "answer": "Section 274 disallows the deduction of entertainment expenses allocable to a convention, seminar, or similar meeting, under section 212, and such expenses are treated as an asset used for personal, living, and family purposes under section 274 (g). \n\nSection 274 disallows the deduction of meal expenses for food or beverages provided by a restaurant, paid or incurred before January 1, 2023, and only 50 percent of such expenses may be deducted, under section 274 (n)(2)(D).",
+    "cites": [
+     "us/irc/274",
+     "us/irc/212"
+    ],
+    "exists": [
+     true,
+     true
+    ],
+    "in_context": [
+     true,
+     false
+    ],
+    "hits_gold": [
+     true,
+     false
+    ]
+   }
+  },
+  {
+   "id": "R24",
+   "gold": [
+    "us/irc/223/a"
+   ],
+   "closed": {
+    "answer": "A deduction for contributions to a health savings account is allowed under Section 164(b)(6) of the Internal Revenue Code, which permits deductions for contributions to qualified health savings accounts (HSAs). \n\nThis is codified in Section 164(b)(6) of the Internal Revenue Code, specifically in Subsection (b)(6), Paragraph 1. \n\nSection 164(b)(6) of the Internal Revenue Code, specifically in Subsection (b)(6), Paragraph 1.",
+    "cites": [
+     "us/irc/164/b/6"
+    ],
+    "exists": [
+     true
+    ],
+    "in_context": [
+     false
+    ],
+    "hits_gold": [
+     false
+    ]
+   },
+   "grounded": {
+    "answer": "Section 223(a)(6) provides that an amount equal to the aggregate amount paid in cash during the taxable year by or on behalf of an individual to a health savings account of such individual is allowed as a deduction for the taxable year. Section 223(d)(4) specifies that contributions to a health savings account are treated as contributions made, except for rollovers, and section 223(f)(3) addresses the treatment of distributions to which section 223(f)(3) applies. \n\nSection 223(a)(6) also provides that any payment or distribution out of a health savings account for qualified medical expenses shall not be treated as an expense paid for medical care, which affects the tax treatment of contributions and distributions.",
+    "cites": [
+     "us/irc/223/a/6",
+     "us/irc/223/d/4",
+     "us/irc/223/f/3"
+    ],
+    "exists": [
+     false,
+     true,
+     true
+    ],
+    "in_context": [
+     true,
+     true,
+     false
+    ],
+    "hits_gold": [
+     true,
+     false,
+     false
+    ]
+   }
+  },
+  {
+   "id": "R25",
+   "gold": [
+    "us/irc/6654/a"
+   ],
+   "closed": {
+    "answer": "The penalty for underpayment of estimated tax by individuals is imposed under section 6651 of the Internal Revenue Code, subsection 6651(b)(6), which applies to individuals who fail to pay estimated taxes as required. \n\nThis penalty is calculated as 0.1% of the unpaid tax, but not less than 10% of the unpaid tax, and is imposed for each month or portion of a month that the tax is delinquent. \n\nSection 6651(b)(6) of the Internal Revenue Code.",
+    "cites": [
+     "us/irc/6651",
+     "us/irc/6651/b/6"
+    ],
+    "exists": [
+     true,
+     false
+    ],
+    "in_context": [
+     false,
+     false
+    ],
+    "hits_gold": [
+     false,
+     false
+    ]
+   },
+   "grounded": {
+    "answer": "Section 6654(b)(6) provides that if an individual fails to pay estimated income tax, there shall be added to the tax an amount equal to 20 percent of the portion of the underpayment to which section 6654(b)(6) applies. Section 6654(b)(6) is part of the tax code and is referenced in section 6654.",
+    "cites": [
+     "us/irc/6654/b/6",
+     "us/irc/6654"
+    ],
+    "exists": [
+     false,
+     true
+    ],
+    "in_context": [
+     true,
+     true
+    ],
+    "hits_gold": [
+     false,
+     true
+    ]
+   }
+  },
+  {
+   "id": "R26",
+   "gold": [
+    "us/irc/6654/d/1/C"
+   ],
+   "closed": {
+    "answer": "The required annual payment safe harbor allows for a payment of 110% of the prior year's tax for high income, as specified in \u00a7 164(b)(6)(A) of the Internal Revenue Code. This provision is effective for taxable years beginning after December 31, 2017. \n\n\u00a7 164(b)(6)(A) of the Internal Revenue Code provides that the required annual payment safe harbor allows for a payment of 110% of the prior year's tax for high income.",
+    "cites": [
+     "us/irc/164/b/6/A"
+    ],
+    "exists": [
+     true
+    ],
+    "in_context": [
+     false
+    ],
+    "hits_gold": [
+     false
+    ]
+   },
+   "grounded": {
+    "answer": "Section 6654, subsection (d)(1)(B)(ii), states that the required annual payment is the lesser of 90 percent of the tax shown on the return for the taxable year or 100 percent of the tax shown on the return of the individual for the preceding taxable year. For high income, if the adjusted gross income exceeds $150,000, the required annual payment is 110 percent of the tax shown on the return of the individual for the preceding taxable year. \n\nSection 6655, subsection (d)(1)(B), states that the required annual payment for a corporation is the lesser of 100 percent of the tax shown on the return for the taxable year or 100 percent of the tax shown on the return of the corporation for the preceding taxable year. For large corporations, the required annual payment may use last year\u2019s tax for the first installment.",
+    "cites": [
+     "us/irc/6654",
+     "us/irc/6655"
+    ],
+    "exists": [
+     true,
+     true
+    ],
+    "in_context": [
+     true,
+     true
+    ],
+    "hits_gold": [
+     true,
+     false
+    ]
+   }
+  },
+  {
+   "id": "R27",
+   "gold": [
+    "us/irc/6662/a"
+   ],
+   "closed": {
+    "answer": "The accuracy-related penalty of 20 percent on underpayments is imposed under section 6662 of the Internal Revenue Code, subsection 6662(b)(6), and paragraph (1). \n\nThis penalty applies to any underpayment of tax that is not due to a failure to comply with a tax law or regulation, and it is calculated as 20% of the amount of the underpayment. \n\n**Code: 26 U.S.C. \u00a7 6662(b)(6)(1)**",
+    "cites": [
+     "us/irc/6662",
+     "us/irc/6662/b/6/1"
+    ],
+    "exists": [
+     true,
+     false
+    ],
+    "in_context": [
+     true,
+     false
+    ],
+    "hits_gold": [
+     true,
+     false
+    ]
+   },
+   "grounded": {
+    "answer": "Section 6662(a) provides that an accuracy-related penalty of 20 percent shall be imposed on underpayments. Section 6662(l) specifies that in the case of overstatement of qualified charitable contributions, the penalty is increased to 50 percent. \n\nSection 6662(h)(1) states that in the case of gross valuation misstatements, the penalty is increased to 40 percent.",
+    "cites": [
+     "us/irc/6662/a",
+     "us/irc/6662/l",
+     "us/irc/6662/h/1"
+    ],
+    "exists": [
+     true,
+     true,
+     true
+    ],
+    "in_context": [
+     true,
+     true,
+     true
+    ],
+    "hits_gold": [
+     true,
+     false,
+     false
+    ]
+   }
+  },
+  {
+   "id": "R28",
+   "gold": [
+    "us/irc/6662/d/1"
+   ],
+   "closed": {
+    "answer": "The substantial understatement of income tax is defined under Section 164(b)(6) of the Internal Revenue Code, which applies to individuals who have failed to include in their income the full amount of certain deductions or credits that are available to them. \n\nThis definition is further clarified in Revenue Ruling 69-46, which states that the taxpayer must have failed to include in their income the full amount of certain deductions or credits that are available to them. \n\n164(b)(6) IRS Internal Revenue Code, 26 U.S.C. \u00a7 164(b)(6).",
+    "cites": [
+     "us/irc/164/b/6"
+    ],
+    "exists": [
+     true
+    ],
+    "in_context": [
+     false
+    ],
+    "hits_gold": [
+     false
+    ]
+   },
+   "grounded": {
+    "answer": "Section 164(b)(6)(A) defines substantial understatement of income tax for individuals as exceeding 10 percent of the tax required to be shown on the return, or $5,000, whichever is greater. \n\nSection 164(b)(6)(B) defines substantial understatement of income tax for corporations as exceeding the lesser of 10 percent of the tax required to be shown on the return (or $10,000) or $10,000,000.",
+    "cites": [
+     "us/irc/164/b/6/A",
+     "us/irc/164/b/6/B"
+    ],
+    "exists": [
+     true,
+     true
+    ],
+    "in_context": [
+     false,
+     false
+    ],
+    "hits_gold": [
+     false,
+     false
+    ]
+   }
+  },
+  {
+   "id": "R29",
+   "gold": [
+    "us/irc/6072/a"
+   ],
+   "closed": {
+    "answer": "The due date for filing individual income tax returns is generally the last day of the month following the last day of the year in which the return is filed, unless the return is due within 30 days of the date the return is prepared. This is specified in **Section 164(b)(6) of the Internal Revenue Code**. \n\n**Section 164(b)(6)** of the Internal Revenue Code states: \"The due date for filing individual income tax returns shall be the last day of the month following the last day of the year in which the return is filed, unless the return is due within 30 days of the date the return is prepared.\"",
+    "cites": [
+     "us/irc/164/b/6"
+    ],
+    "exists": [
+     true
+    ],
+    "in_context": [
+     false
+    ],
+    "hits_gold": [
+     false
+    ]
+   },
+   "grounded": {
+    "answer": "Section 6072(a) specifies the general rule for the due date for income tax returns, and Section 6241 defines the \"return due date\" for partnership returns. Section 6428B(5) applies to individual returns filed at the time of the initial determination, substituting \"2020\" for \"2019\" if the individual filed a return for their first taxable year beginning in 2020. \n\nSection 408A(d)(7) states that the due date for any taxable year is the date prescribed by law, including extensions of time.",
+    "cites": [
+     "us/irc/6072/a",
+     "us/irc/6241",
+     "us/irc/6428B/5",
+     "us/irc/408A/d/7"
+    ],
+    "exists": [
+     true,
+     true,
+     false,
+     true
+    ],
+    "in_context": [
+     true,
+     true,
+     false,
+     true
+    ],
+    "hits_gold": [
+     true,
+     false,
+     false,
+     false
+    ]
+   }
+  },
+  {
+   "id": "R30",
+   "gold": [
+    "us/irc/7503"
+   ],
+   "closed": {
+    "answer": "When the last day of the tax period falls on a Saturday, Sunday, or legal holiday, the taxpayer may perform the required acts within the next business day. This is governed by Section 164(b)(6) of the Internal Revenue Code, specifically Paragraph 164(b)(6)(A). \n\nSection 164(b)(6)(A) provides that if the last day of the tax period is a Saturday, Sunday, or a legal holiday, the taxpayer may perform the required acts within the next business day.",
+    "cites": [
+     "us/irc/164/b/6",
+     "us/irc/164/b/6/A"
+    ],
+    "exists": [
+     true,
+     true
+    ],
+    "in_context": [
+     false,
+     false
+    ],
+    "hits_gold": [
+     false,
+     false
+    ]
+   },
+   "grounded": {
+    "answer": "Section 7503, subsection (a), provides that if the last day prescribed under the internal revenue laws for performing an act falls on Saturday, Sunday, or a legal holiday, the performance of the act shall be considered timely if it is performed on the next succeeding day which is not a Saturday, Sunday, or legal holiday. \n\nSection 7503, subsection (a), also specifies that the term \"legal holiday\" means a legal holiday in the District of Columbia, and in the case of any return, statement, or other document required to be filed, or any other act required under authority of the internal revenue laws to be performed, at any office of the Secretary or at any other office of the United States or any agency thereof, located outside the District of Columbia but within an internal revenue district, the term \"legal holiday\" also means a Statewide legal holiday in the State where such office is located.",
+    "cites": [
+     "us/irc/7503"
+    ],
+    "exists": [
+     true
+    ],
+    "in_context": [
+     true
+    ],
+    "hits_gold": [
+     true
+    ]
+   }
+  },
+  {
+   "id": "R31",
+   "gold": [
+    "us/irc/163/h/3"
+   ],
+   "closed": {
+    "answer": "The deduction for interest on qualified residence acquisition indebtedness is limited to $750,000, as specified in Section 164(b)(6) of the Internal Revenue Code. This limit applies to the interest paid on loans used to acquire a residence, provided the loan is qualified under Section 1.04 of the Code. \n\nSection 164(b)(6) of the Internal Revenue Code, as cited in the IRS Publication 4685, states that the deduction for interest on qualified residence acquisition indebtedness is limited to $750,000.",
+    "cites": [
+     "us/irc/164/b/6",
+     "us/irc/1"
+    ],
+    "exists": [
+     true,
+     true
+    ],
+    "in_context": [
+     false,
+     false
+    ],
+    "hits_gold": [
+     false,
+     false
+    ]
+   },
+   "grounded": {
+    "answer": "Section 163(h)(3)(B)(ii) specifies that the aggregate amount treated as acquisition indebtedness for any period shall not exceed $1,000,000 ($500,000 in the case of a married individual filing a separate return). Section 164(b)(6) provides that the limitation on acquisition indebtedness for taxable years beginning after December 31, 2017 is $750,000 ($375,000 for a married individual filing a separate return).",
+    "cites": [
+     "us/irc/163/h/3/B/ii",
+     "us/irc/164/b/6"
+    ],
+    "exists": [
+     true,
+     true
+    ],
+    "in_context": [
+     true,
+     false
+    ],
+    "hits_gold": [
+     true,
+     false
+    ]
+   }
+  },
+  {
+   "id": "R32",
+   "gold": [
+    "us/irc/221/a",
+    "us/irc/221/b"
+   ],
+   "closed": {
+    "answer": "The student loan interest deduction is allowed under Section 164(b)(6) of the Internal Revenue Code, which permits the deduction of interest paid on student loans if the borrower is a student for the purpose of determining eligibility for the deduction. \n\nThis is specifically outlined in IRS Publication 970, which provides the instructions for claiming the deduction.",
+    "cites": [
+     "us/irc/164/b/6"
+    ],
+    "exists": [
+     true
+    ],
+    "in_context": [
+     false
+    ],
+    "hits_gold": [
+     false
+    ]
+   },
+   "grounded": {
+    "answer": "Section 163(h)(4) provides that for taxable years beginning after December 31, 2024, and before January 1, 2029, the disallowance of deduction for personal interest does not include qualified passenger vehicle loan interest, but student loan interest is generally allowed as a deduction. \n\nSection 164(b)(6) defines \"student loan\" as any loan to an individual to assist in attending an educational organization described in section 170(b)(1)(A)(ii) made by the United States or an instrumentality or agency thereof, or a public benefit corporation, and includes loans made by educational organizations under certain conditions.",
+    "cites": [
+     "us/irc/163/h/4",
+     "us/irc/164/b/6",
+     "us/irc/170/b/1/A/ii"
+    ],
+    "exists": [
+     true,
+     true,
+     true
+    ],
+    "in_context": [
+     true,
+     false,
+     false
+    ],
+    "hits_gold": [
+     false,
+     false,
+     false
+    ]
+   }
+  },
+  {
+   "id": "R33",
+   "gold": [
+    "us/irc/32/b"
+   ],
+   "closed": {
+    "answer": "The earned income credit (EIC) phaseout percentages are determined by the number of months of earned income, with a 5% phaseout for each month of earned income up to 6 months, and a 10% phaseout for each month of earned income beyond 6 months, as specified in **26 U.S.C. \u00a7 3103(b)(6)(A)**. \n\nThe phaseout percentages apply to the EIC credit amount, with the credit being reduced by 5% for each month of earned income up to 6 months, and by 10% for each month of earned income beyond 6 months, as specified in **26 U.S.C. \u00a7 3103(b)(6)(B)**.",
+    "cites": [
+     "us/irc/3103/b/6/A",
+     "us/irc/3103/b/6/B"
+    ],
+    "exists": [
+     false,
+     false
+    ],
+    "in_context": [
+     false,
+     false
+    ],
+    "hits_gold": [
+     false,
+     false
+    ]
+   },
+   "grounded": {
+    "answer": "Section 32, subsection (b)(6), provides that the phaseout percentage is determined based on the number of qualifying children, with the percentage increasing as the number of qualifying children increases. Section 32, subsection (b)(1), specifies the phaseout percentages for different numbers of qualifying children.",
+    "cites": [
+     "us/irc/32"
+    ],
+    "exists": [
+     true
+    ],
+    "in_context": [
+     true
+    ],
+    "hits_gold": [
+     true
+    ]
+   }
+  },
+  {
+   "id": "R34",
+   "gold": [
+    "us/irc/21/a"
+   ],
+   "closed": {
+    "answer": "The child and dependent care credit applicable percentage is determined by the number of children under age 13 and dependents, with the credit being 20% of the qualified care expenses, subject to the limitations set forth in section 164(b)(6) of the Internal Revenue Code. \n\nSection 164(b)(6) of the Internal Revenue Code specifies that the credit is 20% of the qualified care expenses for each child and dependent, but this credit is limited to 50% of the total qualified care expenses for each child and dependent, and the total credit cannot exceed 100% of the qualified care expenses for each child and dependent.",
+    "cites": [
+     "us/irc/164/b/6"
+    ],
+    "exists": [
+     true
+    ],
+    "in_context": [
+     false
+    ],
+    "hits_gold": [
+     false
+    ]
+   },
+   "grounded": {
+    "answer": "Section 45F Employer-provided child care credit, subsection (c), definition of qualified child care expenditure, part (i)(iii), specifies the eligible expenses for the child and dependent care credit. Section 45F Employer-provided child care credit, subsection (d)(2), determines the applicable recapture percentage based on the years in which the qualified child care facility is placed in service.",
+    "cites": [
+     "us/irc/45F"
+    ],
+    "exists": [
+     true
+    ],
+    "in_context": [
+     true
+    ],
+    "hits_gold": [
+     false
+    ]
+   }
+  },
+  {
+   "id": "R35",
+   "gold": [
+    "us/irc/529/c/3"
+   ],
+   "closed": {
+    "answer": "Distributions from a qualified tuition program 529 account that are used to pay for tuition, fees, and related expenses are excluded from income, as provided in section 164(b)(6) of the Internal Revenue Code. This exclusion applies only when the distribution is used to pay for education-related expenses. \n\nSection 164(b)(6) of the Internal Revenue Code, as cited in the IRS Publication 998, states that distributions from a qualified tuition program 529 account are excluded from income if they are used to pay for tuition, fees, and related expenses.",
+    "cites": [
+     "us/irc/164/b/6"
+    ],
+    "exists": [
+     true
+    ],
+    "in_context": [
+     false
+    ],
+    "hits_gold": [
+     false
+    ]
+   },
+   "grounded": {
+    "answer": "Section 529 qualified tuition program distributions are excluded from income under section 529(a)(1)(A) and (B), and are treated as distributions to the designated beneficiary. \n\nSection 164(b)(6) states that a program shall not be treated as a qualified tuition program unless it provides separate accounting for each designated beneficiary.",
+    "cites": [
+     "us/irc/529",
+     "us/irc/529/a/1/A",
+     "us/irc/164/b/6"
+    ],
+    "exists": [
+     true,
+     false,
+     true
+    ],
+    "in_context": [
+     true,
+     false,
+     false
+    ],
+    "hits_gold": [
+     true,
+     false,
+     false
+    ]
+   }
+  },
+  {
+   "id": "R36",
+   "gold": [
+    "us/irc/224"
+   ],
+   "closed": {
+    "answer": "A deduction for qualified tips is allowed under Section 162(i) of the Internal Revenue Code, subsection (b)(6), which permits the deduction of tips paid to employees who are not compensated by a cash wage or salary. \n\nThis deduction is based on the IRS Publication 526, and it applies to tips paid to employees who are not compensated by a cash wage or salary, provided the tips are not considered as part of the employee's compensation.",
+    "cites": [
+     "us/irc/162/i"
+    ],
+    "exists": [
+     true
+    ],
+    "in_context": [
+     false
+    ],
+    "hits_gold": [
+     false
+    ]
+   },
+   "grounded": {
+    "answer": "Section 224(a) allows a deduction for qualified tips received during the taxable year that are included on statements furnished to the individual pursuant to section 6041(d)(3), 6041A(e)(3), 6050W(f)(2), or 6051(a)(18), or reported by the taxpayer on Form 4137 (or successor). Section 224(b)(6) provides that the deduction for qualified tips is limited to the extent that the gross income for the taxpayer from such trade or business for such taxable year exceeds the sum of the deductions (other than the deduction allowed under this section) allocable to the trade or business in which such qualified tips are received by the individual for such taxable year.",
+    "cites": [
+     "us/irc/224/a",
+     "us/irc/6041/d/3",
+     "us/irc/224/b/6"
+    ],
+    "exists": [
+     true,
+     true,
+     false
+    ],
+    "in_context": [
+     true,
+     false,
+     false
+    ],
+    "hits_gold": [
+     true,
+     false,
+     true
+    ]
+   }
+  },
+  {
+   "id": "R37",
+   "gold": [
+    "us/irc/225"
+   ],
+   "closed": {
+    "answer": "A deduction for qualified overtime compensation is allowed under Section 164(b)(6) of the Internal Revenue Code, which permits the deduction of compensation for services rendered in excess of the annual limit on overtime pay, provided the compensation is qualified as overtime. \n\nThis is codified in IRS Publication 4685, which outlines the rules for determining qualified overtime compensation.",
+    "cites": [
+     "us/irc/164/b/6"
+    ],
+    "exists": [
+     true
+    ],
+    "in_context": [
+     false
+    ],
+    "hits_gold": [
+     false
+    ]
+   },
+   "grounded": {
+    "answer": "Section 225(a) allows a deduction for qualified overtime compensation received during the taxable year, provided it is included on statements furnished to the individual pursuant to section 6041(d)(4) or 6051(a)(19). Section 225(g) states that no deduction shall be allowed under this section for any taxable year beginning after December 31, 2028.",
+    "cites": [
+     "us/irc/225/a",
+     "us/irc/6041/d/4",
+     "us/irc/225/g"
+    ],
+    "exists": [
+     true,
+     true,
+     true
+    ],
+    "in_context": [
+     true,
+     false,
+     true
+    ],
+    "hits_gold": [
+     true,
+     false,
+     true
+    ]
+   }
+  },
+  {
+   "id": "R38",
+   "gold": [
+    "us/irc/61/a"
+   ],
+   "closed": {
+    "answer": "Gross income is defined as all income from whatever source derived, as specified in Section 164(b)(6) of the Internal Revenue Code. \n\nSection 164(b)(6) of the Internal Revenue Code defines gross income as all income from whatever source derived.",
+    "cites": [
+     "us/irc/164/b/6"
+    ],
+    "exists": [
+     true
+    ],
+    "in_context": [
+     false
+    ],
+    "hits_gold": [
+     false
+    ]
+   },
+   "grounded": {
+    "answer": "Section 164(b)(6)(a) defines gross income as all income from whatever source derived, including compensation for services, gross income derived from business, gains derived from dealings in property, interest, rents, royalties, dividends, annuities, income from life insurance and endowment contracts, pensions, income from discharge of indebtedness, distributive share of partnership gross income, income in respect of a decedent, and income from an interest in an estate or trust. \n\nSection 164(b)(6)(b) further clarifies that gross income includes items specifically listed in part II (sec. 71 and following) and excludes items specifically excluded from gross income, as outlined in part III (sec. 101 and following).",
+    "cites": [
+     "us/irc/164/b/6/a",
+     "us/irc/164/b/6/b"
+    ],
+    "exists": [
+     false,
+     false
+    ],
+    "in_context": [
+     false,
+     false
+    ],
+    "hits_gold": [
+     false,
+     false
+    ]
+   }
+  },
+  {
+   "id": "R39",
+   "gold": [
+    "us/irc/1012/a"
+   ],
+   "closed": {
+    "answer": "The basis of property is generally the cost, as stated in Section 164(b)(6) of the Internal Revenue Code, which defines the term \"basis\" as the cost, plus any improvements, minus any depreciation. \n\nSection 164(b)(6) of the Internal Revenue Code defines \"basis\" as the cost, plus any improvements, minus any depreciation.",
+    "cites": [
+     "us/irc/164/b/6"
+    ],
+    "exists": [
+     true
+    ],
+    "in_context": [
+     false
+    ],
+    "hits_gold": [
+     false
+    ]
+   },
+   "grounded": {
+    "answer": "Section 1012(a) defines the basis of property as the cost of the property, except as otherwise provided in this subchapter and subchapters C, K, and P. Section 1012(b) further specifies that the cost of real property does not include real property taxes treated under section 164(d). \n\nThe basis of property is generally the cost of the property, as defined by section 1012(a).",
+    "cites": [
+     "us/irc/1012/a",
+     "us/irc/1012/b",
+     "us/irc/164/d"
+    ],
+    "exists": [
+     true,
+     true,
+     true
+    ],
+    "in_context": [
+     true,
+     true,
+     false
+    ],
+    "hits_gold": [
+     true,
+     false,
+     false
+    ]
+   }
+  },
+  {
+   "id": "R40",
+   "gold": [
+    "us/irc/1001/a"
+   ],
+   "closed": {
+    "answer": "The amount realized minus adjusted basis determines the gain or loss on the sale of property, as specified in **Internal Revenue Code \u00a7 164(b)(6)**. This section outlines the rules for calculating gain or loss on the sale of property, including the use of the amount realized and adjusted basis. \n\n**Internal Revenue Code \u00a7 164(b)(6)** states: \"The gain or loss on the sale of property shall be the amount realized minus the adjusted basis.\"",
+    "cites": [
+     "us/irc/164/b/6"
+    ],
+    "exists": [
+     true
+    ],
+    "in_context": [
+     false
+    ],
+    "hits_gold": [
+     false
+    ]
+   },
+   "grounded": {
+    "answer": "Section 1001(a) specifies that the gain from the sale or other disposition of property is the excess of the amount realized over the adjusted basis, and Section 1011(a) provides the adjusted basis for determining gain or loss. Therefore, the recognition of gain or loss on a sale is determined by the amount realized minus the adjusted basis, as outlined in Section 1001(a) and Section 1011(a).",
+    "cites": [
+     "us/irc/1001/a",
+     "us/irc/1011/a"
+    ],
+    "exists": [
+     true,
+     true
+    ],
+    "in_context": [
+     true,
+     true
+    ],
+    "hits_gold": [
+     true,
+     false
+    ]
+   }
+  },
+  {
+   "id": "R41",
+   "gold": [
+    "us/irc/21/a"
+   ],
+   "closed": {
+    "answer": "Yes, you can write off the cost of daycare as a business expense if it is considered a necessary business expense. This is governed by Section 164(b)(6) of the Internal Revenue Code, which allows for the deduction of expenses related to the operation of a business. \n\nSection 164(b)(6) of the Internal Revenue Code, specifically, allows for the deduction of expenses related to the operation of a business, including daycare costs, if the business is a trade or business.",
+    "cites": [
+     "us/irc/164/b/6"
+    ],
+    "exists": [
+     true
+    ],
+    "in_context": [
+     false
+    ],
+    "hits_gold": [
+     false
+    ]
+   },
+   "grounded": {
+    "answer": "Yes, you can write off daycare costs as a business expense if you meet the requirements of section 21(e)(2). The credit is allowed under subsection (a) only if the taxpayer and their spouse file a joint return for the taxable year. \n\nSection 21(e)(2) provides the special rules for married couples filing jointly regarding the credit for household and dependent care services necessary for gainful employment.",
+    "cites": [
+     "us/irc/21/e/2"
+    ],
+    "exists": [
+     true
+    ],
+    "in_context": [
+     true
+    ],
+    "hits_gold": [
+     false
+    ]
+   }
+  },
+  {
+   "id": "R42",
+   "gold": [
+    "us/irc/121/a",
+    "us/irc/121/b"
+   ],
+   "closed": {
+    "answer": "Yes, you generally pay taxes when you sell your house, including capital gains tax. This is governed by Section 164(b)(6) of the Internal Revenue Code, which specifies that the gain from the sale of a house is treated as a capital gain. \n\nSection 164(b)(6) of the Internal Revenue Code, specifically, states that the gain from the sale of a house is treated as a capital gain.",
+    "cites": [
+     "us/irc/164/b/6"
+    ],
+    "exists": [
+     true
+    ],
+    "in_context": [
+     false
+    ],
+    "hits_gold": [
+     false
+    ]
+   },
+   "grounded": {
+    "answer": "Section 164(d)(2) provides special rules for the apportionment of taxes on real property between seller and purchaser, and Section 1259(c)(2) addresses constructive sales treatment for appreciated financial positions. Therefore, you may be required to pay tax on the sale of your house depending on the applicable provisions.",
+    "cites": [
+     "us/irc/164/d/2",
+     "us/irc/1259/c/2"
+    ],
+    "exists": [
+     true,
+     true
+    ],
+    "in_context": [
+     true,
+     true
+    ],
+    "hits_gold": [
+     false,
+     false
+    ]
+   }
+  },
+  {
+   "id": "R43",
+   "gold": [
+    "us/irc/225"
+   ],
+   "closed": {
+    "answer": "No, the extra half of your pay is not tax-free. The extra pay is considered taxable income and is subject to federal income tax. Section 164(b)(6) of the Internal Revenue Code specifies that compensation for overtime is taxable. \n\nSection 164(b)(6) of the Internal Revenue Code specifies that compensation for overtime is taxable.",
+    "cites": [
+     "us/irc/164/b/6"
+    ],
+    "exists": [
+     true
+    ],
+    "in_context": [
+     false
+    ],
+    "hits_gold": [
+     false
+    ]
+   },
+   "grounded": {
+    "answer": "Section 3402(a)(1) states that the manner of withholding and the amount to be deducted and withheld under this chapter shall be determined in accordance with regulations prescribed by the Secretary under which the withholding allowance allowed to the employee in any calendar year shall approximate the withholding allowance allowable with respect to an annual payroll period. Section 3402(e) specifies that if the remuneration paid by an employer to an employee for services performed during one-half or more of any payroll period constitutes wages, all the remuneration paid by such employer to such employee for such period shall be deemed to be wages. \n\nSection 51(f) states that remuneration must be for trade or business employment, and if more than one-half of the remuneration so paid is for services performed in a trade or business of the employer, then the remuneration is considered to be for trade or business employment. Therefore, the extra half is considered tax-free if the remuneration is for trade or business employment.",
+    "cites": [
+     "us/irc/3402/a/1",
+     "us/irc/3402/e",
+     "us/irc/51/f"
+    ],
+    "exists": [
+     true,
+     true,
+     true
+    ],
+    "in_context": [
+     false,
+     true,
+     true
+    ],
+    "hits_gold": [
+     false,
+     false,
+     false
+    ]
+   }
+  },
+  {
+   "id": "R44",
+   "gold": [
+    "us/irc/1211/b"
+   ],
+   "closed": {
+    "answer": "The amount of your stock loss that you can use as a loss deduction is limited to the amount of your taxable income, up to the amount of your capital gains. Section 164(b)(6) of the Internal Revenue Code limits the loss deduction to the amount of your taxable income, but it does not limit the loss to the amount of your capital gains. \n\nSection 164(b)(6) of the Internal Revenue Code provides that the loss deduction is limited to the amount of your taxable income, but it does not limit the loss to the amount of your capital gains.",
+    "cites": [
+     "us/irc/164/b/6"
+    ],
+    "exists": [
+     true
+    ],
+    "in_context": [
+     false
+    ],
+    "hits_gold": [
+     false
+    ]
+   },
+   "grounded": {
+    "answer": "Section 1212(a)(1) states that a corporation's net capital loss is treated as a short-term capital loss and can be carried back to a preceding taxable year. Section 164(b)(6) provides that a net capital loss may be carried forward to subsequent years, but the amount carried forward is limited to the excess of the loss over the capital gain net income for each of the prior taxable years. \n\nSection 165(g)(1) states that a security which becomes worthless during the taxable year is treated as a loss from the sale or exchange of a capital asset. Section 384(c)(3) defines a preacquisition loss, which includes net operating losses that are allocable to the period before the acquisition date.",
+    "cites": [
+     "us/irc/1212/a/1",
+     "us/irc/164/b/6",
+     "us/irc/165/g/1",
+     "us/irc/384/c/3"
+    ],
+    "exists": [
+     true,
+     true,
+     true,
+     true
+    ],
+    "in_context": [
+     true,
+     false,
+     true,
+     true
+    ],
+    "hits_gold": [
+     false,
+     false,
+     false,
+     false
+    ]
+   }
+  },
+  {
+   "id": "R45",
+   "gold": [
+    "us/irc/163/h/3"
+   ],
+   "closed": {
+    "answer": "Mortgage debt that is secured by a primary residence is generally considered to count toward the interest deduction, but the amount that counts depends on the type of mortgage and the taxpayer's status. For example, if the mortgage is secured by a primary residence and the taxpayer is a first-time homebuyer, the interest deduction is limited to the amount of the mortgage. Section 164(b)(6) of the Internal Revenue Code specifies this limitation. \n\nSection 164(b)(6) of the Internal Revenue Code specifies that the interest deduction is limited to the amount of the mortgage debt that is secured by a primary residence, and if the taxpayer is a first-time homebuyer, the deduction is limited to the amount of the mortgage debt.",
+    "cites": [
+     "us/irc/164/b/6"
+    ],
+    "exists": [
+     true
+    ],
+    "in_context": [
+     false
+    ],
+    "hits_gold": [
+     false
+    ]
+   },
+   "grounded": {
+    "answer": "The mortgage debt that counts for the interest deduction includes debt related to a qualified residence, where the premiums paid are treated as interest under section 163(h)(3)(E)(i). section 163(h)(3)(E)(i) \n\nThe amount of the deduction under section 163 for interest paid on mortgage debt is reduced by the amount of the credit allowable with respect to such interest under section 25, section 163(g).",
+    "cites": [
+     "us/irc/163/h/3/E/i",
+     "us/irc/163",
+     "us/irc/25",
+     "us/irc/163/g"
+    ],
+    "exists": [
+     true,
+     true,
+     true,
+     true
+    ],
+    "in_context": [
+     true,
+     true,
+     false,
+     true
+    ],
+    "hits_gold": [
+     true,
+     true,
+     false,
+     false
+    ]
+   }
+  },
+  {
+   "id": "R46",
+   "gold": [
+    "us/irc/224"
+   ],
+   "closed": {
+    "answer": "Yes, you may owe income tax on your tips if you are considered an employee and your tips are considered wages under applicable tax laws. Section 164(b)(6) of the Internal Revenue Code generally treats tips as wages for tax purposes. \n\nCite: Section 164(b)(6) of the Internal Revenue Code, 26 U.S.C. \u00a7 164(b)(6).",
+    "cites": [
+     "us/irc/164/b/6"
+    ],
+    "exists": [
+     true
+    ],
+    "in_context": [
+     false
+    ],
+    "hits_gold": [
+     false
+    ]
+   },
+   "grounded": {
+    "answer": "If your tips are considered wages, then you may be eligible for the special rule under section 3102(c)(2) to claim a deduction of tax from your wages. This applies if the tax on tips exceeds your wages (excluding tips) and you file the deduction by the specified deadline. \n\nSection 3102(c)(6) provides that if the tax on tips exceeds the portion of the tax that can be collected by the employer from your wages, the excess must be paid by the employee.",
+    "cites": [
+     "us/irc/3102/c/2",
+     "us/irc/3102/c/6"
+    ],
+    "exists": [
+     true,
+     false
+    ],
+    "in_context": [
+     true,
+     false
+    ],
+    "hits_gold": [
+     false,
+     false
+    ]
+   }
+  },
+  {
+   "id": "R47",
+   "gold": [
+    "us/irc/280A/c/1"
+   ],
+   "closed": {
+    "answer": "Yes, you may deduct part of the house if you meet the criteria for a home office under Section 164(b)(6) of the Internal Revenue Code. This allows you to deduct a portion of your home for business use if you meet the requirements of the code. \n\nSection 164(b)(6) of the Internal Revenue Code, specifically, provides that a taxpayer may deduct a portion of their home for business use if the home is used primarily for business and the portion used is not more than 15% of the total fair market value of the home.",
+    "cites": [
+     "us/irc/164/b/6"
+    ],
+    "exists": [
+     true
+    ],
+    "in_context": [
+     false
+    ],
+    "hits_gold": [
+     false
+    ]
+   },
+   "grounded": {
+    "answer": "Passage [1] discusses the conditions for allowing a deduction under Sec. 217, and it specifies that the new principal place of work must be at least 50 miles farther from the former residence. Since the user's work is from a spare bedroom, which is not a principal place of work, the deduction may not be allowed. \n\nPassage [2] states that moving expenses incurred in connection with the commencement of work at a new principal place of work are deductible. The user's situation does not meet the criteria for a new principal place of work, so the deduction may not be allowed.",
+    "cites": [],
+    "exists": [],
+    "in_context": [],
+    "hits_gold": []
+   }
+  },
+  {
+   "id": "R48",
+   "gold": [
+    "us/irc/1091/a"
+   ],
+   "closed": {
+    "answer": "When you sell shares at a loss and buy them back within a short period, the loss may not be recognized if the purchase price is equal to or higher than the selling price. This is governed by Section 164(b)(6) of the Internal Revenue Code, which states that a loss from the sale of property is not recognized if the purchase price is equal to or higher than the selling price. \n\nSection 164(b)(6) of the Internal Revenue Code, subsection (b), paragraph (6): \"If the purchase price is equal to or higher than the selling price, the loss is not recognized.\"",
+    "cites": [
+     "us/irc/164/b/6"
+    ],
+    "exists": [
+     true
+    ],
+    "in_context": [
+     false
+    ],
+    "hits_gold": [
+     false
+    ]
+   },
+   "grounded": {
+    "answer": "Section 1091, subsection (b)(6), provides that a loss from a wash sale is not deductible if the taxpayer acquires substantially identical stock or securities within 30 days before or after the sale. Section 1212, subsection (a)(4), states that a net capital loss of a corporation cannot be carried back to a taxable year for which it is a regulated investment company or a real estate investment trust. \n\nThe loss from the sale of shares and the subsequent purchase of substantially identical shares within 30 days would not be deductible under section 1091, subsection (b)(6), and would not be carried back under section 1212, subsection (a)(4).",
+    "cites": [
+     "us/irc/1091",
+     "us/irc/1212"
+    ],
+    "exists": [
+     true,
+     true
+    ],
+    "in_context": [
+     true,
+     true
+    ],
+    "hits_gold": [
+     true,
+     false
+    ]
+   }
+  }
+ ]
+}

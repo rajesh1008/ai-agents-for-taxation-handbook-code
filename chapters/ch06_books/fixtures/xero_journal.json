@@ -1,0 +1,5 @@
+{"JournalID": "5b6c2f4e-0000-4000-8000-000000000001", "JournalDate": "2025-06-12T00:00:00", "JournalNumber": 412,
+ "Reference": "Indiana DOR penalty",
+ "JournalLines": [
+  {"AccountCode": "695", "AccountName": "Penalties", "NetAmount": 214.00},
+  {"AccountCode": "090", "AccountName": "Operating checking", "NetAmount": -214.00}]}

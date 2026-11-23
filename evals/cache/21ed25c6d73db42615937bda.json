@@ -1,0 +1,1 @@
+{"text": "[\n    {\n        \"type\": \"UK National Insurance number\",\n        \"value\": \"YR 00 24 l7 A\"\n    }\n]", "model": "qwen2.5:3b-instruct", "input_tokens": 200, "output_tokens": 34, "latency_s": 20.39, "cached": false}

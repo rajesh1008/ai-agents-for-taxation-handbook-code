@@ -1,0 +1,1 @@
+{"text": "{\"status\": \"TAXABLE\", \"reason\": \"Dietary supplements (those with a Supplement Facts label) are taxable per the provided definitions.\"}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 593, "output_tokens": 31, "latency_s": 0.61, "cached": false}

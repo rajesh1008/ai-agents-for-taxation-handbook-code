@@ -1,0 +1,188 @@
+{
+ "model": "grok-4.20-0309-non-reasoning",
+ "n": 12,
+ "summary": {
+  "exact": 1,
+  "invoices_with_miss": 7,
+  "invoices_with_false": 9,
+  "clean_flagged": [
+   "E01",
+   "E02",
+   "E03",
+   "E04"
+  ]
+ },
+ "tokens": {
+  "in": 12233,
+  "out": 109
+ },
+ "rows": [
+  {
+   "id": "E01",
+   "gold": [],
+   "model": [
+    "BR-CO-17"
+   ],
+   "exact": false,
+   "missed": [],
+   "false": [
+    "BR-CO-17"
+   ]
+  },
+  {
+   "id": "E02",
+   "gold": [],
+   "model": [
+    "BR-CO-10"
+   ],
+   "exact": false,
+   "missed": [],
+   "false": [
+    "BR-CO-10"
+   ]
+  },
+  {
+   "id": "E03",
+   "gold": [],
+   "model": [
+    "BR-IC-02"
+   ],
+   "exact": false,
+   "missed": [],
+   "false": [
+    "BR-IC-02"
+   ]
+  },
+  {
+   "id": "E04",
+   "gold": [],
+   "model": [
+    "BR-AE-02"
+   ],
+   "exact": false,
+   "missed": [],
+   "false": [
+    "BR-AE-02"
+   ]
+  },
+  {
+   "id": "E05",
+   "gold": [
+    "BR-CO-15",
+    "BR-CO-16"
+   ],
+   "model": [
+    "BR-CO-16"
+   ],
+   "exact": false,
+   "missed": [
+    "BR-CO-15"
+   ],
+   "false": []
+  },
+  {
+   "id": "E06",
+   "gold": [
+    "BR-CO-17"
+   ],
+   "model": [],
+   "exact": false,
+   "missed": [
+    "BR-CO-17"
+   ],
+   "false": []
+  },
+  {
+   "id": "E07",
+   "gold": [
+    "BR-S-08"
+   ],
+   "model": [
+    "BR-CO-10"
+   ],
+   "exact": false,
+   "missed": [
+    "BR-S-08"
+   ],
+   "false": [
+    "BR-CO-10"
+   ]
+  },
+  {
+   "id": "E08",
+   "gold": [
+    "BR-IC-12"
+   ],
+   "model": [
+    "BR-IC-02"
+   ],
+   "exact": false,
+   "missed": [
+    "BR-IC-12"
+   ],
+   "false": [
+    "BR-IC-02"
+   ]
+  },
+  {
+   "id": "E09",
+   "gold": [
+    "BR-IC-10"
+   ],
+   "model": [
+    "BR-CO-09"
+   ],
+   "exact": false,
+   "missed": [
+    "BR-IC-10"
+   ],
+   "false": [
+    "BR-CO-09"
+   ]
+  },
+  {
+   "id": "E10",
+   "gold": [
+    "BR-AE-05"
+   ],
+   "model": [
+    "BR-AE-02"
+   ],
+   "exact": false,
+   "missed": [
+    "BR-AE-05"
+   ],
+   "false": [
+    "BR-AE-02"
+   ]
+  },
+  {
+   "id": "E11",
+   "gold": [
+    "BR-CO-09"
+   ],
+   "model": [
+    "BR-IC-02"
+   ],
+   "exact": false,
+   "missed": [
+    "BR-CO-09"
+   ],
+   "false": [
+    "BR-IC-02"
+   ]
+  },
+  {
+   "id": "E12",
+   "gold": [
+    "BR-CO-10"
+   ],
+   "model": [
+    "BR-CO-10"
+   ],
+   "exact": true,
+   "missed": [],
+   "false": []
+  }
+ ]
+}

@@ -1,0 +1,1 @@
+{"text": "{\"ordinary_div\":7278.65,\"qualified_div\":3975.51}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 347, "output_tokens": 17, "latency_s": 0.89, "cached": false, "cached_tokens": 256, "reasoning_tokens": 0, "cost_usd": 0.00020745}

@@ -1,0 +1,59 @@
+{
+ "exp2": {
+  "expr": {
+   "flag_wrong": 11,
+   "flag_right": 0,
+   "miss": 45
+  },
+  "claim": {
+   "flag_wrong": 56,
+   "flag_right": 0,
+   "miss": 0
+  },
+  "either": {
+   "flag_wrong": 56,
+   "flag_right": 0,
+   "miss": 0
+  },
+  "n": 96,
+  "wrong": 56
+ },
+ "ch34_packet": {
+  "expr": {
+   "flag_wrong": 4,
+   "flag_right": 0,
+   "miss": 11
+  },
+  "claim": {
+   "flag_wrong": 15,
+   "flag_right": 0,
+   "miss": 0
+  },
+  "either": {
+   "flag_wrong": 15,
+   "flag_right": 0,
+   "miss": 0
+  },
+  "n": 18,
+  "wrong": 15
+ },
+ "ch34_closed": {
+  "expr": {
+   "flag_wrong": 1,
+   "flag_right": 0,
+   "miss": 14
+  },
+  "claim": {
+   "flag_wrong": 15,
+   "flag_right": 0,
+   "miss": 0
+  },
+  "either": {
+   "flag_wrong": 15,
+   "flag_right": 0,
+   "miss": 0
+  },
+  "n": 18,
+  "wrong": 15
+ }
+}

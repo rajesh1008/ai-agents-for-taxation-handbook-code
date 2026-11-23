@@ -1,0 +1,46 @@
+Chapter 60 sources (verified 23 Nov 2026 IST)
+
+1. OpenTelemetry GenAI semantic conventions (development status),
+   github.com/open-telemetry/semantic-conventions-genai,
+   docs/gen-ai/client-inference.md: span gen_ai.client.inference; span
+   name "{gen_ai.operation.name} {gen_ai.request.model}";
+   gen_ai.operation.name required; gen_ai.usage.input_tokens recommended
+   and SHOULD include cached tokens; gen_ai.input.messages,
+   gen_ai.output.messages and gen_ai.system_instructions are Opt-In and
+   "likely to contain sensitive information including user/PII data";
+   *_ref variants point at external storage. (Moved from the main
+   semantic-conventions repository.)
+2. W3C, Trace Context, W3C Recommendation 23 November 2021
+   (https://www.w3.org/TR/trace-context/): traceparent header
+   version-traceid-parentid-traceflags; all-zero ids invalid.
+3. RFC 9162, Certificate Transparency Version 2.0 (December 2021;
+   obsoletes RFC 6962): Merkle Tree Hash, leaf 0x00 and node 0x01
+   prefixes, split at largest power of two less than n, inclusion and
+   consistency proofs and their verification algorithms (s.2.1).
+4. IRS, "How long should I keep records?" (irs.gov, read 23 Nov 2026):
+   3 years; 3 years or 2 from payment for refund claims; 7 years for
+   worthless securities or bad debt; 6 years for unreported income over
+   25% of gross income shown; indefinitely if no return or fraudulent
+   return; employment tax records at least 4 years.
+5. IRC 6501(a), (c), (e) (assessment periods); IRC 6107(b) (preparer
+   copy or list, three years after the close of the return period).
+6. IRS Publication 1345 (Rev. 10-2026): new declaration needed if amounts
+   change after signing by more than $50 to total income or AGI, or
+   more than $14 to total tax, federal income tax withheld, refund or
+   amount owed; Form 8879 retention as cited in Ch52's retention module.
+7. IRS Data Book 2025 (Publication 55-B, April 2026), Table 3-1
+   (25db-3-01-ex.xlsx, saved): TY2021 individual returns 161,206,833,
+   examined closed 498,386 + in process 11,989 (0.32%); TPI $200,000
+   under $500,000: 9,597,600 filed, 20,305 + 757 examined (0.22%);
+   $100,000 under $200,000: 24,900,466, 39,391 + 678 (0.16%).
+8. EU AI Act (Regulation (EU) 2024/1689) Art. 12 (record-keeping) and
+   Art. 19 (providers keep automatically generated logs for a period
+   appropriate to the intended purpose, at least six months); applies
+   to high-risk systems.
+9. GDPR Art. 5(1)(e) storage limitation and Art. 17(3)(b) (erasure does
+   not apply where processing is necessary for compliance with a legal
+   obligation); India DPDP Act 2023 s.8(7) (erase when purpose no longer
+   served unless retention is necessary for compliance with law).
+10. Book code and data: Ch25 Carters 2026 household and engine; Ch50
+    evidence chain; Ch52 retention module; Ch56 peak day; Ch57 ledger
+    design; Ch58 review events; Ch59 ladder and Lab 59 Scenario B.

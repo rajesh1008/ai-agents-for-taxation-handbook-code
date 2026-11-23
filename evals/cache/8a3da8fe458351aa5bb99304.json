@@ -1,0 +1,1 @@
+{"text": "{\"status\": \"EXEMPT\", \"reason\": \"100% fruit juice is food for human consumption; it is not candy, not a soft drink (exceeds 50% fruit juice by volume), not heated, no utensils provided, and not a dietary supplement.\"}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 592, "output_tokens": 55, "latency_s": 0.69, "cached": false}

@@ -1,0 +1,92 @@
+{
+ "components": 20,
+ "flows": 25,
+ "crossings": 14,
+ "stride_threats": 126,
+ "tainted": [
+  "bookkeeping",
+  "client_file",
+  "desk",
+  "documents",
+  "escalations",
+  "gateway",
+  "intake",
+  "irs_mef",
+  "model_api",
+  "notices",
+  "portal",
+  "preparer",
+  "reviewer",
+  "shadow_log",
+  "staff"
+ ],
+ "agents": [
+  {
+   "agent": "desk",
+   "untrusted_input": true,
+   "private_data": true,
+   "outward": [
+    "escalate",
+    "reply"
+   ],
+   "legs": 3,
+   "rule_of_two_ok": false,
+   "subject_from_model": [
+    "get_return",
+    "what_if",
+    "explain"
+   ]
+  },
+  {
+   "agent": "intake",
+   "untrusted_input": true,
+   "private_data": true,
+   "outward": [
+    "send_question"
+   ],
+   "legs": 3,
+   "rule_of_two_ok": false,
+   "subject_from_model": []
+  },
+  {
+   "agent": "preparer",
+   "untrusted_input": true,
+   "private_data": true,
+   "outward": [],
+   "legs": 2,
+   "rule_of_two_ok": true,
+   "subject_from_model": []
+  },
+  {
+   "agent": "reviewer",
+   "untrusted_input": true,
+   "private_data": true,
+   "outward": [],
+   "legs": 2,
+   "rule_of_two_ok": true,
+   "subject_from_model": []
+  },
+  {
+   "agent": "bookkeeping",
+   "untrusted_input": true,
+   "private_data": true,
+   "outward": [
+    "contact_client"
+   ],
+   "legs": 3,
+   "rule_of_two_ok": false,
+   "subject_from_model": []
+  },
+  {
+   "agent": "notices",
+   "untrusted_input": true,
+   "private_data": true,
+   "outward": [
+    "escalate"
+   ],
+   "legs": 3,
+   "rule_of_two_ok": false,
+   "subject_from_model": []
+  }
+ ]
+}

@@ -1,0 +1,1 @@
+{"text": "[\n  {\"type\": \"SSN\", \"value\": \"547-42-7641\"},\n  {\"type\": \"EIN\", \"value\": \"46-8567095\"},\n  {\"type\": \"name\", \"value\": \"Mei Novak\"},\n  {\"type\": \"street address\", \"value\": \"1949 Larch Street, Evanston, IL 60201\"}\n]", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 403, "output_tokens": 79, "latency_s": 0.81, "cached": false}

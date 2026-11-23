@@ -1,0 +1,78 @@
+{
+  "segment": "hoh_children_mid",
+  "input": {
+    "case_id": "AG-029",
+    "tax_year": 2025,
+    "filing_status": "head_of_household",
+    "primary_age": 40,
+    "spouse_age": null,
+    "primary_blind": false,
+    "spouse_blind": false,
+    "w2s": [
+      {
+        "employer": "Castleton Retail Inc",
+        "wages": "48601.69",
+        "federal_withholding": "3888.08"
+      }
+    ],
+    "interest": [],
+    "dividends": [],
+    "dependents": [
+      {
+        "first_name": "Ethan",
+        "age_at_year_end": 4,
+        "has_valid_ssn": true,
+        "months_lived_with_taxpayer": 12
+      },
+      {
+        "first_name": "Zoe",
+        "age_at_year_end": 9,
+        "has_valid_ssn": true,
+        "months_lived_with_taxpayer": 12
+      }
+    ]
+  },
+  "gold": {
+    "wages": 48602,
+    "taxable_interest": 0,
+    "ordinary_dividends": 0,
+    "qualified_dividends": 0,
+    "total_income": 48602,
+    "agi": 48602,
+    "standard_deduction": 23625,
+    "taxable_income": 24977,
+    "tax": 2657,
+    "ctc_odc_nonrefundable": 2657,
+    "total_tax": 0,
+    "withholding": 3888,
+    "actc_refundable": 1743,
+    "total_payments": 5631,
+    "refund": 5631,
+    "amount_owed": 0
+  },
+  "trace": [
+    {
+      "step": "income",
+      "wages": "48602",
+      "interest": "0",
+      "ordinary_dividends": "0",
+      "agi": "48602",
+      "standard_deduction": "23625",
+      "taxable_income": "24977"
+    },
+    {
+      "step": "tax",
+      "method": "Tax Table",
+      "tax": "2657"
+    },
+    {
+      "step": "credits",
+      "qualifying_children": 2,
+      "other_dependents": 0,
+      "gross_credit": "4400",
+      "phaseout_reduction": "0",
+      "nonrefundable": "2657",
+      "actc": "1743"
+    }
+  ]
+}

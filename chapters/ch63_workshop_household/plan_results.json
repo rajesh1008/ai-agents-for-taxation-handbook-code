@@ -1,0 +1,63 @@
+{
+ "source": "Rev. Proc. 2026-35, sections 3.01, 3.03, 3.05, 3.15",
+ "rental_2027": "4658",
+ "projection": {
+  "no DAF gift": {
+   "agi": "350088",
+   "schedule_a": "28940",
+   "deduction": "33200",
+   "itemize": "0",
+   "taxable_income": "316888",
+   "tax": "60530",
+   "ctc_odc": "5100",
+   "care": "600",
+   "tax_after_credits": "54830",
+   "addl_medicare": "1040",
+   "niit": "307",
+   "total_tax": "56177"
+  },
+  "12,000 DAF": {
+   "agi": "350088",
+   "schedule_a": "40640",
+   "deduction": "40640",
+   "itemize": "1",
+   "taxable_income": "309448",
+   "tax": "58744",
+   "ctc_odc": "5100",
+   "care": "600",
+   "tax_after_credits": "53044",
+   "addl_medicare": "1040",
+   "niit": "307",
+   "total_tax": "54391"
+  },
+  "24,000 DAF": {
+   "agi": "350088",
+   "schedule_a": "52640",
+   "deduction": "52640",
+   "itemize": "1",
+   "taxable_income": "297448",
+   "tax": "55864",
+   "ctc_odc": "5100",
+   "care": "600",
+   "tax_after_credits": "50164",
+   "addl_medicare": "1040",
+   "niit": "307",
+   "total_tax": "51511"
+  }
+ },
+ "bunching": {
+  "every_year_2y": "108782",
+  "alternate_2y": "107688",
+  "saving_2y": "1094"
+ },
+ "withholding": {
+  "projected_tax": "54391",
+  "ninety_pct_projected": "48951.90",
+  "prior_110": "61325.00",
+  "withholding_at_2026_levels": "43550",
+  "gap_to_90pct": "5401.90",
+  "gap_to_110pct": "17775.00",
+  "per_biweekly_90": "208",
+  "per_biweekly_110": "684"
+ }
+}

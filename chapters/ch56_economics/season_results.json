@@ -1,0 +1,118 @@
+{
+ "per_unit": {
+  "doc_model": 0.00031175902777777774,
+  "doc_cascade": 7.035694444444445e-05,
+  "doc_g43": 0.001072854861111111,
+  "note": 0.0006140375000000001,
+  "review": 0.0005398708333333333,
+  "letter": 0.0006798708333333333,
+  "reconciliation": 0.0076725,
+  "memo_draft": 0.012199375,
+  "false_alarm_rate": 0.20833333333333334,
+  "letter_fix_rate": 1.0,
+  "person_doc_rate": 0.027777777777777776
+ },
+ "assumptions": {
+  "docs_per_1040": 11,
+  "recs_per_business": 12,
+  "docs_per_business": 30,
+  "memo_share_business": 0.2,
+  "memo_drafts": 2,
+  "rate": {
+   "preparer": 62.0,
+   "reviewer": 118.0,
+   "admin": 41.0
+  },
+  "minutes_before": {
+   "preparer": 95,
+   "reviewer": 30,
+   "admin": 15
+  },
+  "minutes_after": {
+   "preparer": 38,
+   "reviewer": 24,
+   "admin": 9
+  },
+  "min_per_false_alarm": 3.0,
+  "min_per_letter_fix": 1.5,
+  "min_per_person_doc": 6.0,
+  "messy_share": 0.3,
+  "catch_rates": [
+   0.5,
+   0.9
+  ],
+  "cost_per_escaped_error": 350.0
+ },
+ "volumes": {
+  "individual": 4300,
+  "business": 650
+ },
+ "individual_model": {
+  "model": {
+   "stages": {
+    "extraction": 0.003429349305555555,
+    "note": 0.0006140375000000001,
+    "review": 0.0005398708333333333,
+    "letter": 0.0006798708333333333
+   },
+   "per_return": 0.005263128472222222
+  },
+  "cascade": {
+   "stages": {
+    "extraction": 0.000773926388888889,
+    "note": 0.0006140375000000001,
+    "review": 0.0005398708333333333,
+    "letter": 0.0006798708333333333
+   },
+   "per_return": 0.0026077055555555556
+  },
+  "g43": {
+   "stages": {
+    "extraction": 0.011801403472222222,
+    "note": 0.0006140375000000001,
+    "review": 0.0005398708333333333,
+    "letter": 0.0006798708333333333
+   },
+   "per_return": 0.013635182638888889
+  }
+ },
+ "batch_per_return": 0.002348923888888889,
+ "individual_cost": {
+  "before_human": 167.41666666666666,
+  "after_human": 92.61666666666667,
+  "hidden_human": 4.14861111111111,
+  "model": 0.0026077055555555556,
+  "after_total": 96.76788548333334,
+  "model_share": 2.6948047304440577e-05
+ },
+ "business_model_per_client": 0.1008942375,
+ "season_model_usd": 76.79438826388889,
+ "season_model_usd_g43_extraction": 124.21253972222223,
+ "season_human_saving": 303800.97222222213,
+ "season_hidden_human": 17839.027777777774,
+ "error_risk": {
+  "silent": 1,
+  "accepted_by_model": 14,
+  "rate": 0.07142857142857142,
+  "rate_ci": [
+   0.012722215247890939,
+   0.31468704424151117
+  ],
+  "messy_docs_per_return": 3.3,
+  "p_return_point": 0.21694810504614037,
+  "p_return_low": 0.04137245453790239,
+  "p_return_high": 0.712635239764458,
+  "expected_cost": {
+   "0.5": {
+    "point": 37.965918383074566,
+    "low": 7.240179544132919,
+    "high": 124.71116695878014
+   },
+   "0.9": {
+    "point": 7.5931836766149114,
+    "low": 1.4480359088265835,
+    "high": 24.942233391756023
+   }
+  }
+ }
+}

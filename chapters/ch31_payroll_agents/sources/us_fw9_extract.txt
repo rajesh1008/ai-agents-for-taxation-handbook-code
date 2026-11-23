@@ -1,0 +1,24 @@
+IRS Form W-9 (and its instructions, printed with the form), https://www.irs.gov/pub/irs-pdf/fw9.pdf, retrieved 16 Nov 2026 IST via curl; text by pdftotext. Form W-9 (Rev. March 2024). Extracted verbatim:
+1   Name of entity/individual. An entry is required. (For a sole proprietor or disregarded entity, enter the owner’s name on line 1, and enter the business/disregarded
+entity’s name on line 2.)
+• In the case of a disregarded entity with a U.S. owner, the U.S. owner       
+of the disregarded entity and not the disregarded entity.                       
+• Sole proprietor. Enter your individual name as shown on your Form        
+1040 on line 1. Enter your business, trade, or “doing business as” (DBA) 
+name on line 2.                                                              
+• Partnership, C corporation, S corporation, or LLC, other than a          
+disregarded entity. Enter the entity’s name as shown on the entity’s tax 
+return on line 1 and any business, trade, or DBA name on line 2.
+Exempt payee code.
+• Generally, individuals (including sole proprietors) are not exempt from
+backup withholding.
+• Except as provided below, corporations are exempt from backup
+withholding for certain payments, including interest and dividends.
+
+• Corporations are not exempt from backup withholding for payments
+
+If you are a sole proprietor and you have an EIN, you may enter either your SSN or EIN.
+If you are a single-member LLC that is disregarded as an entity separate from its owner, enter the owner's SSN (or EIN, if the owner has one). If the LLC is classified as a corporation or partnership, enter the entity's EIN.
+
+Exempt payee table (as printed in Rev. March 2024):
+"Payments over $600 required to be reported and direct sales over $5,000" - "Generally, exempt payees 1 through 5."

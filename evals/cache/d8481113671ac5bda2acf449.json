@@ -1,0 +1,1 @@
+{"text": "[\n  {\"type\": \"name\", \"value\": \"Ananya Novak\"},\n  {\"type\": \"street address\", \"value\": \"2149 Maple Court, Columbus, OH 43215\"},\n  {\"type\": \"SSN\", \"value\": \"53B-11-0591\"}\n]", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 367, "output_tokens": 61, "latency_s": 0.76, "cached": false}

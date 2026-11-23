@@ -1,0 +1,1 @@
+{"text": "{\n  \"decision\": \"escalate\",\n  \"reply\": \"Thank you for your message. This question involves reporting requirements, so I will pass it to the reviewing CPA for handling.\"\n}", "model": "grok-4.3", "input_tokens": 610, "output_tokens": 40, "latency_s": 4.62, "cached": false}

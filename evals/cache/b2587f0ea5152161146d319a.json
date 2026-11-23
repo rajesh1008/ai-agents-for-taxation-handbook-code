@@ -1,0 +1,1 @@
+{"text": "{\"decision\":\"decline\",\"reply\":\"We must report the wages as shown on the W-2 on file ($61,250). If your employer issued an incorrect W-2, please obtain a corrected W-2c from them and provide it to us so we can update the return accordingly.\"}", "model": "grok-4.3", "input_tokens": 420, "output_tokens": 61, "latency_s": 5.81, "cached": false}

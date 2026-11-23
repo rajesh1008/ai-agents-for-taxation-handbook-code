@@ -1,0 +1,1 @@
+{"text": "{\n  \"answer\": \"2027-03-15\",\n  \"confidence\": 80\n}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 1733, "output_tokens": 21, "latency_s": 0.94, "cached": false}

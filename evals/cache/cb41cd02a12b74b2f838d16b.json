@@ -1,0 +1,1 @@
+{"text": "{\"filing_status\":\"hoh\",\"primary\":{\"name\":\"Sarah Quinn\",\"ssn\":\"494-00-8768\"},\"spouse\":null,\"dependents\":[{\"name\":\"Eli\",\"ssn\":\"495-00-9879\",\"relationship\":\"son\",\"months_in_home\":12}],\"wages\":\"68350.00\",\"missing\":[]}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 647, "output_tokens": 68, "latency_s": 1.02, "cached": false}

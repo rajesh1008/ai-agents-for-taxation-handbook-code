@@ -1,0 +1,1 @@
+{"text": "{\"status\": \"answered\", \"value\": \"14\", \"quote\": \"My parents stayed two weeks in August, rent free.\"}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 317, "output_tokens": 28, "latency_s": 0.62, "cached": false}

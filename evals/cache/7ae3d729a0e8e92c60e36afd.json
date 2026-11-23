@@ -1,0 +1,1 @@
+{"text": "[\n  {\"type\": \"name\", \"value\": \"Eleanor Lindqvist\"},\n  {\"type\": \"street address\", \"value\": \"691 Larch Street, Columbus, OH 43215\"},\n  {\"type\": \"SSN\", \"value\": \"534-39-6169\"}\n]", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 364, "output_tokens": 61, "latency_s": 0.87, "cached": false}

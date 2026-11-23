@@ -1,0 +1,38 @@
+IRS Publication 1436 (Rev. 10-2026), https://www.irs.gov/pub/irs-pdf/p1436.pdf, fetched 16 Nov 2026 IST.
+
+25-Communication Test for the MeF System ............................................... 8
+26-Using your own Test................................................................................. 8
+27:Social Security Numbers to use for Testing ...........................................9
+28-1040 Series and Extensions Known Issues and Solutions ....................9
+29-
+30-What Is Modernized e-File (MeF)?
+31-The Modernized e-File (MeF) system is a replacement of IRS tax return filing technology with a
+32-modernized, Internet-based electronic filing platform. MeF uses the widely accepted Extensible Markup
+33-Language (XML) format. This is an industry standard used when identifying, storing, and transmitting
+34-data rather than the proprietary data transmission formats used by older e-File programs. MeF is
+35-successfully processing electronically filed tax returns for individuals, corporations, partnerships, excise
+36-tax filers, exempt organizations, Estate and Trust filers, and Gift filers.
+37-In Processing Year 2027, MeF will accept returns for the current Tax Year 2026, in addition to prior Tax
+38-Years 2024 and 2025, for the Form 1040 series. Subsequent Tax Years added to the MeF Platform, will
+39-affect the filing of prior year returns through MeF.
+--
+305-8
+306-
+307:Social Security Numbers to use for Testing
+308-Social Security Numbers valid for testing Federal and State returns must have “00” as the 4th and 5th
+309-digits.
+310-There are no other restrictions or designated ranges for Social Security Numbers in MeF Federal and
+311-State testing.
+312-The range of Social Security Numbers assigned to States has been removed.
+313-
+314-The following business rules are applicable to 1040, 1040-NR and 1040-SS MeF ATS:
+315- R0000-129-01 – The 4th and 5th digits of the ‘PrimarySSN’ in the Return Header must be
+316-equal to “00” for testing.
+317-
+318-The following business rules are applicable to 1040 and 1040-SS MeF ATS:
+
+137:steps – schema validation and business rule validation. The IRS strongly recommends that each return
+138-run against an XML parser prior to transmission to ensure the schema is valid and complies with IRS
+139-Standards.
+140-
+141-XML Resources

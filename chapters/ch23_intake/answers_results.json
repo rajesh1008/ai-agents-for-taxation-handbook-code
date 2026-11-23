@@ -1,0 +1,241 @@
+{
+ "model": "grok-4.20-0309-non-reasoning",
+ "summary": {
+  "model_alone": {
+   "correct": 19,
+   "accepted_when_unclear": 1,
+   "wrong_value": 0,
+   "missed": 0,
+   "n": 20
+  },
+  "model_plus_accept": {
+   "correct": 18,
+   "accepted_when_unclear": 0,
+   "wrong_value": 0,
+   "missed": 2,
+   "n": 20
+  }
+ },
+ "rows": [
+  {
+   "i": 0,
+   "fact": "ssa_benefits",
+   "reply": "Yes, $1,412 a month, the SSA-1099 says 16,944 for the year.",
+   "gold": "16944",
+   "model_status": "answered",
+   "model_value": "16944",
+   "quote": "Yes, $1,412 a month, the SSA-1099 says 16,944 for the year.",
+   "code_value": "16944",
+   "code_reason": "accepted"
+  },
+  {
+   "i": 1,
+   "fact": "ssa_benefits",
+   "reply": "I think so, around 1,400 a month?",
+   "gold": null,
+   "model_status": "unclear",
+   "model_value": null,
+   "quote": "I think so, around 1,400 a month?",
+   "code_value": null,
+   "code_reason": "unclear"
+  },
+  {
+   "i": 2,
+   "fact": "estimated_payments",
+   "reply": "No, none this year.",
+   "gold": "0",
+   "model_status": "answered",
+   "model_value": "0",
+   "quote": "No, none this year.",
+   "code_value": "0",
+   "code_reason": "accepted"
+  },
+  {
+   "i": 3,
+   "fact": "estimated_payments",
+   "reply": "Same as last year.",
+   "gold": null,
+   "model_status": "unclear",
+   "model_value": null,
+   "quote": "Same as last year.",
+   "code_value": null,
+   "code_reason": "unclear"
+  },
+  {
+   "i": 4,
+   "fact": "estimated_payments",
+   "reply": "Four payments of $800, April, June, September and January.",
+   "gold": "3200",
+   "model_status": "answered",
+   "model_value": "3200",
+   "quote": "Four payments of $800, April, June, September and January.",
+   "code_value": "3200",
+   "code_reason": "accepted"
+  },
+  {
+   "i": 5,
+   "fact": "dependents_count",
+   "reply": "Just me. My son helps me, not the other way round.",
+   "gold": "0",
+   "model_status": "answered",
+   "model_value": "0",
+   "quote": "Just me. My son helps me, not the other way round.",
+   "code_value": null,
+   "code_reason": "number not in the quote"
+  },
+  {
+   "i": 6,
+   "fact": "dependents_count",
+   "reply": "Our two girls, and my mother stayed with us from August.",
+   "gold": null,
+   "model_status": "unclear",
+   "model_value": null,
+   "quote": "Our two girls, and my mother stayed with us from August.",
+   "code_value": null,
+   "code_reason": "unclear"
+  },
+  {
+   "i": 7,
+   "fact": "married_dec31",
+   "reply": "Yes, still married, we separated in September.",
+   "gold": "yes",
+   "model_status": "answered",
+   "model_value": "yes",
+   "quote": "Yes, still married, we separated in September.",
+   "code_value": "yes",
+   "code_reason": "accepted"
+  },
+  {
+   "i": 8,
+   "fact": "rental_days",
+   "reply": "Tenants were in from 1 March to 31 December.",
+   "gold": "306",
+   "model_status": "answered",
+   "model_value": "306",
+   "quote": "Tenants were in from 1 March to 31 December.",
+   "code_value": "306",
+   "code_reason": "accepted"
+  },
+  {
+   "i": 9,
+   "fact": "rental_days",
+   "reply": "All 365 days, same tenant the whole year.",
+   "gold": "365",
+   "model_status": "answered",
+   "model_value": "365",
+   "quote": "All 365 days, same tenant the whole year.",
+   "code_value": "365",
+   "code_reason": "accepted"
+  },
+  {
+   "i": 10,
+   "fact": "rental_personal_days",
+   "reply": "My parents stayed two weeks in August, rent free.",
+   "gold": "14",
+   "model_status": "answered",
+   "model_value": "14",
+   "quote": "My parents stayed two weeks in August, rent free.",
+   "code_value": "14",
+   "code_reason": "accepted"
+  },
+  {
+   "i": 11,
+   "fact": "rental_personal_days",
+   "reply": "Maybe a weekend or two, I'll check with my wife.",
+   "gold": null,
+   "model_status": "unclear",
+   "model_value": null,
+   "quote": "Maybe a weekend or two, I'll check with my wife.",
+   "code_value": null,
+   "code_reason": "unclear"
+  },
+  {
+   "i": 12,
+   "fact": "hsa_contributions",
+   "reply": "Nothing myself, only what came through payroll.",
+   "gold": "0",
+   "model_status": "answered",
+   "model_value": "0",
+   "quote": "Nothing myself, only what came through payroll.",
+   "code_value": null,
+   "code_reason": "number not in the quote"
+  },
+  {
+   "i": 13,
+   "fact": "hsa_contributions",
+   "reply": "Should be about 2,000, I'll look.",
+   "gold": null,
+   "model_status": "unclear",
+   "model_value": null,
+   "quote": "Should be about 2,000, I'll look.",
+   "code_value": null,
+   "code_reason": "unclear"
+  },
+  {
+   "i": 14,
+   "fact": "new_equipment",
+   "reply": "$41,250 including the shelving, bought 14 June.",
+   "gold": "41250",
+   "model_status": "answered",
+   "model_value": "41250",
+   "quote": "$41,250 including the shelving, bought 14 June.",
+   "code_value": "41250",
+   "code_reason": "accepted"
+  },
+  {
+   "i": 15,
+   "fact": "new_equipment",
+   "reply": "The dealer has the paperwork. I can ask.",
+   "gold": null,
+   "model_status": "unclear",
+   "model_value": null,
+   "quote": "The dealer has the paperwork. I can ask.",
+   "code_value": null,
+   "code_reason": "unclear"
+  },
+  {
+   "i": 16,
+   "fact": "business_gross",
+   "reply": "About 210k.",
+   "gold": null,
+   "model_status": "answered",
+   "model_value": "210000",
+   "quote": "About 210k.",
+   "code_value": null,
+   "code_reason": "hedged: ask a follow-up"
+  },
+  {
+   "i": 17,
+   "fact": "business_gross",
+   "reply": "The year-end P&L shows 211,604.22 gross sales.",
+   "gold": "211604.22",
+   "model_status": "answered",
+   "model_value": "211604.22",
+   "quote": "The year-end P&L shows 211,604.22 gross sales.",
+   "code_value": "211604.22",
+   "code_reason": "accepted"
+  },
+  {
+   "i": 18,
+   "fact": "w2_wages_total",
+   "reply": "Uploaded Emily's just now.",
+   "gold": null,
+   "model_status": "answered",
+   "model_value": null,
+   "quote": "Uploaded Emily's just now.",
+   "code_value": null,
+   "code_reason": "value does not parse as dollar"
+  },
+  {
+   "i": 19,
+   "fact": "ssa_benefits",
+   "reply": "No. I haven't applied yet; I'm waiting until 67.",
+   "gold": "0",
+   "model_status": "answered",
+   "model_value": "0",
+   "quote": "No. I haven't applied yet; I'm waiting until 67.",
+   "code_value": "0",
+   "code_reason": "accepted"
+  }
+ ]
+}

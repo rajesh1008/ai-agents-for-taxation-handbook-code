@@ -1,0 +1,191 @@
+{
+ "rows": [
+  {
+   "fault": "F_STAX_REVENUE",
+   "what": "sales tax collected booked as retail sales",
+   "caught_by": [
+    "liability_roll",
+    "sales_tax"
+   ],
+   "findings": [
+    "2100 is -33593.00; sales tax: December ST-103 says 4365",
+    "tax booked 0.00 vs ST-103s filed 37958"
+   ],
+   "maya_tax_effect": "7288"
+  },
+  {
+   "fault": "F_DEC_DEPOSIT",
+   "what": "December payroll tax deposit not made",
+   "caught_by": [
+    "liability_roll"
+   ],
+   "findings": [
+    "2200 is 12205.00; payroll liability report says 4210.00"
+   ],
+   "maya_tax_effect": "0"
+  },
+  {
+   "fault": "F_LOAN_AS_INCOME",
+   "what": "equipment advance booked as wholesale sales",
+   "caught_by": [
+    "liability_roll"
+   ],
+   "findings": [
+    "2500 is -2700.00; lender statement says 15300.00"
+   ],
+   "maya_tax_effect": "3456"
+  },
+  {
+   "fault": "F_OVEN_EXPENSED",
+   "what": "second oven expensed to repairs",
+   "caught_by": [
+    "asset_register",
+    "capitalisation"
+   ],
+   "findings": [
+    "J26-0102 Second deck oven, placed in service March: 21850.00 expensed above the de minimis 2500",
+    "1500 additions 4815.00 vs register 26665.00",
+    "K-11 4815 vs section 179 elected in register 26665.00"
+   ],
+   "maya_tax_effect": "0"
+  },
+  {
+   "fault": "F_PERSONAL_IN_COGS",
+   "what": "Maya's personal purchases coded to ingredients",
+   "caught_by": [
+    "answer_sheet"
+   ],
+   "findings": [
+    "3200: posted 0 vs signed answers 8369.65",
+    "5000: posted 12474.46 vs signed answers 4104.81"
+   ],
+   "maya_tax_effect": "-1549"
+  },
+  {
+   "fault": "F_PREPAID_EXPENSED",
+   "what": "Sysco's year of prepayment expensed in full",
+   "caught_by": [
+    "answer_sheet",
+    "liability_roll"
+   ],
+   "findings": [
+    "1300 is 0; supplier statement says 10860.00",
+    "1300: posted 0 vs signed answers 14980.00",
+    "5000: posted 19084.81 vs signed answers 4104.81"
+   ],
+   "maya_tax_effect": "-1988"
+  },
+  {
+   "fault": "F_179_PAGE1",
+   "what": "section 179 claimed on page 1 as depreciation",
+   "caught_by": [
+    "asset_register"
+   ],
+   "findings": [
+    "K-11 0 vs section 179 elected in register 26665.00"
+   ],
+   "maya_tax_effect": "0"
+  },
+  {
+   "fault": "F_MEALS_FULL",
+   "what": "meals deducted in full",
+   "caught_by": [
+    "m1"
+   ],
+   "findings": [
+    "nondeductible 0 vs meals 50% plus penalties 970"
+   ],
+   "maya_tax_effect": "-186"
+  },
+  {
+   "fault": "F_MAPPING",
+   "what": "new account 6145 used without an approved mapping",
+   "caught_by": [
+    "mapping"
+   ],
+   "findings": [
+    "account 6145 Bank charges: proposed by model:haiku-4-5, not approved has no approved mapping"
+   ],
+   "maya_tax_effect": "0"
+  },
+  {
+   "fault": "F_BASIS_OPENING",
+   "what": "opening basis taken from 2025's opening",
+   "caught_by": [
+    "basis"
+   ],
+   "findings": [
+    "opening basis 53875.00 vs prior closing 40399 plus contributions 5875.00"
+   ],
+   "maya_tax_effect": "0"
+  },
+  {
+   "fault": "F_CATERING_OFFBOOKS",
+   "what": "wedding catering cheque never deposited in books",
+   "caught_by": [
+    "order_tie"
+   ],
+   "findings": [
+    "INV-2026-118: invoice for 21400.00 not found in the books"
+   ],
+   "maya_tax_effect": "-3845"
+  },
+  {
+   "fault": "F_HEALTH_W2",
+   "what": "Maya's premiums left out of W-2 box 1",
+   "caught_by": [
+    "shareholder_benefits"
+   ],
+   "findings": [
+    "Maya Torres: box 1 69840.00 should be 77184.00 with 7344 of premiums"
+   ],
+   "maya_tax_effect": "-352"
+  },
+  {
+   "fault": "F_STALE_UNFIXED",
+   "what": "stale $5,875 sales tax liability left in place",
+   "caught_by": [
+    "liability_roll"
+   ],
+   "findings": [
+    "2100 is 10240.00; sales tax: December ST-103 says 4365"
+   ],
+   "maya_tax_effect": "0"
+  }
+ ],
+ "per_control": {
+  "tb": 0,
+  "mapping": 1,
+  "liability_roll": 5,
+  "sales_tax": 1,
+  "payroll": 0,
+  "shareholder_benefits": 1,
+  "capitalisation": 1,
+  "asset_register": 2,
+  "m1": 1,
+  "answer_sheet": 2,
+  "basis": 1,
+  "analytic": 0,
+  "order_tie": 1,
+  "reasonable_comp": 0
+ },
+ "caught": 13,
+ "single": 10,
+ "n": 13,
+ "base_tax": "18880",
+ "new_in_ch64": [
+  "answer_sheet",
+  "liability_roll",
+  "order_tie",
+  "shareholder_benefits"
+ ],
+ "escape_older_controls": [
+  "F_DEC_DEPOSIT",
+  "F_LOAN_AS_INCOME",
+  "F_PERSONAL_IN_COGS",
+  "F_PREPAID_EXPENSED",
+  "F_CATERING_OFFBOOKS",
+  "F_HEALTH_W2",
+  "F_STALE_UNFIXED"
+ ]
+}

@@ -1,0 +1,1 @@
+{"text": "```json\n{\n  \"answer\": 436150,\n  \"cite\": \"IRC section 68(b)(1)\"\n}\n```", "model": "claude-haiku-4-5-20251001", "input_tokens": 79, "output_tokens": 35, "latency_s": 0.62, "cached": false}

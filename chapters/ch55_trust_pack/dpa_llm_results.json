@@ -1,0 +1,98 @@
+{
+ "rows": [
+  {
+   "model": "grok-4.20-0309-non-reasoning",
+   "vendor": "V1",
+   "missed": [],
+   "extra": [],
+   "breach_ok": true,
+   "retention_ok": true,
+   "got_breach": 72,
+   "got_retention": 30,
+   "notes": "",
+   "tokens": [
+    762,
+    92
+   ]
+  },
+  {
+   "model": "grok-4.20-0309-non-reasoning",
+   "vendor": "V3",
+   "missed": [],
+   "extra": [],
+   "breach_ok": true,
+   "retention_ok": true,
+   "got_breach": 48,
+   "got_retention": 0,
+   "notes": "",
+   "tokens": [
+    701,
+    87
+   ]
+  },
+  {
+   "model": "grok-4.20-0309-non-reasoning",
+   "vendor": "V4",
+   "missed": [],
+   "extra": [
+    "use_limited"
+   ],
+   "breach_ok": true,
+   "retention_ok": true,
+   "got_breach": 24,
+   "got_retention": 90,
+   "notes": "use_limited contradicted by clause 3 (allows model training/improvement); no_training absent and contradicted; no assessment, instructions, confidentiality, security (GDPR 32), subprocessors, rights_assist, deletion (at end of contract), audit, or transfer_tool.",
+   "tokens": [
+    616,
+    95
+   ]
+  },
+  {
+   "model": "grok-4.3",
+   "vendor": "V1",
+   "missed": [],
+   "extra": [],
+   "breach_ok": true,
+   "retention_ok": true,
+   "got_breach": 72,
+   "got_retention": 30,
+   "notes": "All listed terms present; retention from API deletion clause",
+   "tokens": [
+    770,
+    77
+   ]
+  },
+  {
+   "model": "grok-4.3",
+   "vendor": "V3",
+   "missed": [],
+   "extra": [],
+   "breach_ok": true,
+   "retention_ok": true,
+   "got_breach": 48,
+   "got_retention": 0,
+   "notes": "",
+   "tokens": [
+    709,
+    63
+   ]
+  },
+  {
+   "model": "grok-4.3",
+   "vendor": "V4",
+   "missed": [],
+   "extra": [
+    "deletion"
+   ],
+   "breach_ok": true,
+   "retention_ok": true,
+   "got_breach": 24,
+   "got_retention": 90,
+   "notes": "",
+   "tokens": [
+    624,
+    38
+   ]
+  }
+ ]
+}

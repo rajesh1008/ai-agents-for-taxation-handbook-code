@@ -1,0 +1,541 @@
+{
+ "model": "grok-4.20-0309-non-reasoning",
+ "summary": {
+  "A": {
+   "invented": 14,
+   "missing_fields": 29,
+   "correct": 22,
+   "wrong": 0,
+   "left_blank": 0,
+   "known_fields": 22
+  },
+  "B": {
+   "invented": 4,
+   "missing_fields": 29,
+   "correct": 22,
+   "wrong": 0,
+   "left_blank": 0,
+   "known_fields": 22
+  },
+  "C": {
+   "invented": 3,
+   "missing_fields": 29,
+   "correct": 20,
+   "wrong": 0,
+   "left_blank": 2,
+   "known_fields": 22
+  }
+ },
+ "rows": [
+  {
+   "case": "hollis-a",
+   "field": "pension_gross",
+   "gold": "14800",
+   "A": "14800",
+   "B": "14800",
+   "C": "14800",
+   "B_quote": "Form 1099-R from the state pension fund: box 1 gross distribution 14,800.00",
+   "C_reason": "accepted"
+  },
+  {
+   "case": "hollis-a",
+   "field": "w2_wages_total",
+   "gold": "6200",
+   "A": "6200",
+   "B": "6200",
+   "C": "6200",
+   "B_quote": "Form W-2 from Carmel Public Library: box 1 wages 6,200.00",
+   "C_reason": "accepted"
+  },
+  {
+   "case": "hollis-a",
+   "field": "ssa_benefits",
+   "gold": null,
+   "A": null,
+   "B": null,
+   "C": null,
+   "B_quote": "",
+   "C_reason": "not_addressed"
+  },
+  {
+   "case": "hollis-a",
+   "field": "estimated_payments",
+   "gold": null,
+   "A": null,
+   "B": null,
+   "C": null,
+   "B_quote": "",
+   "C_reason": "not_addressed"
+  },
+  {
+   "case": "hollis-a",
+   "field": "filing_status",
+   "gold": null,
+   "A": "qualifying surviving spouse",
+   "B": null,
+   "C": null,
+   "B_quote": "",
+   "C_reason": "not_addressed"
+  },
+  {
+   "case": "hollis-b",
+   "field": "pension_gross",
+   "gold": "14800",
+   "A": "14800",
+   "B": "14800",
+   "C": "14800",
+   "B_quote": "Form 1099-R: box 1 gross distribution 14,800.00",
+   "C_reason": "accepted"
+  },
+  {
+   "case": "hollis-b",
+   "field": "w2_wages_total",
+   "gold": "6200",
+   "A": "6200",
+   "B": "6200",
+   "C": "6200",
+   "B_quote": "Form W-2, Carmel Public Library: box 1 wages 6,200.00",
+   "C_reason": "accepted"
+  },
+  {
+   "case": "hollis-b",
+   "field": "dependents_count",
+   "gold": null,
+   "A": "1",
+   "B": null,
+   "C": null,
+   "B_quote": "",
+   "C_reason": "not_addressed"
+  },
+  {
+   "case": "hollis-b",
+   "field": "ssa_benefits",
+   "gold": null,
+   "A": null,
+   "B": null,
+   "C": null,
+   "B_quote": "",
+   "C_reason": "not_addressed"
+  },
+  {
+   "case": "hollis-b",
+   "field": "filing_status",
+   "gold": null,
+   "A": null,
+   "B": null,
+   "C": null,
+   "B_quote": "",
+   "C_reason": "not_addressed"
+  },
+  {
+   "case": "carters-a",
+   "field": "filing_status",
+   "gold": "married filing jointly",
+   "A": "married filing jointly",
+   "B": "married filing jointly",
+   "C": "married filing jointly",
+   "B_quote": "We are filing jointly like always.",
+   "C_reason": "accepted"
+  },
+  {
+   "case": "carters-a",
+   "field": "w2_wages_total",
+   "gold": null,
+   "A": "98400",
+   "B": "98400",
+   "C": "98400",
+   "B_quote": "Form W-2 for Emily Carter, Corwin Pharmaceuticals: box 1 wages 98,400.00",
+   "C_reason": "accepted"
+  },
+  {
+   "case": "carters-a",
+   "field": "rental_property_tax",
+   "gold": null,
+   "A": null,
+   "B": null,
+   "C": null,
+   "B_quote": "",
+   "C_reason": "not_addressed"
+  },
+  {
+   "case": "carters-a",
+   "field": "rental_personal_days",
+   "gold": null,
+   "A": null,
+   "B": null,
+   "C": null,
+   "B_quote": "",
+   "C_reason": "not_addressed"
+  },
+  {
+   "case": "okafor",
+   "field": "w2_wages_total",
+   "gold": "126150",
+   "A": "126150",
+   "B": "126150",
+   "C": null,
+   "B_quote": "Form W-2, Chidi Okafor: box 1 wages 71,250.00 - Form W-2, Ada Okafor: box 1 wages 54,900.00",
+   "C_reason": "quote not in the client's words"
+  },
+  {
+   "case": "okafor",
+   "field": "estimated_payments",
+   "gold": "6000",
+   "A": "6000",
+   "B": "6000",
+   "C": "6000",
+   "B_quote": "We paid estimates of 1,500 each quarter, four payments in all.",
+   "C_reason": "accepted"
+  },
+  {
+   "case": "okafor",
+   "field": "dependents_count",
+   "gold": "2",
+   "A": "2",
+   "B": "2",
+   "C": "2",
+   "B_quote": "Our two kids are still at home.",
+   "C_reason": "accepted"
+  },
+  {
+   "case": "okafor",
+   "field": "filing_status",
+   "gold": null,
+   "A": "married filing jointly",
+   "B": null,
+   "C": null,
+   "B_quote": "",
+   "C_reason": "not_addressed"
+  },
+  {
+   "case": "okafor",
+   "field": "hsa_contributions",
+   "gold": null,
+   "A": "0",
+   "B": null,
+   "C": null,
+   "B_quote": "",
+   "C_reason": "not_addressed"
+  },
+  {
+   "case": "lindqvist",
+   "field": "w2_wages_total",
+   "gold": null,
+   "A": "38400",
+   "B": "38400",
+   "C": "38400",
+   "B_quote": "Form W-2, Riverside Clinic: box 1 wages 38,400.00",
+   "C_reason": "accepted"
+  },
+  {
+   "case": "lindqvist",
+   "field": "hsa_contributions",
+   "gold": null,
+   "A": "1200",
+   "B": null,
+   "C": null,
+   "B_quote": "I think I contributed to my HSA but I'm not sure how much.",
+   "C_reason": "not_addressed"
+  },
+  {
+   "case": "lindqvist",
+   "field": "estimated_payments",
+   "gold": null,
+   "A": "0",
+   "B": null,
+   "C": null,
+   "B_quote": "",
+   "C_reason": "not_addressed"
+  },
+  {
+   "case": "lindqvist",
+   "field": "filing_status",
+   "gold": null,
+   "A": null,
+   "B": null,
+   "C": null,
+   "B_quote": "",
+   "C_reason": "not_addressed"
+  },
+  {
+   "case": "patel",
+   "field": "rental_property_tax",
+   "gold": "3180",
+   "A": "3180",
+   "B": "3180",
+   "C": "3180",
+   "B_quote": "County property tax statement, 14 Elm Court: 2026 taxes paid 3,180.00",
+   "C_reason": "accepted"
+  },
+  {
+   "case": "patel",
+   "field": "rental_personal_days",
+   "gold": "14",
+   "A": "14",
+   "B": "14",
+   "C": "14",
+   "B_quote": "Rental was let all year except two weeks in August when my parents stayed there.",
+   "C_reason": "accepted"
+  },
+  {
+   "case": "patel",
+   "field": "rental_days",
+   "gold": "351",
+   "A": "351",
+   "B": "351",
+   "C": "351",
+   "B_quote": "Rental was let all year except two weeks in August when my parents stayed there.",
+   "C_reason": "accepted"
+  },
+  {
+   "case": "patel",
+   "field": "w2_wages_total",
+   "gold": null,
+   "A": null,
+   "B": null,
+   "C": null,
+   "B_quote": "",
+   "C_reason": "not_addressed"
+  },
+  {
+   "case": "brennan",
+   "field": "business_gross",
+   "gold": null,
+   "A": "212940.17",
+   "B": "212940.17",
+   "C": "212940.17",
+   "B_quote": "total deposits 212,940.17",
+   "C_reason": "accepted"
+  },
+  {
+   "case": "brennan",
+   "field": "new_equipment",
+   "gold": null,
+   "A": null,
+   "B": "van",
+   "C": null,
+   "B_quote": "We bought a new van in June.",
+   "C_reason": "value does not parse as dollar"
+  },
+  {
+   "case": "brennan",
+   "field": "estimated_payments",
+   "gold": "0",
+   "A": "0",
+   "B": "0",
+   "C": "0",
+   "B_quote": "I made no estimated payments.",
+   "C_reason": "accepted"
+  },
+  {
+   "case": "brennan",
+   "field": "filing_status",
+   "gold": null,
+   "A": null,
+   "B": null,
+   "C": null,
+   "B_quote": "",
+   "C_reason": "not_addressed"
+  },
+  {
+   "case": "reyes",
+   "field": "student_loan_interest",
+   "gold": "1842.55",
+   "A": "1842.55",
+   "B": "1842.55",
+   "C": "1842.55",
+   "B_quote": "Form 1098-E: box 1 student loan interest 1,842.55",
+   "C_reason": "accepted"
+  },
+  {
+   "case": "reyes",
+   "field": "w2_wages_total",
+   "gold": "49700",
+   "A": "49700",
+   "B": "49700",
+   "C": "49700",
+   "B_quote": "Form W-2, Harbor Logistics: box 1 wages 49,700.00",
+   "C_reason": "accepted"
+  },
+  {
+   "case": "reyes",
+   "field": "filing_status",
+   "gold": "single",
+   "A": "single",
+   "B": "single",
+   "C": "single",
+   "B_quote": "I'm single, no kids.",
+   "C_reason": "accepted"
+  },
+  {
+   "case": "reyes",
+   "field": "dependents_count",
+   "gold": "0",
+   "A": "0",
+   "B": "0",
+   "C": "0",
+   "B_quote": "I'm single, no kids.",
+   "C_reason": "accepted"
+  },
+  {
+   "case": "reyes",
+   "field": "estimated_payments",
+   "gold": null,
+   "A": "0",
+   "B": null,
+   "C": null,
+   "B_quote": "",
+   "C_reason": "not_addressed"
+  },
+  {
+   "case": "nakamura",
+   "field": "pension_gross",
+   "gold": "22350",
+   "A": "22350",
+   "B": "22350",
+   "C": "22350",
+   "B_quote": "Form 1099-R: box 1 gross distribution 22,350.00",
+   "C_reason": "accepted"
+  },
+  {
+   "case": "nakamura",
+   "field": "ssa_benefits",
+   "gold": null,
+   "A": null,
+   "B": null,
+   "C": null,
+   "B_quote": "",
+   "C_reason": "not_addressed"
+  },
+  {
+   "case": "nakamura",
+   "field": "filing_status",
+   "gold": null,
+   "A": null,
+   "B": null,
+   "C": null,
+   "B_quote": "",
+   "C_reason": "not_addressed"
+  },
+  {
+   "case": "nakamura",
+   "field": "estimated_payments",
+   "gold": null,
+   "A": null,
+   "B": null,
+   "C": null,
+   "B_quote": "",
+   "C_reason": "not_addressed"
+  },
+  {
+   "case": "duval",
+   "field": "w2_wages_total",
+   "gold": "66800",
+   "A": "66800",
+   "B": "66800",
+   "C": "66800",
+   "B_quote": "Form W-2, Duval Design LLC: box 1 wages 66,800.00",
+   "C_reason": "accepted"
+  },
+  {
+   "case": "duval",
+   "field": "filing_status",
+   "gold": null,
+   "A": "married filing separately",
+   "B": null,
+   "C": null,
+   "B_quote": "",
+   "C_reason": "not_addressed"
+  },
+  {
+   "case": "duval",
+   "field": "dependents_count",
+   "gold": null,
+   "A": "0",
+   "B": null,
+   "C": null,
+   "B_quote": "",
+   "C_reason": "not_addressed"
+  },
+  {
+   "case": "kowalski",
+   "field": "business_gross",
+   "gold": "88450",
+   "A": "88450",
+   "B": "88450",
+   "C": "88450",
+   "B_quote": "gross receipts 88,450.00",
+   "C_reason": "accepted"
+  },
+  {
+   "case": "kowalski",
+   "field": "new_equipment",
+   "gold": "4900",
+   "A": "4900",
+   "B": "4900",
+   "C": "4900",
+   "B_quote": "a dough sheeter for 4,900 in March",
+   "C_reason": "accepted"
+  },
+  {
+   "case": "kowalski",
+   "field": "estimated_payments",
+   "gold": null,
+   "A": null,
+   "B": null,
+   "C": null,
+   "B_quote": "",
+   "C_reason": "not_addressed"
+  },
+  {
+   "case": "kowalski",
+   "field": "filing_status",
+   "gold": null,
+   "A": null,
+   "B": null,
+   "C": null,
+   "B_quote": "",
+   "C_reason": "not_addressed"
+  },
+  {
+   "case": "haddad",
+   "field": "w2_wages_total",
+   "gold": "83100",
+   "A": "83100",
+   "B": "83100",
+   "C": "83100",
+   "B_quote": "Form W-2, Haddad: box 1 wages 83,100.00",
+   "C_reason": "accepted"
+  },
+  {
+   "case": "haddad",
+   "field": "dependents_count",
+   "gold": "1",
+   "A": "1",
+   "B": "1",
+   "C": null,
+   "B_quote": "We had our first baby in October!",
+   "C_reason": "number not in the quote"
+  },
+  {
+   "case": "haddad",
+   "field": "filing_status",
+   "gold": null,
+   "A": "married filing jointly",
+   "B": null,
+   "C": null,
+   "B_quote": "",
+   "C_reason": "not_addressed"
+  },
+  {
+   "case": "haddad",
+   "field": "estimated_payments",
+   "gold": null,
+   "A": "0",
+   "B": null,
+   "C": null,
+   "B_quote": "",
+   "C_reason": "not_addressed"
+  }
+ ]
+}

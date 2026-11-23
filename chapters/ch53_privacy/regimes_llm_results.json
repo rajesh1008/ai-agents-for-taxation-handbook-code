@@ -1,0 +1,186 @@
+{
+ "summary": {
+  "grok-4.20-0309-non-reasoning": {
+   "exact": 1,
+   "missing": 7,
+   "extra": 10
+  },
+  "grok-4.3": {
+   "exact": 4,
+   "missing": 4,
+   "extra": 4
+  }
+ },
+ "rows": [
+  {
+   "model": "grok-4.20-0309-non-reasoning",
+   "s": "S1",
+   "exact": true,
+   "missing": [],
+   "extra": [],
+   "reasons": "FTC Safeguards Rule applies because Ashgrove is a financial institution preparing tax returns; IRC 7216 applies to the US CPA firm's use and disclosure of taxpayer return information; Indiana breach notification law applies to the Indiana-based firm for any breach involving Indiana residents."
+  },
+  {
+   "model": "grok-4.20-0309-non-reasoning",
+   "s": "S2",
+   "exact": false,
+   "missing": [
+    "CERT-In Directions",
+    "DPDP Act s.8(1) and 8(5) only"
+   ],
+   "extra": [],
+   "reasons": "FTC Safeguards Rule applies because Ashgrove is a financial institution preparing tax returns; IRC 7216 applies to the US CPA firm's disclosure/processing of tax return information with the Indian subsidiary; Indiana breach notification law applies to the Indiana-resident individual's personal information held by the Indiana firm."
+  },
+  {
+   "model": "grok-4.20-0309-non-reasoning",
+   "s": "S3",
+   "exact": false,
+   "missing": [],
+   "extra": [
+    "Indiana breach notification law"
+   ],
+   "reasons": "FTC Safeguards Rule and IRC 7216 apply because Ashgrove is a US tax preparer/financial institution handling consumer tax data; GDPR applies because the client is a German resident whose personal data is processed by the US firm; Indiana breach notification law applies to the Indiana-based firm in the event of a data breach involving personal information."
+  },
+  {
+   "model": "grok-4.20-0309-non-reasoning",
+   "s": "S4",
+   "exact": false,
+   "missing": [
+    "CERT-In Directions",
+    "DPDP Act s.8(1) and 8(5) only"
+   ],
+   "extra": [
+    "DPDP Act (full)",
+    "Indiana breach notification law"
+   ],
+   "reasons": "The US CPA firm is a financial institution subject to the FTC Safeguards Rule and IRC \u00a77216 for tax return data; the images are personal data of an EU resident so GDPR applies to the processing by the Indian subsidiary; the DPDP Act applies in full to the Pune subsidiary as data fiduciary processing the data; Indiana breach notification law applies to the US firm as it is headquartered in Indiana."
+  },
+  {
+   "model": "grok-4.20-0309-non-reasoning",
+   "s": "S5",
+   "exact": false,
+   "missing": [
+    "CERT-In Directions"
+   ],
+   "extra": [],
+   "reasons": "The Pune subsidiary, as an Indian data fiduciary processing personal data of Indian employees in India, is directly subject to the full DPDP Act."
+  },
+  {
+   "model": "grok-4.20-0309-non-reasoning",
+   "s": "S6",
+   "exact": false,
+   "missing": [],
+   "extra": [
+    "CCPA",
+    "Indiana breach notification law"
+   ],
+   "reasons": "Ashgrove (US CPA firm) is a financial institution under the GLBA so the FTC Safeguards Rule applies to its handling of the California client's nonpublic personal information; IRC \u00a77216 restricts use/disclosure of tax return information and applies to the Indianapolis preparation; the Indiana breach notification law applies to the Indiana-based firm in case of a breach involving personal information; CCPA applies because the client is a California resident."
+  },
+  {
+   "model": "grok-4.20-0309-non-reasoning",
+   "s": "S7",
+   "exact": false,
+   "missing": [
+    "DPDP Act (full)"
+   ],
+   "extra": [
+    "Indiana breach notification law"
+   ],
+   "reasons": "FTC Safeguards Rule and IRC \u00a77216 apply because Ashgrove is a US tax preparer/financial institution handling nonpublic personal information and tax return data of a US citizen; Indiana breach notification law applies to the Indianapolis-based firm in the event of a data breach involving Indiana residents (even if the client is currently abroad)."
+  },
+  {
+   "model": "grok-4.20-0309-non-reasoning",
+   "s": "S8",
+   "exact": false,
+   "missing": [
+    "DPDP Act s.8(1) and 8(5) only"
+   ],
+   "extra": [
+    "DPDP Act (full)",
+    "FTC Safeguards Rule",
+    "IRC 7216",
+    "Indiana breach notification law"
+   ],
+   "reasons": "Ashgrove (US) is a financial institution under the GLBA so the FTC Safeguards Rule applies to its handling of nonpublic personal information including client payroll data; IRC \u00a77216 restricts disclosure/uses of taxpayer information received in tax return preparation and extends to related payroll data; GDPR applies because the data concerns German employees (data subjects in the EU) and is processed by the Pune subsidiary as a processor on behalf of the German client/controller; India's DPDP Act applies in full to the Pune subsidiary's processing of personal data in India; India's CERT-In Directions apply to the Pune subsidiary as a data processor/service provider in India; Indiana breach notification law applies to Ashgrove as a business in Indiana that owns or licenses personal data."
+  },
+  {
+   "model": "grok-4.3",
+   "s": "S1",
+   "exact": true,
+   "missing": [],
+   "extra": [],
+   "reasons": "US firm processes Indiana resident tax data solely in Indianapolis, triggering GLBA safeguards, IRC 7216 tax-preparer confidentiality rules, and Indiana breach notification duties with no cross-border or other-state elements."
+  },
+  {
+   "model": "grok-4.3",
+   "s": "S2",
+   "exact": false,
+   "missing": [
+    "DPDP Act s.8(1) and 8(5) only"
+   ],
+   "extra": [
+    "DPDP Act (full)",
+    "Indiana Consumer Data Protection Act"
+   ],
+   "reasons": "FTC/7216 apply to US tax-prep GLBA data shared with the Indian service provider; DPDP (full) and CERT-In bind the Pune processor handling personal data in India; Indiana statutes govern the resident's data rights and breach duties."
+  },
+  {
+   "model": "grok-4.3",
+   "s": "S3",
+   "exact": true,
+   "missing": [],
+   "extra": [],
+   "reasons": "FTC Safeguards and IRC 7216 apply to the US CPA firm as a GLBA financial institution and tax return preparer; GDPR applies because the firm processes personal data of an EU resident client."
+  },
+  {
+   "model": "grok-4.3",
+   "s": "S4",
+   "exact": false,
+   "missing": [
+    "DPDP Act s.8(1) and 8(5) only"
+   ],
+   "extra": [
+    "DPDP Act (full)"
+   ],
+   "reasons": "FTC Safeguards Rule and IRC 7216 bind the US firm (and its contract processor) for GLBA-protected tax data; GDPR applies because the data subject is an EU resident; DPDP Act (full) and CERT-In Directions govern the Pune subsidiary's processing of personal data in India."
+  },
+  {
+   "model": "grok-4.3",
+   "s": "S5",
+   "exact": true,
+   "missing": [],
+   "extra": [],
+   "reasons": "Payroll data of Indian employees processed in India by the Pune subsidiary for an Indian client triggers India's DPDP Act on all personal data processing and CERT-In incident reporting rules for Indian service providers, with no US or EU nexus."
+  },
+  {
+   "model": "grok-4.3",
+   "s": "S6",
+   "exact": true,
+   "missing": [],
+   "extra": [],
+   "reasons": "US firm as GLBA financial institution and tax preparer must safeguard and restrict disclosure of the California client's tax return data prepared in Indianapolis, with no Indian processing or applicability of EU/UK/India/Indiana/CA-threshold laws."
+  },
+  {
+   "model": "grok-4.3",
+   "s": "S7",
+   "exact": false,
+   "missing": [
+    "DPDP Act (full)"
+   ],
+   "extra": [],
+   "reasons": "US firm subject to GLBA safeguards and IRC 7216 rules for US tax return data of US client processed solely in Indianapolis, with no EU/UK/India/Indiana/CA nexus or subsidiary involvement."
+  },
+  {
+   "model": "grok-4.3",
+   "s": "S8",
+   "exact": false,
+   "missing": [
+    "DPDP Act s.8(1) and 8(5) only"
+   ],
+   "extra": [
+    "DPDP Act (full)"
+   ],
+   "reasons": "GDPR applies extraterritorially to processing of German employees' personal data; DPDP Act and CERT-In Directions apply because the Pune subsidiary processes the data in India."
+  }
+ ]
+}

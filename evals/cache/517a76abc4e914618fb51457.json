@@ -1,0 +1,1 @@
+{"text": "FLAG  \nThe draft implies a conclusion that the client's 2026 tax return is not yet eligible to be finalized or filed because material information (the December bank statement) remains outstanding.", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 302, "output_tokens": 36, "latency_s": 0.78, "cached": false}

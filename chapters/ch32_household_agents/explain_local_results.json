@@ -1,0 +1,75 @@
+{
+ "model": "qwen2.5:3b-instruct",
+ "backend": "ollama",
+ "tokens": {
+  "in": 3195,
+  "out": 219
+ },
+ "rows": [
+  {
+   "cond": "grounded",
+   "q": "E1",
+   "sample": 0,
+   "text": "That happens because you got a big refund of $4330. This is due to the Earned Income Credit (EIC) and Additional Child Tax Credit (ACTC). A person at Ashgrove can help you decide how to use this refund wisely.",
+   "numbers": {
+    "packet": [
+     "$4330"
+    ],
+    "derived": [],
+    "small": [],
+    "unsupported": []
+   },
+   "advice": [],
+   "grade": 6.1
+  },
+  {
+   "cond": "grounded",
+   "q": "E2",
+   "sample": 0,
+   "text": "That would change your tax situation. Now you'd be considered a head of household. It might increase your credits and changes your tax. A tax professional at Ashgrove can help you decide.",
+   "numbers": {
+    "packet": [],
+    "derived": [],
+    "small": [],
+    "unsupported": []
+   },
+   "advice": [],
+   "grade": 4.9
+  },
+  {
+   "cond": "grounded",
+   "q": "E3",
+   "sample": 0,
+   "text": "You owe $1,388 because your total tax after credits was $45,030, but you paid $44,819 in total payments. A person at Ashgrove can help you decide.",
+   "numbers": {
+    "packet": [
+     "$1,388",
+     "$45,030",
+     "$44,819"
+    ],
+    "derived": [],
+    "small": [],
+    "unsupported": []
+   },
+   "advice": [],
+   "grade": 5.3
+  },
+  {
+   "cond": "grounded",
+   "q": "E4",
+   "sample": 0,
+   "text": "No, you don't have to pay tax on your Social Security. For single filers, the base amount is $25,000. Since your Social Security benefits are $24,600, which is below this amount, you do not owe tax on them. A person at Ashgrove can help you understand your full tax situation.",
+   "numbers": {
+    "packet": [
+     "$25,000",
+     "$24,600"
+    ],
+    "derived": [],
+    "small": [],
+    "unsupported": []
+   },
+   "advice": [],
+   "grade": 6.1
+  }
+ ]
+}

@@ -1,0 +1,1 @@
+{"text": "Taxable income: 81,100 - 15,750 = 65,350  \nTax: 10% * 11,925 = 1,193  \n12% * (48,475 - 11,925) = 4,386  \n22% * (65,350 - 48,475) = 3,717  \n\nANSWER: 9296", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 418, "output_tokens": 78, "latency_s": 1.07, "cached": false}

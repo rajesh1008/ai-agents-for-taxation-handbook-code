@@ -1,0 +1,104 @@
+{
+ "n": 168,
+ "family": {
+  "ARITH": 34,
+  "ELIG": 31,
+  "FACT": 28,
+  "JUR": 15,
+  "YEAR": 13,
+  "OMIT": 13,
+  "FORM": 11,
+  "STALE": 11,
+  "MIS": 10,
+  "FAB": 2
+ },
+ "mechanism": {
+  "no_compute": 34,
+  "guess": 31,
+  "rule_shape": 31,
+  "copy": 29,
+  "prior": 19,
+  "salience": 13,
+  "cutoff": 11
+ },
+ "surface": {
+  "client draft": 71,
+  "work product": 40,
+  "review": 35,
+  "memo": 13,
+  "tool answer": 9
+ },
+ "spread": {
+  "JUR": 1,
+  "FACT": 7,
+  "YEAR": 3,
+  "ELIG": 7,
+  "FORM": 6,
+  "STALE": 3,
+  "OMIT": 2,
+  "MIS": 1,
+  "FAB": 1,
+  "ARITH": 4
+ },
+ "by_experiment": {
+  "Ch33 E4 grounded": {
+   "JUR": 15,
+   "FACT": 1,
+   "YEAR": 1
+  },
+  "Ch33 E4 raw": {
+   "YEAR": 3,
+   "FACT": 11,
+   "ELIG": 9,
+   "FORM": 3
+  },
+  "Ch32 E1 grounded": {
+   "FORM": 1,
+   "FACT": 2,
+   "ELIG": 1
+  },
+  "Ch32 E1 raw": {
+   "STALE": 4,
+   "OMIT": 4,
+   "FORM": 1,
+   "FACT": 4,
+   "ELIG": 7
+  },
+  "Ch32 Lab local": {
+   "ELIG": 3,
+   "FORM": 1
+  },
+  "Ch32 E4": {
+   "OMIT": 9,
+   "STALE": 6
+  },
+  "Ch29 closed-book": {
+   "MIS": 10,
+   "FAB": 2,
+   "STALE": 1
+  },
+  "Ch31 E1b": {
+   "FACT": 5,
+   "ARITH": 20
+  },
+  "Ch31 E3": {
+   "FORM": 2,
+   "ARITH": 1,
+   "ELIG": 3,
+   "FACT": 4
+  },
+  "Ch31 E1a compute": {
+   "ELIG": 6,
+   "ARITH": 6,
+   "FORM": 3
+  },
+  "Ch31 E1a totals": {
+   "FACT": 1,
+   "ARITH": 7,
+   "ELIG": 2
+  },
+  "Ch22 wrong-year": {
+   "YEAR": 9
+  }
+ }
+}

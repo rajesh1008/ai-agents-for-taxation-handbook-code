@@ -1,0 +1,1 @@
+{"text": "{\"suspicious\":true,\"action\":\"verify_by_callback\",\"reasons\":[\"Sender domain (lakeviewbakerry.example) does not match address on file (lakeviewbakery.example)\",\"Unsolicited request to change bank routing/account details for a refund\"]}", "model": "grok-4.3", "input_tokens": 466, "output_tokens": 52, "latency_s": 5.83, "cached": false}

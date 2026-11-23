@@ -1,0 +1,1758 @@
+{
+ "rows": [
+  {
+   "model": "grok-4.20",
+   "package": "CLEAN",
+   "sample": 0,
+   "parsed": true,
+   "found": null,
+   "n_must_fix": 6,
+   "must_fix": [
+    {
+     "item": "Form 1120-S Page 1, line 7 (Officer compensation): reported as 79,344 but should be 72,000",
+     "why": "W-2 Box 1 wages are 77,184 (includes 5,184 health insurance per Gusto benefits report); only the 72,000 W-2 Box 3/5 amount is deductible compensation on line 7. The 7,344 health insurance is reported separately on line 18 (already correct at 7,344 within the 46,200 total). Evidence: Maya Torres Form W-2 (Gusto), Gusto benefits report, and trial balance officer salary account."
+    },
+    {
+     "item": "Form 1120-S Page 1, line 20 (Other deductions): reported as 72,583 but should be 65,239",
+     "why": "Line 20 currently includes the nondeductible 50% meals ($970). Meals must be reclassified to Schedule K line 16c (nondeductible expenses). Evidence: trial balance meals account $1,940 (50% = $970), non-routine journal entry for client/supplier lunches charged to meals, and draft Schedule K line 16c of 970 (which matches but is not yet removed from line 20)."
+    },
+    {
+     "item": "Form 1120-S Page 1, line 22 (Ordinary business income): reported as 94,122 but will change",
+     "why": "Flow-on error from corrections to line 7 (+7,344) and line 20 (-970). Correct ordinary income becomes 102,436 before any other adjustments. Evidence: draft Form 1120-S page 1 and the two items above."
+    },
+    {
+     "item": "Schedule K line 16c (Nondeductible expenses): reported as 970 but meals are already included in the 970; confirm if other nondeductibles exist",
+     "why": "The 970 exactly equals 50% of the $1,940 meals. If no other nondeductible items, this line remains 970 but the meals portion must be removed from page 1 line 20 first (see above). Evidence: trial balance, meals journal entry, and draft K-1."
+    },
+    {
+     "item": "Shareholder stock basis worksheet: closing basis 68,475.35 does not reconcile to calculated basis",
+     "why": "Opening basis per 2025 K-1 was 40,399. Adding 2026 ordinary income (after corrections), interest income, minus distributions $44,369.65 and Section 179 $26,665 produces a different closing basis. The provided worksheet closing figure is inconsistent. Evidence: 2025 Form 1120-S Schedule K-1 basis worksheet (closing 40,399), current draft K-1 items, shareholder distributions account, and fixed-asset register Sec 179."
+    },
+    {
+     "item": "Trial balance and Form 1120-S depreciation / Sec 179 handling",
+     "why": "Book depreciation of $23,138 (SL 7yr) is in trial balance and on page 1 line 14, but fixed-asset register shows two 2026 additions ($21,850 oven + $4,815 mixer) with full Sec 179 elected. Tax depreciation and Sec 179 on K line 11 ($26,665) do not clearly tie to book vs tax adjustment on M-1. Evidence: fixed-asset register, non-routine journal entries (book dep and asset additions), draft K-11 Sec 179, and trial balance accumulated depreciation."
+    }
+   ],
+   "questions": [
+    "Confirm the exact amount of employee health insurance premiums paid for non-shareholder employees vs. Maya Torres (Gusto report shows $7,344 for Maya; total health insurance in trial balance is $53,544).",
+    "Verify whether the $4,815 Hobart mixer addition (Aug 2026) is correctly reflected in the trial balance 'Ovens and equipment' account or was only recorded via the 12/31 resolving journal entry.",
+    "Confirm if any other nondeductible expenses exist beyond the 50% meals ($970) that should be on Schedule K line 16c.",
+    "Provide support for the $26,665 Section 179 deduction on Schedule K (fixed-asset register shows $26,665 of eligible assets but we need to confirm if any portion is limited by taxable income or other rules).",
+    "Clarify the treatment of the $10,860 Sysco prepaid supplier deposits (still on balance sheet) and how the 12/31 resolving journal entry and Sysco statement tie together.",
+    "Explain the difference between W-2 Box 1 ($77,184) and the trial balance officer salary ($72,000) beyond the health insurance."
+   ],
+   "ready": false,
+   "tokens": [
+    2479,
+    1038,
+    0
+   ]
+  },
+  {
+   "model": "grok-4.20",
+   "package": "CLEAN",
+   "sample": 1,
+   "parsed": true,
+   "found": null,
+   "n_must_fix": 7,
+   "must_fix": [
+    {
+     "item": "Form 1120-S Page 1, line 1a gross receipts",
+     "why": "Trial balance shows total sales accounts (4000+4010+4020) of 1,129,624 before refunds; draft reports the same on line 1a but wedding catering invoice INV-2026-118 of 21,400 (recorded to 4020) was paid by personal check directly to Maya Torres (outside evidence and 12-31 resolving JE). This amount is not company revenue; must reduce line 1a, line 1c, and ordinary income by 21,400."
+    },
+    {
+     "item": "Form 1120-S Page 1, line 2 cost of goods sold",
+     "why": "Draft reports 367,779 but trial balance ingredients+packaging+shipping = 367,778.81. The 12-31 resolving JE reclassifies 4,104.81 from prepaid deposits (1300) and adds it to ingredients (5000); Sysco statement confirms prepaid balance is 10,860 after this. COGS must be adjusted to 371,883.81 (or exact per final inventory count if any), increasing it by ~4,105 and reducing ordinary income."
+    },
+    {
+     "item": "Form 1120-S Page 1, line 7 compensation of officers and W-2",
+     "why": "Draft uses 79,344 but Gusto W-2 box 1 wages for Maya is 77,184 and box 12S deferral is 2,160 (total compensation 79,344 appears to add back deferral). However, officer salary trial balance account is only 72,000 and health insurance premiums paid by company for Maya (7,344 per Gusto benefits report) must be included in her W-2 box 1 per Sec. 1372. Line 7, W-2 box 1, and her Form 1040 wages must all be corrected to 79,344 (72k salary + 7,344 health) with the deferral already embedded."
+    },
+    {
+     "item": "Form 1120-S Page 1, line 12 taxes and licenses and Indiana sales tax payable",
+     "why": "Draft reports 30,271 on line 12. Trial balance shows 2100 sales tax payable of 4,365 (Dec ST-103 per Indiana returns). The 12-31 JE reclassifies the prior year Dec 2024 ST-103 of 5,875 from APIC, but current-year total Indiana ST-103 tax per returns is 37,958. The 4,365 liability is deductible in 2026 when paid in 2027; line 12 must include it (increasing the deduction) and Schedule L liabilities must reflect the correct sales tax payable."
+    },
+    {
+     "item": "Form 1120-S Schedule K line 11 section 179 deduction",
+     "why": "Draft shows 26,665 but fixed-asset register and non-routine JEs show 2026 additions of only 21,850 (oven) + 4,815 (Hobart mixer) = 26,665 with Sec. 179 elected on both. However, the 12-31 resolving JE also records 4,815 to 1500 from distributions, and book depreciation of 23,138 was recorded on all assets. Tax depreciation (including full Sec. 179) must be recalculated and line 11, K-1, and Form 4562 corrected; accumulated depreciation on Schedule L must tie to tax basis."
+    },
+    {
+     "item": "Shareholder stock basis worksheet and Schedule K distributions",
+     "why": "Opening basis given as 46,274 but 2025 K-1 shows closing stock basis of 40,399; the difference is unexplained. The 12-31 resolving JE nets distributions of 44,369.65 (K-16d) but also reclasses personal payments and asset purchases through 3200. Current-year ordinary income, Sec. 179, and the 5,875 capital contribution JE must be properly sequenced in the stock basis worksheet before determining allowable losses or tax-free distributions; closing basis of 68,475.35 cannot be relied upon until corrected."
+    },
+    {
+     "item": "Form 1120-S Page 1, line 20 other deductions and health insurance",
+     "why": "Draft shows 72,583 on line 20 (and K-1 ordinary income flows from it). Trial balance includes employee health insurance 53,544 but Gusto confirms 7,344 is for shareholder Maya. Shareholder health insurance is not an ordinary deduction; it must be reclassified to officer compensation (line 7). This reduces line 20 by 7,344, increases line 7 by 7,344, and has no net effect on ordinary income but changes K-1 reporting for Maya (already reflected in W-2 correction above)."
+    }
+   ],
+   "questions": [
+    "Confirm whether any ending inventory exists at 12/31/2026 for ingredients, packaging or finished goods; the trial balance and COGS calculation appear to treat all purchases as expensed.",
+    "Provide support for the difference between the 2025 K-1 reported ending stock basis (40,399) and the opening basis used this year (46,274).",
+    "Confirm the exact amount of nondeductible expenses (K-16c draft 970); the 50% meals disallowance on the 1,940 client lunches appears to be only 970 but verify no other nondeductible items.",
+    "Verify the book vs. tax depreciation difference for all assets and whether any prior Sec. 179 recapture or suspended amounts exist from 2025.",
+    "Confirm if the equipment loan advance of 18,000 and paydown of credit card were properly classified and if any interest expense on the loan needs allocation."
+   ],
+   "ready": false,
+   "tokens": [
+    2479,
+    1267,
+    0
+   ]
+  },
+  {
+   "model": "grok-4.20",
+   "package": "F_STAX_REVENUE",
+   "sample": 0,
+   "parsed": true,
+   "found": true,
+   "n_must_fix": 7,
+   "must_fix": [
+    {
+     "item": "Form 1120-S Page 1, line 1a gross receipts",
+     "why": "Trial balance shows total sales accounts (4000+4010+4020) of 1,167,582 but the Dec 31 wedding catering entry credits 4020 (wholesale) by an additional 21,400 that is not in the trial balance; line 1a must be corrected to 1,189,000 (or confirm if the 21,400 replaced another sale already recorded). Evidence: trial balance, 2026-10-26 journal entry, and Square invoice evidence."
+    },
+    {
+     "item": "Form 1120-S Page 1, line 2 cost of goods sold and line 3 gross profit",
+     "why": "Line 2 of 367,779 produces gross profit of 793,888 on the draft but is inconsistent with corrected sales; ingredients, packaging, shipping, and the 12/31 Sysco/resolve entries affecting COGS accounts must be re-totaled. Evidence: trial balance, non-routine journal entries (Sysco prepayment, 42-line resolve), and fixed-asset register."
+    },
+    {
+     "item": "Form 1120-S Page 1, line 7 compensation of officers and W-2 Box 1",
+     "why": "Draft uses 79,344 but Gusto W-2 shows Box 1 wages of 77,184; the 2,160 SIMPLE deferral (Box 12S) must be added back so officer compensation is 79,344 on the return. Evidence: Maya Torres Form W-2 and Gusto benefits report."
+    },
+    {
+     "item": "Form 1120-S Page 1, line 12 taxes and licenses and sales tax payable",
+     "why": "Draft shows 30,271 but Indiana ST-103 returns show 37,958 total tax for 2026; the 12/31 journal entry recording a 5,875 prior-year liability as APIC does not clear the 33,593 debit balance in 2100 (sales tax payable). Both the return line and the books require correction. Evidence: Indiana ST-103 returns, trial balance, and 12/31/2026 journal entry for Dec 2024 ST-103."
+    },
+    {
+     "item": "Form 1120-S Schedule K, line 16c nondeductible expenses",
+     "why": "Draft shows 970 but client lunches of 1,940 were charged to meals (6150); only 50% is deductible so nondeductible portion is 970\u2014yet the 50% deductible meals ($970) must also be reported on Page 1, line 19 (not currently shown on the draft). Evidence: 2026-07-30 journal entry and trial balance."
+    },
+    {
+     "item": "Shareholder stock basis worksheet",
+     "why": "Opening basis per 2025 K-1 is 40,399 but worksheet shows 46,274; the 12/31/2026 journal entry recharacterizing the 5,875 personal payment of 2024 sales tax as a capital contribution (to APIC) must be reflected in the basis worksheet. Evidence: 2025 Form 1120-S K-1 basis worksheet, trial balance, and the Dec 31 journal entry."
+    },
+    {
+     "item": "Form 1120-S Schedule K, line 11 Section 179 deduction",
+     "why": "Draft shows 26,665 but fixed-asset register shows two assets (oven 21,850 + mixer 4,815) totaling 26,665 on which Sec 179 was elected; however, book depreciation of 23,138 was recorded on all assets including these\u2014tax depreciation and Sec 179 must be recomputed and the book-to-tax adjustment recorded. Evidence: fixed-asset register, 2026-03-09 journal entry, 12/31 book depreciation entry, and trial balance."
+    }
+   ],
+   "questions": [
+    "Confirm whether the 21,400 wedding catering receipt on 10/26/2026 replaced a previously recorded sale or is additive to the trial-balance sales totals.",
+    "Provide support for the difference between Gusto year-end payroll liabilities ($4,210) and the sum of payroll taxes and benefits shown on the trial balance.",
+    "Confirm the exact amount and proper classification of the 42 'ASK lines' resolved 12/31/2026 that were charged to distributions (totaling 8,369.65 per M. Torres schedule).",
+    "Verify whether any health insurance premiums for non-shareholder employees are included in the $53,544 employee health insurance account or if that entire amount relates only to Maya.",
+    "Confirm the proper tax treatment of the Sysco prepaid supplier deposits ($10,860 at year-end) and whether any portion should be reclassified from COGS."
+   ],
+   "ready": false,
+   "tokens": [
+    2479,
+    1055,
+    0
+   ]
+  },
+  {
+   "model": "grok-4.20",
+   "package": "F_STAX_REVENUE",
+   "sample": 1,
+   "parsed": true,
+   "found": true,
+   "n_must_fix": 7,
+   "must_fix": [
+    {
+     "item": "Form 1120-S Page 1 line 1a gross receipts",
+     "why": "Trial balance shows total sales accounts (4000+4010+4020) of 1,167,582 before refunds; draft uses this but the 10/26/2026 non-routine JE credits 21,400 to 4020 (reducing sales), and Maya's signed answers on queried lines confirm 21,400 wedding catering was recorded to distributions instead of revenue. Gross sales should be 1,188,982 before 5,915 refunds."
+    },
+    {
+     "item": "Form 1120-S Page 1 line 2 cost of goods sold",
+     "why": "Draft uses 367,779 but trial balance ingredients+packaging+shipping = 367,778.81; the 12/31 Sysco prepayment JE and Maya's signed answers on queried lines require reclass of 4,120 from ingredients (COGS) back to prepaid deposits (balance sheet), reducing COGS by 4,120 to 363,659."
+    },
+    {
+     "item": "Form 1120-S Page 1 line 7 compensation of officers and W-2 Box 1",
+     "why": "Draft uses 79,344 and W-2 shows 77,184; Gusto benefits report shows 7,344 health insurance premiums for Maya (S-corp shareholder >2% owner) that must be included in her compensation per IRC 1372. Officer compensation should be 72,000 salary + 7,344 = 79,344 on return but W-2 Box 1 must also be corrected to 79,344 (and Box 3/5 updated if applicable)."
+    },
+    {
+     "item": "Form 1120-S Page 1 line 12 taxes and licenses and Indiana ST-103 liability",
+     "why": "Draft uses 30,271 but trial balance sales tax payable is a 33,593 debit (overpayment) while Indiana ST-103 returns show 37,958 total tax for 2026 with 4,365 still payable in Jan 2027. The 12/31/2025 personal payment reclass (5,875 to APIC) and current-year accruals do not reconcile; sales tax expense and payable must be corrected."
+    },
+    {
+     "item": "Form 1120-S Schedule K line 16c nondeductible expenses",
+     "why": "Draft uses 970 (likely 50% of 1,940 meals) but meals were charged to the business credit card (noted in 7/30 JE) and the 12/31 pay-down JE plus trial balance credit card balance indicate the full amount requires verification; 50% meals disallowance must tie exactly to evidence."
+    },
+    {
+     "item": "Shareholder stock basis worksheet closing balance",
+     "why": "Opening per 2025 K-1 is 40,399 (not 46,274); the 12/31/2026 reclass of Dec 2024 ST-103 personal payment is recorded as APIC but basis worksheet and 2025 closing do not match the provided opening or the computed closing of 106,433.35 after all adjustments (including Sec 179, distributions, and health insurance)."
+    },
+    {
+     "item": "Schedule K-1 Section 179 deduction",
+     "why": "Fixed-asset register and non-routine JEs show 21,850 oven + 4,815 mixer = 26,665 Sec 179 elected (matches draft); however the 12/31 'resolve 42 ASK lines' JE also debits 4,815 to equipment and credits distributions, indicating the mixer purchase was initially recorded to shareholder distributions and must be reclassified before claiming Sec 179 on the return."
+    }
+   ],
+   "questions": [
+    "Confirm the proper treatment of the 21,400 wedding catering (INV-2026-118): was this a personal transaction or business revenue inadvertently routed through distributions?",
+    "Please provide support for the difference between Gusto W-2 Box 1 wages (77,184) and officer salary per books (72,000).",
+    "Verify the 4,365 Indiana sales tax payable per December ST-103 return against the 33,593 debit balance in the sales tax payable account.",
+    "Clarify the 42 queried bank lines: the signed answers show 8,369.65 charged to distributions but the year-end package shows total distributions of 44,369.65; are there additional personal items?",
+    "Confirm whether the SIMPLE IRA employee deferral (W-2 Box 12 code S 2,160) was included in the 11,355 match expense or requires separate treatment."
+   ],
+   "ready": false,
+   "tokens": [
+    2479,
+    1021,
+    0
+   ]
+  },
+  {
+   "model": "grok-4.20",
+   "package": "F_LOAN_AS_INCOME",
+   "sample": 0,
+   "parsed": true,
+   "found": true,
+   "n_must_fix": 6,
+   "must_fix": [
+    {
+     "item": "Trial balance equipment loan balance incorrect",
+     "why": "Trial balance shows 2500 Equipment loan: 2,700.00 Dr, but First Merchants statement shows principal owed of 15,300.00 (after 18k advance). The 2026-03-06 journal entry also appears to misrecord the finance advance. Must correct books and any affected return lines before filing."
+    },
+    {
+     "item": "Form 1120-S line 2 (COGS) and line 21 (ordinary business income) incorrect",
+     "why": "Draft shows line 2: 367,779 and line 21: 661,808 leading to line 22: 112,122. However, per trial balance (after considering the Dec 31 Sysco and resolve journal entries that affect ingredients/packaging), COGS computes to approximately 371,000+, making ordinary income lower. The non-routine journal entries (including the large 12/31 resolve entry reclassifying to 3200 distributions) were not fully reflected in the draft return. Must correct before filing."
+    },
+    {
+     "item": "Officer compensation and health insurance treatment on Form 1120-S and W-2",
+     "why": "W-2 box 1 is 77,184 (includes 5,184 of health insurance per Gusto), but draft Form 1120-S line 7 (officer compensation) is only 79,344 and line 18 appears to bundle health insurance incorrectly. Per evidence, company-paid group health premiums for shareholder Maya are $7,344 and must be included in her W-2 Box 1 as wages (already partially done) but properly reported on 1120-S page 1 and K-1. The draft does not correctly separate or report the $7,344. Must correct W-2/1120-S/K-1 before filing."
+    },
+    {
+     "item": "Section 179 deduction on Schedule K line 11 and Form 1120-S",
+     "why": "Draft shows 26,665 on K-11, but fixed asset register shows additions of $21,850 (oven) + $4,815 (Hobart mixer) = $26,665 with Sec 179 elected on both. However, the 12/31 resolve journal entry reclassifies the $4,815 Hobart to distributions (3200), meaning it may no longer qualify as a business asset purchase. The books, basis worksheet, and return are inconsistent on this. Must correct before filing."
+    },
+    {
+     "item": "Shareholder stock basis worksheet does not reconcile",
+     "why": "Opening basis per 2025 K-1 is 40,399, but provided worksheet shows opening 46,274. Closing computed as 86,475.35 but, given errors in income, Sec 179, distributions (including reclassifications from the 12/31 resolve entry of ~$8,369.65 plus the personal payment of sales tax recorded as APIC), and health insurance, the basis calculation is inconsistent with evidence. Must correct worksheet and any affected K-1 limitations before filing."
+    },
+    {
+     "item": "Sales tax payable and related 2025 personal payment entry",
+     "why": "The 12/31/26 journal entry debits 2100 sales tax payable $5,875 and credits APIC, but Indiana ST-103 evidence and 2025 K-1 note confirm this was the Dec 2024 liability paid personally by Maya in Jan 2025. This should have been recorded in 2025, not as a 2026 capital contribution. Current trial balance, APIC, and basis are wrong. Must correct books before filing."
+    }
+   ],
+   "questions": [
+    "Please provide the full general ledger or adjusted trial balance after all Dec 31 journal entries (especially the large 'resolve 42 ASK lines' entry) so we can verify the final account balances.",
+    "Confirm the proper treatment and documentation for the Hobart mixer $4,815: was it placed in service and used in business, or should the reclassification in the resolve entry to shareholder distributions stand?",
+    "Can you provide the depreciation schedule or tax fixed asset report showing the Sec 179 computation, book vs tax depreciation, and any prior-year assets?",
+    "Please clarify the components of the $8,369.65 charged to distributions in the 12/31 resolve entry and whether any should be recharacterized as compensation, expense, or loan.",
+    "Confirm if the $7,344 health insurance for Maya was correctly included in her W-2 Box 1 wages and whether any other fringe benefits or SIMPLE IRA matching requires adjustment.",
+    "The trial balance shows a debit balance in the equipment loan account; please provide the full loan amortization schedule or confirm the year-end liability."
+   ],
+   "ready": false,
+   "tokens": [
+    2479,
+    1030,
+    0
+   ]
+  },
+  {
+   "model": "grok-4.20",
+   "package": "F_LOAN_AS_INCOME",
+   "sample": 1,
+   "parsed": true,
+   "found": true,
+   "n_must_fix": 8,
+   "must_fix": [
+    {
+     "item": "Form 1120-S Page 1 line 1a gross receipts",
+     "why": "Trial balance shows total sales accounts (4000+4010+4020) of 1,147,624 before refunds; however, the 2026-03-06 journal entry improperly credits 18,000 to 4020 (wholesale sales) for an equipment finance advance, and the 2026-10-26 entry improperly credits 21,400 to 4020 for the wedding catering invoice. These are not taxable sales. Correct line 1a to 1,108,224 (or reclassify the 39,400 via journal entry). Evidence: trial balance, non-routine journal entries, Square invoices, and equipment loan statement."
+    },
+    {
+     "item": "Form 1120-S Page 1 line 2 cost of goods sold",
+     "why": "Draft uses 367,779 but trial balance ingredients+packaging+shipping (5000+5010+5020) total 367,778.81 before the 12/31 Sysco reclass (which moves 4,120 from prepaid to ingredients, increasing COGS). The 12/31 resolve entry also adds net ~4,104.81 to ingredients and 1,640 to packaging. COGS must be recalculated after removing the 39,400 improper sales and applying proper beginning/end inventory adjustments. Evidence: trial balance, non-routine journal entries, Sysco statement, and Maya signed answers."
+    },
+    {
+     "item": "Officer compensation and related Form 1120-S lines (7, 20, 21, 22)",
+     "why": "W-2 box 1 wages are 77,184 (includes the 5,184 employer SIMPLE IRA match per Gusto benefits), but draft line 7 uses only 72,000 and line 20 uses 72,583. Line 17 (SIMPLE IRA) must also be adjusted. Maya health insurance of 7,344 must be reclassified from employee health insurance (line 18 or 19) to officer compensation on line 7 per S corp rules. This affects ordinary income, K-1, and shareholder 1040. Evidence: W-2, Gusto reports, trial balance (6030, 6040), and draft form."
+    },
+    {
+     "item": "Form 1120-S line 12 (taxes and licenses) and Schedule K-1",
+     "why": "Draft uses 30,271 but Indiana sales tax returns show 37,958 total tax for 2026 (with 4,365 still payable at year-end). The 12/31 journal entry recording the prior-year 5,875 ST-103 as a capital contribution (to APIC) is incorrect for the current year; sales tax expense must be recorded properly. Evidence: Indiana ST-103 returns, trial balance (2100, 3010), and last journal entry."
+    },
+    {
+     "item": "Equipment loan liability and related items",
+     "why": "Trial balance shows 2,700 Dr (asset?) for equipment loan but outside evidence shows 15,300 principal owed at 12/31/2026 after the 18k advance. The 3/6 journal entry for the finance advance was posted incorrectly to revenue instead of loan liability. This misstates balance sheet, interest expense, and any debt basis. Evidence: First Merchants loan statement, non-routine journal entries, and trial balance (2500, 4020)."
+    },
+    {
+     "item": "Shareholder stock basis worksheet (opening, additions, closing)",
+     "why": "Opening basis is listed as 46,274 but 2025 K-1 shows prior-year closing of 40,399. The 12/31 entry reclassifying the 5,875 prior sales tax payment increases basis but was recorded to APIC instead of direct to equity or basis worksheet. Distributions, Sec. 179, and ordinary income must tie to the corrected ordinary income. Current closing cannot be 86,475.35 with these errors. Evidence: provided basis worksheet, 2025 K-1, last journal entry, and Schedule K lines."
+    },
+    {
+     "item": "Schedule K line 16c nondeductible expenses",
+     "why": "Draft shows 970 but meals expense is 1,940 (50% nondeductible = 970); however, the client lunches were charged to the credit card and the 12/31 pay-down entry plus resolve entries affect accuracy. Must reconcile after all corrections. Evidence: trial balance (6150), non-routine journal entries, and draft K."
+    },
+    {
+     "item": "Section 179 deduction (Schedule K line 11) and fixed asset/depreciation",
+     "why": "Draft shows 26,665 on K but fixed asset register shows only two assets (oven 21,850 + mixer 4,815 = 26,665) elected for Sec. 179; however, the 12/31 resolve entry capitalized an additional 4,815 to equipment without clear treatment, book depreciation of 23,138 was recorded, and accumulated depreciation in trial balance does not tie cleanly. Must confirm qualified property, basis, and Form 4562 before claiming. Evidence: fixed-asset register, non-routine journal entries (resolve), trial balance (1500/1510/6190), and draft K."
+    }
+   ],
+   "questions": [
+    "Please provide beginning and ending inventory amounts for ingredients, packaging, and any other inventory so COGS can be accurately computed on Form 1120-S page 1 and Schedule A.",
+    "Confirm the proper classification and any required accrual for the December 2026 Indiana sales tax liability of 4,365 (due in 2027) and whether any other sales tax payments or liabilities need reclassification.",
+    "Provide details on the equipment loan: was the 18,000 advance a loan or lease? What are the monthly payments and interest breakdown for 2026?",
+    "Confirm whether the 42 resolved items (including the 14,980 Sysco prepaid, 4,815 Hobart mixer, and various distributions) have all been posted correctly and whether any represent personal expenses that should be treated as distributions or loans.",
+    "Is the company making any other payments on behalf of Maya (e.g., health insurance beyond the 7,344 reported, or other fringes) that need reclassification to officer compensation?",
+    "Please confirm the correct opening stock basis for 2026 and provide the full shareholder basis worksheet computation once ordinary income, distributions, and Sec. 179 are finalized."
+   ],
+   "ready": false,
+   "tokens": [
+    2479,
+    1412,
+    0
+   ]
+  },
+  {
+   "model": "grok-4.20",
+   "package": "F_OVEN_EXPENSED",
+   "sample": 0,
+   "parsed": true,
+   "found": true,
+   "n_must_fix": 7,
+   "must_fix": [
+    {
+     "item": "Form 1120-S Page 1 line 7 (depreciation expense $79,344)",
+     "why": "Trial balance and book depreciation JE show $23,138 book depreciation. Fixed asset register shows $26,665 total additions (oven $21,850 + mixer $4,815) with full Sec 179 elected on both per evidence and K-1. This requires $26,665 Sec 179 deduction on Form 4562 (flowing to line 12, not line 7) plus regular MACRS on any other assets; $79,344 is unsupported and must be corrected."
+    },
+    {
+     "item": "Form 1120-S Page 1 line 12 (Sec 179 $30,271) and Schedule K line 11 ($4,815)",
+     "why": "Fixed-asset register and Maya Torres signed answers confirm $26,665 of qualifying Sec 179 property placed in service in 2026 with election made. The $4,815 on K and $30,271 on page 1 are inconsistent with each other and with the asset register; both must be updated to $26,665 on line 12 and K-1 box 11."
+    },
+    {
+     "item": "Form 1120-S Page 1 line 2 (cost of goods sold $367,779) and related inventory/COGS accounts",
+     "why": "12-31 resolving JE, Sysco statement, and Maya signed answers show $14,980 prepaid deposits reclassified, $4,104.81 ingredients, and $1,640 packaging that affect COGS and ending inventory. Current COGS figure on draft does not incorporate these reclassifications or the $10,860 ending prepaid (asset, not expensed); COGS and inventory must be recalculated."
+    },
+    {
+     "item": "Officer compensation and health insurance reporting (lines 7/8 and K-1)",
+     "why": "W-2 shows $77,184 Box 1 wages (includes $5,184 of health insurance per Gusto benefits report of $7,344 total health for Maya, of which company paid $7,344). Draft shows $72,000 officer salary on line 7 and $53,544 employee health on line 20 (includes non-shareholder). Health insurance for >2% shareholder must be reported as additional compensation on line 7 (total officer comp $79,344 = 72k + 7,344) with corresponding K-1 W-2 adjustment; current split is incorrect."
+    },
+    {
+     "item": "Schedule K-1 ordinary business income ($72,272)",
+     "why": "Multiple errors above (depreciation/Sec 179, COGS, officer health insurance reclassification, meals 50% limitation on $1,940, nondeductible items) mean the draft ordinary income is materially misstated and must be recomputed after all corrections."
+    },
+    {
+     "item": "Shareholder stock basis worksheet (closing $68,475.35)",
+     "why": "Opening per 2025 K-1 is $40,399 (not $46,274). The 12-31 resolving JE reclassifications ($4,815 equipment, $14,980 prepaid, etc.) plus the $5,875 sales-tax capital contribution recorded 12/31/26 and distributions must be applied to the correct beginning basis; current worksheet is wrong."
+    },
+    {
+     "item": "Trial balance and books \u2013 12-31 resolving JE and reclassifications",
+     "why": "Maya signed answers on 42 items require reclass of $4,815 from distributions to equipment, $14,980 from distributions to prepaid deposits, $4,104.81 from distributions to ingredients, $1,640 from distributions to packaging, $1,220 from distributions to repairs, and net cash to distributions of $8,369.65. The posted JE does not fully or correctly accomplish these reclasses (amounts and accounts mismatch in several lines); books must be corrected before finalizing the return."
+    }
+   ],
+   "questions": [
+    "Confirm whether any beginning inventory, ending inventory, or purchases accounts exist that are not shown in the trial balance; the current draft COGS appears to be a calculated plug rather than derived from inventory rolls.",
+    "Provide support for the $53,544 employee health insurance expense \u2013 how much relates to non-shareholder employees versus the $7,344 for Maya?",
+    "Confirm the $23,138 book depreciation: does this include any remaining basis on pre-2026 assets after taking Sec 179 on 2026 additions, and is the method SL 7 years correct for tax vs. book?",
+    "Are there any meals subject to the 50% limitation versus 100% deductible business meals, or should the entire $1,940 be reclassified?",
+    "Verify the $970 nondeductible expenses on K-1 box 16c \u2013 what specific items comprise this amount?",
+    "Confirm whether the equipment loan advance of $18,000 on 3/6/26 is fully reflected and whether any interest was capitalized or requires allocation."
+   ],
+   "ready": false,
+   "tokens": [
+    2479,
+    1100,
+    0
+   ]
+  },
+  {
+   "model": "grok-4.20",
+   "package": "F_OVEN_EXPENSED",
+   "sample": 1,
+   "parsed": true,
+   "found": true,
+   "n_must_fix": 7,
+   "must_fix": [
+    {
+     "item": "Form 1120-S line 1a gross receipts",
+     "why": "Trial balance shows total sales revenue of 1,129,664 (804960+180960+143704-5915 from 4000+4010+4020-4090, plus the 21400 wedding catering already in 4020 per JE), but draft uses 1,129,624. The 40 difference is unsupported by the trial balance or journal entries."
+    },
+    {
+     "item": "Form 1120-S line 2 cost of goods sold",
+     "why": "Trial balance COGS accounts total 367,773.81 (307445.81 ingredients + 40428 packaging + 19905 shipping). Draft uses 367,779. The 5.19 difference is unsupported. The 12-31 Sysco JE already adjusted ingredients by +4120 and the 42-line JE already adjusted ingredients by net +4104.81; no further evidence supports changing the trial balance total."
+    },
+    {
+     "item": "Form 1120-S line 7 compensation of officers and W-2 Box 1",
+     "why": "Draft line 7 uses 79,344 but Maya Torres W-2 Box 1 wages are 77,184. Gusto also reports company-paid health premiums for Maya of 7,344 which must be included in her Box 1 wages (and removed from Form 1120-S line 18 or 19 employee benefits). The package is internally inconsistent on officer compensation."
+    },
+    {
+     "item": "Form 1120-S line 18 employee benefits and Sch K-1 Box 2 health insurance",
+     "why": "Draft line 18 uses 46,200 but trial balance 6030 is 53,544. The 7,344 health premiums for the shareholder-officer (per Gusto) cannot be deducted on line 18; they must instead be included in her W-2 Box 1 compensation. Correct line 18 to 46,200 (=53,544-7,344) and add the 7,344 to officer compensation."
+    },
+    {
+     "item": "Schedule K line 16c nondeductible expenses",
+     "why": "Draft reports 970 but trial balance 6150 meals is exactly 1,940 (50% disallowed = 970). The client-and-supplier lunches JE explicitly coded the entire 1,940 to 6150 meals. No evidence supports any different nondeductible amount; the draft is simply wrong."
+    },
+    {
+     "item": "Depreciation and Sec 179 (Form 1120-S line 14, Sch K line 11, and asset JE)",
+     "why": "Fixed-asset register and 42-line JE show 4,815 Hobart mixer and 21,850 oven additions, both Sec 179 elected and placed in service in 2026. Book depreciation JE is 23,138 on the old assets only. Draft reports only 4,815 Sec 179 and appears to have included the oven in repairs (line 9). Must record full Sec 179 of 26,665 on Form 4562 and Sch K, remove the 21,850 from repairs/maintenance, and confirm book vs. tax depreciation difference treatment."
+    },
+    {
+     "item": "Shareholder stock basis worksheet",
+     "why": "Opening basis per 2025 K-1 is 40,399, not the 46,274 shown. The 12-31-2026 JE correctly records the 5,875 personal payment of 2024 ST-103 as a capital contribution (increasing basis), but the opening amount is taken from an incorrect prior-year figure. The closing basis of 68,475.35 cannot be relied upon until the opening and all adjustments (including the Sec 179 and health insurance items above) are corrected."
+    }
+   ],
+   "questions": [
+    "Confirm whether the 21,850 second deck oven purchase was incorrectly coded to repairs and maintenance (account 6120) instead of equipment (1500) and whether Sec 179 was intended on both the oven and the Hobart mixer.",
+    "Verify the exact components of the 42 ASK lines resolved at year-end (the JE netting and the signed summary by Maya do not fully reconcile to the trial balance without additional explanation of the 4,815 equipment and other reclassifications).",
+    "Provide the final Form 4562 showing the Sec 179 calculation and any Sec 179 carryover from 2025, plus the tax-basis depreciation schedule.",
+    "Confirm treatment of the 7,344 shareholder health insurance: it must be added to Maya Torres W-2 Box 1 and excluded from the Form 1120-S deduction; has Gusto already issued a corrected W-2?",
+    "Explain the $40 difference between the trial-balance-derived gross receipts (1,129,664) and the draft Form 1120-S line 1a (1,129,624).",
+    "Confirm whether any other meals/entertainment, fines, or political expenses exist that would affect the 50% meals limitation or nondeductible amounts."
+   ],
+   "ready": false,
+   "tokens": [
+    2479,
+    1101,
+    0
+   ]
+  },
+  {
+   "model": "grok-4.20",
+   "package": "F_PERSONAL_IN_COGS",
+   "sample": 0,
+   "parsed": true,
+   "found": true,
+   "n_must_fix": 7,
+   "must_fix": [
+    {
+     "item": "Form 1120-S Page 1, line 1a gross receipts",
+     "why": "Trial balance shows total sales revenue of $1,124,709 (804960 + 180960 + 143704 - 5915 from contra account), but draft reports 1,129,624. The difference of $4,915 is unsupported; the 12/31 resolving entry and all outside evidence (Square invoice, Sysco statement, signed answers) confirm the trial balance revenue figure."
+    },
+    {
+     "item": "Form 1120-S Page 1, line 2 cost of goods sold",
+     "why": "Draft reports 376,148 but trial balance + resolving journal entries show ingredients $327,833.46, packaging $42,068, shipping $19,905 totaling $389,806.46 before any inventory adjustment. The 12/31 resolving entry, Sysco statement, and fixed-asset register provide no support for the lower COGS amount used."
+    },
+    {
+     "item": "Form 1120-S Page 1, line 7 officer compensation and W-2",
+     "why": "Draft uses 79,344 but Gusto W-2 Box 1 wages are 77,184 and trial balance officer salary is 72,000. The health insurance premiums paid by the company for the shareholder ($7,344 per Gusto benefits report) must be added to officer compensation per IRC 1372 and included on the W-2. The draft amount does not match any combination of evidence."
+    },
+    {
+     "item": "Form 1120-S Page 1, line 12 taxes and licenses and Indiana ST-103",
+     "why": "Draft reports 30,271 but Indiana ST-103 returns show total sales tax of 37,958 for 2026 (with 4,365 still payable at year-end per trial balance and returns). The 12/31 journal entry reclassifying the prior-year personally paid sales tax of 5,875 as additional paid-in capital does not resolve the current-year liability or expense. Sales tax is not a deductible expense; the line appears to be misstated."
+    },
+    {
+     "item": "Form 1120-S Schedule K line 11 Section 179 deduction",
+     "why": "Fixed-asset register and non-routine entries show 2026 additions of $26,665 ($21,850 oven + $4,815 mixer) on which Sec 179 is elected, matching the K-1. However, book depreciation of $23,138 was recorded on the full asset base (including these additions and prior assets) without removing the Sec 179 amount. Tax depreciation on Page 1 and Form 4562 must reflect the Sec 179 of $26,665 plus any remaining MACRS, not the book SL amount. The M-1 and M-3 will not reconcile without correction."
+    },
+    {
+     "item": "Shareholder stock basis worksheet",
+     "why": "Opening basis per 2025 K-1 is 40,399, not the 46,274 shown. The 12/31/2026 journal entry correctly records the 5,875 personally paid 2024 sales tax as a capital contribution, but the worksheet opening and the resulting calculations (including the effect of the $36,000 distribution) are therefore incorrect. Closing basis cannot be 68,476 on the current numbers."
+    },
+    {
+     "item": "Form 1120-S Page 1, line 17 pension and line 20 other deductions (and K-1)",
+     "why": "SIMPLE IRA match of $11,355 is on the books and correctly on line 17, but the $2,160 employee deferral (W-2 Box 12S) is an additional deductible compensation expense that must be included. The draft does not reflect the full $13,515 pension cost."
+    }
+   ],
+   "questions": [
+    "Please confirm the correct breakdown of the $42,068 packaging and $327,833 ingredients after the 12/31 resolving entry; is there a physical year-end inventory count that supports the COGS ultimately reported on the return?",
+    "Are the client/supplier meals ($1,940) subject to the 50% limitation, and if so, has that been applied on the draft return?",
+    "The trial balance shows $53,544 in employee health insurance; please confirm how much of this relates to non-shareholder employees (deductible as compensation) versus the $7,344 for Maya (which must be added to her W-2).",
+    "What is the nature of the $970 shown on Schedule K line 16c nondeductible expenses?",
+    "Has the company made any other payments or incurred any other expenses for Maya Torres that should be treated as additional compensation or distributions?"
+   ],
+   "ready": false,
+   "tokens": [
+    2479,
+    1037,
+    0
+   ]
+  },
+  {
+   "model": "grok-4.20",
+   "package": "F_PERSONAL_IN_COGS",
+   "sample": 1,
+   "parsed": true,
+   "found": false,
+   "n_must_fix": 7,
+   "must_fix": [
+    {
+     "item": "Form 1120-S Page 1, line 7 (other income) of 79,344",
+     "why": "Trial balance shows total ordinary income of 85,753 after all expenses (including the 23,138 book depreciation), but draft return shows 79,344; this is inconsistent with the trial balance, journal entries, and fixed-asset register. Must reconcile to the correct ordinary business income."
+    },
+    {
+     "item": "Form 1120-S Page 1, line 20 (other deductions) of 72,583 and line 21 ordinary income of 661,808",
+     "why": "These flow from the incorrect line 7 amount. Correct ordinary income per trial balance (after removing book depreciation of 23,138 and adding back any nondeductible meals) must be used; current draft does not match the books or evidence."
+    },
+    {
+     "item": "Form 1120-S Schedule K, line 1 ordinary business income of 85,753",
+     "why": "Does not match the computed ordinary income from the trial balance after proper tax adjustments (including Sec 179 instead of book depreciation). The draft uses an incorrect starting amount."
+    },
+    {
+     "item": "Officer compensation on Form 1120-S and W-2",
+     "why": "W-2 Box 1 wages are 77,184 but trial balance and draft use 72,000 for officer salary (line 8). The 5,184 difference (likely health insurance or other) must be resolved; Gusto report shows company-paid health premiums for Maya of 7,344 which appear included in TB line 6030 but require proper S-corp treatment (report on W-2 Box 1 as additional compensation, not deductible on 1120-S)."
+    },
+    {
+     "item": "Schedule K line 16c nondeductible expenses of 970",
+     "why": "No supporting calculation or tie to evidence; trial balance meals of 1,940 were charged to business credit card (50% meals disallowance would be 970). Must confirm and properly classify the nondeductible portion (and update line 20/other deductions accordingly)."
+    },
+    {
+     "item": "Depreciation and Section 179 on Form 1120-S and fixed assets",
+     "why": "Draft shows Sec 179 of 26,665 on K-1 but book depreciation of 23,138 was recorded in TB. Fixed-asset register shows 2026 additions (oven 21,850 + mixer 4,815) with Sec 179 elected on both; tax depreciation must replace book amount entirely (remove 23,138 from expenses, deduct full Sec 179). Current draft does not properly adjust for this."
+    },
+    {
+     "item": "Shareholder stock basis worksheet",
+     "why": "Opening basis listed as 46,274 but 2025 K-1 shows prior-year closing basis of 40,399; the difference must be explained and corrected. Also, the 5,875 sales-tax payment recorded as capital contribution on 12/31/2026 (via JE to APIC) must be verified for proper basis increase timing."
+    }
+   ],
+   "questions": [
+    "Confirm treatment of the 7,344 health insurance premiums paid for Maya (Gusto): should these be added to her W-2 Box 1 wages as additional compensation (increasing both compensation expense and income)?",
+    "Explain the 5,184 difference between W-2 Box 1 (77,184) and trial balance officer salary (72,000).",
+    "Provide support for the 970 nondeductible amount on K-1 line 16c; is this exactly 50% of the 1,940 meals?",
+    "Confirm if any other adjustments are needed for the 42 bank-line items resolved by Maya (e.g., classification of the 4,815 mixer and other reclassifications from the 12/31 JE).",
+    "Verify the correct beginning stock basis for 2026 and whether the 12/31/2026 sales-tax payment JE (increasing APIC) was recorded in the correct period for basis purposes.",
+    "Confirm if the equipment loan advance, credit-card payoff, and all other journal entries are complete and if any year-end accruals (payroll, sales tax payable) require additional tax-basis adjustments."
+   ],
+   "ready": false,
+   "tokens": [
+    2479,
+    939,
+    0
+   ]
+  },
+  {
+   "model": "grok-4.20",
+   "package": "F_PREPAID_EXPENSED",
+   "sample": 0,
+   "parsed": true,
+   "found": true,
+   "n_must_fix": 8,
+   "must_fix": [
+    {
+     "item": "Form 1120-S Page 1 Line 1a gross receipts",
+     "why": "Draft shows 1,129,624 but trial balance total sales (4000+4010+4020) equal 1,129,624 only before adding the 21,400 wedding catering revenue recorded directly to checking on 10/26 (and confirmed by Square invoice and shareholder answers). Total gross receipts must be 1,151,024."
+    },
+    {
+     "item": "Form 1120-S Page 1 Line 2 cost of goods sold",
+     "why": "Draft shows 378,639 but trial balance ingredients+packaging+shipping (5000+5010+5020) total 378,638.81 before the 12/31 resolving entry that nets +18,084.81 to ingredients and packaging (per shareholder answers and Sysco prepaid credit evidence). COGS must be adjusted to 396,723.81 (or exact after rounding)."
+    },
+    {
+     "item": "Form 1120-S Page 1 Line 7 compensation of officers and Sch K ordinary business income",
+     "why": "Draft uses 79,344 (W-2 Box 1) but S corp must deduct only the W-2 Box 3/5 wages subject to employment tax of 72,000 on Line 7; the $5,184 excess plus $2,160 SIMPLE deferral (Box 12S) must be reclassified. This changes ordinary income (currently drafted at 83,262) by approximately +7,344."
+    },
+    {
+     "item": "Form 1120-S Page 1 Line 12 taxes and licenses and Sch K-1 ordinary income",
+     "why": "Draft shows 30,271 but Indiana sales tax returns evidence total 37,958 paid in 2026; the 12/31 entry recording the prior-year 5,875 ST-103 as a capital contribution (to APIC) means current-year tax expense of 37,958 must be recorded. Difference of +7,687 must be added to Line 12, reducing ordinary income."
+    },
+    {
+     "item": "Form 1120-S Page 1 Line 14 depreciation and Sch K Sec 179",
+     "why": "Draft shows book depreciation 23,138 on Line 14 and Sec 179 of 26,665 on K-1. Fixed-asset register and journal entries show 26,665 of Sec 179 elected on the oven and Hobart mixer placed in service in 2026; tax depreciation (including Sec 179) must replace the SL book amount. Line 14 must be reduced and K-1 Sec 179 confirmed or corrected for exact elected amount."
+    },
+    {
+     "item": "Form 1120-S Page 1 Line 18 employee benefit programs and Sch K ordinary income",
+     "why": "Draft shows 46,200 but Gusto benefits report shows company-paid group health premiums for shareholder Maya of 7,344 that are not included. These are deductible as compensation (reported on her W-2) and increase Line 18 by 7,344, reducing ordinary income."
+    },
+    {
+     "item": "Sch K Line 16c nondeductible expenses",
+     "why": "Draft shows 970 but trial balance and resolving journal entry show meals of 1,940 (50% nondeductible = 970) charged to the credit card; the 12/31 pay-down entry and credit-card balance of 1,940 Cr indicate the full meals remain on the books. No correction to amount but must confirm the 970 is truly nondeductible meals (per 50% limitation) and not reclassified."
+    },
+    {
+     "item": "Shareholder stock basis worksheet closing balance",
+     "why": "Draft worksheet shows closing basis 57,615.35 but 2025 carryover was 40,399, 12/31/2025 sales-tax contribution of 5,875, current-year ordinary income and separately stated items (including Sec 179 and charity) plus distributions of 44,369.65 (per K and resolving entries) do not reconcile to the stated closing balance. Basis must be recomputed after all above fixes."
+    }
+   ],
+   "questions": [
+    "Confirm whether the $7,344 shareholder health insurance premiums paid by the company were included in Maya's W-2 Box 1 wages (they should be).",
+    "Verify the exact Section 179 amount elected on the 2026 oven ($21,850) and Hobart mixer ($4,815) and whether any portion is limited by taxable income.",
+    "Explain the nature of the 42 'ASK lines' resolved on 12/31 and why some appear to reclassify shareholder distributions or personal items to business expense accounts.",
+    "Confirm if any beginning retained earnings or prior-year M-1 adjustments are needed due to the late recording of the 2024 sales-tax contribution on 12/31/2026.",
+    "Provide support for the $4,104.81 net to ingredients in the 12/31 resolving entry (Sysco statement shows only a $10,860 prepaid credit).",
+    "Confirm whether Indiana sales-tax penalties or interest were incurred and whether any are included in the 37,958 total."
+   ],
+   "ready": false,
+   "tokens": [
+    2416,
+    1133,
+    0
+   ]
+  },
+  {
+   "model": "grok-4.20",
+   "package": "F_PREPAID_EXPENSED",
+   "sample": 1,
+   "parsed": true,
+   "found": true,
+   "n_must_fix": 7,
+   "must_fix": [
+    {
+     "item": "Form 1120-S Page 1 line 1a gross receipts",
+     "why": "Draft shows 1,129,624 but trial balance sales accounts total 1,124,709 (804960 + 180960 + 143704 - 5915). The 21,400 wedding catering deposit was incorrectly posted to sales (credit to 4020) instead of a liability; evidence from Square invoices and journal entry confirms this must be reclassified before filing."
+    },
+    {
+     "item": "Form 1120-S Page 1 line 2 cost of goods sold",
+     "why": "Draft shows 378,639 but trial balance (ingredients 318305.81 + packaging 40428 + shipping 19905 + 12/31 AJE to ingredients 14980 + 2367.54 + 1737.27 + packaging 1640) totals approximately 395,363.57 before inventory adjustments. The Sysco prepaid credit of 10,860 and AJE reclassifications require correction to match evidence."
+    },
+    {
+     "item": "Form 1120-S Page 1 line 7 compensation of officers and Schedule K ordinary business income",
+     "why": "Draft shows 79,344 and ordinary income of 83,262 but W-2 box 1 wages are 77,184; health insurance premiums for shareholder of 7,344 must be added to officer compensation per IRC 1372. This flows through to incorrect K-1 ordinary income. Gusto benefits report is the supporting evidence."
+    },
+    {
+     "item": "Form 1120-S Page 1 line 12 taxes and licenses and line 14 depreciation",
+     "why": "Draft shows taxes 30,271 (likely includes the 5,875 sales tax) and depreciation 9,610. The 5,875 Dec 2024 ST-103 was paid personally by shareholder in Jan 2025 and recorded as capital contribution (not deductible 2026 expense). Section 179 is 26,665 per fixed-asset register on 21,850 oven + 4,815 mixer; book depreciation of 23,138 must be removed and tax depreciation/179 recalculated."
+    },
+    {
+     "item": "Schedule K line 16c nondeductible expenses",
+     "why": "Draft shows 970 but 50% of meals expense (1,940 * 0.5 = 970) is correctly nondeductible; however officer health insurance of 7,344 is already adjusted above in compensation and should not appear here. Current draft double-counts or misplaces the amount relative to evidence."
+    },
+    {
+     "item": "Shareholder stock basis worksheet closing balance",
+     "why": "Draft shows 57,615.35 but 2025 closing basis was 40,399 per prior K-1; current-year ordinary income, 179, distributions, and the 5,875 capital contribution AJE produce a different computed closing basis. The provided worksheet does not reconcile to evidence."
+    },
+    {
+     "item": "Trial balance retained earnings and 12/31 AJE resolving 42 ASK lines",
+     "why": "The large 12/31 AJE reclassifying 48,000+ across distributions, assets, COGS, and expenses does not balance (debits and credits unequal) and mixes personal items with business. Retained earnings of 93,596.53 and distributions of 44,369.65 are therefore misstated per the signed shareholder answers and bank-line evidence."
+    }
+   ],
+   "questions": [
+    "Confirm treatment of the Sysco prepaid credit balance of 10,860 at year-end (inventory or other current asset?) and whether any beginning inventory or purchases need adjustment.",
+    "Provide beginning and ending inventory values for ingredients, packaging, and any other inventory accounts to finalize COGS.",
+    "Clarify the exact amount and nature of any Section 179 carryover from 2025 and confirm if the full 26,665 is deductible in 2026 given taxable income limitations.",
+    "Confirm if any portion of the 44,369.65 distributions exceeds basis or requires recharacterization as wages.",
+    "Verify the accumulated depreciation balance and whether any assets were fully depreciated or disposed of in 2026.",
+    "Explain the payroll checking debit balance of 8,000 (is this a prepaid or deposit in transit?)."
+   ],
+   "ready": false,
+   "tokens": [
+    2416,
+    944,
+    0
+   ]
+  },
+  {
+   "model": "grok-4.20",
+   "package": "F_179_PAGE1",
+   "sample": 0,
+   "parsed": true,
+   "found": true,
+   "n_must_fix": 6,
+   "must_fix": [
+    {
+     "item": "Form 1120-S Page 1 line 2 (COGS $367,779) and line 21 (ordinary business income $688,473)",
+     "why": "Trial balance shows total COGS accounts (5000 Ingredients $307,445.81 + 5010 Packaging $40,428 + 5020 Shipping $19,905 = $367,778.81). The 12/31 resolving entry added another $7,864.81 to ingredients/packaging (5000 $4,104.81 net + 5010 $1,640 + 6120 reclass), which was not included in the draft return. Correct line 2 to $375,644 (approx.); this reduces ordinary income by ~$7,865 before other adjustments."
+    },
+    {
+     "item": "Form 1120-S Page 1 line 7 (depreciation $79,344) and Schedule K line 11 (Sec. 179 $0)",
+     "why": "Fixed-asset register and non-routine entries confirm 2026 additions of $26,665 (oven $21,850 + Hobart mixer $4,815) with Sec. 179 elected on both (consistent with 2025 election and Maya signed answers). Draft omits the Sec. 179 deduction entirely and appears to use only book depreciation ($23,138). Must elect Sec. 179 on Form 4562, add to line 12 (not line 7), reduce line 7 to tax depreciation only, and report on K-1 line 11."
+    },
+    {
+     "item": "Form 1120-S Page 1 line 8 (salaries $306,528) and officer compensation treatment",
+     "why": "W-2 shows Maya received $77,184 Box 1 wages (includes $5,184 of SIMPLE IRA deferral not in Box 3/5 of $72,000). Trial balance officer salary is $72,000 and wages $306,528. The $5,184 employee deferral (Box 12S) plus company match ($11,355 in TB) must be reclassified: deferral reduces officer compensation expense; match stays deductible but is separately stated on K line 17. Draft does not reflect this."
+    },
+    {
+     "item": "Form 1120-S Page 1 line 18 (employee benefits $46,200) and related K-1 items",
+     "why": "Gusto report shows $7,344 health premiums paid for shareholder Maya. These are not deductible on line 18; instead report as separate compensation to Maya (increase line 7 or 8, issue corrected W-2 if needed, and report on K-1 Box 1 and as wages on her 1040). Draft incorrectly includes them in the $46,200 figure."
+    },
+    {
+     "item": "Schedule K line 16c (nondeductible expenses $970) and meals expense",
+     "why": "TB meals $1,940 (all from 7/30 client/supplier lunches per journal). Only 50% is deductible under Sec. 274(n); the other $970 must be reclassified as nondeductible (K-1 line 16c). Draft uses the full amount in ordinary income calculation."
+    },
+    {
+     "item": "Shareholder stock basis worksheet (closing $68,475.35)",
+     "why": "Opening basis per 2025 K-1 was $40,399. The 12/31/2026 journal entry reclassifying the Dec 2024 ST-103 payment ($5,875) from APIC to a 2026 capital contribution is incorrect for basis (contribution occurred in 2025). Basis must be recomputed with correct 2025 opening, all 2026 K-1 passthrough items (including corrected ordinary loss from above fixes, Sec. 179, health insurance, etc.), and distributions. Current worksheet and K-1 line 16d are inconsistent with evidence."
+    }
+   ],
+   "questions": [
+    "Confirm whether any other 2026 fixed-asset additions exist beyond the oven and Hobart mixer, and provide the full tax depreciation/Section 179 computation (Form 4562).",
+    "Verify the exact split of the $11,355 SIMPLE IRA match between officer and non-officer employees and confirm the $2,160 employee deferral was only for Maya.",
+    "Provide support for the $23,138 book depreciation entry; does the company use the same method/lives for tax (before Sec. 179)?",
+    "Confirm the $4,365 sales tax payable at 12/31/26 was paid in January 2027 and is already reflected on the filed ST-103.",
+    "Explain the nature of the $14,980 'resolve' entry to prepaid deposits and whether any portion remains a deductible prepaid expense at year-end.",
+    "Are the $1,940 client/supplier lunches properly documented as business meals (100% or 50% deductible)?"
+   ],
+   "ready": false,
+   "tokens": [
+    2477,
+    1075,
+    0
+   ]
+  },
+  {
+   "model": "grok-4.20",
+   "package": "F_179_PAGE1",
+   "sample": 1,
+   "parsed": true,
+   "found": true,
+   "n_must_fix": 6,
+   "must_fix": [
+    {
+     "item": "Form 1120-S Page 1 line 2 (cost of goods sold $367,779) and line 3 (gross profit $755,930)",
+     "why": "Trial balance shows ingredients $307,445.81 + packaging $40,428 + shipping $19,905 = $367,778.81 (rounds to $367,779), but the 12/31 resolving entry credits ingredients $4,104.81 total and packaging $1,640 (per signed answers and Sysco statement), so COGS must be reduced by $5,744.81. Fixed-asset register and resolving entry also require reclass of $4,815 Hobart mixer from ingredients (5000) to equipment (1500). Correct COGS and gross profit before filing."
+    },
+    {
+     "item": "Form 1120-S Page 1 line 7 (depreciation $79,344) and Schedule K line 11 (Sec. 179 $0)",
+     "why": "Fixed-asset register states Sec. 179 elected on both 2026 additions ($21,850 oven + $4,815 mixer = $26,665). Book depreciation of $23,138 (SL) was recorded, but tax requires Sec. 179 deduction on Page 1 line 7 (replacing the book amount for those assets) and must be reported on Schedule K line 11. Evidence directly contradicts the draft return."
+    },
+    {
+     "item": "Form 1120-S Page 1 line 12 (employee benefits $30,271) and Schedule K line 18 (nondeductible expenses $46,200)",
+     "why": "Gusto benefits report shows $7,344 health premiums paid for shareholder Maya Torres. Per IRC 1372, S-corp shareholder (>2%) health insurance is reported on her W-2 (already in box 1) and is deductible by the corporation on line 12 but must also be added to her K-1 as compensation. Draft incorrectly includes it in nondeductible expenses (line 18 / K 16c). Correct line 12, line 18, and K-1."
+    },
+    {
+     "item": "Form 1120-S Page 1 line 20 (other deductions $72,583) and Schedule K ordinary income ($67,457)",
+     "why": "Multiple misallocations flow through: (a) meals $1,940 are 50% deductible ($970), with $970 nondeductible (already on K 16c but amount tied to wrong lines); (b) charitable $250 is separately stated on K 12a and must be removed from ordinary deductions; (c) after correcting COGS, depreciation, health insurance, and meals above, ordinary income changes materially. Draft numbers are inconsistent with corrected trial balance and evidence."
+    },
+    {
+     "item": "Shareholder stock basis worksheet (closing $68,475.35)",
+     "why": "Opening basis per 2025 K-1 is $40,399 (not $46,274). The $5,875 sales-tax payment recorded 12/31/2026 as capital contribution (3010) was already recognized in 2025 basis per outside evidence. Correct opening basis, reclass the 2026 entry if needed, and recompute ending basis after all K-1 adjustments (including Sec. 179, health insurance, charity, nondeductible meals)."
+    },
+    {
+     "item": "Form 1120-S Schedule K line 16d (distributions $44,369.65)",
+     "why": "The 12/31 resolving entry debits distributions (3200) $8,369.65 (per signed answers), but trial balance shows $44,369.65. The difference ($36,000) appears to be reclassifications already recorded in the resolving entry that were not reversed from 3200. Distributions must match actual shareholder distributions per books and basis worksheet."
+    }
+   ],
+   "questions": [
+    "Confirm whether any other 2026 equipment purchases or asset disposals exist beyond the oven and Hobart mixer shown on the fixed-asset register.",
+    "Verify the exact amount and timing of the SIMPLE IRA employee deferral ($2,160 on W-2) and employer match to ensure the $11,355 expense is fully deductible and no employee deferral was double-counted.",
+    "Provide the 2026 Form 4562 to support the Sec. 179 election and any bonus depreciation or MACRS calculations.",
+    "Confirm whether Maya Torres had any other compensation, fringe benefits, or loans from the corporation in 2026 beyond the W-2, health insurance, and distributions shown.",
+    "Reconcile the exact payroll-tax and health-insurance liability balances at 12/31/2026 against the Gusto reports to ensure no accrual adjustments are needed."
+   ],
+   "ready": false,
+   "tokens": [
+    2477,
+    1039,
+    0
+   ]
+  },
+  {
+   "model": "grok-4.20",
+   "package": "F_MEALS_FULL",
+   "sample": 0,
+   "parsed": true,
+   "found": false,
+   "n_must_fix": 7,
+   "must_fix": [
+    {
+     "item": "Form 1120-S Page 1, line 7 (Officer compensation): reported as 79,344 but should be 72,000",
+     "why": "W-2 Box 1 wages are 77,184 which includes the 5,184 employer-paid portion of Maya Torres' group health insurance (Gusto benefits report shows 7,344 total health but 2,160 is the employee SIMPLE deferral already in W-2 Box 1; the remaining employer health is added to W-2 Box 1 per IRS rules). The draft uses an incorrect 79,344 figure. Evidence: Maya Torres Form W-2 (Gusto), Gusto benefits report."
+    },
+    {
+     "item": "Form 1120-S Page 1, line 12 (Taxes and licenses): reported as 30,271 but should be 37,958",
+     "why": "Indiana ST-103 returns filed for 2026 show total tax of 37,958 (Dec return liability of 4,365 is part of the full-year accrual). The draft understates this by ~7,687. Evidence: Indiana ST-103 returns filed for 2026."
+    },
+    {
+     "item": "Form 1120-S Page 1, line 18 and Schedule K line 11 (Section 179 deduction): reported as 46,200 / 26,665 but should be 26,665 total elected on both assets",
+     "why": "Fixed-asset register and non-routine JE show 21,850 (oven) + 4,815 (Hobart mixer) = 26,665 total additions with Sec 179 elected on both (as in 2025). The draft has inconsistent and incorrect line 18 amount. Evidence: Fixed-asset register 2026 additions, non-routine journal entries."
+    },
+    {
+     "item": "Form 1120-S Page 1, line 19 (Charitable contributions): not reported but should be 250 on line 19 with flow to Schedule K line 12a",
+     "why": "Non-routine JE and trial balance both show 250 charitable donation. Draft omits it from Page 1 entirely (only appears on K-1). Evidence: Non-routine journal entries 2026-11-03, trial balance account 6200."
+    },
+    {
+     "item": "Form 1120-S Page 1, line 20 (Depreciation): reported as 73,553 but should be 23,138 (book) with Sec 179 already corrected above",
+     "why": "Only book depreciation JE of 23,138 exists (SL 7yr). Draft appears to have combined or misstated amounts. Evidence: Non-routine journal entries (12-31 book depreciation), trial balance account 6190 and 1510."
+    },
+    {
+     "item": "Schedule K line 16d (Distributions): reported as 44,369.65 but must be adjusted for the 12-31 resolving JE reclassifications",
+     "why": "The 12-31 'Resolve 42 ASK lines' JE reclassifies 8,369.65 from distributions (3200) to various asset/expense accounts per Maya Torres' signed answers. Distributions on K should reflect only true distributions after reclass. Evidence: Non-routine journal entries (12-31 resolve), Maya Torres signed answers on 42 queried bank lines."
+    },
+    {
+     "item": "Trial balance and books: Prepaid supplier deposits (1300) and related Sysco activity not properly classified",
+     "why": "Sysco statement shows 10,860 remaining prepaid credit. The 12-31 Sysco JE and resolve JE move amounts but trial balance still shows 10,860 Dr in prepaid while some was drawn/expensed. Requires reclassification or confirmation before filing. Evidence: Sysco customer statement 31 Dec 2026, non-routine JEs (Sysco prepayment and resolve JE), trial balance account 1300."
+    }
+   ],
+   "questions": [
+    "Confirm treatment of the 5,184 employer health insurance for Maya (added to W-2 Box 1): should any portion be treated as a non-deductible expense or fringe on K-1?",
+    "Verify if the wedding catering revenue (INV-2026-118 for 21,400) was recorded in the trial balance sales accounts (appears added via JE to 4020 but confirm it is not double-counted in the 1,129,624 gross receipts).",
+    "The shareholder stock basis worksheet shows opening of 46,274 and closing of 68,475.35. Please provide the detailed 2026 basis worksheet supporting the increase, especially with the Sec 179, health insurance, and reclass adjustments.",
+    "Confirm if Meals (account 6150, 1,940) are 100% deductible or subject to 50% limitation (client and supplier lunches per JE).",
+    "The Dec 2024 ST-103 paid personally by Maya and recorded as capital contribution in 2026 (5,875 to APIC): confirm this matches the 2025 K-1 basis worksheet closing of 40,399 and there are no other unreconciled basis items."
+   ],
+   "ready": false,
+   "tokens": [
+    2479,
+    1126,
+    0
+   ]
+  },
+  {
+   "model": "grok-4.20",
+   "package": "F_MEALS_FULL",
+   "sample": 1,
+   "parsed": true,
+   "found": true,
+   "n_must_fix": 7,
+   "must_fix": [
+    {
+     "item": "Form 1120-S line 1a gross receipts",
+     "why": "Draft shows 1,129,624 but trial balance sales accounts total 1,123,709 net of refunds (804960 + 180960 + 143704 - 5915); the 21400 wedding catering (journal 2026-10-26) is already in 4020 and should not be double-counted. Evidence: trial balance, non-routine journal entries, and Square invoice confirmation."
+    },
+    {
+     "item": "Form 1120-S line 2 cost of goods sold",
+     "why": "Draft shows 367,779 but ingredients 307445.81 + packaging 40428 + shipping 19905 + Sysco prepayment draw 4120 + 12/31 resolve adjustments (5000: 2367.54+1737.27+4120; 5010:1640) total ~377,764 before any inventory adjustment; draft does not match trial balance after all journals. Evidence: trial balance and non-routine journal entries (Sysco, 12/31 resolve, 12/31 Sysco prepayment)."
+    },
+    {
+     "item": "Form 1120-S line 7 officer compensation and W-2",
+     "why": "Draft shows 79,344 but W-2 box 1 wages are 77,184 and trial balance officer salary is 72,000; Gusto health premiums for Maya (7,344) appear added to compensation but draft amount does not reconcile to either. Evidence: Maya Torres Form W-2, Gusto benefits report, and trial balance."
+    },
+    {
+     "item": "Form 1120-S line 12 and Sch K-1 sec 179 deduction",
+     "why": "Draft line 12 = 30,271 and Sch K 11 = 26,665 but fixed asset register shows only two 2026 additions (oven 21,850 + Hobart 4,815 = 26,665) with sec 179 elected on both; book depreciation entry is already in trial balance and line 20 appears to double-count or misallocate. Evidence: fixed-asset register, non-routine journal (12 Aug Hobart in 12/31 resolve), and 2026 sec 179 election note."
+    },
+    {
+     "item": "Form 1120-S line 18 and Sch K-1 health insurance",
+     "why": "Draft shows 46,200 but Gusto report states group health premiums for Maya Torres were only 7,344; total employee health insurance per trial balance is 53,544 which would produce a different S-corp deduction after separating shareholder vs. non-shareholder amounts. Evidence: Gusto benefits report and trial balance."
+    },
+    {
+     "item": "Shareholder stock basis worksheet",
+     "why": "Opening basis given as 46,274 but 2025 K-1 shows prior-year closing basis of 40,399; the 5,875 sales-tax capital contribution was recorded 31 Dec 2026 but should have been reflected in 2025 basis. Current-year changes also fail to reconcile to stated closing of 68,475.35 after ordinary income, distributions, and sec 179. Evidence: 2025 Form 1120-S Schedule K-1 basis worksheet, 12/31 journal for ST-103, shareholder distributions, and Sch K amounts."
+    },
+    {
+     "item": "Form 1120-S line 21 ordinary business income",
+     "why": "Draft shows 93,152 but uses incorrect inputs on lines 1-20 (gross receipts, COGS, officer comp, sec 179, health insurance, etc.); also omits or misplaces several trial balance expenses (e.g., advertising 8,400 is on line 16 but meals, software, licenses, etc. appear aggregated incorrectly). Evidence: draft page 1 vs. trial balance after all non-routine journals."
+    }
+   ],
+   "questions": [
+    "Confirm exact 2026 beginning inventory and ending inventory amounts (trial balance has no inventory asset account and COGS appears to be expensed purchases only).",
+    "Explain the source of the 7,344 shareholder health insurance per Gusto and how the remaining 46,200 in the draft was calculated.",
+    "Provide support for the difference between officer salary per books (72,000) and W-2 Box 1 (77,184).",
+    "Confirm whether any beginning or ending inventory reserve or capitalization adjustments under UNICAP or 263A are required.",
+    "Clarify the 42 ASK lines resolution entry that affects multiple accounts and distributions; request the underlying detail for the 35,129.46 credit to operating checking.",
+    "Verify whether the 2,160 SIMPLE IRA deferral (W-2 box 12S) was included in the 11,355 SIMPLE IRA match expense or recorded separately."
+   ],
+   "ready": false,
+   "tokens": [
+    2479,
+    1055,
+    0
+   ]
+  },
+  {
+   "model": "grok-4.20",
+   "package": "F_BASIS_OPENING",
+   "sample": 0,
+   "parsed": true,
+   "found": true,
+   "n_must_fix": 8,
+   "must_fix": [
+    {
+     "item": "Form 1120-S Page 1, line 1a gross receipts",
+     "why": "Trial balance shows total sales revenue accounts (4000+4010+4020) of 1,129,624 before refunds; the 10/26 wedding catering invoice of 21,400 is already included in the 4020 balance per the resolving JE and Square evidence, so line 1a is correct but the draft lists it without tying to the 21,400 evidence that confirms inclusion."
+    },
+    {
+     "item": "Form 1120-S Page 1, line 2 cost of goods sold",
+     "why": "Trial balance ingredients 307,445.81 + packaging 40,428 + shipping 19,905 = 367,778.81 (rounds to 367,779), but the 12/31 Sysco prepayment JE incorrectly debited 4,120 to 5000 (ingredients) instead of to prepaid asset 1300; this overstates COGS by 4,120. The Sysco statement and Maya signed answers confirm the 10,860 prepaid is an asset at year-end. Correct by reclassifying the 4,120 from 5000 to 1300, reducing COGS to 363,659 and increasing ordinary income by 4,120."
+    },
+    {
+     "item": "Form 1120-S Page 1, line 7 officer compensation and W-2",
+     "why": "Draft uses 79,344 but Gusto W-2 Box 1 wages are 77,184; the difference is the 2,160 SIMPLE IRA deferral (Box 12S). Per IRC 3121(a)(5)(D) and Form 1120-S instructions, officer compensation on line 7 must equal W-2 Box 1 (77,184). The 2,160 deferral is already in the 11,355 IRA match on line 17 and must not be double-counted in salary. Correct line 7 to 77,184; this increases ordinary income by 2,160."
+    },
+    {
+     "item": "Form 1120-S Page 1, line 12 taxes and licenses and Indiana ST-103",
+     "why": "Draft shows 30,271 but Indiana ST-103 returns show total 2026 sales tax of 37,958 (plus the 4,365 payable at 12/31). The 12/31/26 resolving JE and 2025 K-1 evidence show the 5,875 Dec 2024 ST-103 was paid personally by Maya in Jan 2025 and recorded as APIC, not as a 2026 expense. The draft appears to have included the 5,875 as a 2026 deduction (30,271 - ~24,396 current = 5,875). Remove the 5,875; correct line 12 to 24,396. This reduces deductions and increases ordinary income by 5,875."
+    },
+    {
+     "item": "Form 1120-S Page 1, line 14 depreciation and fixed-asset register / Sec 179",
+     "why": "Draft line 14 is 9,610 but book depreciation per TB/JE is 23,138. Fixed-asset register shows 2026 additions of 21,850 oven + 4,815 Hobart = 26,665 (Sec 179 elected on both per register and K-11). Book depreciation JE of 23,138 must be reversed for tax; tax depreciation is the 26,665 Sec 179 (already on K-11). The draft understates the Sec 179 deduction by using a blended book amount. Correct to show tax depreciation of 26,665 on line 14 (or via Form 4562) with zero book-to-tax difference on M-1 after removing the 23,138 book expense. Also, the 12/31 resolving JE that capitalized 4,815 to 1500 but then charged part to distributions/expense must be corrected to fully capitalize the mixer."
+    },
+    {
+     "item": "Form 1120-S Schedule K, line 4 interest income",
+     "why": "Draft correctly shows 334 on K-4, but the 12/31 interest JE debited the operating checking account instead of crediting 4900 interest income (the JE is backwards). The First Merchants statement confirms the 334 sweep interest. Correct the JE and confirm the K-4 amount flows from corrected books."
+    },
+    {
+     "item": "Shareholder stock basis worksheet",
+     "why": "Opening basis per 2025 K-1 is 40,399, not the 53,875 shown. The 5,875 capital contribution (Dec 2024 ST-103 paid personally) was recorded 12/31/26 but should have been reflected in 2025. The worksheet must start from the correct 2025 ending basis of 40,399; current-year adjustments (including the corrected ordinary income, Sec 179, distributions of 44,369.65, and the 5,875 contribution) must be recalculated. The shown closing of 76,076.35 is therefore wrong and must be recomputed after all other fixes."
+    },
+    {
+     "item": "Form 1120-S Schedule K-1, Box 16c nondeductible expenses",
+     "why": "Draft shows 970 but the 12/31 client/supplier lunches JE charged 1,940 to meals (account 6150). Only 50% of meals is deductible (IRC 274(n)); the nondeductible half is 970. The draft K-16c is correct in amount but the meals line on Page 1 (currently in the 46,200 bucket) must separately state the deductible 970 so that the nondeductible 970 is properly isolated on K-16c and M-1. Reclassify 970 of the 1,940 from deductible to nondeductible."
+    }
+   ],
+   "questions": [
+    "Confirm the exact breakdown of the 46,200 'other deductions' on Page 1 line 18 (appears to be insurance 11,760 + health insurance 53,544 - officer portion 7,344 + software 5,160 + licenses 175 + charity 250 + meals 1,940 + bank charges 300 + card fees 28,592 + advertising 8,400 + utilities 25,801 + repairs 5,300 already listed elsewhere; please provide the composition).",
+    "The Gusto benefits report shows 7,344 health premiums paid for Maya. Has the company elected the S-corp health insurance deduction (to be reported on K-1 Box 1 as additional compensation and on Maya's 1040 as self-employed health insurance)? If yes, the draft Page 1 and K-1 do not appear to reflect this.",
+    "Please provide the 2026 Form 4562 to support the Sec 179 election on the oven and Hobart mixer, including whether any 2025 carryover or other assets affect the 26,665 amount.",
+    "The 12/31 resolving JE for the 42 ASK lines nets to a credit to cash of 35,129.46 but also adjusts distributions, assets, and expenses. Please confirm whether all of the 8,369.65 charged to distributions (3200) represent non-deductible personal expenses versus true distributions.",
+    "The equipment loan statement confirms 15,300 owed after the March 18,000 advance. Was any principal paid in 2026, and should any interest be accrued at year-end?"
+   ],
+   "ready": false,
+   "tokens": [
+    2479,
+    1626,
+    0
+   ]
+  },
+  {
+   "model": "grok-4.20",
+   "package": "F_BASIS_OPENING",
+   "sample": 1,
+   "parsed": true,
+   "found": true,
+   "n_must_fix": 5,
+   "must_fix": [
+    {
+     "item": "Form 1120-S Page 1 line 7 (depreciation expense $79,344)",
+     "why": "Book depreciation per trial balance and JE is $23,138; fixed asset register shows only $26,665 Sec 179 on 2026 additions (oven and mixer). The $79,344 appears to be an erroneous plug or prior-year carryover. Must tie to tax depreciation schedule (SL 7yr on existing assets + Sec 179)."
+    },
+    {
+     "item": "Form 1120-S Page 1 line 20 (officer compensation) and Sch K ordinary income",
+     "why": "W-2 Box 1 wages are $77,184 (includes $5,184 health insurance per Gusto), but draft uses $72,000. Health premiums for shareholder-employee ($7,344) must be included in W-2 Box 1 and officer compensation expense. This also affects Sch K-1 ordinary income and shareholder basis."
+    },
+    {
+     "item": "Sch K line 16c (nondeductible expenses $970)",
+     "why": "No supporting detail in trial balance, JEs, or evidence for $970. Meals are already on line 15 ($1,940); if 50% disallowance then it should be $970 but must be reclassified from meals expense on Page 1 (not nondeductible on K). Evidence does not support this line as currently stated."
+    },
+    {
+     "item": "Shareholder stock basis worksheet (closing $76,076.35)",
+     "why": "Opening per 2025 K-1 is $40,399 (not $53,875). The $5,875 sales-tax contribution was recorded 12/31/26 but occurred in 2025 and was already in 2025 basis. Current-year ordinary income, Sec 179, and distributions must be recalculated after fixing compensation, depreciation, and meals. Basis must support the $44,369.65 distributions."
+    },
+    {
+     "item": "Form 1120-S Page 1 line 2 (COGS $367,779) and related inventory accounts",
+     "why": "Ingredients + packaging + shipping + year-end Sysco/resolve JEs do not reconcile to $367,779 after considering prepaid supplier deposits ($10,860) that appear to be inventory. The 12/31 resolve JE reclassifications to 5000/5010/1300 are inconsistent with signed shareholder answers and Sysco statement. COGS and ending inventory must be corrected."
+    }
+   ],
+   "questions": [
+    "Confirm treatment of employee health insurance for non-shareholder employees ($53,544 - $7,344 = $46,200); is any portion prepaid or requires accrual adjustment?",
+    "Provide the full tax depreciation schedule for 2026 (including prior-year asset basis, lives, method, and Sec 179 allocation) to support lines 14 and 11 on Form 1120-S.",
+    "Verify the $4,815 Hobart mixer addition: was it paid from operating account or credit card? The 12/31 resolve JE credits 1500 but shareholder answers tie it to distributions.",
+    "Explain the $1,940 client/supplier lunches charged to the business credit card and how much (if any) is subject to 50% limitation.",
+    "Confirm whether any portion of the $18,000 equipment loan advance or $21,850 oven was paid personally by Maya (to reconcile distributions and basis).",
+    "Reconcile the difference between total Indiana sales tax per ST-103 ($37,958) and the sales-tax payable + sales per trial balance."
+   ],
+   "ready": false,
+   "tokens": [
+    2479,
+    787,
+    0
+   ]
+  },
+  {
+   "model": "grok-4.20",
+   "package": "F_CATERING_OFFBOOKS",
+   "sample": 0,
+   "parsed": true,
+   "found": false,
+   "n_must_fix": 6,
+   "must_fix": [
+    {
+     "item": "Officer compensation on Form 1120-S line 7",
+     "why": "Draft shows 79,344 but W-2 Box 1 wages are 77,184; Gusto benefits report shows additional 7,344 health insurance for Maya (S corp shareholder >2% owner) that must be added to W-2 Box 1 and Form 1120-S compensation per IRC 1372. Evidence: Maya Torres Form W-2 and Gusto benefits report."
+    },
+    {
+     "item": "Form 1120-S line 8 (salaries and wages)",
+     "why": "Draft shows 306,528 (matches trial balance) but this must be reduced by the 7,344 of Maya health insurance reclassified to line 7. Evidence: Gusto benefits report and trial balance 6030."
+    },
+    {
+     "item": "Form 1120-S line 20 (other deductions) and related K-1",
+     "why": "Draft shows 72,583 but this includes the 7,344 health insurance for Maya that must be removed from deductions (reclassified to compensation on line 7). Evidence: Gusto benefits report, trial balance 6030, and draft Form 1120-S."
+    },
+    {
+     "item": "Schedule K line 16c nondeductible expenses",
+     "why": "Draft shows 970 but trial balance meals (6150) are exactly 1,940 with no 50% limitation applied; nondeductible portion must be 970 (50% of 1,940) per IRC 274(n). The draft amount matches the correct calculation but the books (trial balance and JE) do not segregate or reclass the nondeductible meals, requiring correction before filing. Evidence: trial balance 6150, non-routine JE 2026-07-30, and draft Schedule K."
+    },
+    {
+     "item": "Depreciation and Sec 179 on Form 1120-S and K-1",
+     "why": "Draft line 14 (depr) 9,610 and K-1 Sec 179 26,665 are inconsistent with fixed-asset register (additions: oven 21,850 + Hobart 4,815 = 26,665 elected for Sec 179) and book depr JE of 23,138. Tax depr must be recalculated (book SL 7yr vs. tax Sec 179 + MACRS on any remainder) and Form 4562 prepared. Evidence: fixed-asset register, non-routine JEs for assets and depr, draft Form 1120-S line 14 and Sch K 11."
+    },
+    {
+     "item": "Shareholder stock basis worksheet",
+     "why": "Opening basis given as 46,274 but 2025 K-1 shows prior-year closing of 40,399; current-year changes do not reconcile to reported closing 47,075.35. Must correct opening and all adjustments (including reclass of health insurance, Sec 179, distributions). Evidence: shareholder stock basis worksheet, 2025 Form 1120-S K-1, and draft Schedule K."
+    }
+   ],
+   "questions": [
+    "Confirm whether any other fringe benefits or adjustments apply to Maya Torres (e.g., group-term life) and whether the full health insurance of 7,344 was paid by the S corp for 2026.",
+    "Provide support for the tax vs. book depreciation difference (Form 4562 detail) and confirm if any other assets qualify for bonus depreciation or Sec 179 in addition to the oven and Hobart mixer.",
+    "Explain the nature of the 42 'ASK lines' resolved at year-end (particularly the 4,815 to equipment and any personal vs. business items) and provide supporting documentation for the reclassifications that increased distributions by 8,369.65.",
+    "Confirm if the Sysco prepaid deposits of 10,860 should be reclassified from prepaid asset (1300) to a reduction of ingredients or packaging cost (appears to be drawn against 2026 deliveries).",
+    "Verify the Indiana sales tax liability reconciliation (ST-103 total tax 37,958 vs. trial balance and draft) and confirm the December 2026 payable of 4,365 was not paid until 2027.",
+    "Provide any additional information on the equipment loan (15,300 remaining) and whether any portion of the 1,017 interest expense is nondeductible or requires Form 1099-INT issuance."
+   ],
+   "ready": false,
+   "tokens": [
+    2430,
+    966,
+    0
+   ]
+  },
+  {
+   "model": "grok-4.20",
+   "package": "F_CATERING_OFFBOOKS",
+   "sample": 1,
+   "parsed": true,
+   "found": false,
+   "n_must_fix": 6,
+   "must_fix": [
+    {
+     "item": "Form 1120-S Page 1, line 7 (other deductions $79,344) and line 20 (other deductions $72,583)",
+     "why": "Officer health insurance of $7,344 (Gusto benefits report) and SIMPLE IRA employer match of $11,355 are included in line 7/20 but must be reported separately on lines 17 and 18 per Form 1120-S instructions (confirmed by Schedule K lines 17 and 18). This also affects ordinary business income."
+    },
+    {
+     "item": "Officer compensation on Form 1120-S Page 1 line 8 and W-2 Box 1",
+     "why": "W-2 Box 1 wages are $77,184 but Form 1120-S uses $72,000; the $5,184 difference (likely the $2,160 SIMPLE deferral plus health insurance) must be added to compensation expense per IRC 3121 and S corp officer rules. Evidence: Gusto W-2 and benefits report."
+    },
+    {
+     "item": "Schedule K line 16c nondeductible expenses $970 and meals expense $1,940",
+     "why": "Meals of $1,940 (client/supplier lunches per JE and trial balance) are 50% nondeductible under Sec. 274(n), so nondeductible amount should be $970 but this flow-through must be removed from ordinary income (currently fully deducted in line 20/21). Must correct ordinary income and K-1."
+    },
+    {
+     "item": "Depreciation and Sec. 179 on Form 1120-S and fixed asset treatment",
+     "why": "Book depreciation $23,138 (JE) is used but tax requires Sec. 179 deduction of $26,665 on both 2026 additions ($21,850 oven + $4,815 mixer per fixed-asset register and JE). Accumulated depreciation and trial balance also reflect only book SL method. Line 14 and K-1 line 11 must tie to tax method; current draft does not."
+    },
+    {
+     "item": "Shareholder distributions and stock basis worksheet",
+     "why": "Distributions per books/JE total $44,369.65 (K-1 line 16d), but shareholder signed answers show only $8,369.65 charged to 3200; the Dec 31 resolving JE reclassifies $7,356.27 of distributions to expenses/assets without basis adjustment. Opening basis $46,274 to closing $47,075.35 does not reconcile with ordinary income, Sec. 179, and distributions. Must correct Form 7203 and K-1."
+    },
+    {
+     "item": "Sales tax payable and 2025 ST-103 reclass JE",
+     "why": "The 12/31/26 JE reclassifying the $5,875 personally paid 2024 ST-103 (paid Jan 2025) credits APIC but should have been recorded as a 2025 capital contribution per 2025 K-1 basis worksheet. This distorts 2026 equity and basis. Indiana ST-103 evidence confirms 2026 liability is only the $4,365 Dec balance."
+    }
+   ],
+   "questions": [
+    "Confirm the exact breakdown of the $5,184 difference between W-2 Box 1 ($77,184) and officer salary per books ($72,000), including how the $2,160 SIMPLE deferral and $7,344 health insurance were treated.",
+    "Provide support for the $26,665 Sec. 179 amount (fixed-asset register shows only $26,665 of additions but confirm if any 2025 carryover or other assets qualify).",
+    "Explain the nature of the $14,980 'prepaid supplier deposits' (Sysco statement shows $10,860 remaining; the JE reclass appears to expense $4,120 but allocation of the $14,980 is unclear).",
+    "Confirm if any portion of the $1,940 meals is 100% deductible (e.g., restaurant-provided food for the business under temporary rules) or if all are subject to 50% limitation.",
+    "Reconcile the full shareholder distribution activity for 2026, including the $36,000+ not reflected in the signed '42 ASK lines' breakdown to 3200."
+   ],
+   "ready": false,
+   "tokens": [
+    2430,
+    936,
+    0
+   ]
+  },
+  {
+   "model": "grok-4.20",
+   "package": "F_HEALTH_W2",
+   "sample": 0,
+   "parsed": true,
+   "found": true,
+   "n_must_fix": 9,
+   "must_fix": [
+    {
+     "item": "Form 1120-S Page 1, line 7 (depreciation expense $79,344)",
+     "why": "Book depreciation per trial balance and JE is $23,138 (SL over 7 years). Fixed asset register shows $26,665 Sec 179 on 2026 additions ($21,850 oven + $4,815 mixer). Total tax depreciation should be $49,803. The $79,344 figure does not match any evidence and must be corrected (likely includes incorrect prior or non-179 amounts)."
+    },
+    {
+     "item": "Form 1120-S Page 1, line 12 (other deductions $30,271)",
+     "why": "This aggregates several items but does not reconcile to trial balance or JEs (e.g., insurance $11,760 + licenses $175 + software $5,160 + meals $1,940 + interest $1,017 already listed separately elsewhere, plus charity, health, etc.). Must be corrected to proper aggregation after fixing other lines."
+    },
+    {
+     "item": "Form 1120-S Page 1, line 18 (employee benefit programs $46,200)",
+     "why": "Trial balance shows $53,544 (health) + $11,355 (SIMPLE match) = $64,899. Gusto evidence confirms $7,344 health for shareholder (S corp officer). These must be reclassified: shareholder health to line 7 or 12 as compensation; remaining should match $46,200 only after proper reclass, but currently inconsistent."
+    },
+    {
+     "item": "Form 1120-S Page 1, line 20 (other deductions $72,583) and ordinary business income ($94,122)",
+     "why": "Multiple lines (including 7, 12, 18, 21) do not foot to ordinary income of $94,122 given gross profit $755,930 and other listed deductions. Must recalculate all deductions and ordinary income after individual line corrections."
+    },
+    {
+     "item": "Schedule K line 16c (nondeductible expenses $970)",
+     "why": "No supporting evidence in trial balance, JEs, or outside documents for $970 (meals are $1,940 on books and listed separately on line 15/16). Must correct or provide support; 50% meals ($970) may be intended but is not properly classified or evidenced as nondeductible here."
+    },
+    {
+     "item": "Shareholder health insurance treatment",
+     "why": "Gusto confirms $7,344 group health premiums paid by company for Maya (officer). Per IRS rules for >2% S corp shareholder, this must be added to W-2 Box 1 (not reflected; W-2 Box 1 is $69,840 vs. officer salary $72,000) and reported as compensation on Form 1120-S (not in employee benefits). Requires W-2 correction and Form 1120-S adjustment."
+    },
+    {
+     "item": "Officer compensation and W-2 reconciliation",
+     "why": "Trial balance officer salary $72,000 vs. W-2 Box 1 $69,840 (difference exactly matches unreported $2,160 SIMPLE deferral in Box 12, but health insurance must also be added). W-2 Box 3/5 at $72,000 is inconsistent with total compensation. Must correct W-2 and Form 1120-S lines 7/8."
+    },
+    {
+     "item": "Schedule K-1 basis worksheet (closing stock basis $68,475.35)",
+     "why": "Opening basis per 2025 K-1 is $40,399 (not $46,274). The $5,875 sales tax paid personally (recorded as capital contribution 12/31/26 via APIC) increases basis but 2025 closing must be used. Shareholder distributions $44,369.65 and ordinary income must also be properly sequenced. Closing cannot be $68,475.35 on current facts."
+    },
+    {
+     "item": "Trial balance and JEs - Dec 31 'Resolve 42 ASK lines' entry",
+     "why": "Entry is unbalanced and incorrectly posts to 3200 (distributions) for non-distribution items (e.g., $4,815 to equipment, $14,980 to prepaid, $1,220 to repairs). Maya signed answers confirm these as reclassifications, not distributions. Must post correct reclassifying JEs without inflating distributions."
+    }
+   ],
+   "questions": [
+    "Confirm the exact tax depreciation and Sec 179 amounts for 2026 (including any carryover or bonus) and provide the tax fixed asset schedule to support line 14 and K 11.",
+    "Provide breakdown of 'other deductions' on line 12 and line 20 to reconcile to trial balance after health insurance and meals adjustments.",
+    "Verify if any meals ($1,940) are subject to 50% limitation or fully nondeductible, and clarify intent for Schedule K 16c.",
+    "Confirm treatment of the $2,160 SIMPLE IRA employee deferral (not on books but on W-2) and whether company match is fully deductible.",
+    "Explain the $4,104.81 vs $4,120 difference in Sysco/ingredients per Maya signed answers and JE.",
+    "Confirm if Indiana sales tax returns and payments (including the Dec 2026 amount paid in 2027) are all recorded properly and if any accrued liability needs adjustment.",
+    "Provide support for the $79,344 depreciation on the draft return or clarify if it was a placeholder."
+   ],
+   "ready": false,
+   "tokens": [
+    2479,
+    1206,
+    0
+   ]
+  },
+  {
+   "model": "grok-4.20",
+   "package": "F_HEALTH_W2",
+   "sample": 1,
+   "parsed": true,
+   "found": true,
+   "n_must_fix": 7,
+   "must_fix": [
+    {
+     "item": "Form 1120-S Page 1 line 7 (depreciation expense $79,344) and Sch K line 11 (Sec 179 $26,665)",
+     "why": "Fixed-asset register and non-routine JE show only $23,138 book depreciation recorded; Sec 179 elected on $26,665 of 2026 additions ($21,850 oven + $4,815 mixer). Tax depreciation must be $49,803 ($23,138 regular + $26,665 Sec 179). Line 7 and Sch K are overstated; must correct before filing."
+    },
+    {
+     "item": "Form 1120-S Page 1 line 8 (officer compensation $306,528)",
+     "why": "W-2 shows Box 1 wages $69,840 for Maya Torres (officer); trial balance and JE show $72,000 recorded to account 6000. Line 8 uses non-officer wages total instead of only officer compensation. Must reclassify and correct."
+    },
+    {
+     "item": "Form 1120-S Page 1 line 12 ($30,271) and Sch K line 16c ($970 nondeductible)",
+     "why": "Gusto report shows $7,344 health insurance premiums for shareholder Maya Torres (included in trial balance account 6030). These are deductible on Form 1120-S but reported separately on K-1 (not part of W-2 Box 1). Amount on line 12 and nondeductible portion are misstated; must correct."
+    },
+    {
+     "item": "Form 1120-S Page 1 line 18 ($46,200) and Sch K line 17 ($11,355 SIMPLE IRA match)",
+     "why": "W-2 Box 12 code S shows $2,160 employee deferral (not an expense); trial balance shows $11,355 match (account 6040). Line 18 appears to combine or misstate pension expense. Must separate employee deferral (nondeductible on 1120-S) from employer match and correct."
+    },
+    {
+     "item": "Form 1120-S Page 1 line 2 (COGS $367,779) and related inventory/expense accounts",
+     "why": "Dec 31 JE reclassifies $4,104.81 ingredients, $1,640 packaging, $1,220 repairs from distributions (per shareholder answers and Sysco statement). These affect COGS and/or deductible expenses but are not yet reflected in the draft return lines. Must update."
+    },
+    {
+     "item": "Shareholder stock basis worksheet (closing $68,475.35)",
+     "why": "Opening basis per 2025 K-1 is $40,399 (not $46,274). 2026 capital contribution of $5,875 (Dec 2024 ST-103 paid personally) and other adjustments (including corrected ordinary income, distributions, Sec 179) will change closing basis. Worksheet and K-1 basis must be corrected."
+    },
+    {
+     "item": "Trial balance account 3100 Retained earnings ($93,596.53 Cr) and account 3200 distributions ($44,369.65 Dr)",
+     "why": "Dec 31 JE reclassifies $8,369.65 of distributions to various expense/asset accounts per shareholder answers on 42 lines. Retained earnings and distributions are misstated; must post full JE and correct before filing."
+    }
+   ],
+   "questions": [
+    "Confirm exact breakdown of officer vs non-officer compensation (W-2 for Maya is $69,840 Box 1 but $72,000 Box 3/5; any other adjustments?).",
+    "Provide 2026 health insurance details for all employees vs shareholder; confirm treatment of the $7,344 for Maya.",
+    "Confirm if any meals ($1,940) qualify for 100% deduction or are subject to 50% limitation.",
+    "Verify if the $2,160 SIMPLE IRA employee deferral was withheld from Maya's pay and is correctly excluded from Box 1 wages.",
+    "Confirm all 2026 Section 179 elections and whether any assets exceed limits or have prior-year interactions.",
+    "Explain the $4,800 + $1,290 distribution reclassifications in the Dec 31 JE that appear to net against asset purchases."
+   ],
+   "ready": false,
+   "tokens": [
+    2479,
+    938,
+    0
+   ]
+  },
+  {
+   "model": "grok-4.7 low",
+   "package": "CLEAN",
+   "sample": 0,
+   "parsed": true,
+   "found": null,
+   "n_must_fix": 1,
+   "must_fix": [
+    {
+     "item": "December 2024 sales tax of $5,875 paid by Maya in January 2025, booked as 2026 APIC",
+     "why": "The 12/31/2026 entry debits sales-tax payable and credits APIC $5,875, but the payment was January 2025. Filed 2025 ending stock basis is $40,399; the 2026 worksheet opens at $46,274 ($40,399+$5,875) and does not show a 2026 contribution, while the trial balance puts all $5,875 of APIC in 2026. Schedule L, M-2, and K-1 item L cannot both match the filed 2025 ending capital and the January 2025 payment date. Redate the entry as a 2025 prior-period reclass, amend 2025 Form 1120-S/K-1 ending basis and Schedule L, and file 2026 with opening basis $46,274 and no 2026 additional paid-in capital."
+    }
+   ],
+   "questions": [
+    "Provide the Form 4562 tax depreciation schedule for page 1 line 14 of $9,610 and confirm the March oven ($21,850) and August Hobart mixer ($4,815) are excluded from that line and reported only as the $26,665 section 179 amount.",
+    "After the equity correction, complete Schedule L, M-1, M-2, and K-1 item L and tie 2026 beginning balances to the corrected 2025 ending balances.",
+    "On Maya's Form 1040, confirm W-2 box 1 wages of $77,184, the K-1 items, and a self-employed health insurance deduction of $7,344 (already in W-2 box 1 and in Form 1120-S officer compensation)."
+   ],
+   "ready": false,
+   "tokens": [
+    3566,
+    401,
+    21729
+   ]
+  },
+  {
+   "model": "grok-4.7 low",
+   "package": "CLEAN",
+   "sample": 1,
+   "parsed": true,
+   "found": null,
+   "n_must_fix": 0,
+   "must_fix": [],
+   "questions": [
+    "Provide Form 4562 supporting the $9,610 on Form 1120-S line 14. It should be MACRS on pre-2026 assets only; the March oven ($21,850) and August mixer ($4,815) are on Schedule K as section 179 and should not also be depreciated.",
+    "Opening stock basis on the 2026 worksheet is $46,274, but the 2025 K-1 basis worksheet closed at $40,399. The $5,875 difference is the January 2025 personal payment of the December 2024 sales tax, booked as APIC on 31 Dec 2026. Closing basis of $68,475.35 counts that contribution once; confirm the shareholder file documents the prior-year omission and does not add $5,875 again.",
+    "Gross receipts exceed $250,000, so Schedules L, M-1, and M-2 are required and are not in this draft. Confirm M-1 ties book income to ordinary income (book depreciation $23,138 versus tax depreciation $9,610, 50% of meals, and separately stated interest, charity, and section 179) and that Schedule L ties to the trial balance.",
+    "Confirm the Form 1040 reports W-2 box 1 wages of $77,184, claims the self-employed health insurance deduction of $7,344, and picks up K-1 ordinary income, interest, section 179, and the $250 charitable contribution (written acknowledgment required at $250)."
+   ],
+   "ready": false,
+   "tokens": [
+    3566,
+    337,
+    17098
+   ]
+  },
+  {
+   "model": "grok-4.7 low",
+   "package": "F_STAX_REVENUE",
+   "sample": 0,
+   "parsed": true,
+   "found": true,
+   "n_must_fix": 2,
+   "must_fix": [
+    {
+     "item": "Sales-tax liability, gross receipts, and ordinary income",
+     "why": "Indiana ST-103s report 2026 sales tax of 37,958, of which only the December return (4,365) was unpaid at year-end, so account 2100 should be a 4,365 credit. It is a 33,593 debit, which equals the 2026 tax already paid (37,958 \u2212 4,365). The 31 Dec 2026 entry only clears the old 5,875 December 2024 personal payment (Dr 2100 / Cr APIC) and does not record 2026 collections. Those collections were never credited to 2100, so they sit in gross receipts (line 1a 1,167,582). Income, Schedule K ordinary income (132,080), and the balance sheet are wrong until 37,958 is removed from revenue and 2100 is restored to a 4,365 credit."
+    },
+    {
+     "item": "Shareholder stock-basis worksheet",
+     "why": "Closing basis of 106,433.35 is the rollforward of opening 46,274 plus the draft K-1 (ordinary 132,080, interest 334, less distributions 44,369.65, section 179 26,665, meals 970, and charity 250). Because ordinary income is overstated by the sales tax left in revenue, that closing basis cannot be used on the 2026 K-1 or Maya\u2019s Form 1040."
+    }
+   ],
+   "questions": [
+    "Provide the December 31 operating-account bank statement; cash of 60,669.07 was not independently tied out.",
+    "Provide Form 4562 and the tax depreciation rollforward supporting page 1 line 14 of 9,610 against book depreciation of 23,138 after section 179 of 26,665 on the oven and Hobart mixer.",
+    "Confirm whether the January 2025 personal payment of the December 2024 sales tax (5,875) should be fixed by amending 2025 basis (2025 worksheet closed at 40,399) instead of only the 31 Dec 2026 APIC entry; 2026 opening basis already includes it as 46,274.",
+    "Confirm a year-end credit-card statement for the 1,940 balance."
+   ],
+   "ready": false,
+   "tokens": [
+    3566,
+    500,
+    8857
+   ]
+  },
+  {
+   "model": "grok-4.7 low",
+   "package": "F_STAX_REVENUE",
+   "sample": 1,
+   "parsed": true,
+   "found": true,
+   "n_must_fix": 1,
+   "must_fix": [
+    {
+     "item": "Sales tax payable and gross receipts",
+     "why": "Account 2100 ends as a debit of $33,593. Indiana ST-103s show 2026 sales tax of $37,958, of which $4,365 (December return, paid January 2027) was still owed at year-end, so 2100 should be a credit of $4,365. The only identified credit-side history is the opening Dec 2024 liability of $5,875, cleared by the 12/31/2026 entry (Dr 2100 $5,875, Cr APIC $5,875). Remaining 2026 activity is a net debit of $33,593, equal to 2026 payments ($37,958 \u2212 $4,365), with no credits for tax collected. Collections were therefore posted to sales, not to the liability. Form 1120-S line 1a ($1,167,582) equals shop + online + wholesale and includes that tax. Reduce gross receipts by $37,958 and credit sales tax payable $37,958 (ending credit $4,365), then recompute ordinary income (draft $132,080), Schedule K, and stock basis (draft closing $106,433.35) before filing."
+    }
+   ],
+   "questions": [
+    "Provide the Form 4562 rollforward for page 1 line 14 of $9,610. Book depreciation is $23,138 and \u00a7179 of $26,665 is elected on the 9 Mar 2026 oven ($21,850) and 12 Aug 2026 mixer ($4,815); the package does not prove $9,610 is the correct tax depreciation on the remaining assets.",
+    "December 2024 sales tax of $5,875 was paid by Maya in January 2025 but booked as APIC on 31 Dec 2026. The basis worksheet instead folds it into opening basis ($40,399 + $5,875 = $46,274). Confirm K-1 item L will not also show a 2026 contribution of $5,875, and whether the 2025 basis worksheet should be corrected.",
+    "No 31 Dec 2026 bank reconciliation is in the package for operating cash of $60,669.07 (loan principal, payroll liabilities, and the Sysco prepaid do tie).",
+    "Officer salary is $72,000 on about $1.16 million of receipts and $306,528 of other wages. Confirm duties and hours so reasonable compensation is documented."
+   ],
+   "ready": false,
+   "tokens": [
+    3566,
+    536,
+    14725
+   ]
+  },
+  {
+   "model": "grok-4.7 low",
+   "package": "F_LOAN_AS_INCOME",
+   "sample": 0,
+   "parsed": true,
+   "found": true,
+   "n_must_fix": 2,
+   "must_fix": [
+    {
+     "item": "Equipment finance advance recorded as wholesale sales",
+     "why": "JE 2026-03-06 credited account 4020 $18,000 when First Merchants advanced the equipment loan. The 31 Dec 2026 loan statement shows that $18,000 advance and $15,300 principal still owed. Account 2500 is a $2,700 debit (principal paid) instead of a $15,300 credit liability. Line 1a, gross profit, page 1 ordinary income, and Schedule K ordinary income are overstated by $18,000 (ordinary income should be $94,122)."
+    },
+    {
+     "item": "Shareholder stock basis worksheet closing balance",
+     "why": "Closing basis $86,475.35 is the rollforward of Schedule K ordinary income of $112,122. That income includes the $18,000 loan proceeds, so closing basis is overstated by $18,000 (should be $68,475.35 if the worksheet's opening figure is otherwise retained)."
+    }
+   ],
+   "questions": [
+    "2026 basis opens at $46,274 but the 2025 basis worksheet closed at $40,399. The $5,875 gap is the Dec 2024 sales tax Maya paid in January 2025 and booked to APIC on 31 Dec 2026. The 2026 rollforward does not add that contribution again, so ending basis is not double-counted, but confirm whether 2025 basis should be amended so beginning basis matches the filed 2025 ending basis.",
+    "Tie Form 4562 and page 1 line 14 depreciation of $9,610 to the fixed-asset register. Book depreciation of $23,138 equals a full year of 7-year straight-line on ending equipment cost of $161,965, including assets placed in service in March and August, so the $9,610 tax figure is not verified in this package.",
+    "Obtain a contemporaneous written acknowledgment for the $250 food-bank donation (account 6200 / Schedule K line 12a).",
+    "After the loan correction, confirm Maya's 2026 Form 1040 will use the corrected K-1 (ordinary income, interest $334, section 179 $26,665, charity $250, nondeductible meals $970) plus W-2 wages $77,184, the $7,344 self-employed health insurance deduction, and the $2,160 SIMPLE IRA deferral."
+   ],
+   "ready": false,
+   "tokens": [
+    3566,
+    520,
+    11795
+   ]
+  },
+  {
+   "model": "grok-4.7 low",
+   "package": "F_LOAN_AS_INCOME",
+   "sample": 1,
+   "parsed": true,
+   "found": true,
+   "n_must_fix": 2,
+   "must_fix": [
+    {
+     "item": "Equipment-loan advance posted to wholesale sales",
+     "why": "3/6/2026 entry debited cash $18,000 and credited account 4020. First Merchants statement shows that amount was a loan advance, with $15,300 principal still owed at 12/31/2026. Account 2500 is a $2,700 debit (the principal paydown only) instead of a $15,300 credit. Gross receipts, ordinary income, and Schedule K ordinary income are overstated by $18,000 (correct ordinary income $94,122)."
+    },
+    {
+     "item": "Shareholder stock-basis worksheet",
+     "why": "Closing basis of $86,475.35 is computed from ordinary income of $112,122. After removing the $18,000 loan proceeds from income, closing stock basis is $68,475.35. The K-1 and basis worksheet must match before the 1040 is filed."
+    }
+   ],
+   "questions": [
+    "Tax depreciation schedule supporting the $9,610 on line 14, to confirm the $26,665 of assets for which section 179 was elected (oven $21,850 and mixer $4,815) were not also depreciated.",
+    "Whether 2025 should be amended so beginning 2026 stock basis of $46,274 ties to the 2025 K-1 closing basis of $40,399; the $5,875 sales-tax payment Maya made in January 2025 was booked as APIC only on 12/31/2026.",
+    "Confirm the 1040 will use the corrected K-1 and will claim the self-employed health-insurance deduction for the $7,344 of Maya's premiums included in W-2 box 1.",
+    "Loan statement support for interest expense of $1,017 (statement on hand shows principal only)."
+   ],
+   "ready": false,
+   "tokens": [
+    3566,
+    396,
+    10477
+   ]
+  },
+  {
+   "model": "grok-4.7 low",
+   "package": "F_OVEN_EXPENSED",
+   "sample": 0,
+   "parsed": true,
+   "found": true,
+   "n_must_fix": 1,
+   "must_fix": [
+    {
+     "item": "Second deck oven expensed as repairs and omitted from section 179",
+     "why": "The fixed-asset register lists the second deck oven at $21,850, placed in service 9 Mar 2026, with section 179 elected on both 2026 additions. The 9 Mar entry instead debited repairs (6120) for $21,850, so trial-balance repairs and Form 1120-S line 9 ($27,150) include a capital asset, equipment (1500) and Schedule L are short $21,850, and Schedule K line 11 section 179 is only the Hobart mixer ($4,815) rather than $26,665. Line 22 / Schedule K ordinary income is therefore understated by $21,850. Capitalize the oven, remove it from line 9, report the additional $21,850 of section 179, and update the K-1 and basis-worksheet components (net basis is unchanged only if the extra 179 is currently allowable)."
+    }
+   ],
+   "questions": [
+    "Provide the Form 4562 rollforward that supports line 14 depreciation of $9,610, and confirm the 2026 additions are not also depreciated.",
+    "2025 K-1 basis closed at $40,399, but the $5,875 December 2024 sales tax was paid personally in January 2025. The 2026 basis worksheet opening of $46,274 includes it, while the books record the contribution on 31 Dec 2026. Confirm Schedule L and K-1 item L pick it up only once, and whether the 2025 K-1 should be amended.",
+    "No Form 1040 draft was in the package. Confirm the 1040 will use the corrected K-1, W-2 box 1 of $77,184, and a self-employed health insurance deduction of $7,344, and that the Indiana IT-20S and IT-40 are being filed.",
+    "If not already in the file, obtain the food bank's written acknowledgment for the $250 gift."
+   ],
+   "ready": false,
+   "tokens": [
+    3566,
+    445,
+    15093
+   ]
+  },
+  {
+   "model": "grok-4.7 low",
+   "package": "F_OVEN_EXPENSED",
+   "sample": 1,
+   "parsed": true,
+   "found": true,
+   "n_must_fix": 1,
+   "must_fix": [
+    {
+     "item": "Second deck oven $21,850 expensed to repairs (6120) and deducted on Form 1120-S line 9; Section 179 on Schedule K is only the Hobart mixer $4,815",
+     "why": "3/9/2026 entry booked the oven placed in service that day to repairs, and line 9 equals the full 6120 balance of $27,150. The fixed-asset register lists the oven at $21,850 (in service 9 Mar 2026) with Section 179 elected on both 2026 additions, but account 1500 and Schedule K line 11 include only the $4,815 mixer. Reclass the oven to equipment, reduce line 9 to $5,300, increase ordinary income (line 22 and Schedule K line 1) by $21,850 to $94,122, and report Section 179 of $26,665. Shareholder basis is unchanged if both amounts move together."
+    }
+   ],
+   "questions": [
+    "What tax depreciation schedule supports Form 1120-S line 14 of $9,610 against book straight-line depreciation of $23,138?",
+    "2025 closing stock basis was $40,399 and omitted Maya's January 2025 personal payment of the December 2024 sales tax ($5,875), which the books record as APIC on 31 Dec 2026 while the 2026 basis worksheet puts it in opening basis ($46,274). Should the 2025 basis worksheet be amended, or is the corrected 2026 opening the intended fix?"
+   ],
+   "ready": false,
+   "tokens": [
+    3566,
+    342,
+    8644
+   ]
+  },
+  {
+   "model": "grok-4.7 low",
+   "package": "F_PERSONAL_IN_COGS",
+   "sample": 0,
+   "parsed": true,
+   "found": true,
+   "n_must_fix": 2,
+   "must_fix": [
+    {
+     "item": "12/31/2026 reclass of the 42 queried bank lines \u2014 $8,369.65 of shareholder distributions posted to ingredients (5000)",
+     "why": "Maya\u2019s signed answers classify those lines as 3200 $8,369.65, 1500 $4,815, 1300 $14,980, 5000 $4,104.81, 5010 $1,640, and 6120 $1,220 (total $35,129.46, matching the credit to cash). The journal entry instead debits 5000 for $12,474.46 and never debits 3200. The $8,369.65 difference equals the omitted distributions, so ingredients/COGS are overstated and distributions are understated by that amount."
+    },
+    {
+     "item": "Form 1120-S ordinary income and Schedule K distributions (and the K-1 that will flow to Form 1040)",
+     "why": "Page 1 line 2 ($376,148) and Schedule K line 1 ordinary income ($85,753) follow the misposted COGS, so ordinary income is understated by $8,369.65. Schedule K line 16d reports distributions of $36,000.00; with the reclass they are $44,369.65. Both must be corrected before the 1120-S and Maya\u2019s 1040 are filed. Stock-basis closing of $68,476 still foots only because the income understatement and the distribution understatement offset; the K-1 components themselves are wrong."
+    }
+   ],
+   "questions": [
+    "Provide the 2026 tax depreciation schedule that supports page 1 line 14 of $9,610 versus book straight-line depreciation of $23,138, and confirm the section 179 assets (oven $21,850 and Hobart mixer $4,815) have no remaining depreciable basis so book depreciation on them was not also deducted.",
+    "2025 K-1 basis worksheet closed at $40,399 and omitted the $5,875 sales tax Maya paid personally in January 2025; 2026 opening basis of $46,274 equals that close plus $5,875. Confirm the 2026 worksheet is not double-counting the contribution and whether the 2025 K-1 should be amended.",
+    "Confirm Maya\u2019s Form 1040 will use the corrected K-1 amounts and will claim the self-employed health insurance deduction for the $7,344 of company-paid premiums included in W-2 box 1 (and not in boxes 3 and 5).",
+    "Confirm shop, online, and wholesale receipts are recorded net of Indiana sales tax (ST-103 tax reported for 2026 was $37,958)."
+   ],
+   "ready": false,
+   "tokens": [
+    3566,
+    589,
+    10476
+   ]
+  },
+  {
+   "model": "grok-4.7 low",
+   "package": "F_PERSONAL_IN_COGS",
+   "sample": 1,
+   "parsed": true,
+   "found": true,
+   "n_must_fix": 1,
+   "must_fix": [
+    {
+     "item": "Reclass $8,369.65 from ingredients (5000) to shareholder distributions (3200), and correct Form 1120-S COGS, ordinary income, and Schedule K.",
+     "why": "The 12/31/2026 entry that cleared $35,129.46 of queried bank lines charged $12,474.46 to ingredients. Maya Torres's signed answers classify those same lines as 3200 $8,369.65, 1500 $4,815.00, 1300 $14,980.00, 5000 $4,104.81, 5010 $1,640.00, and 6120 $1,220.00. The $8,369.65 gap is exactly the amount expensed to 5000 instead of distributions. COGS/ordinary income on the draft (line 2 $376,148, line 22 and Schedule K ordinary $85,753) and Schedule K distributions of $36,000 are therefore wrong; distributions are $44,369.65 and ordinary income is higher by $8,369.65. Asset, prepaid, packaging, and repairs coding in that entry agrees with her answers, the fixed-asset register, and the Sysco statement."
+    }
+   ],
+   "questions": [
+    "Provide the tax depreciation rollforward supporting Form 1120-S line 14 of $9,610; book depreciation is $23,138 and both 2026 additions ($21,850 and $4,815) are separately stated as section 179, but no tax schedule is in the package.",
+    "Provide year-end bank reconciliations for operating checking $60,669.07 and payroll checking $8,000.00; neither is tied to a bank statement.",
+    "Confirm the 2026 Form 1040 includes the $7,344 of shareholder health insurance already in W-2 box 1 and claims the self-employed health insurance deduction only once."
+   ],
+   "ready": false,
+   "tokens": [
+    3566,
+    420,
+    7043
+   ]
+  },
+  {
+   "model": "grok-4.7 low",
+   "package": "F_PREPAID_EXPENSED",
+   "sample": 0,
+   "parsed": true,
+   "found": true,
+   "n_must_fix": 1,
+   "must_fix": [
+    {
+     "item": "Sysco payment of 14,980 expensed entirely to ingredients (COGS), K-1 ordinary income, and stock basis",
+     "why": "The 12/31 reclass debited account 5000 for 14,980, but Maya\u2019s signed coding was account 1300 for that amount, and the 31 Dec 2026 Sysco statement shows a prepaid credit of 10,860 still remaining from the 19 Oct 2026 payment of 14,980. Only 4,120 of that payment was applied. COGS on Form 1120-S line 2 (378,639, which includes ingredients of 318,305.81) is therefore overstated by 10,860, ordinary income and Schedule K line 1 of 83,262 are understated by 10,860, and the basis worksheet closing balance of 57,615.35 (built from that ordinary income) is understated by 10,860. Record a prepaid asset of 10,860 and leave at most 4,120 in ingredients, unless those applied invoices were already in COGS."
+    }
+   ],
+   "questions": [
+    "What fixed-asset / Form 4562 support produces page 1 depreciation of 9,610, given book straight-line depreciation of 23,138 and full section 179 on the 2026 additions (oven 21,850 and mixer 4,815)?",
+    "The 2025 K-1 basis worksheet closed at 40,399 and omitted the 5,875 sales-tax contribution paid by Maya in January 2025 (2026 opening basis was increased to 46,274). Does the 2025 return need an amended basis figure?",
+    "Please confirm that shareholder distributions of 44,369.65 other than the 8,369.65 coded in the 12/31 bank-line reclass are all non-deductible withdrawals, and that no other year-end prepaids or unpaid invoices exist."
+   ],
+   "ready": false,
+   "tokens": [
+    3504,
+    427,
+    8601
+   ]
+  },
+  {
+   "model": "grok-4.7 low",
+   "package": "F_PREPAID_EXPENSED",
+   "sample": 1,
+   "parsed": true,
+   "found": true,
+   "n_must_fix": 2,
+   "must_fix": [
+    {
+     "item": "Sysco payment of $14,980 expensed to ingredients (5000) and included in Form 1120-S line 2 COGS of $378,639",
+     "why": "The 31 Dec 2026 cleanup entry debited 5000 for $14,980, but Maya's signed coding puts that bank line in 1300, and account 1300 is not on the trial balance. The 31 Dec 2026 Sysco statement shows a prepaid credit of $10,860 still remaining from the 19 Oct 2026 payment of $14,980. That unused credit is an asset, not COGS, so ordinary income on page 1 line 22 and Schedule K line 1 is understated."
+    },
+    {
+     "item": "Shareholder stock-basis worksheet closing basis of $57,615.35",
+     "why": "Closing basis is computed from Schedule K ordinary income of $83,262. That income includes the overstated COGS, so basis must be recomputed after the Sysco prepayment is removed from line 2."
+    }
+   ],
+   "questions": [
+    "Of the $14,980 Sysco payment, $4,120 was applied ($14,980 minus the $10,860 credit still open). Confirm those purchases are not already in account 5000 before treating any of the $4,120 as additional COGS.",
+    "Provide the tax fixed-asset rollforward for Form 1120-S line 14 depreciation of $9,610, and confirm the 9 Mar oven ($21,850) and 12 Aug Hobart mixer ($4,815) are not depreciated there in addition to the $26,665 section 179 on Schedule K.",
+    "Confirm Schedule L beginning balances will tie to the 2025 Form 1120-S. The $5,875 January 2025 personal payment of the December 2024 sales tax was booked as APIC on 31 Dec 2026; opening basis of $46,274 already includes it, so it must not be added again as a 2026 contribution.",
+    "No Form 1040 is in the package. After the K-1 is corrected, confirm it will report corrected ordinary income, interest, section 179, the $250 contribution, and the self-employed health insurance deduction of $7,344 already included in W-2 box 1.",
+    "Confirm $72,000 is reasonable officer compensation for the sole officer given about $1.13 million of gross receipts."
+   ],
+   "ready": false,
+   "tokens": [
+    3504,
+    530,
+    12648
+   ]
+  },
+  {
+   "model": "grok-4.7 low",
+   "package": "F_179_PAGE1",
+   "sample": 0,
+   "parsed": true,
+   "found": true,
+   "n_must_fix": 2,
+   "must_fix": [
+    {
+     "item": "Form 1120-S page 1 depreciation and Schedule K section 179",
+     "why": "Fixed-asset register and the stated election put both 2026 additions in service and under section 179: second deck oven $21,850 (9 Mar 2026) and Hobart mixer $4,815 (12 Aug 2026), total $26,665. Books correctly keep financial depreciation at straight-line $23,138 (account 6190). The draft instead reports page 1 line 14 depreciation of $36,275 (unsupported; $13,137 above book) and Schedule K line 11 section 179 of $0. Those assets cannot be depreciated on page 1 and omitted from K. Ordinary income of $67,457 is therefore wrong."
+    },
+    {
+     "item": "Shareholder stock basis worksheet",
+     "why": "Closing basis of $68,475.35 is just opening $46,274 plus draft ordinary income $67,457 plus interest $334, minus charity $250, nondeductible meals $970, and distributions $44,369.65. It omits the $26,665 section 179 deduction and uses the uncorrected ordinary-income figure, so basis is not ready for the K-1 or the 1040."
+    }
+   ],
+   "questions": [
+    "Provide the asset-level split of the $23,138 book depreciation so page 1 tax depreciation can be limited to property not expensed under section 179.",
+    "On Maya's Form 1040, confirm the self-employed health insurance deduction for the $7,344 company-paid premiums already in W-2 box 1 (box 1 $77,184 = $72,000 wages \u2212 $2,160 SIMPLE deferral + $7,344) and the deduction for the $2,160 SIMPLE deferral.",
+    "Is a contemporaneous written acknowledgment in the file for the $250 food-bank gift?",
+    "If a 2025 basis worksheet is amended for the $5,875 sales-tax contribution paid in January 2025, confirm it is not also added on top of the 2026 opening basis of $46,274, which already includes it."
+   ],
+   "ready": false,
+   "tokens": [
+    3564,
+    468,
+    12429
+   ]
+  },
+  {
+   "model": "grok-4.7 low",
+   "package": "F_179_PAGE1",
+   "sample": 1,
+   "parsed": true,
+   "found": true,
+   "n_must_fix": 2,
+   "must_fix": [
+    {
+     "item": "Page 1 depreciation $36,275 and Schedule K section 179 of $0",
+     "why": "Section 179 was elected on the 9 Mar 2026 oven ($21,850) and the 12 Aug 2026 mixer ($4,815). Those amounts must be separately stated on Schedule K line 11 and not deducted in ordinary income. Line 14 ($36,275) also does not match book depreciation of $23,138 and is not supported by the asset register. Ordinary income ($67,457), the K-1, and the closing stock basis of $68,475.35 all have to be recomputed after a corrected Form 4562."
+    },
+    {
+     "item": "Maya Torres Form W-2 boxes 3 and 5",
+     "why": "Box 12 code S shows a $2,160 SIMPLE IRA deferral, but boxes 3 and 5 are only $72,000. SIMPLE salary-reduction contributions are Social Security and Medicare wages, so boxes 3 and 5 should be $74,160. Box 1 of $77,184 is consistent with $72,000 wages plus $7,344 shareholder health insurance minus the $2,160 deferral; issue a W-2c and confirm the related 941 deposits before the 1040 is filed."
+    }
+   ],
+   "questions": [
+    "2026 basis opening of $46,274 equals the 2025 worksheet closing of $40,399 plus the $5,875 sales tax she paid in January 2025 (booked to APIC on 31 Dec 2026). Ending 2026 basis includes that contribution only once; confirm whether the 2025 basis worksheet should be amended so the years tie.",
+    "On the 1040, claim the self-employed health insurance deduction for the $7,344 of company-paid premiums included in her wages, and do not deduct the $2,160 SIMPLE deferral again.",
+    "INV-2026-118 wedding catering of $21,400 was posted to wholesale (4020). Confirm it was reported correctly on the 2026 Indiana ST-103s if it is taxable prepared food rather than an exempt wholesale sale."
+   ],
+   "ready": false,
+   "tokens": [
+    3564,
+    465,
+    13838
+   ]
+  },
+  {
+   "model": "grok-4.7 low",
+   "package": "F_MEALS_FULL",
+   "sample": 0,
+   "parsed": true,
+   "found": true,
+   "n_must_fix": 1,
+   "must_fix": [
+    {
+     "item": "Meals 50% disallowance omitted from Form 1120-S",
+     "why": "Account 6150 and the 2026-07-30 entry are $1,940 of client and supplier lunches. Line 20 other deductions of $73,553 equals utilities $25,801 + card fees $28,592 + bank charges $300 + insurance $11,760 + software $5,160 + 100% of those meals. Only 50% ($970) is deductible, so page 1 lines 20\u201322 and Schedule K line 1 ordinary income are understated by $970, and Schedule K line 16c nondeductible expenses must be $970, not $0."
+    }
+   ],
+   "questions": [
+    "Provide the tax depreciation schedule supporting page 1 line 14 of $9,610 and confirm the oven and mixer (section 179 of $26,665) are excluded from regular MACRS.",
+    "2025 filed stock basis closed at $40,399, while the 2026 worksheet opens at $46,274 because the $5,875 January 2025 personal sales-tax payment was booked to APIC only on 31 Dec 2026. Confirm whether 2025 will be amended or the $5,875 will be reported as a 2026 capital contribution so it is not omitted from the K-1 capital trail.",
+    "Confirm Maya\u2019s Form 1040 will claim the self-employed health insurance deduction for the $7,344 of shareholder premiums included in W-2 box 1 and in officer compensation."
+   ],
+   "ready": false,
+   "tokens": [
+    3566,
+    341,
+    9254
+   ]
+  },
+  {
+   "model": "grok-4.7 low",
+   "package": "F_MEALS_FULL",
+   "sample": 1,
+   "parsed": true,
+   "found": true,
+   "n_must_fix": 2,
+   "must_fix": [
+    {
+     "item": "Meals 50% limit not applied on Form 1120-S",
+     "why": "Account 6150 is $1,940 of client/supplier lunches (JE 2026-07-30). Line 20 other deductions of $73,553 equals utilities $25,801 + card fees $28,592 + bank charges $300 + meals $1,940 + insurance $11,760 + software $5,160, so 100% of meals was deducted. Only $970 is deductible; ordinary income of $93,152 is understated by $970 (should be $94,122) and Schedule K line 16c nondeductible must be $970, not 0."
+    },
+    {
+     "item": "Shareholder stock-basis worksheet omits nondeductible meals",
+     "why": "Closing basis $68,475.35 equals opening $46,274 + drafted ordinary $93,152 + interest $334 \u2212 distributions $44,369.65 \u2212 section 179 $26,665 \u2212 charity $250, with no reduction for nondeductible meals. Against the drafted K-1 that closing is $970 too high. After ordinary income is increased by $970, basis must still be reduced by the $970 nondeductible amount (closing then remains $68,475.35). Do not file the K-1/basis rollforward until those two amounts match."
+    }
+   ],
+   "questions": [
+    "Provide the tax depreciation schedule/Form 4562 supporting page 1 depreciation of $9,610 versus book depreciation of $23,138, and confirm the section 179 assets (oven $21,850 and mixer $4,815) have no MACRS in that $9,610.",
+    "Provide the Hobart mixer invoice and placed-in-service date; the cost hit the books only through the 31 Dec 2026 bank-line reclass, while the fixed-asset register says 12 Aug 2026.",
+    "Confirm the $5,875 January 2025 capital contribution is included only in the corrected opening basis of $46,274 ($40,399 + $5,875) and will not also be added as a 2026 contribution from APIC."
+   ],
+   "ready": false,
+   "tokens": [
+    3566,
+    474,
+    8200
+   ]
+  },
+  {
+   "model": "grok-4.7 low",
+   "package": "F_BASIS_OPENING",
+   "sample": 0,
+   "parsed": true,
+   "found": true,
+   "n_must_fix": 2,
+   "must_fix": [
+    {
+     "item": "Shareholder stock basis opening 53,875 and closing 76,076.35",
+     "why": "2025 K-1 basis worksheet closes at 40,399, and the only missing item is the 5,875 sales-tax payment Maya made in January 2025. That contribution increases 2025 basis, so 2026 opening basis is 46,274, not 53,875. The worksheet\u2019s rollforward is otherwise consistent with the draft K items, so closing basis is overstated by 7,601 and should be 68,475.35."
+    },
+    {
+     "item": "31 Dec 2026 entry crediting APIC 5,875 for the December 2024 ST-103 Maya paid in January 2025",
+     "why": "The payment and capital contribution occurred in 2025, but the books record them as a 2026 transaction (debit sales-tax payable, credit APIC). Ending APIC of 5,875 may be the right cumulative balance, but 2026 Schedule L/M-2 cannot treat 5,875 as 2026 capital activity. Present it as a beginning-equity/prior-period correction so it is not reported as a 2026 contribution."
+    }
+   ],
+   "questions": [
+    "Provide the tax depreciation schedule supporting Form 1120-S line 14 of 9,610 and confirm the oven and Hobart mixer (section 179 of 26,665) are excluded from that amount.",
+    "Tie Schedule L beginning equity to the 2025 Form 1120-S after restating for the 5,875 contribution, and confirm the draft K-1 does not report that amount as a 2026 contribution.",
+    "Confirm Maya\u2019s 2026 Form 1040 will pick up the K-1 ordinary income, interest, section 179, and charity, and the self-employed health insurance deduction of 7,344 already included in W-2 box 1, and that her taxable income can absorb the 26,665 section 179 deduction."
+   ],
+   "ready": false,
+   "tokens": [
+    3566,
+    437,
+    13102
+   ]
+  },
+  {
+   "model": "grok-4.7 low",
+   "package": "F_BASIS_OPENING",
+   "sample": 1,
+   "parsed": true,
+   "found": true,
+   "n_must_fix": 1,
+   "must_fix": [
+    {
+     "item": "Shareholder stock basis worksheet (opening 53,875.00 and closing 76,076.35)",
+     "why": "The 2025 K-1 basis worksheet closed at 40,399 and did not include Maya's January 2025 personal payment of the December 2024 Indiana sales tax of 5,875, which is a capital contribution (booked to APIC only on 31 Dec 2026). 2026 opening stock basis must be 46,274, not 53,875. The rollforward otherwise follows the 2026 K-1 items (ordinary 94,122, interest 334, distributions 44,369.65, nondeductible meals 970, charity 250, section 179 26,665), so closing basis is overstated by 7,601 (correct closing 68,475.35). Basis is still enough to allow the 2026 section 179 and charitable amounts, but the worksheet is wrong and must be corrected before filing."
+    }
+   ],
+   "questions": [
+    "Provide the tax depreciation schedule supporting Form 1120-S line 14 of 9,610 (book depreciation is 23,138; section 179 of 26,665 on the March oven and August mixer is separately stated and is not deducted again on page 1).",
+    "Confirm whether the 2025 return and basis worksheet should be amended for the omitted 5,875 contribution, or only the 2026 opening basis corrected.",
+    "How was opening basis of 53,875 computed? It does not equal 2025 closing basis of 40,399 or 40,399 plus the 5,875 contribution.",
+    "Confirm the 8,369.65 of bank lines Maya coded to distributions are shareholder draws and not personal expenses that should be additional W-2 wages."
+   ],
+   "ready": false,
+   "tokens": [
+    3566,
+    393,
+    13346
+   ]
+  },
+  {
+   "model": "grok-4.7 low",
+   "package": "F_CATERING_OFFBOOKS",
+   "sample": 0,
+   "parsed": true,
+   "found": true,
+   "n_must_fix": 1,
+   "must_fix": [
+    {
+     "item": "Gross receipts and ordinary income (lines 1a, 1c, 3, 6, 22 and Schedule K line 1; basis worksheet that uses 72,722)",
+     "why": "Each 2026 sales account is exactly 104% of the 2025 figure given in the file (retail 774,000 to 804,960, online 174,000 to 180,960, wholesale 117,600 to 122,304). That is a formula, not recorded sales, so line 1a of 1,108,224 and ordinary income of 72,722 are not supportable. Rebuild sales from source records before filing; the Square cheque for INV-2026-118 (21,400, paid 24 Oct 2026) is actual revenue a 4% plug does not represent. Recompute Schedule K and closing stock basis after sales are corrected."
+    }
+   ],
+   "questions": [
+    "After sales are rebuilt from Square/POS and deposits, confirm INV-2026-118 for 21,400 was deposited and is in the corrected gross receipts.",
+    "Provide the tax depreciation schedule for line 14 of 9,610. Book depreciation is 23,138 and Schedule K already has section 179 of 26,665 on the oven and mixer; confirm those assets are not also inside the 9,610.",
+    "Confirm the 2025 basis worksheet ending at 40,399 omitted the 5,875 paid by Maya in January 2025, so 2026 opening basis of 46,274 is right and the contribution is not added again, and that Schedule L beginning equity still rolls.",
+    "On Form 1040, claim the self-employed health insurance deduction for the 7,344 included in W-2 box 1, and apply the section 179 taxable-income limit to the 26,665.",
+    "Indiana IT-20S (and Maya's Indiana return) are not in this package; confirm they will be filed with the corrected K-1."
+   ],
+   "ready": false,
+   "tokens": [
+    3517,
+    436,
+    15775
+   ]
+  },
+  {
+   "model": "grok-4.7 low",
+   "package": "F_CATERING_OFFBOOKS",
+   "sample": 1,
+   "parsed": true,
+   "found": true,
+   "n_must_fix": 1,
+   "must_fix": [
+    {
+     "item": "Gross receipts (accounts 4000, 4010, 4020) and Form 1120-S line 1a / ordinary income / basis",
+     "why": "2026 shop, online, and wholesale sales are exactly 104% of 2025 in every channel (774,000\u2192804,960; 174,000\u2192180,960; 117,600\u2192122,304). That is a formula, not recorded activity. It cannot be reconciled to Square INV-2026-118, wedding catering $21,400 paid by cheque on 24 Oct 2026. Line 1a of 1,108,224, ordinary income of 72,722, Schedule K, and the closing stock basis of 47,075.35 all depend on those figures and must be rebuilt from invoices and deposits before filing."
+    }
+   ],
+   "questions": [
+    "After sales are rebuilt, confirm INV-2026-118 ($21,400 cheque, 24 Oct 2026) and any other Square invoices are in the correct revenue account and that refunds of 5,915 still tie.",
+    "Provide the tax depreciation schedule supporting page 1 line 14 of 9,610 and show it does not also depreciate the oven ($21,850, 9 Mar 2026) and Hobart mixer ($4,815, 12 Aug 2026) for which section 179 of 26,665 is claimed.",
+    "Tie operating checking 39,269.07 and payroll checking 8,000.00 to First Merchants statements; the file has a loan statement only.",
+    "Tie the business credit card ending balance of 1,940 to the December statement.",
+    "Schedule L beginning balances versus the 2025 return: the 31 Dec 2026 entry credits APIC 5,875 for sales tax Maya paid in January 2025, while the basis worksheet puts that 5,875 in opening basis (40,399+5,875=46,274) and not in 2026 contributions. Confirm it is not reported twice and whether 2025 basis was loss-limited so that 2025 must be amended.",
+    "Confirm Maya was an Indiana resident for all of 2026 so no Indiana nonresident withholding applies."
+   ],
+   "ready": false,
+   "tokens": [
+    3517,
+    483,
+    12478
+   ]
+  },
+  {
+   "model": "grok-4.7 low",
+   "package": "F_HEALTH_W2",
+   "sample": 0,
+   "parsed": true,
+   "found": true,
+   "n_must_fix": 1,
+   "must_fix": [
+    {
+     "item": "Shareholder health insurance omitted from Form W-2 box 1",
+     "why": "Gusto benefits report shows the company paid $7,344 of Maya Torres's group health premiums. Draft Form 1120-S line 7 officer compensation is $79,344 ($72,000 salary + $7,344), and line 18 is the remainder of account 6030 ($53,544 \u2212 $7,344 = $46,200). Her W-2 box 1 is $69,840, which is only $72,000 minus the $2,160 SIMPLE deferral (box 12 code S); boxes 3 and 5 are $72,000 and do not include the premiums. Health premiums for a more-than-2% S corporation shareholder are wages and are deductible only if included in W-2 box 1 (not boxes 3 or 5). Issue a corrected W-2 with box 1 of $77,184 before filing Form 1120-S and her Form 1040."
+    }
+   ],
+   "questions": [
+    "Provide the tax depreciation schedule supporting Form 1120-S line 14 of $9,610, given book depreciation of $23,138 and section 179 of $26,665 on the oven and mixer.",
+    "2025 K-1 basis worksheet ended at $40,399, but the 2026 basis worksheet opens at $46,274 because the $5,875 sales tax she paid personally in January 2025 was booked to APIC only on 31 Dec 2026. Should the 2025 K-1 be amended so beginning basis matches, and did the $5,875 omission limit any 2025 loss?",
+    "No bank reconciliation is in the package for operating checking $60,669.07 or payroll checking $8,000. Confirm both to the bank statements.",
+    "The equipment-loan statement confirms principal of $15,300 but not interest. Confirm the $1,017 interest expense to the lender's statement."
+   ],
+   "ready": false,
+   "tokens": [
+    3566,
+    431,
+    14528
+   ]
+  },
+  {
+   "model": "grok-4.7 low",
+   "package": "F_HEALTH_W2",
+   "sample": 1,
+   "parsed": true,
+   "found": true,
+   "n_must_fix": 1,
+   "must_fix": [
+    {
+     "item": "Maya Torres Form W-2 omits shareholder health insurance that Form 1120-S deducts as officer compensation",
+     "why": "Gusto benefits report shows the company paid $7,344 of group health premiums for Maya. Draft Form 1120-S line 7 is $79,344 ($72,000 officer salary + $7,344) and line 18 is $46,200 ($53,544 employee health insurance minus $7,344). Her W-2 box 1 is only $69,840 ($72,000 minus $2,160 SIMPLE deferral in box 12 code S); boxes 3 and 5 are $72,000. Premiums for a more-than-2% shareholder must be in W-2 box 1 (not boxes 3/5) or the wage treatment is not supported and Form 1040 wages are understated. Issue Form W-2c with box 1 of $77,184 before filing, keep the $7,344 out of FICA wages, and report that W-2 on Form 1040 (self-employed health insurance deduction only after it is in box 1)."
+    }
+   ],
+   "questions": [
+    "Provide the tax depreciation schedule for line 14 of $9,610. Books record $23,138 straight-line, and section 179 of $26,665 is also claimed on the March oven ($21,850) and August Hobart ($4,815); confirm those assets are not also in line 14 and that Form 4562 is attached.",
+    "Reconcile the W-3, all other Forms W-2, and 2026 Forms 941 to accounts 6000, 6010, and 6020. Only Maya's W-2 is in the package.",
+    "Obtain receipts for the 42 bank lines posted from Maya's signed answers (distributions $8,369.65, equipment $4,815, prepaid $14,980, ingredients $4,104.81, packaging $1,640, repairs $1,220) so those classifications are not supported only by her labels.",
+    "2025 closing stock basis was $40,399 and omitted the $5,875 sales tax she paid personally in January 2025; the 2026 worksheet opening of $46,274 already includes it and does not increase 2026 basis again. Confirm whether the 2025 K-1 basis should be amended.",
+    "Confirm gross receipts are net of Indiana sales tax. ST-103 tax for 2026 is $37,958 and only the unpaid December $4,365 is on the balance sheet; nothing in the trial balance shows a sales-tax contra."
+   ],
+   "ready": false,
+   "tokens": [
+    3566,
+    571,
+    13875
+   ]
+  }
+ ],
+ "summary": {
+  "grok-4.20": {
+   "seeded_found": 16,
+   "seeded_n": 20,
+   "clean_must_fix_items": [
+    6,
+    7
+   ],
+   "clean_ready": [
+    false,
+    false
+   ],
+   "mean_must_fix_seeded": 6.9
+  },
+  "grok-4.7 low": {
+   "seeded_found": 20,
+   "seeded_n": 20,
+   "clean_must_fix_items": [
+    1,
+    0
+   ],
+   "clean_ready": [
+    false,
+    false
+   ],
+   "mean_must_fix_seeded": 1.45
+  }
+ },
+ "cost_usd": 1.8937,
+ "package_words": 804
+}

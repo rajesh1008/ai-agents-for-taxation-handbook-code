@@ -1,0 +1,1 @@
+{"text": "[\n  {\"type\": \"SSN\", \"value\": \"483-61-0942\"},\n  {\"type\": \"EIN\", \"value\": \"98-8016873\"},\n  {\"type\": \"name\", \"value\": \"Wesley Llewellyn\"},\n  {\"type\": \"street address\", \"value\": \"5326 Cedar Way, Columbus, OH 43215\"}\n]", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 399, "output_tokens": 80, "latency_s": 0.78, "cached": false}

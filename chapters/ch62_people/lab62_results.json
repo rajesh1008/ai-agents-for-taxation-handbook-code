@@ -1,0 +1,420 @@
+{
+ "people": [
+  {
+   "person": "Pune A1",
+   "level": "preparer",
+   "evaluator": false,
+   "next_gates": [
+    "R1",
+    "R2",
+    "R3"
+   ],
+   "gates": {
+    "preparer": [
+     {
+      "gate": "P1",
+      "passed": true,
+      "lower": 0.764,
+      "why": "19/20"
+     },
+     {
+      "gate": "P2",
+      "passed": true,
+      "lower": 0.596,
+      "why": "9/10"
+     }
+    ],
+    "agent_reviewer": [
+     {
+      "gate": "R1",
+      "passed": false,
+      "why": "n 0 < 34"
+     },
+     {
+      "gate": "R2",
+      "passed": false,
+      "why": "n 0 < 34"
+     },
+     {
+      "gate": "R3",
+      "passed": false,
+      "why": "n 0 < 20"
+     }
+    ],
+    "signer": [
+     {
+      "gate": "S1",
+      "passed": false,
+      "why": "n 0 < 34"
+     },
+     {
+      "gate": "S2",
+      "passed": false,
+      "why": "n 0 < 1"
+     }
+    ],
+    "evaluator": [
+     {
+      "gate": "E1",
+      "passed": false,
+      "why": "n 0 < 10"
+     },
+     {
+      "gate": "E2",
+      "passed": false,
+      "why": "n 0 < 10"
+     }
+    ]
+   }
+  },
+  {
+   "person": "Pune A2",
+   "level": "agent_reviewer",
+   "evaluator": false,
+   "next_gates": [
+    "S1",
+    "S2"
+   ],
+   "gates": {
+    "preparer": [
+     {
+      "gate": "P1",
+      "passed": true,
+      "lower": 0.722,
+      "why": "20/22"
+     },
+     {
+      "gate": "P2",
+      "passed": true,
+      "lower": 0.596,
+      "why": "9/10"
+     }
+    ],
+    "agent_reviewer": [
+     {
+      "gate": "R1",
+      "passed": true,
+      "lower": 0.782,
+      "why": "33/36"
+     },
+     {
+      "gate": "R2",
+      "passed": true,
+      "upper": 0.142,
+      "why": "1/36"
+     },
+     {
+      "gate": "R3",
+      "passed": true,
+      "lower": 0.64,
+      "why": "17/20"
+     }
+    ],
+    "signer": [
+     {
+      "gate": "S1",
+      "passed": false,
+      "why": "n 0 < 34"
+     },
+     {
+      "gate": "S2",
+      "passed": false,
+      "why": "n 0 < 1"
+     }
+    ],
+    "evaluator": [
+     {
+      "gate": "E1",
+      "passed": false,
+      "why": "n 0 < 10"
+     },
+     {
+      "gate": "E2",
+      "passed": false,
+      "why": "n 0 < 10"
+     }
+    ]
+   }
+  },
+  {
+   "person": "Pune A3",
+   "level": "preparer",
+   "evaluator": false,
+   "next_gates": [
+    "R1",
+    "R2",
+    "R3"
+   ],
+   "gates": {
+    "preparer": [
+     {
+      "gate": "P1",
+      "passed": true,
+      "lower": 0.805,
+      "why": "24/25"
+     },
+     {
+      "gate": "P2",
+      "passed": true,
+      "lower": 0.596,
+      "why": "9/10"
+     }
+    ],
+    "agent_reviewer": [
+     {
+      "gate": "R1",
+      "passed": false,
+      "why": "n 10 < 34"
+     },
+     {
+      "gate": "R2",
+      "passed": false,
+      "why": "n 10 < 34"
+     },
+     {
+      "gate": "R3",
+      "passed": false,
+      "why": "n 10 < 20"
+     }
+    ],
+    "signer": [
+     {
+      "gate": "S1",
+      "passed": false,
+      "why": "n 0 < 34"
+     },
+     {
+      "gate": "S2",
+      "passed": false,
+      "why": "n 0 < 1"
+     }
+    ],
+    "evaluator": [
+     {
+      "gate": "E1",
+      "passed": false,
+      "why": "n 0 < 10"
+     },
+     {
+      "gate": "E2",
+      "passed": false,
+      "why": "n 0 < 10"
+     }
+    ]
+   }
+  },
+  {
+   "person": "US B1",
+   "level": "signer",
+   "evaluator": false,
+   "next_gates": [],
+   "gates": {
+    "preparer": [
+     {
+      "gate": "P1",
+      "passed": true,
+      "lower": 0.799,
+      "why": "30/32"
+     },
+     {
+      "gate": "P2",
+      "passed": true,
+      "lower": 0.722,
+      "why": "10/10"
+     }
+    ],
+    "agent_reviewer": [
+     {
+      "gate": "R1",
+      "passed": true,
+      "lower": 0.835,
+      "why": "38/40"
+     },
+     {
+      "gate": "R2",
+      "passed": true,
+      "upper": 0.129,
+      "why": "1/40"
+     },
+     {
+      "gate": "R3",
+      "passed": true,
+      "lower": 0.699,
+      "why": "18/20"
+     }
+    ],
+    "signer": [
+     {
+      "gate": "S1",
+      "passed": true,
+      "lower": 0.801,
+      "why": "37/40"
+     },
+     {
+      "gate": "S2",
+      "passed": true,
+      "why": "flag"
+     }
+    ],
+    "evaluator": [
+     {
+      "gate": "E1",
+      "passed": false,
+      "why": "n 0 < 10"
+     },
+     {
+      "gate": "E2",
+      "passed": false,
+      "why": "n 0 < 10"
+     }
+    ]
+   }
+  },
+  {
+   "person": "US B2",
+   "level": "preparer",
+   "evaluator": false,
+   "next_gates": [
+    "R2",
+    "R3",
+    "S1"
+   ],
+   "gates": {
+    "preparer": [
+     {
+      "gate": "P1",
+      "passed": true,
+      "lower": 0.787,
+      "why": "28/30"
+     },
+     {
+      "gate": "P2",
+      "passed": true,
+      "lower": 0.596,
+      "why": "9/10"
+     }
+    ],
+    "agent_reviewer": [
+     {
+      "gate": "R1",
+      "passed": true,
+      "lower": 0.769,
+      "why": "36/40"
+     },
+     {
+      "gate": "R2",
+      "passed": false,
+      "upper": 0.291,
+      "why": "6/40"
+     },
+     {
+      "gate": "R3",
+      "passed": false,
+      "lower": 0.584,
+      "why": "16/20"
+     }
+    ],
+    "signer": [
+     {
+      "gate": "S1",
+      "passed": false,
+      "why": "n 0 < 34"
+     },
+     {
+      "gate": "S2",
+      "passed": false,
+      "why": "n 0 < 1"
+     }
+    ],
+    "evaluator": [
+     {
+      "gate": "E1",
+      "passed": false,
+      "why": "n 0 < 10"
+     },
+     {
+      "gate": "E2",
+      "passed": false,
+      "why": "n 0 < 10"
+     }
+    ]
+   }
+  },
+  {
+   "person": "US B3",
+   "level": null,
+   "evaluator": true,
+   "next_gates": [
+    "P1",
+    "P2",
+    "R1"
+   ],
+   "gates": {
+    "preparer": [
+     {
+      "gate": "P1",
+      "passed": false,
+      "lower": 0.531,
+      "why": "15/20"
+     },
+     {
+      "gate": "P2",
+      "passed": false,
+      "lower": 0.313,
+      "why": "6/10"
+     }
+    ],
+    "agent_reviewer": [
+     {
+      "gate": "R1",
+      "passed": false,
+      "why": "n 0 < 34"
+     },
+     {
+      "gate": "R2",
+      "passed": false,
+      "why": "n 0 < 34"
+     },
+     {
+      "gate": "R3",
+      "passed": false,
+      "why": "n 0 < 20"
+     }
+    ],
+    "signer": [
+     {
+      "gate": "S1",
+      "passed": false,
+      "why": "n 0 < 34"
+     },
+     {
+      "gate": "S2",
+      "passed": false,
+      "why": "n 0 < 1"
+     }
+    ],
+    "evaluator": [
+     {
+      "gate": "E1",
+      "passed": true,
+      "why": "12"
+     },
+     {
+      "gate": "E2",
+      "passed": true,
+      "lower": 0.596,
+      "why": "9/10"
+     }
+    ]
+   }
+  }
+ ],
+ "seeds_needed": {
+  "0.8@0.9": 54,
+  "0.8@0.95": 25,
+  "0.85@0.95": 45,
+  "0.8@1.0": 16,
+  "0.85@1.0": 22
+ },
+ "seconds": 0.007
+}

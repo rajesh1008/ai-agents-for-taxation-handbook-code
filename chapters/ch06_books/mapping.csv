@@ -1,0 +1,40 @@
+account,line,proposed_by,approved_by,approved_on,note
+1000,BS,rule,R. Kulkarni,2026-07-08,
+1010,BS,rule,R. Kulkarni,2026-07-08,
+1050,BS,rule,R. Kulkarni,2026-07-08,
+1500,BS,rule,R. Kulkarni,2026-07-08,
+1510,BS,rule,R. Kulkarni,2026-07-08,
+2000,BS,rule,R. Kulkarni,2026-07-08,
+2100,BS,rule,R. Kulkarni,2026-07-08,
+2200,BS,rule,R. Kulkarni,2026-07-08,
+2500,BS,rule,R. Kulkarni,2026-07-08,
+3000,BS,rule,R. Kulkarni,2026-07-08,
+3100,BS,rule,R. Kulkarni,2026-07-08,
+3200,BS,rule,R. Kulkarni,2026-07-08,distributions also reported on K line 16d
+4000,1a,rule,R. Kulkarni,2026-07-08,
+4010,1a,rule,R. Kulkarni,2026-07-08,
+4020,1a,rule,R. Kulkarni,2026-07-08,
+4090,1b,model:haiku-4-5,R. Kulkarni,2026-07-08,contra revenue
+4900,K4,model:haiku-4-5,R. Kulkarni,2026-07-08,separately stated portfolio income
+5000,2,rule,R. Kulkarni,2026-07-08,Form 1125-A purchases
+5010,2,rule,R. Kulkarni,2026-07-08,Form 1125-A purchases
+5020,2,model:haiku-4-5,R. Kulkarni,2026-07-08,freight-out treated as COGS by firm policy
+6000,7,rule,R. Kulkarni,2026-07-08,Form 1125-E
+6010,8,rule,R. Kulkarni,2026-07-08,
+6020,12,rule,R. Kulkarni,2026-07-08,employer payroll taxes
+6030,18,rule,R. Kulkarni,2026-07-08,check for >2% shareholder premiums
+6040,17,rule,R. Kulkarni,2026-07-08,
+6100,11,rule,R. Kulkarni,2026-07-08,
+6110,20,rule,R. Kulkarni,2026-07-08,
+6120,9,rule,R. Kulkarni,2026-07-08,
+6130,16,rule,R. Kulkarni,2026-07-08,
+6140,20,model:haiku-4-5,R. Kulkarni,2026-07-08,
+6150,20,model:haiku-4-5,R. Kulkarni,2026-07-08,50% disallowed via M-1 and K16c
+6160,20,rule,R. Kulkarni,2026-07-08,
+6170,12,rule,R. Kulkarni,2026-07-08,
+6180,13,rule,R. Kulkarni,2026-07-08,
+6190,14,rule,R. Kulkarni,2026-07-08,replace book with tax depreciation
+6195,K16c,model:haiku-4-5,,,model proposed line 20; reviewer moved to nondeductible
+6200,K12a,model:haiku-4-5,R. Kulkarni,2026-07-08,separately stated
+6210,20,model:haiku-4-5,R. Kulkarni,2026-07-08,
+6999,20,model:haiku-4-5,,,suspense: must be cleared not mapped

@@ -1,0 +1,1 @@
+{"text": "[\n  {\"type\": \"name\", \"value\": \"Eleanor Nair\"},\n  {\"type\": \"street address\", \"value\": \"6548 Maple Court\"},\n  {\"type\": \"street address\", \"value\": \"Ann Arbor, MI 48104\"},\n  {\"type\": \"SSN\", \"value\": \"616-43-4107\"}\n]", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 370, "output_tokens": 73, "latency_s": 1.31, "cached": false}

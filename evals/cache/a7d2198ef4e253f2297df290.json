@@ -1,0 +1,1 @@
+{"text": "[\n  {\"type\": \"name\", \"value\": \"Marcus Nair\"},\n  {\"type\": \"street address\", \"value\": \"7579 Cedar Way\"},\n  {\"type\": \"street address\", \"value\": \"Naperville, IL 60540\"},\n  {\"type\": \"SSN\", \"value\": \"397-73-2515\"}\n]", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 366, "output_tokens": 72, "latency_s": 0.69, "cached": false}

@@ -1,0 +1,16 @@
+{
+ "rules": {
+  "fake_2439_flagged": 12,
+  "honest_2439_flagged": 0
+ },
+ "rules_plus_match": {
+  "fake_2439_flagged": 15,
+  "honest_2439_flagged": 0
+ },
+ "match_one_fund_missing": {
+  "fake_2439_flagged": 15,
+  "honest_2439_flagged": 8
+ },
+ "missing_fund": "23-7215730",
+ "honest_with_2439": 16
+}

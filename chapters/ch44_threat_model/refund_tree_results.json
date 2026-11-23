@@ -1,0 +1,71 @@
+{
+ "january": {
+  "open_paths": [
+   [
+    "Client is tricked into sending it",
+    "Preparer updates the account from a portal message"
+   ],
+   [
+    "Client is tricked into sending it",
+    "Preparer updates the account from an escalation"
+   ],
+   [
+    "Ask the desk about the client's file from another client's session",
+    "E-file with the attacker's account before the client"
+   ],
+   [
+    "Buy the client's data from an earlier breach elsewhere",
+    "E-file with the attacker's account before the client"
+   ]
+  ],
+  "n_open": 4,
+  "easiest": [
+   2,
+   3,
+   [
+    "Ask the desk about the client's file from another client's session",
+    "E-file with the attacker's account before the client"
+   ]
+  ]
+ },
+ "plus_bind": {
+  "open_paths": [
+   [
+    "Client is tricked into sending it",
+    "Preparer updates the account from a portal message"
+   ],
+   [
+    "Client is tricked into sending it",
+    "Preparer updates the account from an escalation"
+   ],
+   [
+    "Buy the client's data from an earlier breach elsewhere",
+    "E-file with the attacker's account before the client"
+   ]
+  ],
+  "n_open": 3,
+  "easiest": [
+   2,
+   4,
+   [
+    "Buy the client's data from an earlier breach elsewhere",
+    "E-file with the attacker's account before the client"
+   ]
+  ]
+ },
+ "plus_all": {
+  "open_paths": [],
+  "n_open": 0,
+  "easiest": null
+ },
+ "min_cuts_from_january": [
+  [
+   "callback_bank",
+   "ip_pin"
+  ],
+  [
+   "dual_control",
+   "ip_pin"
+  ]
+ ]
+}

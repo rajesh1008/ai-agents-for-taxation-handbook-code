@@ -1,0 +1,1 @@
+{"text": "{\"status\": \"TAXABLE\", \"reason\": \"Honey-roasted peanuts are a prepared snack food with added sugar and honey, making them taxable under Indiana rules for grocery/bakery counters.\"}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 246, "output_tokens": 41, "latency_s": 0.69, "cached": false}

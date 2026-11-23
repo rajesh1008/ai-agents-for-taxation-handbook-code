@@ -1,0 +1,67 @@
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights:  63%|██████▎   | 126/199 [00:00<00:00, 1119.10it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 1310.06it/s]
+R01 ['us/irc/164/b/6'] | []
+R02 ['us/irc/164/b/6'] | []
+R03 ['us/irc/62/a/22'] | ['us/irc/170/p', 'us/irc/170/b/1/A', 'us/irc/170/f/17']
+R04 ['us/irc/170/a/1'] | ['us/irc/67/h', 'us/irc/67/b', 'us/irc/170', 'us/irc/170/b/1/I']
+R05 ['us/irc/24/a'] | ['us/irc/24/a', 'us/irc/24/c', 'us/irc/152/c']
+R06 ['us/irc/24/c/1'] | ['us/irc/152/c', 'us/irc/152/c/1/C']
+R07 ['us/irc/121/a', 'us/irc/121/b/1'] | ['us/irc/121/a', 'us/irc/121/b/1']
+R08 ['us/irc/1411/b/2/A'] | []
+R09 ['us/irc/3101/b/2'] | []
+R10 ['us/irc/1211/b/1', 'us/irc/1212/b'] | []
+R11 ['us/irc/1222/3'] | []
+R12 ['us/irc/1091/a'] | ['us/irc/1091/a', 'us/irc/165', 'us/irc/1091/e']
+R13 ['us/irc/469/i/1'] | ['us/irc/469/i/1', 'us/irc/469/i/2']
+R14 ['us/irc/469/c/2'] | ['us/irc/469/c/2', 'us/irc/469/j/8']
+R15 ['us/irc/280A/c/1'] | ['us/irc/280A/c/1', 'us/irc/280A/a']
+R16 ['us/irc/199A/a'] | ['us/irc/199A/a', 'us/irc/199A/b/2']
+R17 ['us/irc/179', 'us/irc/179/b/1'] | ['us/irc/179', 'us/irc/179/b/2', 'us/irc/1397A/a']
+R18 ['us/irc/1361/b/1/A'] | []
+R19 ['us/irc/1366/a/1', 'us/irc/1377/a/1'] | []
+R20 ['us/irc/1366/d/1', 'us/irc/1366/d/2'] | ['us/irc/1366/a/1']
+R21 ['us/irc/1368/b/1'] | []
+R22 ['us/irc/274/n/1'] | ['us/irc/274/n/1', 'us/irc/274/n/3', 'us/irc/162/a/2']
+R23 ['us/irc/274/a/1', 'us/irc/274/e'] | ['us/irc/274/h/7', 'us/irc/212', 'us/irc/274/g']
+R24 ['us/irc/223/a', 'us/irc/223/b'] | ['us/irc/219/f/3']
+R25 ['us/irc/6654/a', 'us/irc/6654/b'] | ['us/irc/6621']
+R26 ['us/irc/6654/d/1/C'] | ['us/irc/7703']
+R27 ['us/irc/6662/a'] | []
+R28 ['us/irc/6662/d/1/A'] | ['us/irc/6662/d/1/A', 'us/irc/6662/d/2/A', 'us/irc/6211/b/2']
+R29 ['us/irc/6072/a'] | []
+R30 ['us/irc/7503'] | []
+R31 ['us/irc/163/h/3/B/i/I'] | ['us/irc/163/h/3/F/i/II', 'us/irc/163/h/3/B/ii']
+R32 ['us/irc/221/a'] | []
+R33 ['us/irc/32/b/2'] | ['us/irc/32/b/1', 'us/irc/32/n/3']
+R34 ['us/irc/21/a/2'] | []
+R35 ['us/irc/529', 'us/irc/529/c/3/B'] | []
+R36 ['us/irc/61/a/1'] | ['us/irc/6041/d/3']
+R37 ['us/irc/162/a'] | ['us/irc/6051/a/19', 'us/irc/7']
+R38 ['us/irc/61/a'] | ['us/irc/61/a']
+R39 ['us/irc/1012/a'] | ['us/irc/1012/a', 'us/irc/179/d/3']
+R40 ['us/irc/1001/a'] | ['us/irc/1011']
+R41 ['us/irc/21/a/1'] | ['us/irc/21/e/2']
+R42 ['us/irc/121/a'] | []
+R43 ['us/irc/61/a/1'] | ['us/irc/3402/e']
+R44 ['us/irc/1211/b/1'] | ['us/irc/165/g/1', 'us/irc/1212/a/1']
+R45 ['us/irc/163/h/3/B/i'] | []
+R46 ['us/irc/61/a/1'] | []
+R47 ['us/irc/280A/c/1'] | []
+R48 ['us/irc/1091/a', 'us/irc/1091/d'] | ['us/irc/1091/a', 'us/irc/165', 'us/irc/1091/b', 'us/irc/1091/c']
+{
+ "closed": {
+  "answers with no citation": 0,
+  "citations": 58,
+  "exist in Title 26": 56,
+  "inside the context given": 36,
+  "on a gold provision": 45,
+  "questions with a gold citation": 41
+ },
+ "grounded": {
+  "answers with no citation": 19,
+  "citations": 60,
+  "exist in Title 26": 59,
+  "inside the context given": 47,
+  "on a gold provision": 23,
+  "questions with a gold citation": 17
+ }
+}

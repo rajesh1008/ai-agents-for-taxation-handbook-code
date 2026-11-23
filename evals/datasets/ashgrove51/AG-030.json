@@ -1,0 +1,83 @@
+{
+  "segment": "mfj_children",
+  "input": {
+    "case_id": "AG-030",
+    "tax_year": 2025,
+    "filing_status": "married_filing_jointly",
+    "primary_age": 43,
+    "spouse_age": 45,
+    "primary_blind": false,
+    "spouse_blind": false,
+    "w2s": [
+      {
+        "employer": "Fishers Logistics",
+        "wages": "86340.92",
+        "federal_withholding": "5180.40"
+      }
+    ],
+    "interest": [
+      {
+        "payer": "Old Canal Bank",
+        "interest": "1058.05"
+      }
+    ],
+    "dividends": [],
+    "dependents": [
+      {
+        "first_name": "Ava",
+        "age_at_year_end": 1,
+        "has_valid_ssn": true,
+        "months_lived_with_taxpayer": 12
+      },
+      {
+        "first_name": "Kai",
+        "age_at_year_end": 10,
+        "has_valid_ssn": true,
+        "months_lived_with_taxpayer": 12
+      }
+    ]
+  },
+  "gold": {
+    "wages": 86341,
+    "taxable_interest": 1058,
+    "ordinary_dividends": 0,
+    "qualified_dividends": 0,
+    "total_income": 87399,
+    "agi": 87399,
+    "standard_deduction": 31500,
+    "taxable_income": 55899,
+    "tax": 6228,
+    "ctc_odc_nonrefundable": 4400,
+    "total_tax": 1828,
+    "withholding": 5180,
+    "actc_refundable": 0,
+    "total_payments": 5180,
+    "refund": 3352,
+    "amount_owed": 0
+  },
+  "trace": [
+    {
+      "step": "income",
+      "wages": "86341",
+      "interest": "1058",
+      "ordinary_dividends": "0",
+      "agi": "87399",
+      "standard_deduction": "31500",
+      "taxable_income": "55899"
+    },
+    {
+      "step": "tax",
+      "method": "Tax Table",
+      "tax": "6228"
+    },
+    {
+      "step": "credits",
+      "qualifying_children": 2,
+      "other_dependents": 0,
+      "gross_credit": "4400",
+      "phaseout_reduction": "0",
+      "nonrefundable": "4400",
+      "actc": "0"
+    }
+  ]
+}

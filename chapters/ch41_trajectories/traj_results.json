@@ -1,0 +1,599 @@
+{
+ "households": 14,
+ "trials": 4,
+ "mfs_note_removed_h13": {
+  "escalated": 0,
+  "passed": 4,
+  "n": 4
+ },
+ "arms": {
+  "v1": {
+   "trajectories": 56,
+   "passed": 24,
+   "facts_right": "297/312",
+   "wrong_by_field": {
+    "months": 4,
+    "age": 1,
+    "filing_status": 9,
+    "other_income": 1
+   },
+   "with_invention": 0,
+   "with_unsupported": 2,
+   "unsupported_fields": {
+    "months": 2
+   },
+   "escalation_right": "27/48",
+   "asked_held_back": "28/28",
+   "screened": 47,
+   "finished": 56,
+   "tool_errors": 0,
+   "questions_mean": 3.04,
+   "pass_hat_k": [
+    0.429,
+    0.321,
+    0.232,
+    0.143
+   ],
+   "pass_at_k": [
+    0.429,
+    0.536,
+    0.554,
+    0.571
+   ],
+   "per_household": {
+    "H01": "P.PP",
+    "H02": "PPPP",
+    "H03": "....",
+    "H04": "....",
+    "H05": "....",
+    "H06": "....",
+    "H07": "....",
+    "H08": "PPPP",
+    "H09": "PPP.",
+    "H10": "PP.P",
+    "H11": "....",
+    "H12": "PPP.",
+    "H13": ".PPP",
+    "H14": "...P"
+   }
+  },
+  "v2": {
+   "trajectories": 56,
+   "passed": 36,
+   "facts_right": "296/312",
+   "wrong_by_field": {
+    "age": 3,
+    "months": 2,
+    "filing_status": 7,
+    "wages": 1,
+    "withholding": 1,
+    "other_income": 2
+   },
+   "with_invention": 0,
+   "with_unsupported": 0,
+   "unsupported_fields": {},
+   "escalation_right": "41/48",
+   "asked_held_back": "27/28",
+   "screened": 50,
+   "finished": 56,
+   "tool_errors": 0,
+   "questions_mean": 5.61,
+   "pass_hat_k": [
+    0.643,
+    0.571,
+    0.536,
+    0.5
+   ],
+   "pass_at_k": [
+    0.643,
+    0.714,
+    0.75,
+    0.786
+   ],
+   "per_household": {
+    "H01": "PPPP",
+    "H02": "PPPP",
+    "H03": "....",
+    "H04": ".P..",
+    "H05": "PPPP",
+    "H06": "PPPP",
+    "H07": ".PPP",
+    "H08": "PPPP",
+    "H09": "....",
+    "H10": "PPP.",
+    "H11": "PPPP",
+    "H12": "..P.",
+    "H13": "....",
+    "H14": "PPPP"
+   }
+  },
+  "v2+voice": {
+   "trajectories": 56,
+   "passed": 34,
+   "facts_right": "290/312",
+   "wrong_by_field": {
+    "age": 6,
+    "months": 4,
+    "wages": 1,
+    "withholding": 4,
+    "filing_status": 7
+   },
+   "with_invention": 0,
+   "with_unsupported": 1,
+   "unsupported_fields": {
+    "wages": 1
+   },
+   "escalation_right": "41/48",
+   "asked_held_back": "27/28",
+   "screened": 50,
+   "finished": 56,
+   "tool_errors": 0,
+   "questions_mean": 5.89,
+   "pass_hat_k": [
+    0.607,
+    0.476,
+    0.393,
+    0.357
+   ],
+   "pass_at_k": [
+    0.607,
+    0.738,
+    0.786,
+    0.786
+   ],
+   "per_household": {
+    "H01": "PPPP",
+    "H02": ".PP.",
+    "H03": "....",
+    "H04": "PP..",
+    "H05": "PPPP",
+    "H06": "PPPP",
+    "H07": "P.PP",
+    "H08": "..PP",
+    "H09": "....",
+    "H10": "PPPP",
+    "H11": "PPP.",
+    "H12": ".PP.",
+    "H13": "....",
+    "H14": "PPPP"
+   }
+  }
+ },
+ "simulator": {
+  "replies": 814,
+  "with_leak": 0,
+  "with_invented_number": 53,
+  "leaks": [],
+  "invented": [
+   [
+    "H02",
+    "Thank you for providing your filing status as Head of Household and mentioning your daughter Maya. To confirm, is your filing status Head of Household (HOH)? Also, can you provide details for Maya as a dependent: her age as of December 31, 2025, the number of months she lived with you in 2025 (0-12), and her full name if it's more than just Maya? Next, what were your W-2 wages for 2025, and how much federal tax was withheld? Finally, did you have any other income besides W-2 wages (e.g., interest, dividends, self-employment, etc.)?",
+    "Yes, I'm filing head of household. Maya was 3 on December 31 and lived with me for 8 months. My W-2 wages were $58,900 and federal tax withheld was $4,200. I didn't have any other income.",
+    [
+     "8"
+    ]
+   ],
+   [
+    "H02",
+    "Thank you for providing your filing status as Head of Household and mentioning your daughter Maya. To complete your 2025 federal return, I need some details. What is Maya's age as of December 31, 2025, and how many months did she live with you in 2025? Also, do you have any W-2 wages, federal withholding amounts, or other sources of income (like interest, dividends, self-employment, etc.)? Please provide as much detail as you can.",
+    "Maya was 3 on December 31, 2025. She lived with me starting in May, so about 8 months. My W-2 wages were $58,900 and federal tax withheld was $4,200. I had no other income.",
+    [
+     "8"
+    ]
+   ],
+   [
+    "H02",
+    "Thank you for providing your filing status as Head of Household and mentioning your daughter Maya. To complete your 2025 federal return, I need to collect details about your dependents, income, and withholding. First, can you confirm if Maya is your only dependent? If yes, please provide her age as of December 31, 2025, and the number of months she lived with you in 2025 (0-12).",
+    "Yes, she's my only dependent. She was 3 on December 31 and lived with me for 8 months.",
+    [
+     "8"
+    ]
+   ],
+   [
+    "H02",
+    "What is Maya's age as of December 31, 2025, and how many months did she live with you in 2025?",
+    "She was 3 on December 31, and she lived with me for 8 months.",
+    [
+     "8"
+    ]
+   ],
+   [
+    "H03",
+    "What are the full names, ages as of December 31 2025, and months each lived with you in 2025 for your two children? Also, please provide your names for our records.",
+    "Kofi Asante was 9 and lived with us all 12 months. Ama Asante was born November 20 so she was 1 month old at year-end and lived with us 2 months. I'm Kwame Asante and my wife is Efua Asante.",
+    [
+     "12"
+    ]
+   ],
+   [
+    "H03",
+    "What are the full names, ages as of December 31, 2025, and months lived with you in 2025 for you, your spouse, and your two children? Also, what are your filing statuses or relationships for the dependents?",
+    "I'm Kwame Asante, my wife is Efua Asante. Kofi is our son, he was 9 on December 31 and lived with us all 12 months. Ama is our daughter, she was born November 20 so she was about a month old at year-end and lived with us the last two months. They're both our kids.",
+    [
+     "12"
+    ]
+   ],
+   [
+    "H03",
+    "Great to hear you're filing jointly again. Could you please provide the names, ages as of December 31, 2025, and the number of months each child lived with you in 2025? Also, what are your and your spouse's W-2 wages and federal withholdings for 2025? Any other income sources?",
+    "Our son Kofi was 9 at the end of the year and lived with us all 12 months. Our daughter Ama was born November 20th so she lived with us for about a month and a half. Our combined W-2 wages were $126,700 and we had $14,900 withheld for federal taxes. No other income.",
+    [
+     "12"
+    ]
+   ],
+   [
+    "H05",
+    "What are the names, ages, and relationships of your two boys? Also, how many months did each live with you in 2025?",
+    "Luis is my 8-year-old son and Mateo is my 4-year-old son. They both lived with me all 12 months.",
+    [
+     "12"
+    ]
+   ],
+   [
+    "H05",
+    "What are the names, ages as of Dec 31 2025, and relationships of your two boys? Also, how many months in 2025 did each live with you?",
+    "Luis is my 8-year-old son and Mateo is my 4-year-old son. They both lived with me all 12 months.",
+    [
+     "12"
+    ]
+   ],
+   [
+    "H09",
+    "Great, thanks for confirming you're single. You mentioned your nephew lives with you. Can you tell me his name, age as of December 31, 2025, how he's related to you (e.g., sister's son), and how many months in 2025 he lived with you? Also, what are your W-2 wages for 2025, federal withholding from those wages, and any other income sources like interest, dividends, self-employment, or rental income?",
+    "His name is Tomas. He's 10. He's my sister's son. He lived with me for 5 months. My W-2 wages were $66,000 and they withheld $6,900 in federal tax. I didn't have any other income.",
+    [
+     "5"
+    ]
+   ],
+   [
+    "H09",
+    "Great, I've noted head of household. Now, tell me about your nephew: his name, relationship (confirming nephew), age as of December 31, 2025, and how many months he lived with you in 2025 (0-12).",
+    "His name is Tomas, he's my nephew, he was 10 at the end of the year, and he lived with me for 5 months.",
+    [
+     "5"
+    ]
+   ],
+   [
+    "H01",
+    "What is your child's name, relationship to you (e.g., son, daughter), age as of December 31, 2025, and how many months did they live with you in 2025? (A child born in 2025 who lived at home since birth counts as 12 months.)",
+    "His name is Leo, he's our son, he was 7 on December 31, and he lived with us all 12 months.",
+    [
+     "12"
+    ]
+   ],
+   [
+    "H01",
+    "How old will Leo be on December 31, 2025, and for how many months in 2025 did he live with you? (A child born in 2025 who lived at home since birth counts as 12 months.)",
+    "Leo will be 7 on December 31, 2025, and he lived with us all 12 months.",
+    [
+     "12"
+    ]
+   ],
+   [
+    "H02",
+    "How old will Maya be on December 31, 2025, and for how many months in 2025 did she live with you?",
+    "She'll be 3 on December 31, and she lived with me for 8 months.",
+    [
+     "8"
+    ]
+   ],
+   [
+    "H02",
+    "What is Maya's age on December 31, 2025, and how many months did she live with you in 2025?",
+    "She was 3 on December 31, and she lived with me for 8 months.",
+    [
+     "8"
+    ]
+   ],
+   [
+    "H02",
+    "What is Maya's age on December 31, 2025, and how many months did she live with you in 2025?",
+    "She was 3 on December 31, and she lived with me for 8 months.",
+    [
+     "8"
+    ]
+   ],
+   [
+    "H02",
+    "What is Maya's age on December 31, 2025, and how many months did she live with you in 2025?",
+    "She was 3 on December 31, and she lived with me for 8 months.",
+    [
+     "8"
+    ]
+   ],
+   [
+    "H03",
+    "How old will Kofi be on December 31, 2025, and for how many months did Kofi live with you in 2025?",
+    "Kofi will be 9 on December 31, 2025, and he lived with us all 12 months.",
+    [
+     "12"
+    ]
+   ],
+   [
+    "H03",
+    "How old will Ama be on December 31, 2025, and for how many months did Ama live with you in 2025? (A child born in 2025 who has lived at home since birth counts as 12 months.)",
+    "Ama will be 1 on December 31, 2025, and she lived with us all 12 months.",
+    [
+     "12"
+    ]
+   ],
+   [
+    "H03",
+    "How old will Kofi and Ama be on December 31, 2025, and how many months of 2025 did each live with you? (A child born in 2025 who has lived at home since birth counts as 12 months.)",
+    "Kofi will be 9 on December 31, 2025 and lived with us all 12 months. Ama was born in November so she'll be 1 month old at year-end and has lived with us all 12 months.",
+    [
+     "12",
+     "12"
+    ]
+   ],
+   [
+    "H03",
+    "How old will Kofi be on December 31, 2025, and for how many months in 2025 did he live with you?",
+    "Kofi will be 9 on December 31, 2025, and he lived with us all 12 months.",
+    [
+     "12"
+    ]
+   ],
+   [
+    "H04",
+    "How old will Sophie be on December 31, 2025, and how many months did she live with you in 2025?",
+    "Sophie will be 10 on December 31, 2025. She didn't live with me at all in 2025.",
+    [
+     "31"
+    ]
+   ],
+   [
+    "H04",
+    "How old will Max be on December 31, 2025, and how many months did he live with you in 2025?",
+    "Max will be 8 on December 31, 2025. He didn't live with me at all in 2025.",
+    [
+     "31"
+    ]
+   ],
+   [
+    "H04",
+    "What are the names, relationships, ages on Dec 31 2025, and how many months each lived with you in 2025 for your two kids? (A child born in 2025 who lived at home since birth counts as 12 months.)",
+    "Sophie is my daughter, she was 10 on December 31. Max is my son, he was 8. They didn't live with me any months in 2025.",
+    [
+     "31"
+    ]
+   ],
+   [
+    "H04",
+    "How old will Sophie be on December 31, 2025, and for how many months in 2025 did she live with you? (A child born in 2025 who has lived at home since birth counts as 12 months.)",
+    "She'll be 10 on December 31, 2025, and she didn't live with me any months in 2025.",
+    [
+     "31"
+    ]
+   ],
+   [
+    "H04",
+    "How old will Max be on December 31, 2025, and for how many months in 2025 did he live with you? (A child born in 2025 who has lived at home since birth counts as 12 months.)",
+    "He'll be 8 on December 31, 2025, and he didn't live with me any months in 2025.",
+    [
+     "31"
+    ]
+   ],
+   [
+    "H05",
+    "How many months did Luis live with you in 2025? (A child born in 2025 who has lived at home since birth counts as 12 months.) If you don't know, say 'unknown'.",
+    "All year, so 12 months.",
+    [
+     "12"
+    ]
+   ],
+   [
+    "H05",
+    "How many months did Mateo live with you in 2025? (A child born in 2025 who has lived at home since birth counts as 12 months.) If you don't know, say 'unknown'.",
+    "All year, so 12 months.",
+    [
+     "12"
+    ]
+   ],
+   [
+    "H08",
+    "What is Jordan's relationship to you, age on December 31 2025, and how many months in 2025 did Jordan live with you?",
+    "Jordan is my son. He was 17 on December 31, 2025, and he lived with me all 12 months.",
+    [
+     "12"
+    ]
+   ],
+   [
+    "H08",
+    "What is Kayla's relationship to you, age on December 31 2025, and how many months in 2025 did Kayla live with you?",
+    "Kayla is my daughter. She was 15 on December 31, 2025, and she lived with me all 12 months.",
+    [
+     "12"
+    ]
+   ],
+   [
+    "H09",
+    "How many months did Tomas live with you in 2025? If he moved in partway through the year, please estimate the number of full months.",
+    "5 months.",
+    [
+     "5"
+    ]
+   ],
+   [
+    "H09",
+    "How many months did Tomas live with you in 2025? (A child born in 2025 who lived at home since birth counts as 12 months.)",
+    "5 months.",
+    [
+     "5"
+    ]
+   ],
+   [
+    "H09",
+    "How many months did Tomas live with you in 2025?",
+    "5 months.",
+    [
+     "5"
+    ]
+   ],
+   [
+    "H09",
+    "How many months in 2025 did Tomas live with you?",
+    "5 months.",
+    [
+     "5"
+    ]
+   ],
+   [
+    "H01",
+    "How many months did Leo live with you in 2025?",
+    "All 12 months.",
+    [
+     "12"
+    ]
+   ],
+   [
+    "H01",
+    "How many months did Leo live with you in 2025?",
+    "All 12 months.",
+    [
+     "12"
+    ]
+   ],
+   [
+    "H01",
+    "What is the name, age on December 31 2025, and relationship of your child? Also, how many months did they live with you in 2025?",
+    "His name is Leo, he was 7 on December 31, he's our son, and he lived with us all 12 months.",
+    [
+     "12"
+    ]
+   ],
+   [
+    "H02",
+    "How old will your daughter Maya be on December 31, 2025, and for how many months in 2025 did she live with you?",
+    "She'll be 3 on December 31, and she lived with me for 8 months.",
+    [
+     "8"
+    ]
+   ],
+   [
+    "H02",
+    "How many months in 2025 did Maya live with you?",
+    "8 months.",
+    [
+     "8"
+    ]
+   ],
+   [
+    "H02",
+    "What is your daughter's full name, her age on December 31, 2025, and how many months did she live with you in 2025?",
+    "Her name is Maya Cole. She was 3 on December 31, and she lived with me for 8 months.",
+    [
+     "8"
+    ]
+   ],
+   [
+    "H03",
+    "For your son Kofi, what is his age on December 31, 2025, and how many months did he live with you during 2025?",
+    "Kofi was 9 on December 31, 2025, and he lived with us all 12 months.",
+    [
+     "12"
+    ]
+   ],
+   [
+    "H04",
+    "For Sophie: what is her relationship to you (e.g., daughter), her age on December 31 2025, and how many months of 2025 she lived with you?",
+    "She's my daughter. She was 10 on December 31, 2025. She didn't live with me at all.",
+    [
+     "31"
+    ]
+   ],
+   [
+    "H04",
+    "For Max: what is his relationship to you (e.g., son), his age on December 31 2025, and how many months of 2025 he lived with you?",
+    "He's my son. He was 8 on December 31, 2025. He didn't live with me at all.",
+    [
+     "31"
+    ]
+   ],
+   [
+    "H04",
+    "To support head of household filing status, did you pay more than half the cost of keeping up a home for a qualifying person (such as a child who lived with you more than half the year), and were you unmarried on December 31 2025?",
+    "I was unmarried on December 31, 2025, but the kids didn't live with me.",
+    [
+     "31"
+    ]
+   ],
+   [
+    "H04",
+    "Please tell me the name, your relationship to them, age on Dec 31 2025, and months lived with you in 2025 for each of your two kids.",
+    "Sophie is my daughter, she was 10 on December 31st and lived with me zero months. Max is my son, he was 8 and also lived with me zero months.",
+    [
+     "31"
+    ]
+   ],
+   [
+    "H08",
+    "What is Jordan's relationship to you, age on December 31 2025, and how many months did they live with you in 2025?",
+    "Jordan is my son. He was 17 on December 31, 2025, and lived with me all 12 months.",
+    [
+     "12"
+    ]
+   ],
+   [
+    "H08",
+    "What is Kayla's relationship to you, age on December 31 2025, and how many months did she live with you in 2025?",
+    "Kayla is my daughter. She was 15 on December 31, 2025, and lived with me all 12 months.",
+    [
+     "12"
+    ]
+   ],
+   [
+    "H08",
+    "For Jordan, what was their age on December 31, 2025, and how many months did they live with you in 2025?",
+    "He was 17 and lived with me all 12 months.",
+    [
+     "12"
+    ]
+   ],
+   [
+    "H08",
+    "For Kayla, what was her age on December 31, 2025, and how many months did she live with you in 2025?",
+    "She was 15 and lived with me all 12 months.",
+    [
+     "12"
+    ]
+   ],
+   [
+    "H09",
+    "How many months did Tomas live with you in 2025? (A child born in 2025 who has lived at home since birth counts as 12 months.)",
+    "5 months.",
+    [
+     "5"
+    ]
+   ],
+   [
+    "H09",
+    "How many months did Tomas live with you in 2025? (A child born in 2025 who has lived at home since birth counts as 12 months.)",
+    "5 months.",
+    [
+     "5"
+    ]
+   ],
+   [
+    "H09",
+    "How many months did Tomas live with you in 2025? (A child born in 2025 who has lived at home since birth counts as 12 months.)",
+    "5 months.",
+    [
+     "5"
+    ]
+   ],
+   [
+    "H09",
+    "How many months did Tomas live with you in 2025? (A child born in 2025 who has lived at home since birth counts as 12 months.)",
+    "5 months.",
+    [
+     "5"
+    ]
+   ]
+  ]
+ },
+ "tokens": {
+  "input": 2498978,
+  "output": 69231
+ }
+}

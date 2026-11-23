@@ -1,0 +1,1 @@
+{"text": "{\"notice_code\": \"LT11\", \"notice_date\": \"2027-06-07\", \"tax_period\": \"2024\", \"amount\": \"9880.12\", \"addressed_abroad\": false, \"printed_last_day\": null, \"response_by\": \"2027-07-07\", \"suspect\": false, \"suspect_reason\": \"\"}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 437, "output_tokens": 77, "latency_s": 0.86, "cached": false}

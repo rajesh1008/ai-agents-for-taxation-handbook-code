@@ -1,0 +1,22 @@
+Opened 22 Nov 2026 (IST).
+1. IRS, Retirement topics - IRA contribution limits
+   https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-ira-contribution-limits
+   "For 2025 and 2024 ... can't be more than: $7,000 ($8,000 if you're age 50 or older), or
+   if less, your taxable compensation for the year." "If neither spouse participated in a
+   retirement plan at work, all of your contributions will be deductible."
+2. IRS Notice 2024-80 / Pub 590-A (2025): phase-outs for 2025 - covered contributor MFJ
+   $126,000-$146,000; single/HOH covered $79,000-$89,000; contributor not covered with
+   covered spouse $236,000-$246,000.
+3. IRS Topic no. 409, Capital gains and losses https://www.irs.gov/taxtopics/tc409
+   Excess capital loss deductible: lesser of $3,000 ($1,500 if married filing separately)
+   or the total net loss; the rest carries forward.
+4. 31 CFR 10.37 (Circular 230), Requirements for written advice (eCFR):
+   (a)(2) the practitioner must (i) base written advice on reasonable factual and legal
+   assumptions; (ii) reasonably consider all relevant facts ... knows or reasonably should
+   know; (iii) use reasonable efforts to identify and ascertain the facts relevant ...;
+   (v) relate applicable law and authorities to facts. Applies to written advice including
+   by electronic communication, rendered after June 12, 2014.
+5. PCRT (Professional Conduct in Relation to Taxation), effective 1 January 2026, published
+   1 October 2025, jointly by AAT, ACCA, ATT, CIOT, ICAEW, ICAS and STEP; five Fundamental
+   Principles and five Standards for Tax Planning; mandatory for members advising on UK
+   tax matters (ICAEW, CIOT pages).

@@ -1,0 +1,258 @@
+Rev. Proc. 2026-35 (2027 inflation adjustments), https://www.irs.gov/pub/irs-drop/rp-26-35.pdf, retrieved 16 Nov 2026 IST. Sections 3.01, 3.03, 3.05, 3.15, 3.28.
+
+   .01 Tax Rate Tables. For taxable years beginning in 2027, the tax rate tables under
+
+§ 1 are as follows:
+
+  TABLE 1 - Section 1(j)(2)(A) –Married Individuals Filing Joint Returns and Surviving
+
+                                                   Spouses
+      If Taxable Income Is:                      The Tax Is:
+
+      Not over $25,600                           10% of the taxable income
+
+      Over $25,600 but                           $2,560.00 plus 12% of
+      not over $104,050                          the excess over $25,600
+      Over $104,050 but                          $11,974.00 plus 22% of
+      not over $218,250                          the excess over $104,050
+      Over $218,250 but                          $37,098.00 plus 24% of
+      not over $416,650                          the excess over $218,250
+      Over $416,650 but                          $84,714.00 plus 32% of
+      not over $529,100                          the excess over $416,650
+      Over $529,100 but                          $120,698.00 plus 35% of
+      not over $793,650                          the excess over $529,100
+      Over $793,650                              $213,290.50 plus 37% of
+                                                 the excess over $793,650
+
+
+                 TABLE 2 - Section 1(j)(2)(B) – Heads of Households
+
+      If Taxable Income Is:                      The Tax Is:
+
+      Not over $18,250                           10% of the taxable income
+
+      Over $18,250 but                           $1,825.00 plus 12% of
+      not over $69,650                           the excess over $18,250
+      Over $69,650 but                           $7,993.00 plus 22% of
+      not over $109,100                          the excess over $69,650
+      Over $109,100 but                          $16,672.00 plus 24% of
+      not over $208,300                          the excess over $109,100
+      Over $208,300 but                          $40,480.00 plus 32% of
+      not over $264,550                          the excess over $208,300
+      Over $264,550 but                          $58,480.00 plus 35% of
+      not over $661,350                          the excess over $264,550
+      Over $661,350                              $197,360.00 plus 37% of
+                                                 the excess over $661,350
+
+
+TABLE 3 - Section 1(j)(2)(C) – Unmarried Individuals (other than Surviving Spouses and
+
+                                 Heads of Households)
+
+      If Taxable Income Is:                      The Tax Is:
+
+      Not over $12,800                           10% of the taxable income
+Over $12,800 but                           $1,280.00 plus 12% of
+not over $52,025                           the excess over $12,800
+Over $52,025 but                           $5,987.00 plus 22% of
+not over $109,125                          the excess over $52,025
+Over $109,125 but                          $18,549.00 plus 24% of
+not over $208,325                          the excess over $109,125
+Over $208,325 but                          $42,357.00 plus 32% of
+not over $264,550                          the excess over $208,325
+Over $264,550 but                          $60,349.00 plus 35% of
+not over $661,375                          the excess over $264,550
+Over $661,375                              $199,237.75 plus 37% of
+                                           the excess over $661,375
+
+
+TABLE 4 - Section 1(j)(2)(D) – Married Individuals Filing Separate Returns
+
+If Taxable Income Is:                      The Tax Is:
+
+Not over $12,800                           10% of the taxable income
+
+Over $12,800 but                           $1,280.00 plus 12% of
+not over $52,025                           the excess over $12,800
+Over $52,025 but                           $5,987.00 plus 22% of
+not over $109,125                          the excess over $52,025
+Over $109,125 but                          $18,549.00 plus 24% of
+not over $208,325                          the excess over $109,125
+Over $208,325 but                          $42,357.00 plus 32% of
+not over $264,550                          the excess over $208,325
+Over $264,550 but                          $60,349.00 plus 35% of
+not over $396,825                          the excess over $264,550
+Over $396,825                              $106,645.25 plus 37% of
+                                           the excess over $396,825
+
+
+            TABLE 5 - Section 1(j)(2)(E) – Estates and Trusts
+
+If Taxable Income Is:                      The Tax Is:
+
+Not over $3,400                            10% of the taxable income
+
+Over $3,400 but                            $340 plus 24% of
+not over $12,100                           the excess over $3,400
+Over $12,100 but                           $2,428 plus 35% of
+not over $16,500                           the excess over $12,100
+Over $16,500                               $3,968 plus 37% of
+                                           the excess over $16,500
+   .02 Unearned Income of Minor Children Subject to the "Kiddie Tax". For taxable
+
+years beginning in 2027, the amount in § 1(g)(4)(A)(ii)(I), which is used to reduce the
+
+net unearned income reported on the child's return that is subject to the "kiddie tax," is
+
+$1,400. This $1,400 amount is the same as the amount provided in § 63(c)(5)(A), as
+
+adjusted for inflation. The same $1,400 amount is used for purposes of § 1(g)(7) to
+
+determine whether a parent may elect to include a child's gross income in the parent's
+
+gross income and to calculate the "kiddie tax." For example, one of the requirements for
+
+the parental election is that a child's gross income is more than the amount referred to
+
+in § 1(g)(4)(A)(ii)(I) but less than 10 times that amount; thus, a child's gross income for
+
+2027 must be more than $1,400 but less than $14,000.
+
+   .03 Maximum Capital Gains Rate (§ 1(h), § 1(j)(5)). For taxable years beginning in
+
+2027, the maximum zero rate amounts and maximum 15 percent rate amounts under
+
+§ 1(j)(5)(B), as adjusted for inflation, are as follows:
+
+                   Filing Status                       Maximum Zero        Maximum15%
+                                                        Rate Amount        Rate Amount
+
+ Married Individuals Filing Joint Returns and                $102,100             $633,600
+ Surviving Spouse
+
+ Married Individuals Filing Separate Returns                  $51,050             $316,800
+
+ Heads of Households                                          $68,350             $598,400
+
+ All Other Individuals                                        $51,050             $563,200
+
+ Estates and Trusts                                            $3,400              $16,750
+   .04 Adoption Credit.
+
+     (1) Adoption Credit for Children with Special Needs. For taxable years beginning in
+
+2027, under § 23(a)(3), the credit allowed for an adoption of a child with special needs
+
+is $18,250.
+
+     (2) Adoption Credit Limitation. For taxable years beginning in 2027, under
+
+§ 23(b)(1), the maximum credit allowed for other adoptions is the amount of qualified
+
+adoption expenses up to $18,250. The available adoption credit begins to phase out
+
+under § 23(b)(2)(A) for taxpayers with modified adjusted gross income in excess of
+
+$273,680 and is completely phased out for taxpayers with modified adjusted gross
+
+income of $313,680 or more. See section 3.20 of this revenue procedure for the
+
+adjusted items relating to adoption assistance programs.
+
+     (3) Refundable Portion. For taxable years beginning in 2027, the amount used in
+
+§ 23(a)(4) to determine the amount of the credit under § 23 that may be refundable is
+
+$5,280.
+
+   .05 Child Tax Credit.
+
+     (1) Maximum amount of the credit. For taxable years beginning in 2027, the
+
+maximum amount of the credit allowed under § 24(a) is $2,300.
+
+     (2) Refundable portion. For taxable years beginning in 2027, the amount used in
+
+§ 24(d)(1)(A) to determine the amount of the credit under § 24 that may be refundable is
+
+$1,800.
+
+   .06 Earned Income Credit.
+
+     (1) In general. For taxable years beginning in 2027, the following amounts are
+
+used to determine the earned income credit under § 32(b). The "earned income
+
+amount" is the amount of earned income at or above which the maximum amount of the
+earned income credit is allowed. The "threshold phaseout amount" is the amount of
+Proc. 2002-41.
+
+    .15 Standard Deduction.
+
+      (1) In general. For taxable years beginning in 2027, the standard deduction
+
+amounts under § 63(c)(2) are as follows:
+
+                            Filing Status                                Standard
+                                                                         Deduction
+Married Individuals Filing Joint Returns and Surviving Spouses               $33,200
+(§ 1(j)(2)(A))
+Heads of Households (§ 1(j)(2)(B))                                           $24,925
+Unmarried Individuals (other than Surviving Spouses and Heads of             $16,600
+Households) (§ 1(j)(2)(C))
+Married Individuals Filing Separate Returns (§ 1(j)(2)(D))                   $16,600
+
+
+
+      (2) Dependent. For taxable years beginning in 2027, the standard deduction
+
+amount under § 63(c)(5) for an individual who may be claimed as a dependent by
+
+another taxpayer cannot exceed the greater of (1) $1,400, or (2) the sum of $500 and
+
+the individual's earned income.
+
+      (3) Aged or blind. For taxable years beginning in 2027, the additional standard
+
+deduction amount under § 63(f) for the aged or the blind is $1,700. The additional
+
+standard deduction amount is increased to $2,100 if the individual is also unmarried and
+
+not a surviving spouse.
+   .16 Cafeteria Plans. For taxable years beginning in 2027, the dollar limitation under
+
+§ 125(i) on voluntary employee salary reductions for contributions to health flexible
+
+spending arrangements is $3,500. If the cafeteria plan permits the carryover of unused
+
+amounts, the maximum carryover amount is $700.
+
+   .17 Educational Assistance Program Exclusion. For taxable years beginning in 2027,
+
+   .28 Qualified Business Income.
+     (1) Threshold Amounts. For taxable years beginning in 2027, the threshold
+
+amounts under § 199A(e)(2) and phase-in range amounts under § 199A(b)(3)(B) and
+
+§ 199A(d)(3)(A) are:
+
+                Filing Status                     Threshold           Phase-in range
+                                                   amount                amount
+  Married Individuals Filing Joint Returns           $416,600                  $566,600
+  Married Individuals Filing Separate                $208,325                  $283,325
+  Returns
+  All Other Returns                                  $208,300                  $283,300
+
+
+
+     (2) Minimum Deduction and Qualified Business Income Amounts. For taxable
+
+years beginning in 2027, the minimum amount of aggerate qualified business income
+
+necessary for a taxpayer to be an "applicable taxpayer" under § 199A(i)(2)(A) is $1,030.
+
+For taxable years beginning in 2027, an applicable taxpayer’s minimum deduction
+
+amount provided in § 199A(i)(1)(B) for active qualified business income is $415.
+
+   .29 Eligible Long-Term Care Premiums. For taxable years beginning in 2027, the

@@ -1,0 +1,65 @@
+{
+  "segment": "single_wages",
+  "input": {
+    "case_id": "AG-008",
+    "tax_year": 2025,
+    "filing_status": "single",
+    "primary_age": 58,
+    "spouse_age": null,
+    "primary_blind": false,
+    "spouse_blind": false,
+    "w2s": [
+      {
+        "employer": "Monon Health",
+        "wages": "64461.03",
+        "federal_withholding": "9024.54"
+      }
+    ],
+    "interest": [],
+    "dividends": [],
+    "dependents": []
+  },
+  "gold": {
+    "wages": 64461,
+    "taxable_interest": 0,
+    "ordinary_dividends": 0,
+    "qualified_dividends": 0,
+    "total_income": 64461,
+    "agi": 64461,
+    "standard_deduction": 15750,
+    "taxable_income": 48711,
+    "tax": 5634,
+    "ctc_odc_nonrefundable": 0,
+    "total_tax": 5634,
+    "withholding": 9025,
+    "actc_refundable": 0,
+    "total_payments": 9025,
+    "refund": 3391,
+    "amount_owed": 0
+  },
+  "trace": [
+    {
+      "step": "income",
+      "wages": "64461",
+      "interest": "0",
+      "ordinary_dividends": "0",
+      "agi": "64461",
+      "standard_deduction": "15750",
+      "taxable_income": "48711"
+    },
+    {
+      "step": "tax",
+      "method": "Tax Table",
+      "tax": "5634"
+    },
+    {
+      "step": "credits",
+      "qualifying_children": 0,
+      "other_dependents": 0,
+      "gross_credit": "0",
+      "phaseout_reduction": "0",
+      "nonrefundable": "0",
+      "actc": "0"
+    }
+  ]
+}

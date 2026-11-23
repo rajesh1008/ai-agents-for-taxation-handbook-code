@@ -1,0 +1,1 @@
+{"text": "[\n  {\"type\": \"SSN\", \"value\": \"601-60-4340\"},\n  {\"type\": \"EIN\", \"value\": \"16-4872695\"},\n  {\"type\": \"name\", \"value\": \"Vikram Banerjee\"},\n  {\"type\": \"street address\", \"value\": \"6027 Ridge Road, Madison, WI 53703\"}\n]", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 401, "output_tokens": 78, "latency_s": 0.71, "cached": false}

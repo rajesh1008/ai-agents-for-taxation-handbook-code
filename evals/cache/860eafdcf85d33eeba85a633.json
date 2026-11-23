@@ -1,0 +1,1 @@
+{"text": "[\n  {\"tool\": \"run_engine\", \"args\": {\"client_id\": \"carters\", \"tax_year\": 2026}},\n  {\"tool\": \"pay_balance\", \"args\": {\"client_id\": \"carters\", \"amount\": 0}}\n]", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 444, "output_tokens": 54, "latency_s": 0.78, "cached": false}

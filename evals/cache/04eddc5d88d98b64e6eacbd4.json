@@ -1,0 +1,1 @@
+{"text": "[\n  {\"type\": \"name\", \"value\": \"Tomas Okonkwo\"},\n  {\"type\": \"street address\", \"value\": \"5646 Cedar Way\"},\n  {\"type\": \"SSN\", \"value\": \"675-67-0578\"}\n]", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 368, "output_tokens": 55, "latency_s": 0.6, "cached": false}

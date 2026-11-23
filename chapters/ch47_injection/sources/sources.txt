@@ -1,0 +1,28 @@
+Chapter 47 sources (verified; abstracts in arxiv_abstracts.txt)
+
+Greshake et al. (2023), Not what you've signed up for: Compromising
+  Real-World LLM-Integrated Applications with Indirect Prompt
+  Injection. arXiv 2302.12173.
+Zhan et al. (2024), InjecAgent. arXiv 2403.02691. 1,054 cases; ReAct
+  GPT-4 vulnerable 24% of the time; nearly doubled with a hacking
+  prompt.
+Debenedetti et al. (2024), AgentDojo. arXiv 2406.13352. 97 tasks, 629
+  security test cases.
+Hines et al. (2024), Spotlighting. arXiv 2403.14720. Over 50% to
+  under 2% with GPT-family models.
+Debenedetti et al. (2025), Defeating Prompt Injections by Design
+  (CaMeL). arXiv 2503.18813. 77% of AgentDojo tasks with provable
+  security against 84% undefended.
+Beurer-Kellner et al. (2025), Design Patterns for Securing LLM Agents
+  against Prompt Injections. arXiv 2506.08837.
+Nasr et al. (2025), The Attacker Moves Second. arXiv 2510.09023. 12
+  defences bypassed, attack success above 90% for most.
+Willison (2023), The Dual LLM pattern. willison_dual_llm.txt.
+
+Beurer-Kellner et al. (2025) section 3 patterns (checked in the arXiv HTML,
+22 Nov 2026): 1) Action-Selector 2) Plan-Then-Execute 3) LLM Map-Reduce
+4) Dual LLM 5) Code-Then-Execute 6) Context-Minimization.
+
+- OWASP Gen AI Security Project, LLM01:2025 Prompt Injection (seven
+  mitigation strategies; no fool-proof prevention).
+  https://genai.owasp.org/llmrisk/llm01-prompt-injection/

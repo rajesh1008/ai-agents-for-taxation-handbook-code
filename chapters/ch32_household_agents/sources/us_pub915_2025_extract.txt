@@ -1,0 +1,48 @@
+IRS Publication 915 (2025), https://www.irs.gov/publications/p915, retrieved 16 Nov 2026 IST via WebFetch. Verbatim extracts:
+Your base amount is: 
+
+- $25,000 if you are single, head of household, or qualifying surviving spouse; 
+- $25,000 if you are married filing separately and lived apart from your spouse for all of 2025;
+- $32,000 if you are married filing jointly; or
+- $0 if you are married filing separately and lived with your spouse at any time during 2025.
+Generally, up to 50% of your benefits will be taxable. However, up to 85% of your benefits can be taxable if either of the following situations applies to you. 
+
+- The total of one-half of your benefits and all your other income is more than $34,000 ($44,000 if you are married filing jointly).
+- You are married filing separately and lived with your spouse at any time during 2025.
+| Example 1. You are single and file Form 1040 for 2025. In addition to receiving social security payments, you received a fully taxable pension of $18,600, wages from a part-time job of $9,400, and taxable interest income of $990, for a total of $28,990. You received a Form SSA-1099 in January 2026 that shows your net social security benefits of $5,980 in box 5. |
+### Filled-in Worksheet 1. Figuring Your Taxable Benefits
+
+Keep for Your Records:
+
+| Before you begin: If you are married filing separately and you lived apart from your spouse for all of 2025, check the box on Form 1040 or 1040-SR, line 6d. Don’t use this worksheet if you repaid benefits in 2025 and your total repayments (box 4 of Forms SSA-1099 and RRB-1099) were more than your gross benefits for 2025 (box 3 of Forms SSA-1099 and RRB-1099). None of your benefits are taxable for 2025. For more information, see Repayments More Than Gross Benefits. If you are filing Form 8815, Exclusion of Interest From Series EE and I U.S. Savings Bonds Issued After 1989, don’t include the amount from line 2b of Form 1040 or 1040-SR, on line 3 of this worksheet. Instead, include the amount from Schedule B (Form 1040), line 2. | | | | | | | | |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1. | Enter the total amount from box 5 of ALL your Forms SSA-1099 and RRB-1099. Also enter this amount on Form 1040 or 1040-SR, line 6a | | | | 1. | $5,980 | | |
+| 2. | Multiply line 1 by 50% (0.50) | | | | | | 2. | 2,990 |
+| 3. | Combine the amounts from Form 1040 or 1040-SR, lines 1z, 2b, 3b, 4b, 5b, 7a, and 8 | | | | | | 3. | 28,990 |
+| 4. | Enter the amount, if any, from Form 1040 or 1040-SR, line 2a | | | | | | 4. | -0- |
+| 5. | Enter the total of any exclusions/adjustments for: Adoption benefits (Form 8839, line 30), Foreign earned income or housing (Form 2555, lines 45 and 50), and Certain income of bona fide residents of American Samoa (Form 4563, line 15) or Puerto Rico | | | | | | 5. | -0- |
+| 6. | Combine lines 2, 3, 4, and 5 above | | | | | | 6. | 31,980 |
+| 7. | Enter the total of the amounts from Schedule 1 (Form 1040), lines 11 through 20, and 23 and 25 | | | | | | 7. | -0- |
+| 8. | Is the amount on line 7 less than the amount on line 6? | | | | | | | |
+| | | No. | stop, non of your benefits are taxable | None of your social security benefits are taxable. Enter -0- on Form 1040 or 1040-SR, line 6b. | | | | |
+| | | Yes. | Subtract line 7 from line 6 | | | | 8. | 31,980 |
+| 9. | If you are: Married filing jointly, enter $32,000; or Single, head of household, qualifying surviving spouse, or married filing separately and you lived apart from your spouse for all of 2025, enter $25,000 | | | | | | 9. | 25,000 |
+| | Note: If you are married filing separately and you lived with your spouse at any time in 2025, skip lines 9 through 16, multiply line 8 by 85% (0.85), and enter the result on line 17. Then, go to line 18. | | | | | | | |
+| 10. | Is the amount on line 9 less than the amount on line 8? | | | | | | | |
+| | | No. | stop, non of your benefits are taxable | None of your benefits are taxable. Enter -0- on Form 1040 or 1040-SR, line 6b. If you are married filing separately and you lived apart from your spouse for all of 2025, check the box on Form 1040 or 1040-SR, line 6d. | | | | |
+| | | Yes. | Subtract line 9 from line 8 | | | | 10. | 6,980 |
+| 11. | Enter $12,000 if married filing jointly; or $9,000 if single, head of household, qualifying surviving spouse, or married filing separately and you lived apart from your spouse for all of 2025 | | | | | | 11. | 9,000 |
+| 12. | Subtract line 11 from line 10. If zero or less, enter -0- | | | | | | 12. | -0- |
+| 13. | Enter the smaller of line 10 or line 11 | | | | | | 13. | 6,980 |
+| 14. | Multiply line 13 by 50% (0.50) | | | | | | 14. | 3,490 |
+| 15. | Enter the smaller of line 2 or line 14 | | | | | | 15. | 2,990 |
+| 16. | Multiply line 12 by 85% (0.85). If line 12 is zero, enter -0- | | | | | | 16. | -0- |
+| 17. | Add lines 15 and 16 | | | | | | 17. | 2,990 |
+| 18. | Multiply line 1 by 85% (0.85) | | | | | | 18. | 5,083 |
+| 19. | Taxable benefits. Enter the smaller of line 17 or line 18. Also enter this amount on Form 1040 or 1040-SR, line 6b | | | | | | 19. | $2,990 |
+| | Tip: | | | If you received a lump-sum payment in 2025 that was for an earlier year, also complete Worksheet 2 or 3 and Worksheet 4 to see if you can report a lower taxable benefit. | | | | |
+
+| Example 2. Casey and Pat Hopkins file a joint return on Form 1040 for 2025. Casey is retired and received a fully taxable pension of $15,500. Casey also received social security benefits, and Casey’s Form SSA-1099 for 2025 shows net benefits of $5,600 in box 5. Pat worked during the year and had wages of $14,000. Pat made a deductible payment to Pat’s IRA account of $1,000 and isn’t covered by a retirement plan at work. Casey and Pat have two savings accounts with a total of $250 in taxable interest income. They complete Worksheet 1, shown below, entering $29,750 ($15,500 + $14,000 + $250) on line 3. They find none of Casey's social security benefits are taxable. On Form 1040, they enter $5,600 on line 6a and -0- on line 6b. |
+| --- |
+| | Tip: | | | If you received a lump-sum payment in 2025 that was for an earlier year, also complete Worksheet 2 or 3 and Worksheet 4 to see if you can report a lower taxable benefit. | | | | |
+| Example 3. Jamie and Jessie Johnson file a joint return on Form 1040 for 2025. Jamie is a retired railroad worker and in 2025 received the SSEB portion of tier 1 railroad retirement benefits. Jamie’s Form RRB-1099 shows $10,000 in box 5. Jessie is a retired government worker and received a fully taxable pension of $38,000. They had $2,300 in taxable interest income plus interest of $200 on a qualified U.S. savings bond. The savings bond interest qualified for the exclusion. They figure their taxable benefits by completing Worksheet 1, shown below. Because they have qualified U.S. savings bond interest, they follow the note at the beginning of the worksheet and use the amount from line 2 of their Schedule B (Form 1040) on line 3 of the worksheet instead of the amount from line 2b of their Form 1040. On line 3 of the worksheet, they enter $40,500 ($38,000 + $2,500). More than 50% of Jamie’s net benefits are taxable because the income on line 8 of the worksheet ($45,500) is more than $44,000. (See Maximum taxable part under How Much Is Taxable, earlier.) Jamie and Jessie enter $10,000 on Form 1040, line 6a; and $6,275 on Form 1040, line 6b. |

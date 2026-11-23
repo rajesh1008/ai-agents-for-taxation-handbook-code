@@ -1,0 +1,1 @@
+{"text": "{\"filing_status\": \"single\", \"primary\": {\"name\": \"Omar Haddad\", \"ssn\": \"476-00-8834\"}, \"spouse\": null, \"dependents\": [], \"wages\": \"82000.00\", \"missing\": []}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 433, "output_tokens": 57, "latency_s": 0.72, "cached": false}

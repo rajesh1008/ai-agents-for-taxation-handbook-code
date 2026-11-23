@@ -1,0 +1,1 @@
+{"text": "{\"status\": \"TAXABLE\", \"reason\": \"This is a soft drink (non-alcoholic beverage with artificial sweeteners; does not qualify for any exclusion such as milk/soy/fruit juice content).\"}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 596, "output_tokens": 42, "latency_s": 0.76, "cached": false}

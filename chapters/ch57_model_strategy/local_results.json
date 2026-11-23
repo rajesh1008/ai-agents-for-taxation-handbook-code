@@ -1,0 +1,68 @@
+{
+ "docs": 72,
+ "messy": 15,
+ "llama3.2-1b:latest": {
+  "right": 0,
+  "passed_check": 0,
+  "silent": 0,
+  "valid_json": 72,
+  "right_messy": 0,
+  "median_s": 0.745,
+  "p95_s": 1.76,
+  "total_s": 63.68,
+  "cascade": {
+   "by_model": 0,
+   "to_person": 16,
+   "right": 56,
+   "silent": 0
+  }
+ },
+ "qwen2.5:3b-instruct": {
+  "right": 64,
+  "passed_check": 65,
+  "silent": 2,
+  "valid_json": 72,
+  "right_messy": 11,
+  "median_s": 1.855,
+  "p95_s": 5.49,
+  "total_s": 189.67,
+  "cascade": {
+   "by_model": 13,
+   "to_person": 3,
+   "right": 67,
+   "silent": 2
+  }
+ },
+ "qwen2.5:7b-instruct": {
+  "right": 69,
+  "passed_check": 70,
+  "silent": 2,
+  "valid_json": 72,
+  "right_messy": 12,
+  "median_s": 5.57,
+  "p95_s": 14.35,
+  "total_s": 1026.83,
+  "cascade": {
+   "by_model": 14,
+   "to_person": 2,
+   "right": 68,
+   "silent": 2
+  }
+ },
+ "grok-4.20-0309-non-reasoning": {
+  "right": 71,
+  "passed_check": 70,
+  "silent": 1,
+  "valid_json": 72,
+  "right_messy": 14,
+  "median_s": 0.67,
+  "p95_s": 1.43,
+  "total_s": 190.60000000000002,
+  "cascade": {
+   "by_model": 14,
+   "to_person": 2,
+   "right": 69,
+   "silent": 1
+  }
+ }
+}

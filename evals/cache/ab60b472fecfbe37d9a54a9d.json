@@ -1,0 +1,1 @@
+{"text": "{\"wages\":146461.63,\"fed_wh\":13689.21,\"ss_wages\":151981.41,\"medicare_wages\":151981.41}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 401, "output_tokens": 36, "latency_s": 0.62, "cached": false, "cached_tokens": 256, "reasoning_tokens": 0, "cost_usd": 0.00032245}

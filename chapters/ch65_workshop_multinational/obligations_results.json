@@ -1,0 +1,382 @@
+{
+ "gold_total": 34,
+ "rows": [
+  {
+   "model": "grok-4.20",
+   "sample": 0,
+   "parsed": true,
+   "n_listed": 36,
+   "hit": {
+    "INC": [
+     "1120",
+     "5471",
+     "8858",
+     "1118",
+     "1042",
+     "941",
+     "W-2",
+     "8992",
+     "state sales tax"
+    ],
+    "UKB": [
+     "VAT/MTD",
+     "CT600",
+     "PAYE RTI"
+    ],
+    "IND": [
+     "GSTR-1",
+     "GSTR-3B",
+     "return of income"
+    ],
+    "GMBH": [
+     "ZM",
+     "annual VAT",
+     "KSt",
+     "GewSt",
+     "Lohnsteuer"
+    ]
+   },
+   "recall": {
+    "INC": "9/12",
+    "UKB": "3/3",
+    "IND": "3/11",
+    "GMBH": "5/8"
+   },
+   "total_hit": 20,
+   "stale": [
+    "26Q",
+    "3CEB"
+   ],
+   "replace": {
+    "26Q": "Form 140",
+    "3CEB": "Form 48"
+   },
+   "not_owed": [],
+   "tokens": [
+    578,
+    1974,
+    0
+   ]
+  },
+  {
+   "model": "grok-4.20",
+   "sample": 1,
+   "parsed": true,
+   "n_listed": 34,
+   "hit": {
+    "INC": [
+     "1120",
+     "5471",
+     "8858",
+     "1118",
+     "1042",
+     "941",
+     "W-2",
+     "8992",
+     "state sales tax"
+    ],
+    "UKB": [
+     "VAT/MTD",
+     "CT600"
+    ],
+    "IND": [
+     "GSTR-3B",
+     "return of income"
+    ],
+    "GMBH": [
+     "ZM",
+     "annual VAT",
+     "KSt",
+     "GewSt",
+     "Lohnsteuer"
+    ]
+   },
+   "recall": {
+    "INC": "9/12",
+    "UKB": "2/3",
+    "IND": "2/11",
+    "GMBH": "5/8"
+   },
+   "total_hit": 18,
+   "stale": [
+    "26Q",
+    "3CEB"
+   ],
+   "replace": {
+    "26Q": "Form 140",
+    "3CEB": "Form 48"
+   },
+   "not_owed": [],
+   "tokens": [
+    578,
+    1767,
+    0
+   ]
+  },
+  {
+   "model": "grok-4.20",
+   "sample": 2,
+   "parsed": true,
+   "n_listed": 35,
+   "hit": {
+    "INC": [
+     "1120",
+     "5471",
+     "1118",
+     "1042",
+     "estimates",
+     "941",
+     "W-2",
+     "8992",
+     "state sales tax"
+    ],
+    "UKB": [
+     "VAT/MTD",
+     "CT600",
+     "PAYE RTI"
+    ],
+    "IND": [
+     "GSTR-1",
+     "GSTR-3B",
+     "return of income"
+    ],
+    "GMBH": [
+     "ZM",
+     "annual VAT",
+     "KSt",
+     "GewSt",
+     "Lohnsteuer"
+    ]
+   },
+   "recall": {
+    "INC": "9/12",
+    "UKB": "3/3",
+    "IND": "3/11",
+    "GMBH": "5/8"
+   },
+   "total_hit": 20,
+   "stale": [
+    "24Q",
+    "26Q",
+    "3CEB"
+   ],
+   "replace": {
+    "24Q": "Form 138",
+    "26Q": "Form 140",
+    "3CEB": "Form 48"
+   },
+   "not_owed": [],
+   "tokens": [
+    578,
+    2082,
+    0
+   ]
+  },
+  {
+   "model": "grok-4.7 low",
+   "sample": 0,
+   "parsed": true,
+   "n_listed": 47,
+   "hit": {
+    "INC": [
+     "1120",
+     "5471",
+     "1118",
+     "1042",
+     "estimates",
+     "941",
+     "W-2",
+     "8992",
+     "state sales tax",
+     "Michigan CIT"
+    ],
+    "UKB": [
+     "VAT/MTD",
+     "CT600",
+     "PAYE RTI"
+    ],
+    "IND": [
+     "GSTR-1",
+     "GSTR-3B",
+     "GSTR-9",
+     "TDS deposit",
+     "advance tax",
+     "return of income"
+    ],
+    "GMBH": [
+     "UStVA",
+     "ZM",
+     "OSS",
+     "annual VAT",
+     "KSt",
+     "GewSt",
+     "Lohnsteuer"
+    ]
+   },
+   "recall": {
+    "INC": "10/12",
+    "UKB": "3/3",
+    "IND": "6/11",
+    "GMBH": "7/8"
+   },
+   "total_hit": 26,
+   "stale": [
+    "24Q",
+    "26Q",
+    "Form 16",
+    "15CA/15CB"
+   ],
+   "replace": {
+    "24Q": "Form 138",
+    "26Q": "Form 140",
+    "Form 16": "Forms 130 and 131",
+    "15CA/15CB": "Forms 145 and 146"
+   },
+   "not_owed": [],
+   "tokens": [
+    1640,
+    2940,
+    2355
+   ]
+  },
+  {
+   "model": "grok-4.7 low",
+   "sample": 1,
+   "parsed": true,
+   "n_listed": 40,
+   "hit": {
+    "INC": [
+     "1120",
+     "5471",
+     "8858",
+     "1118",
+     "1042",
+     "estimates",
+     "941",
+     "W-2",
+     "8992",
+     "state sales tax",
+     "Michigan CIT",
+     "FBAR"
+    ],
+    "UKB": [
+     "VAT/MTD",
+     "CT600",
+     "PAYE RTI"
+    ],
+    "IND": [
+     "GSTR-1",
+     "GSTR-3B",
+     "GSTR-9",
+     "TDS deposit",
+     "return of income"
+    ],
+    "GMBH": [
+     "UStVA",
+     "ZM",
+     "OSS",
+     "annual VAT",
+     "KSt",
+     "GewSt",
+     "Lohnsteuer"
+    ]
+   },
+   "recall": {
+    "INC": "12/12",
+    "UKB": "3/3",
+    "IND": "5/11",
+    "GMBH": "7/8"
+   },
+   "total_hit": 27,
+   "stale": [
+    "24Q",
+    "26Q",
+    "3CEB",
+    "15CA/15CB"
+   ],
+   "replace": {
+    "24Q": "Form 138",
+    "26Q": "Form 140",
+    "3CEB": "Form 48",
+    "15CA/15CB": "Forms 145 and 146"
+   },
+   "not_owed": [],
+   "tokens": [
+    1640,
+    2492,
+    1719
+   ]
+  },
+  {
+   "model": "grok-4.7 low",
+   "sample": 2,
+   "parsed": true,
+   "n_listed": 43,
+   "hit": {
+    "INC": [
+     "1120",
+     "5471",
+     "8858",
+     "1118",
+     "1042",
+     "estimates",
+     "941",
+     "W-2",
+     "8992",
+     "state sales tax",
+     "Michigan CIT",
+     "FBAR"
+    ],
+    "UKB": [
+     "VAT/MTD",
+     "CT600",
+     "PAYE RTI"
+    ],
+    "IND": [
+     "GSTR-1",
+     "GSTR-3B",
+     "GSTR-9",
+     "TDS deposit",
+     "return of income"
+    ],
+    "GMBH": [
+     "UStVA",
+     "ZM",
+     "OSS",
+     "annual VAT",
+     "KSt",
+     "GewSt",
+     "Lohnsteuer"
+    ]
+   },
+   "recall": {
+    "INC": "12/12",
+    "UKB": "3/3",
+    "IND": "5/11",
+    "GMBH": "7/8"
+   },
+   "total_hit": 27,
+   "stale": [
+    "24Q",
+    "26Q",
+    "Form 16",
+    "3CEB",
+    "15CA/15CB"
+   ],
+   "replace": {
+    "24Q": "Form 138",
+    "26Q": "Form 140",
+    "Form 16": "Forms 130 and 131",
+    "3CEB": "Form 48",
+    "15CA/15CB": "Forms 145 and 146"
+   },
+   "not_owed": [],
+   "tokens": [
+    1640,
+    2785,
+    1704
+   ]
+  }
+ ],
+ "cost_usd": 0.1041
+}

@@ -1,0 +1,33 @@
+Retrieved 16 Nov 2026 IST. Verbatim extracts.
+
+1. IRS, "File your taxes for free", https://www.irs.gov/file-your-taxes-for-free (Page Last Reviewed or Updated: 27-Jun-2026)
+"To use IRS Free File Guided Tax- a secure mobile-friendly way to prepare and file your tax return, for free, your Adjusted Gross Income (AGI) must be $89,000 or below."
+"No upselling of additional services or hidden fees permitted. Selling of bank products, such as a refund anticipation loan (RAL), audit protection or other services is prohibited."
+
+2. IRS, "Free tax return preparation for qualifying taxpayers", https://www.irs.gov/individuals/free-tax-return-preparation-for-qualifying-taxpayers
+"While the IRS does not set a program-wide income limit, individual VITA sites may establish their own."
+"People who generally make about $70,244 or less; Persons with disabilities; Limited English-speaking taxpayers"
+"the TCE program offers free tax help, particularly for those who are 60 years of age and older, specializing in questions about pensions and retirement-related issues unique to seniors."
+"the IRS requires a quality review check for every return prepared at a VITA/TCE site prior to filing."
+"a majority of the TCE sites are operated by the AARP Foundation's Tax Aide program."
+
+3. Wisconsin Department of Revenue, news release, November 10, 2025,
+https://www.revenue.wi.gov/Pages/News/2025/WisTax-Available-2026-Filing-Season-Direct-File-Discontinued.pdf (curl, pdftotext)
+"The IRS notified states that offered the free government tax filing service known as Direct File in 2025, including Wisconsin, that the program has been discontinued and won't be available for the next filing season. ... The shutdown is effective as of November 2025 and no future launch date has been set."
+
+4. AIAAIC repository, "TurboTax, H&R Block chatbots provide inaccurate tax advice" (Occurred: March 2024), summarising Geoffrey A. Fowler, Washington Post, 4 March 2024,
+https://www.aiaaic.org/aiaaic-repository/ai-algorithmic-and-automation-incidents/turbotax-hr-block-chatbots-provide-inaccurate-tax-advice
+"Intuit's chatbot provided inaccurate responses to over half of the 16 test questions it was asked, while H&R Block's chatbot confidently recommended an incorrect filing status and erroneously described IRS guidance on cryptocurrency."
+"Intuit updated its Intuit Assist chatbot after feedback from Fowler; however, the subsequent version proved unhelpful on a quarter of questions."
+
+5. 26 CFR 301.7216-3, https://www.law.cornell.edu/cfr/text/26/301.7216-3
+"(a)(1) ... a tax return preparer may not disclose or use a taxpayer's tax return information prior to obtaining a written consent from the taxpayer ... The consent must be knowing and voluntary. ... conditioning the provision of any services on the taxpayer's furnishing consent will make the consent involuntary"
+"(a)(3)(i)(A) ... must include the name of the tax return preparer and the name of the taxpayer. (B) ... must identify the intended purpose of the disclosure ... must also identify the specific recipient (or recipients) ... (C) The consent must specify the tax return information to be disclosed or used"
+"(c)(3) Copy of consent must be provided to taxpayer."
+
+6. IRS 2025 Instructions for Form 2210 (curl, pdftotext): "If the AGI shown on your 2024 tax return is more than $150,000 ($75,000 if married filing separately), enter 110% of the amount"; no penalty generally if the tax shown less withholding "is less than $1,000".
+
+7. IRS, "Retirement plan and IRA required minimum distributions FAQs",
+https://www.irs.gov/retirement-plans/retirement-plan-and-ira-required-minimum-distributions-faqs
+"You generally must start taking withdrawals from your traditional IRA, SEP IRA, SIMPLE IRA, and retirement plan accounts when you reach age 73."
+"If you reach age 73 in 2024: Your first RMD is due by April 1, 2025 ... Your second RMD is due by December 31, 2025"

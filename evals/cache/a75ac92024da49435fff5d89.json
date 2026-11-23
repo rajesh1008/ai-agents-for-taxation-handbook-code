@@ -1,0 +1,1 @@
+{"text": "{\"status\": \"EXEMPT\", \"reason\": \"Food and food ingredients for human consumption sold unheated by weight as a single item, without seller-provided utensils.\"}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 594, "output_tokens": 34, "latency_s": 0.63, "cached": false}

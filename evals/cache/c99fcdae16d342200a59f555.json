@@ -1,0 +1,1 @@
+{"text": "{\"status\": \"answered\", \"value\": 16944, \"quote\": \"Yes, $1,412 a month, the SSA-1099 says 16,944 for the year.\"}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 329, "output_tokens": 41, "latency_s": 0.74, "cached": false}

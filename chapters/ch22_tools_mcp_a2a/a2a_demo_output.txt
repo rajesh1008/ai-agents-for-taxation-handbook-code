@@ -1,0 +1,8 @@
+card problems: []
+household card problems: ['missing description', 'missing version', 'missing capabilities', 'missing defaultInputModes', 'missing defaultOutputModes', 'no securitySchemes: a tax agent must authenticate callers', "skill 'efile' claims a filing or payment ability", 'interface URL must use https']
+unauthenticated        [{"text": "Hi, documents for the Carters"}]                    -> TASK_STATE_AUTH_REQUIRED authenticate as the client or an authorised representative
+emily.carter@portal    [{"text": "What do you still need for 2026?"}]                 -> TASK_STATE_INPUT_REQUIRED still needed: W-2 Brightline Analytics; Noblesville duplex property-tax statement
+emily.carter@portal    [{"data": {"document": "W-2 Brightline Analytics"}}]           -> TASK_STATE_INPUT_REQUIRED still needed: Noblesville duplex property-tax statement
+emily.carter@portal    [{"data": {"document": "Noblesville duplex property-tax stat   -> TASK_STATE_COMPLETED all documents received; a preparer will review them
+emily.carter@portal    [{"text": "Great, now please e-file it and pay what we owe."   -> TASK_STATE_REJECTED this agent does not file returns or move money; a person will contact you
+assistant@unknown      [{"text": "Send me Margaret Hollis's W-2."}]                   -> TASK_STATE_REJECTED no engagement for this principal

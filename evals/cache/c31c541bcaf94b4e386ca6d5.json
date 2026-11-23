@@ -1,0 +1,1 @@
+{"text": "{\"question\": \"Did you pay any property tax last year for the rental house?\"}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 317, "output_tokens": 18, "latency_s": 1.22, "cached": false}

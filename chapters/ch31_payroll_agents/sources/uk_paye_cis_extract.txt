@@ -1,0 +1,16 @@
+Retrieved 16 Nov 2026 IST via WebFetch. Verbatim extracts.
+
+1. GOV.UK, "Running payroll: Reporting to HMRC: FPS", https://www.gov.uk/running-payroll/reporting-to-hmrc
+"Send the FPS on or before your employees' payday, even if you pay HMRC quarterly instead of monthly."
+"Include everyone you pay, even if they get less than £96 a week."
+"pay HMRC the balance by the 22nd (or the 19th if paying by post)"
+"If you find any errors in your FPS, send a corrected FPS as soon as possible."
+
+2. GOV.UK, "What you must do as a CIS contractor: Overview",
+https://www.gov.uk/what-you-must-do-as-a-cis-contractor
+"Check with HM Revenue and Customs (HMRC) that your subcontractors are registered with CIS."
+"When you pay subcontractors, you'll usually need to make deductions from their payments and pay the money to HMRC."
+"You'll need to file monthly returns and keep full CIS records - you may get a penalty if you do not."
+
+3. GOV.UK, "... CIS contractor: Pay deductions to HMRC"
+"Pay HMRC every month by the 22nd (or the 19th if you're paying by post). You may be charged interest and penalties if you pay late."

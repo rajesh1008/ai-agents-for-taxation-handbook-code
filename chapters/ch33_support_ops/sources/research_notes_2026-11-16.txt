@@ -1,0 +1,14 @@
+Research notes, Chapter 33, retrieved 16 Nov 2026.
+
+1. Brynjolfsson, E., Li, D. and Raymond, L. (2025). "Generative AI at Work." Quarterly Journal of Economics 140(2): 889-942. https://doi.org/10.1093/qje/qjae044 (published 4 Feb 2025).
+   Abstract (published version, academic.oup.com): "We study the staggered introduction of a generative AI-based conversational assistant using data from 5,172 customer-support agents. Access to AI assistance increases worker productivity, as measured by issues resolved per hour, by 15% on average, with substantial heterogeneity across workers. ... Less experienced and lower-skilled workers improve both the speed and quality of their output, while the most experienced and highest-skilled workers see small gains in speed and small declines in quality. We also find evidence that AI assistance facilitates worker learning and improves English fluency, particularly among international agents. ... the gains from AI adoption are largest for moderately rare problems, where human agents have less baseline experience but the system still has adequate training data. Finally, ... customers are more polite and less likely to ask to speak to a manager."
+   NBER WP 31161 (2023) gave 14% average and 34% for novice and low-skilled workers, 5,179 agents; working paper: "treated agents with two months of tenure perform just as well as untreated agents with more than six months of tenure." Setting: Fortune 500 software firm providing business process software; the tool "monitors customer chats and provides agents with real time suggestions ... agents ... remain responsible for the conversation and are free to ignore its suggestions."
+   Use the published figures (15%, 5,172) in the text; note the working-paper figures differ.
+
+2. Gans, N., Koole, G. and Mandelbaum, A. (2003). "Telephone Call Centers: Tutorial, Review, and Research Prospects." Manufacturing & Service Operations Management 5(2): 79-141. https://doi.org/10.1287/msom.5.2.79.16071. Tutorial covering the Erlang C (M/M/N) model, staffing, forecasting, scheduling/rostering. Cited for the standard Erlang C formulas and the staffing/scheduling/rostering hierarchy.
+   Erlang C formulas used in levy/support/erlang.py (standard M/M/N):
+     A = lambda * AHT (offered load, Erlangs); N agents; requires N > A.
+     P(wait) = [A^N/N! * N/(N-A)] / [sum_{k=0}^{N-1} A^k/k! + A^N/N! * N/(N-A)]
+     ASA = P(wait) * AHT / (N - A)
+     SL(t) = 1 - P(wait) * exp(-(N - A) * t / AHT)
+     occupancy = A / N

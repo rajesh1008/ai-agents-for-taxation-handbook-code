@@ -1,0 +1,1 @@
+{"text": "{\"broken\": [\"BR-CO-10\"]}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 1016, "output_tokens": 9, "latency_s": 0.54, "cached": false}

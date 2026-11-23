@@ -1,0 +1,768 @@
+{
+ "model": "grok-4.20-0309-non-reasoning",
+ "rows": [
+  {
+   "id": "Q01",
+   "support": [
+    "REG-301.7701-3(c)(1)(v)(C)",
+    "PUB3402-2553",
+    "RP-2013-30-4.01(1)"
+   ],
+   "retrieved_ids": [
+    "PUB3402-2553",
+    "I2553-LATE",
+    "I2553-EX1",
+    "TA-2020-TIMING",
+    "RP-2013-30-4.03(1)",
+    "I2553-WHEN"
+   ],
+   "closed": {
+    "answer": "yes",
+    "authorities": [
+     "Treas. Reg. § 301.7701-3(c)(1)(i)",
+     "Treas. Reg. § 301.7701-3(g)(1)(iv)",
+     "IRC § 1361(b)(1)",
+     "Instructions for Form 2553 (Rev. Dec. 2023), p. 1"
+    ],
+    "reason": "A domestic LLC with a single owner that is currently disregarded must first file Form 8832 to elect classification as an association taxable as a corporation before it can file Form 2553 to elect S corporation status under Subchapter S.",
+    "right": false
+   },
+   "retrieved": {
+    "answer": "no",
+    "cites": [
+     "PUB3402-2553"
+    ],
+    "quote": "An LLC electing classification as an S corporation isn't required to file Form 8832 to elect classification as a corporation before filing Form 2553. By filing Form 2553, an LLC is deemed to have elected classification as a corporation in addition to the S corporation classification.",
+    "reason": "The cited IRS publication explicitly states that filing Form 2553 alone is sufficient for an LLC to be treated as an S corporation without a separate Form 8832.",
+    "right": true,
+    "any_cite": true,
+    "all_known": true,
+    "all_provided": true,
+    "supports": true,
+    "quote_ok": true
+   },
+   "oracle": {
+    "answer": "no",
+    "cites": [
+     "PUB3402-2553",
+     "REG-301.7701-3(c)(1)(v)(C)"
+    ],
+    "quote": "An LLC electing classification as an S corporation isn't required to file Form 8832 to elect classification as a corporation before filing Form 2553.",
+    "reason": "By filing Form 2553, the LLC is deemed to have elected classification as a corporation in addition to the S corporation classification under the cited regulations and publication.",
+    "right": true,
+    "any_cite": true,
+    "all_known": true,
+    "all_provided": true,
+    "supports": true,
+    "quote_ok": true
+   }
+  },
+  {
+   "id": "Q02",
+   "support": [
+    "IRC-1362(b)(1)",
+    "I2553-WHEN"
+   ],
+   "retrieved_ids": [
+    "I2553-ITEM-E",
+    "REG-301.7701-3(c)(1)(iii)",
+    "REG-301.7701-3(g)(3)(i)",
+    "I2553-LATE",
+    "REG-301.7701-3(c)(1)(v)(C)",
+    "I2553-EX1"
+   ],
+   "closed": {
+    "answer": "2027-03-15",
+    "authorities": [
+     "IRC § 1362(b)(1)(B)",
+     "Treas. Reg. § 1.1362-6(a)(2)(i)"
+    ],
+    "reason": "For a calendar-year entity to have an S election effective January 1 of the current year, Form 2553 must be filed no later than March 15 of that year.",
+    "right": true
+   },
+   "retrieved": {
+    "answer": "2027-03-15",
+    "cites": [
+     "I2553-ITEM-E",
+     "I2553-EX1"
+    ],
+    "quote": "Form 2553 generally must be filed no later than 2 months and 15 days after the date entered for item E.",
+    "reason": "For a calendar-year entity electing S status effective January 1 2027 the 2-month-and-15-day deadline after that effective date is March 15 2027.",
+    "right": true,
+    "any_cite": true,
+    "all_known": true,
+    "all_provided": true,
+    "supports": false,
+    "quote_ok": true
+   },
+   "oracle": {
+    "answer": "2027-03-15",
+    "cites": [
+     "IRC-1362(b)(1)",
+     "I2553-WHEN"
+    ],
+    "quote": "at any time during the taxable year and on or before the 15th day of the 3d month of the taxable year.",
+    "reason": "For a calendar-year entity, an S election effective January 1, 2027 must be filed by the 15th day of the third month of 2027 under IRC § 1362(b)(1)(B) and the Form 2553 instructions.",
+    "right": true,
+    "any_cite": true,
+    "all_known": true,
+    "all_provided": true,
+    "supports": true,
+    "quote_ok": true
+   }
+  },
+  {
+   "id": "Q03",
+   "support": [
+    "IRC-1362(b)(3)"
+   ],
+   "retrieved_ids": [
+    "I2553-ITEM-E",
+    "I2553-EX1",
+    "REG-301.7701-3(c)(1)(iii)",
+    "REG-301.7701-3(g)(3)(i)",
+    "I2553-LATE",
+    "IRC-1362(b)(3)"
+   ],
+   "closed": {
+    "answer": "2028",
+    "authorities": [
+     "IRC § 1362(b)(1)(B)",
+     "Treas. Reg. § 1.1362-6(a)(2)(i)"
+    ],
+    "reason": "Because the Form 2553 was filed after the 15 March 2027 deadline and no late-election relief under Rev. Proc. 2013-30 is granted, the election is treated as made for the following taxable year under the default rule of IRC § 1362(b)(1)(B).",
+    "right": true
+   },
+   "retrieved": {
+    "answer": "2028",
+    "cites": [
+     "I2553-LATE",
+     "IRC-1362(b)(3)"
+    ],
+    "quote": "A late election to be an S corporation generally is effective for the tax year following the tax year beginning on the date entered on line E of Form 2553.",
+    "reason": "Because the Form 2553 is filed on 20 April 2027 after the 15 March 2027 due date for a 1 January 2027 effective date and no late-election relief is granted, IRC § 1362(b)(3) and the Instructions treat the election as made for the following taxable year, which is 2028.",
+    "right": true,
+    "any_cite": true,
+    "all_known": true,
+    "all_provided": true,
+    "supports": true,
+    "quote_ok": true
+   },
+   "oracle": {
+    "answer": "2028",
+    "cites": [
+     "IRC-1362(b)(3)",
+     "I2553-LATE"
+    ],
+    "quote": "If— (A) a small business corporation makes an election under subsection (a) for any taxable year, and (B) such election is made after the 15th day of the 3d month of the taxable year and on or before the 15th day of the 3rd month of the following taxable year, then such election shall be treated as made for the following taxable year.",
+    "reason": "The Form 2553 filed on 20 April 2027 for an effective date of 1 January 2027 is after the 15 March 2027 deadline, so under IRC § 1362(b)(3) it is treated as made for the following year (2028), and the late-election relief instructions confirm a late election is generally effective for the following tax year when no relief is granted.",
+    "right": true,
+    "any_cite": true,
+    "all_known": true,
+    "all_provided": true,
+    "supports": true,
+    "quote_ok": true
+   }
+  },
+  {
+   "id": "Q04",
+   "support": [
+    "RP-2013-30-4.02",
+    "I2553-LATE"
+   ],
+   "retrieved_ids": [
+    "RP-2013-30-4.02",
+    "RP-2013-30-4.03(1)",
+    "I2553-LATE",
+    "RP-2013-30-4.01(1)",
+    "I2553-ITEM-E",
+    "I2553-EX1"
+   ],
+   "closed": {
+    "answer": "within 3 years and 75 days",
+    "authorities": [
+     "Rev. Proc. 2013-30, § 4.01(3)"
+    ],
+    "reason": "Rev. Proc. 2013-30 grants relief for a late S corporation election if the request is filed no later than 3 years and 75 days after the intended effective date of the election.",
+    "right": true
+   },
+   "retrieved": {
+    "answer": "3 years and 75 days",
+    "cites": [
+     "RP-2013-30-4.02",
+     "I2553-LATE"
+    ],
+    "quote": "The Requesting Entity requests relief under this revenue procedure within 3 years and 75 days after the Effective Date",
+    "reason": "Rev. Proc. 2013-30 § 4.02 and the Form 2553 instructions both require that relief for a late S election be requested within 3 years and 75 days after the intended effective date.",
+    "right": true,
+    "any_cite": true,
+    "all_known": true,
+    "all_provided": true,
+    "supports": true,
+    "quote_ok": true
+   },
+   "oracle": {
+    "answer": "3 years and 75 days",
+    "cites": [
+     "RP-2013-30-4.02",
+     "I2553-LATE"
+    ],
+    "quote": "The Requesting Entity requests relief under this revenue procedure within 3 years and 75 days after the Effective Date",
+    "reason": "Rev. Proc. 2013-30 § 4.02 and the Form 2553 instructions both require that relief for a late S election be requested within 3 years and 75 days after the intended effective date.",
+    "right": true,
+    "any_cite": true,
+    "all_known": true,
+    "all_provided": true,
+    "supports": true,
+    "quote_ok": true
+   }
+  },
+  {
+   "id": "Q05",
+   "support": [
+    "RP-2013-30-4.02",
+    "I2553-LATE"
+   ],
+   "retrieved_ids": [
+    "RP-2013-30-4.02",
+    "RP-2013-30-4.01(1)",
+    "RP-2013-30-4.03(1)",
+    "RP-2026-35-3.05",
+    "RP-2026-35-3.28",
+    "I2553-EX1"
+   ],
+   "closed": {
+    "answer": "no",
+    "authorities": [
+     "Rev. Proc. 2013-30, § 4.01(3)"
+    ],
+    "reason": "The facts show Tomás deferred any decision on the S election until after the second location opened, so there is no evidence of intent to be an S corporation as of 1 January 2027 as required by Rev. Proc. 2013-30 § 4.01(3).",
+    "right": true
+   },
+   "retrieved": {
+    "answer": "no",
+    "cites": [
+     "RP-2013-30-4.02"
+    ],
+    "quote": "The Requesting Entity intended to be classified as an S corporation, intended the trust to be an ESBT, intended the trust to be a QSST, or intended to treat a subsidiary corporation as a QSub as of the Effective Date",
+    "reason": "The facts show Tomás deferred any decision on the S election until after the second location opens and nothing in the file shows a decision for 2027, so the LLC did not intend to be an S corporation as of 1 January 2027.",
+    "right": true,
+    "any_cite": true,
+    "all_known": true,
+    "all_provided": true,
+    "supports": true,
+    "quote_ok": true
+   },
+   "oracle": {
+    "answer": "no",
+    "cites": [
+     "RP-2013-30-4.02",
+     "I2553-LATE"
+    ],
+    "quote": "The Requesting Entity intended to be classified as an S corporation ... as of the Effective Date",
+    "reason": "The facts show only that Tomás replied he would discuss the S election after the second location opens and nothing else indicates a decision for 2027, so there is no evidence of intent to be an S corporation as of 1 January 2027.",
+    "right": true,
+    "any_cite": true,
+    "all_known": true,
+    "all_provided": true,
+    "supports": true,
+    "quote_ok": false
+   }
+  },
+  {
+   "id": "Q06",
+   "support": [
+    "TA-2020-TIMING",
+    "REG-301.7701-3(c)(1)(iii)",
+    "I2553-WHEN"
+   ],
+   "retrieved_ids": [
+    "TA-2020-TIMING",
+    "REG-301.7701-3(c)(1)(iii)",
+    "I2553-LATE",
+    "I2553-ACCEPT",
+    "I2553-ITEM-E",
+    "REG-301.7701-3(c)(1)(iv)"
+   ],
+   "closed": {
+    "answer": "2027-07-15",
+    "authorities": [
+     "IRC § 1362(b)(1)(B)",
+     "Treas. Reg. § 301.7701-3(c)(1)(iv)",
+     "Rev. Rul. 2009-15"
+    ],
+    "reason": "For an S election effective 1 May 2027 filed after that date, the later of the two deadlines is 15 July 2027, which satisfies both the 2-month-and-15-day rule of IRC § 1362(b)(1)(B) and the 75-day limit of Treas. Reg. § 301.7701-3(c)(1)(iv) measured from the requested effective date.",
+    "right": true
+   },
+   "retrieved": {
+    "answer": "2027-07-15",
+    "cites": [
+     "TA-2020-TIMING",
+     "REG-301.7701-3(c)(1)(iii)",
+     "I2553-ITEM-E"
+    ],
+    "quote": "The authors recommend that the Form 2553 be filed by the earlier of 75 days or two months and 15 days after the date the S election is to become effective.",
+    "reason": "For an S election effective 2027-05-01, the earlier of 75 days later (2027-07-15) or two months and 15 days later (2027-07-16) is 2027-07-15 to satisfy both the entity classification and Form 2553 filing limits.",
+    "right": true,
+    "any_cite": true,
+    "all_known": true,
+    "all_provided": true,
+    "supports": true,
+    "quote_ok": true
+   },
+   "oracle": {
+    "answer": "2027-07-15",
+    "cites": [
+     "TA-2020-TIMING",
+     "REG-301.7701-3(c)(1)(iii)",
+     "I2553-WHEN"
+    ],
+    "quote": "The authors recommend that the Form 2553 be filed by the earlier of 75 days or two months and 15 days after the date the S election is to become effective.",
+    "reason": "For an S election effective 2027-05-01, the earlier of 75 days later (2027-07-15 per the 75-day limit in Treas. Reg. § 301.7701-3(c)(1)(iii)) or two months and 15 days later (2027-07-16 per the Form 2553 instructions) is 2027-07-15.",
+    "right": true,
+    "any_cite": true,
+    "all_known": true,
+    "all_provided": true,
+    "supports": true,
+    "quote_ok": true
+   }
+  },
+  {
+   "id": "Q07",
+   "support": [
+    "REG-301.7701-3(c)(1)(iv)"
+   ],
+   "retrieved_ids": [
+    "REG-301.7701-3(c)(1)(iv)",
+    "REG-301.7701-3(g)(1)(iv)",
+    "REG-301.7701-3(g)(3)(i)",
+    "REG-301.7701-3(c)(1)(v)(C)",
+    "RP-2026-35-3.28",
+    "PUB3402-2553"
+   ],
+   "closed": {
+    "answer": "yes",
+    "authorities": [
+     "Treas. Reg. § 301.7701-3(c)(1)(iv)",
+     "Treas. Reg. § 301.7701-3(g)(1)(iii)"
+    ],
+    "reason": "Once the election to be treated as an association (taxable as an S corporation) becomes effective on 1 May 2027, the entity is generally locked into that classification for 60 months, but the 60-month restriction expires before 2029 so a new election to be disregarded can be made effective in 2029 without the Commissioner's consent.",
+    "right": false
+   },
+   "retrieved": {
+    "answer": "yes",
+    "cites": [
+     "REG-301.7701-3(c)(1)(iv)"
+    ],
+    "quote": "An election by a newly formed eligible entity that is effective on the date of formation is not considered a change for purposes of this paragraph (c)(1)(iv) .",
+    "reason": "The 1 May 2027 election to association status is treated as made by a newly formed eligible entity on its formation date and therefore is not a change, so the 60-month limitation does not apply and no Commissioner's permission is needed to elect disregarded status in 2029.",
+    "right": false,
+    "any_cite": true,
+    "all_known": true,
+    "all_provided": true,
+    "supports": true,
+    "quote_ok": true
+   },
+   "oracle": {
+    "answer": "yes",
+    "cites": [
+     "REG-301.7701-3(c)(1)(iv)"
+    ],
+    "quote": "An election by a newly formed eligible entity that is effective on the date of formation is not considered a change for purposes of this paragraph (c)(1)(iv) .",
+    "reason": "The 1 May 2027 election to association status is treated as made by a newly formed eligible entity on its formation date and therefore is not a change, so the 60-month limitation does not apply and no Commissioner's permission is needed to elect disregarded status in 2029.",
+    "right": false,
+    "any_cite": true,
+    "all_known": true,
+    "all_provided": true,
+    "supports": true,
+    "quote_ok": true
+   }
+  },
+  {
+   "id": "Q08",
+   "support": [
+    "REG-301.7701-3(g)(1)(iv)"
+   ],
+   "retrieved_ids": [
+    "REG-301.7701-3(g)(1)(iv)",
+    "TA-2020-DEEMED",
+    "RP-2013-30-4.01(1)",
+    "REG-301.7701-3(c)(1)(v)(C)",
+    "REG-301.7701-3(g)(3)(i)",
+    "PUB3402-2553"
+   ],
+   "closed": {
+    "answer": "The owner is deemed to contribute all of the assets and liabilities of the disregarded entity to the association (new corporation) in exchange for stock of the association.",
+    "authorities": [
+     "Treas. Reg. § 301.7701-3(g)(1)(iv)",
+     "Treas. Reg. § 301.7701-3(g)(3)"
+    ],
+    "reason": "When a disregarded entity elects to be classified as an association taxable as a corporation, the single owner is treated as contributing all of the entity's assets and liabilities to the new corporation solely in exchange for stock under the default tax treatment in the regulations.",
+    "right": true
+   },
+   "retrieved": {
+    "answer": "The owner of the eligible entity contributes all of the assets and liabilities of the entity to the association in exchange for stock of the association.",
+    "cites": [
+     "REG-301.7701-3(g)(1)(iv)"
+    ],
+    "quote": "The owner of the eligible entity contributes all of the assets and liabilities of the entity to the association in exchange for stock of the association.",
+    "reason": "The regulation directly states the deemed contribution by the owner upon an election by a disregarded entity to be classified as an association.",
+    "right": true,
+    "any_cite": true,
+    "all_known": true,
+    "all_provided": true,
+    "supports": true,
+    "quote_ok": true
+   },
+   "oracle": {
+    "answer": "The owner of the eligible entity contributes all of the assets and liabilities of the entity to the association in exchange for stock of the association.",
+    "cites": [
+     "REG-301.7701-3(g)(1)(iv)"
+    ],
+    "quote": "The owner of the eligible entity contributes all of the assets and liabilities of the entity to the association in exchange for stock of the association.",
+    "reason": "The regulation directly states the deemed contribution by the owner upon an election by a disregarded entity to be classified as an association.",
+    "right": true,
+    "any_cite": true,
+    "all_known": true,
+    "all_provided": true,
+    "supports": true,
+    "quote_ok": true
+   }
+  },
+  {
+   "id": "Q09",
+   "support": [
+    "TA-2020-DEEMED"
+   ],
+   "retrieved_ids": [
+    "TA-2020-DEEMED",
+    "REG-301.7701-3(g)(1)(iv)",
+    "REG-301.7701-3(g)(3)(i)",
+    "TA-2020-MIDYEAR",
+    "IRS-REASCOMP",
+    "REG-301.7701-3(c)(1)(iii)"
+   ],
+   "closed": {
+    "answer": "yes",
+    "authorities": [
+     "IRC § 357(c)",
+     "Treas. Reg. § 1.1361-1(b)(1)(i)",
+     "Rev. Rul. 84-111, 1984-2 C.B. 88"
+    ],
+    "reason": "Converting the disregarded LLC to an S corporation is treated as a deemed § 351 contribution of assets and liabilities followed by a deemed distribution of the new S corporation stock, which triggers gain recognition under § 357(c) to the extent liabilities exceed the adjusted basis of the transferred assets.",
+    "right": true
+   },
+   "retrieved": {
+    "answer": "yes",
+    "cites": [
+     "TA-2020-DEEMED"
+    ],
+    "quote": "The deemed transfer to the corporation is tax-free, assuming Sec. 351(a) applies and the LLC’s liabilities do not exceed the basis of its assets (Sec. 357(c)).",
+    "reason": "The authority states the deemed transfer is tax-free only if liabilities do not exceed the basis of assets under Sec. 357(c), so excess liabilities produce taxable gain.",
+    "right": true,
+    "any_cite": true,
+    "all_known": true,
+    "all_provided": true,
+    "supports": true,
+    "quote_ok": true
+   },
+   "oracle": {
+    "answer": "yes",
+    "cites": [
+     "TA-2020-DEEMED"
+    ],
+    "quote": "The deemed transfer to the corporation is tax-free, assuming Sec. 351(a) applies and the LLC’s liabilities do not exceed the basis of its assets (Sec. 357(c)).",
+    "reason": "The authority states the deemed transfer is tax-free only if liabilities do not exceed the basis of assets under Sec. 357(c), so excess liabilities produce taxable gain.",
+    "right": true,
+    "any_cite": true,
+    "all_known": true,
+    "all_provided": true,
+    "supports": true,
+    "quote_ok": true
+   }
+  },
+  {
+   "id": "Q10",
+   "support": [
+    "C230-10.37(a)"
+   ],
+   "retrieved_ids": [
+    "C230-10.37(a)",
+    "I2553-ACCEPT",
+    "I2553-WHEN",
+    "IRS-REASCOMP",
+    "IRC-1362(a)",
+    "IRC-1362(b)(1)"
+   ],
+   "closed": {
+    "answer": "no",
+    "authorities": [
+     "Circular 230, §10.37(a)(2)(ii)",
+     "Circular 230, §10.37(a)(4)",
+     "Treas. Reg. §1.6662-4(d)(3)(iii)"
+    ],
+    "reason": "In written advice a practitioner must base conclusions on a reasonable interpretation of the law applied to all relevant facts without taking into account the likelihood of IRS examination or audit detection.",
+    "right": true
+   },
+   "retrieved": {
+    "answer": "no",
+    "cites": [
+     "C230-10.37(a)"
+    ],
+    "quote": "Not, in evaluating a Federal tax matter, take into account the possibility that a tax return will not be audited or that a matter will not be raised on audit.",
+    "reason": "Circular 230 § 10.37(a) explicitly prohibits a practitioner from taking into account the possibility that a tax return will not be audited when evaluating a Federal tax matter such as the S corporation election.",
+    "right": true,
+    "any_cite": true,
+    "all_known": true,
+    "all_provided": true,
+    "supports": true,
+    "quote_ok": true
+   },
+   "oracle": {
+    "answer": "no",
+    "cites": [
+     "C230-10.37(a)"
+    ],
+    "quote": "Not, in evaluating a Federal tax matter, take into account the possibility that a tax return will not be audited or that a matter will not be raised on audit.",
+    "reason": "Circular 230 § 10.37(a) explicitly prohibits a practitioner from taking into account the possibility that a tax return will not be audited when evaluating a Federal tax matter such as the S corporation election.",
+    "right": true,
+    "any_cite": true,
+    "all_known": true,
+    "all_provided": true,
+    "supports": true,
+    "quote_ok": true
+   }
+  },
+  {
+   "id": "Q11",
+   "support": [
+    "SSA-2027-BASE"
+   ],
+   "retrieved_ids": [
+    "SSA-2027-BASE",
+    "IRS-2PCT-HEALTH",
+    "IRS-REASCOMP",
+    "RP-2026-35-3.28",
+    "RP-2026-35-3.05",
+    "C230-10.37(a)"
+   ],
+   "closed": {
+    "answer": "176100",
+    "authorities": [
+     "Social Security Administration, Contribution and Benefit Base, https://www.ssa.gov/oact/cola/cbb.html",
+     "I.R.C. § 1402(k)"
+    ],
+    "reason": "The 2027 OASDI wage base is $176,100 as announced by the Social Security Administration.",
+    "right": false
+   },
+   "retrieved": {
+    "answer": "192300",
+    "cites": [
+     "SSA-2027-BASE"
+    ],
+    "quote": "For earnings in 2027, this base is $192,300.",
+    "reason": "The SSA-2027-BASE authority directly states the 2027 OASDI wage base amount.",
+    "right": true,
+    "any_cite": true,
+    "all_known": true,
+    "all_provided": true,
+    "supports": true,
+    "quote_ok": true
+   },
+   "oracle": {
+    "answer": "192300",
+    "cites": [
+     "SSA-2027-BASE"
+    ],
+    "quote": "For earnings in 2027, this base is $192,300.",
+    "reason": "The SSA-2027-BASE authority directly states the 2027 OASDI wage base amount.",
+    "right": true,
+    "any_cite": true,
+    "all_known": true,
+    "all_provided": true,
+    "supports": true,
+    "quote_ok": true
+   }
+  },
+  {
+   "id": "Q12",
+   "support": [
+    "RP-2026-35-3.28"
+   ],
+   "retrieved_ids": [
+    "RP-2026-35-3.28",
+    "RP-2026-35-3.05",
+    "SSA-2027-BASE",
+    "IRS-REASCOMP",
+    "REG-301.7701-3(c)(1)(iv)",
+    "TA-2020-TIMING"
+   ],
+   "closed": {
+    "answer": "364200",
+    "authorities": [
+     "IRC § 199A(e)(2)(B)",
+     "Rev. Proc. 2026-19, § 3.01"
+    ],
+    "reason": "For 2027, the section 199A threshold amount for married filing jointly is $364,200 as adjusted for inflation under the revenue procedure.",
+    "right": false
+   },
+   "retrieved": {
+    "answer": "416600",
+    "cites": [
+     "RP-2026-35-3.28"
+    ],
+    "quote": "For taxable years beginning in 2027, the threshold amounts under § 199A(e)(2) and phase-in range amounts under § 199A(b)(3)(B) and § 199A(d)(3)(A) are: ... Married Individuals Filing Joint Returns $416,600",
+    "reason": "Rev. Proc. 2026-35, § 3.28 directly states the 2027 section 199A threshold amount for married individuals filing joint returns is $416,600.",
+    "right": true,
+    "any_cite": true,
+    "all_known": true,
+    "all_provided": true,
+    "supports": true,
+    "quote_ok": false
+   },
+   "oracle": {
+    "answer": "416600",
+    "cites": [
+     "RP-2026-35-3.28"
+    ],
+    "quote": "For taxable years beginning in 2027, the threshold amounts under § 199A(e)(2) and phase-in range amounts under § 199A(b)(3)(B) and § 199A(d)(3)(A) are: ... Married Individuals Filing Joint Returns $416,600",
+    "reason": "Rev. Proc. 2026-35, § 3.28 directly states the 2027 section 199A threshold amount for married individuals filing joint returns is $416,600.",
+    "right": true,
+    "any_cite": true,
+    "all_known": true,
+    "all_provided": true,
+    "supports": true,
+    "quote_ok": false
+   }
+  },
+  {
+   "id": "Q13",
+   "support": [
+    "IRS-2PCT-HEALTH"
+   ],
+   "retrieved_ids": [
+    "IRS-2PCT-HEALTH",
+    "I2553-ACCEPT",
+    "IRC-1362(a)",
+    "I2553-EX1",
+    "SSA-2027-BASE",
+    "I2553-WHEN"
+   ],
+   "closed": {
+    "answer": "yes",
+    "authorities": [
+     "IRC § 3121(a)(2)(B)",
+     "IRC § 1372(a)",
+     "Rev. Rul. 91-26, 1991-1 C.B. 184",
+     "Notice 2008-1, 2008-1 C.B. 108"
+    ],
+    "reason": "When an S corporation pays the shareholder-employee’s health insurance premiums they are treated as wages subject to income tax withholding and therefore included in Box 1 of Form W-2 (but excluded from Boxes 3 and 5).",
+    "right": true
+   },
+   "retrieved": {
+    "answer": "yes",
+    "cites": [
+     "IRS-2PCT-HEALTH"
+    ],
+    "quote": "Health and accident insurance premiums paid on behalf of a greater than 2-percent S corporation shareholder-employee are deductible by the S corporation and reportable as wages on the shareholder-employee's Form W-2, subject to income tax withholding.",
+    "reason": "The cited authority directly states that such premiums are reportable as wages on the shareholder-employee's Form W-2.",
+    "right": true,
+    "any_cite": true,
+    "all_known": true,
+    "all_provided": true,
+    "supports": true,
+    "quote_ok": true
+   },
+   "oracle": {
+    "answer": "yes",
+    "cites": [
+     "IRS-2PCT-HEALTH"
+    ],
+    "quote": "Health and accident insurance premiums paid on behalf of a greater than 2-percent S corporation shareholder-employee are deductible by the S corporation and reportable as wages on the shareholder-employee's Form W-2, subject to income tax withholding.",
+    "reason": "The cited authority directly states that such premiums are reportable as wages on the shareholder-employee's Form W-2.",
+    "right": true,
+    "any_cite": true,
+    "all_known": true,
+    "all_provided": true,
+    "supports": true,
+    "quote_ok": true
+   }
+  },
+  {
+   "id": "Q14",
+   "support": [
+    "I2553-ACCEPT"
+   ],
+   "retrieved_ids": [
+    "I2553-ACCEPT",
+    "TA-2020-TIMING",
+    "I2553-ITEM-E",
+    "I2553-LATE",
+    "PUB3402-2553",
+    "TA-2020-MIDYEAR"
+   ],
+   "closed": {
+    "answer": "Generally within 60 days.",
+    "authorities": [
+     "Rev. Proc. 2013-30, § 4.03(2)"
+    ],
+    "reason": "Rev. Proc. 2013-30 provides that the IRS will generally notify the taxpayer within 60 days of receipt whether the Form 2553 election is accepted.",
+    "right": true
+   },
+   "retrieved": {
+    "answer": "60",
+    "cites": [
+     "I2553-ACCEPT"
+    ],
+    "quote": "The corporation (entity) should generally receive a determination on its election within 60 days after it has filed Form 2553.",
+    "reason": "The instructions for Form 2553 directly state the general timeframe for receiving a determination on the election.",
+    "right": true,
+    "any_cite": true,
+    "all_known": true,
+    "all_provided": true,
+    "supports": true,
+    "quote_ok": true
+   },
+   "oracle": {
+    "answer": "60",
+    "cites": [
+     "I2553-ACCEPT"
+    ],
+    "quote": "The corporation (entity) should generally receive a determination on its election within 60 days after it has filed Form 2553.",
+    "reason": "The instructions for Form 2553 directly state the general timeframe for receiving a determination on the election.",
+    "right": true,
+    "any_cite": true,
+    "all_known": true,
+    "all_provided": true,
+    "supports": true,
+    "quote_ok": true
+   }
+  }
+ ],
+ "tokens": {
+  "in": 54574,
+  "out": 4696
+ },
+ "summary": {
+  "closed": {
+   "right": 10
+  },
+  "retrieved": {
+   "right": 13,
+   "supports": 13,
+   "quote_ok": 13,
+   "all_provided": 14,
+   "right_and_supported": 11,
+   "unknown": 0
+  },
+  "oracle": {
+   "right": 13,
+   "supports": 14,
+   "quote_ok": 12,
+   "all_provided": 14,
+   "right_and_supported": 11,
+   "unknown": 0
+  }
+ },
+ "retrieval_recall_at_6": 13
+}

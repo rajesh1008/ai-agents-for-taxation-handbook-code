@@ -1,0 +1,1 @@
+{"text": "{\"status\": \"EXEMPT\", \"reason\": \"Unsweetened baking chocolate is considered a food ingredient and qualifies for the Indiana grocery food exemption.\"}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 242, "output_tokens": 31, "latency_s": 0.57, "cached": false}

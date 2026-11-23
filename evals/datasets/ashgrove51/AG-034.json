@@ -1,0 +1,88 @@
+{
+  "segment": "mfj_children",
+  "input": {
+    "case_id": "AG-034",
+    "tax_year": 2025,
+    "filing_status": "married_filing_jointly",
+    "primary_age": 32,
+    "spouse_age": 31,
+    "primary_blind": false,
+    "spouse_blind": false,
+    "w2s": [
+      {
+        "employer": "White River Foods",
+        "wages": "38229.02",
+        "federal_withholding": "3058.32"
+      },
+      {
+        "employer": "Carmel Dental Group",
+        "wages": "32566.18",
+        "federal_withholding": "3582.26"
+      }
+    ],
+    "interest": [
+      {
+        "payer": "Old Canal Bank",
+        "interest": "74.16"
+      }
+    ],
+    "dividends": [],
+    "dependents": [
+      {
+        "first_name": "Liam",
+        "age_at_year_end": 5,
+        "has_valid_ssn": true,
+        "months_lived_with_taxpayer": 12
+      },
+      {
+        "first_name": "Kai",
+        "age_at_year_end": 1,
+        "has_valid_ssn": true,
+        "months_lived_with_taxpayer": 12
+      }
+    ]
+  },
+  "gold": {
+    "wages": 70795,
+    "taxable_interest": 74,
+    "ordinary_dividends": 0,
+    "qualified_dividends": 0,
+    "total_income": 70869,
+    "agi": 70869,
+    "standard_deduction": 31500,
+    "taxable_income": 39369,
+    "tax": 4248,
+    "ctc_odc_nonrefundable": 4248,
+    "total_tax": 0,
+    "withholding": 6641,
+    "actc_refundable": 152,
+    "total_payments": 6793,
+    "refund": 6793,
+    "amount_owed": 0
+  },
+  "trace": [
+    {
+      "step": "income",
+      "wages": "70795",
+      "interest": "74",
+      "ordinary_dividends": "0",
+      "agi": "70869",
+      "standard_deduction": "31500",
+      "taxable_income": "39369"
+    },
+    {
+      "step": "tax",
+      "method": "Tax Table",
+      "tax": "4248"
+    },
+    {
+      "step": "credits",
+      "qualifying_children": 2,
+      "other_dependents": 0,
+      "gross_credit": "4400",
+      "phaseout_reduction": "0",
+      "nonrefundable": "4248",
+      "actc": "152"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+ "avg_minutes": 94.0,
+ "before": {
+  "hands_on": 118.25,
+  "reviewed": 0.0
+ },
+ "after": {
+  "hands_on": 2.6875,
+  "reviewed": 115.5625
+ },
+ "agent_simple_only": {
+  "hands_on": 45.6875,
+  "reviewed": 72.5625
+ },
+ "plans": {
+  "20 moderate by hand": {
+   "hours_per_junior": 33.3,
+   "hours": 800.0,
+   "usd": 49600
+  },
+  "40 moderate by hand + 40 seeds": {
+   "hours_per_junior": 70.7,
+   "hours": 1696.0,
+   "usd": 105152
+  },
+  "80 moderate by hand + 80 seeds": {
+   "hours_per_junior": 141.3,
+   "hours": 3392.0,
+   "usd": 210304
+  }
+ },
+ "years_to_300_before": 2.5,
+ "years_to_300_after": 111.6,
+ "years_to_300_simple_only": 6.6
+}

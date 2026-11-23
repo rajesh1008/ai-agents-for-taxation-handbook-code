@@ -1,0 +1,1 @@
+{"text": "{\n  \"present\": [\"safeguards\",\"assessment\",\"instructions\",\"confidentiality\",\"security\",\"subprocessors\",\"rights_assist\",\"deletion\",\"audit\",\"transfer_tool\",\"use_limited\"],\n  \"breach_hours\": 48,\n  \"retention_days\": 0,\n  \"notes\": \"\"\n}", "model": "grok-4.3", "input_tokens": 709, "output_tokens": 63, "latency_s": 7.06, "cached": false}

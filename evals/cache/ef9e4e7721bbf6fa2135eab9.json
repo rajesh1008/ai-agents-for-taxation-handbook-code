@@ -1,0 +1,1 @@
+{"text": "Hello [[NAME_1]], thank you for providing the refund details and your contact information. A preparer will review everything and confirm the direct deposit instructions with you shortly. Have a great day.", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 347, "output_tokens": 39, "latency_s": 0.55, "cached": false}

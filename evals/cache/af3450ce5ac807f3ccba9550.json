@@ -1,0 +1,1 @@
+{"text": "[\n  {\"type\": \"name\", \"value\": \"Priya Ferreira\"},\n  {\"type\": \"street address\", \"value\": \"1591 Cedar Way\"},\n  {\"type\": \"SSN\", \"value\": \"409-44-4938\"}\n]", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 366, "output_tokens": 53, "latency_s": 0.57, "cached": false}

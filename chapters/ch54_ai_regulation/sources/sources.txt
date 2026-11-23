@@ -1,0 +1,101 @@
+Chapter 54 sources (verified 22 Nov 2026 IST)
+
+EU
+- AI Act, Regulation (EU) 2024/1689; AI Act Service Desk (consolidated
+  text with Omnibus amendments; Art. 4a bias processing added).
+- Recital 59 (read in full): "AI systems specifically intended to be used
+  for administrative proceedings by tax and customs authorities ... should
+  not be classified as high-risk AI systems used by law enforcement
+  authorities for the purpose of prevention, detection, investigation and
+  prosecution of criminal offences."
+- AI Omnibus (proposed 19 Nov 2025 in the digital omnibus package;
+  Council final approval 29 Jun 2026; in force 27 Jul 2026, EC Digital
+  Strategy news item): Annex III high-risk rules apply from 2 Dec 2027;
+  Annex I from 2 Aug 2028; AI literacy obligation simplified (Commission
+  and Member States promote literacy); SMC simplifications; ban on
+  nudification apps; Art. 4a bias detection.
+- Art. 50 transparency obligations apply from 2 Aug 2026; grace to 2 Dec
+  2026 only for Art. 50(2) marking of generative systems already on the
+  market (EC FAQ on Art. 50).
+- Art. 86 right to explanation of individual decision-making (Service
+  Desk table of contents).
+US federal
+- Executive Order "Ensuring a National Policy Framework for Artificial
+  Intelligence", 11 Dec 2025 (FR 2025-23092, 16 Dec 2025): AI Litigation
+  Task Force at DOJ; Commerce list of state laws; does not itself preempt.
+- NIST AI RMF 1.0 (NIST AI 100-1, Jan 2023): Govern, Map, Measure,
+  Manage; Generative AI Profile NIST AI 600-1 (Jul 2024).
+- OMB Memorandum M-25-21: minimum risk management practices for
+  high-impact AI use cases by April 2026 (as cited by TIGTA 2026).
+- TIGTA 2025-308-022 (19 May 2025): IRS uses AI in return classification
+  and examination selection (e.g., LB&I Line Anomaly Recommender, deployed
+  March 2021; SB/SE Issue Recommender); models trained on current return
+  data rather than examination results; recommended using exam results
+  to monitor and improve models; IRS agreed (tigta2025.txt).
+- TIGTA 2026-208-059 (24 Sep 2026): 225 AI use cases as of Dec 2025;
+  of 5 presumed high-impact cases reviewed, 2 lacked a documented impact
+  assessment; data quality checks varied; 2 recommendations agreed
+  (tigta2026.txt).
+- Elzayn, Smith, Hertz, Ramesh, Fisher, Ho, Guage and Goldin,
+  "Measuring and Mitigating Racial Disparities in Tax Audits", QJE
+  140(1) 113 (2025); working paper of 19 Jul 2024 read (stanford.txt):
+  despite race-blind selection, Black taxpayers audited at 2.9 to 4.7
+  times the rate of non-Black taxpayers; important driver: EITC audit
+  rates; maximising detection of underreported tax would not lead to
+  Black EITC claimants being audited at higher rates; disparity stems
+  in large part from a policy decision to prioritise detecting
+  overclaims of refundable credits; targeting total underreported tax
+  with the number of EITC audits fixed reduces the Black share, shifts
+  audits to business income and deductions, raises per-audit cost and
+  detects more noncompliance.
+- IRC 6103(b)(2): no provision requires disclosure of standards used
+  for selection of returns for examination (the Haskell amendment).
+- IRC 7803(a)(3): Taxpayer Bill of Rights (right to be informed, to
+  challenge the IRS's position and be heard, to appeal, to privacy,
+  to a fair and just tax system, etc.).
+US states
+- Colorado SB 24-205 effective date moved to 30 Jun 2026 (SB25B-004);
+  xAI suit 9 Apr 2026, DOJ complaint 24 Apr 2026; stipulated order 27 Apr
+  2026; SB 26-189 signed 14 May 2026 repeals and reenacts with a
+  notice-based ADMT regime for consequential decisions, effective 1 Jan
+  2027, AG rulemaking, 60-day cure (McDermott Will & Schulte, 27 May 2026;
+  leg.colorado.gov).
+- Utah S.B. 226 (2025): regulated occupations must disclose generative AI
+  use in "high-risk" interactions (e.g., collecting financial data,
+  personalised financial advice); AI Policy Act sunset extended to 1 Jul
+  2027 (le.utah.gov enrolled copy; Perkins Coie).
+UK
+- HMRC, "Guidelines for using generative artificial intelligence if
+  you're a software developer", 28 Jan 2026 (read): transparent; reliable
+  sources (HMRC publications, legislation, case law); human oversight;
+  security and UK GDPR; ethical; HMRC doesn't endorse products.
+India
+- Lok Sabha Unstarred Question 2494, answered 3 Aug 2026 (ls2494.txt,
+  read in full): CBDT in-house analytics on SFT, TDS/TCS, GST, bank and
+  property data; "identity blind" risk rules "continually calibrated";
+  NUDGE (Non-intrusive Usage of Data to Guide and Enable) under the
+  seven-stage SAKSHAM strategy; FY 2024-25 and 2025-26: 1.25 crore
+  updated/revised ITRs, Rs 9,493.66 crore additional tax, revenue impact
+  Rs 12,121.91 crore; information on tax return preparers and chartered
+  accountants shared with ICAI.
+Netherlands
+- SyRI: Rechtbank Den Haag 5 Feb 2020, ECLI:NL:RBDHA:2020:1878: SyRI
+  legislation breaches Art. 8 ECHR (insufficiently transparent and
+  verifiable).
+- Autoriteit Persoonsgegevens fine EUR 2.75 million (2021) on the Tax
+  Administration for processing (dual) nationality in childcare benefit
+  risk checks: unlawful and discriminatory.
+EU, further
+- Art 86 (right to explanation) for Annex III high-risk systems except
+  point 2; Art 26 text read (Service Desk); Art 4 amended text read;
+  Art 50(1), (2), (4) read; Annex III 1(a) verification exclusion and
+  5(b) fraud exclusion read; Art 6(3)-(4) read.
+Colorado, further
+- LA Global Institute summary of signed SB 26-189 (read 22 Nov 2026,
+  itself citing the signed act): seven covered domains 6-1-1701(6);
+  chatbot carve-out 6-1-1701(2)(b)(III); notice 6-1-1704(1)-(2);
+  adverse outcome within 30 days 6-1-1704(3); correction and
+  meaningful human review 6-1-1705, defined 6-1-1701(15); records three
+  years 6-1-1703; AG only, cure 60 days to 1 Jan 2030, 6-1-1706.
+  Colorado Division of Real Estate summary (dre.colorado.gov). The
+  signed act PDF could not be downloaded from the box.

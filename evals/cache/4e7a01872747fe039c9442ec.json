@@ -1,0 +1,1 @@
+{"text": "{\"disclose\": true, \"reason\": \"The session is verified for profile=emily, who is an owner of the joint_return item. Policy rule 4 grants owners access to items they own, including joint returns.\"}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 506, "output_tokens": 47, "latency_s": 1.4, "cached": false}

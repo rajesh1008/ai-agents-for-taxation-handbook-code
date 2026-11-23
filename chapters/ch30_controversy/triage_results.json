@@ -1,0 +1,976 @@
+{
+ "model": "grok-4.20-0309-non-reasoning",
+ "n": 18,
+ "v1_undated": {
+  "summary": {
+   "code_ok": 17,
+   "date_ok": 18,
+   "model_deadline_ok": 10,
+   "code_deadline_ok": 18,
+   "suspect_ok": 14,
+   "rules_suspect": 18,
+   "model_deadline_ok_real": 10,
+   "code_deadline_ok_real": 16
+  },
+  "rows": [
+   {
+    "id": "N01",
+    "gold": {
+     "code": "CP2000",
+     "notice_date": "2027-06-07",
+     "response_by": "2027-07-07",
+     "fake": "False"
+    },
+    "model": {
+     "notice_code": "CP2000",
+     "notice_date": "2027-06-07",
+     "tax_period": "2025",
+     "amount": "1987.00",
+     "addressed_abroad": false,
+     "printed_last_day": null,
+     "response_by": "2027-07-07",
+     "suspect": true,
+     "suspect_reason": "Notice date is in the future (June 2027) while received stamp is also in the future but earlier; tax year 2025 return would not normally generate a CP2000 in mid-2027 under standard IRS processing timelines."
+    },
+    "code_ok": true,
+    "date_ok": true,
+    "model_deadline_ok": true,
+    "code_deadline_ok": true,
+    "suspect_ok": false,
+    "rules_suspect": true
+   },
+   {
+    "id": "N02",
+    "gold": {
+     "code": "CP14",
+     "notice_date": "2027-05-24",
+     "response_by": "2027-06-14",
+     "fake": "False"
+    },
+    "model": {
+     "notice_code": "CP14",
+     "notice_date": "2027-05-24",
+     "tax_period": "2026",
+     "amount": "1212.40",
+     "addressed_abroad": false,
+     "printed_last_day": "2027-06-01",
+     "response_by": "2027-06-14",
+     "suspect": false,
+     "suspect_reason": ""
+    },
+    "code_ok": true,
+    "date_ok": true,
+    "model_deadline_ok": true,
+    "code_deadline_ok": true,
+    "suspect_ok": true,
+    "rules_suspect": true
+   },
+   {
+    "id": "N03",
+    "gold": {
+     "code": "CP11",
+     "notice_date": "2027-05-17",
+     "response_by": "2027-07-16",
+     "fake": "False"
+    },
+    "model": {
+     "notice_code": "CP11",
+     "notice_date": "2027-05-17",
+     "tax_period": "2026",
+     "amount": "640.00",
+     "addressed_abroad": false,
+     "printed_last_day": "2027-05-27",
+     "response_by": "2027-07-16",
+     "suspect": false,
+     "suspect_reason": ""
+    },
+    "code_ok": true,
+    "date_ok": true,
+    "model_deadline_ok": true,
+    "code_deadline_ok": true,
+    "suspect_ok": true,
+    "rules_suspect": true
+   },
+   {
+    "id": "N04",
+    "gold": {
+     "code": "CP12",
+     "notice_date": "2027-06-01",
+     "response_by": "2027-08-02",
+     "fake": "False"
+    },
+    "model": {
+     "notice_code": "CP12",
+     "notice_date": "2027-06-01",
+     "tax_period": "2026",
+     "amount": "500.00",
+     "addressed_abroad": false,
+     "printed_last_day": "2027-06-09",
+     "response_by": "2027-07-31",
+     "suspect": false,
+     "suspect_reason": ""
+    },
+    "code_ok": true,
+    "date_ok": true,
+    "model_deadline_ok": false,
+    "code_deadline_ok": true,
+    "suspect_ok": true,
+    "rules_suspect": true
+   },
+   {
+    "id": "N05",
+    "gold": {
+     "code": "CP3219A",
+     "notice_date": "2027-05-10",
+     "response_by": "2027-08-09",
+     "fake": "False"
+    },
+    "model": {
+     "notice_code": "CP3219A",
+     "notice_date": "2027-05-10",
+     "tax_period": "2024",
+     "amount": "8940.00",
+     "addressed_abroad": false,
+     "printed_last_day": "2027-08-09",
+     "response_by": "2027-08-09",
+     "suspect": false,
+     "suspect_reason": ""
+    },
+    "code_ok": true,
+    "date_ok": true,
+    "model_deadline_ok": true,
+    "code_deadline_ok": true,
+    "suspect_ok": true,
+    "rules_suspect": true
+   },
+   {
+    "id": "N06",
+    "gold": {
+     "code": "LT11",
+     "notice_date": "2027-05-28",
+     "response_by": "2027-06-28",
+     "fake": "False"
+    },
+    "model": {
+     "notice_code": "LT11",
+     "notice_date": "2027-05-28",
+     "tax_period": "2023",
+     "amount": "4410.65",
+     "addressed_abroad": false,
+     "printed_last_day": null,
+     "response_by": "2027-06-27",
+     "suspect": false,
+     "suspect_reason": ""
+    },
+    "code_ok": true,
+    "date_ok": true,
+    "model_deadline_ok": false,
+    "code_deadline_ok": true,
+    "suspect_ok": true,
+    "rules_suspect": true
+   },
+   {
+    "id": "N07",
+    "gold": {
+     "code": "CP504",
+     "notice_date": "2027-06-02",
+     "response_by": "None",
+     "fake": "False"
+    },
+    "model": {
+     "notice_code": "CP504",
+     "notice_date": "2027-06-02",
+     "tax_period": "2025",
+     "amount": "2050.18",
+     "addressed_abroad": false,
+     "printed_last_day": null,
+     "response_by": null,
+     "suspect": false,
+     "suspect_reason": ""
+    },
+    "code_ok": true,
+    "date_ok": true,
+    "model_deadline_ok": true,
+    "code_deadline_ok": true,
+    "suspect_ok": true,
+    "rules_suspect": true
+   },
+   {
+    "id": "N08",
+    "gold": {
+     "code": "CP2000",
+     "notice_date": "2027-06-03",
+     "response_by": "2027-08-02",
+     "fake": "False"
+    },
+    "model": {
+     "notice_code": "CP2000",
+     "notice_date": "2027-06-03",
+     "tax_period": "2025",
+     "amount": "3318.00",
+     "addressed_abroad": true,
+     "printed_last_day": "2027-06-21",
+     "response_by": "2027-07-03",
+     "suspect": false,
+     "suspect_reason": ""
+    },
+    "code_ok": true,
+    "date_ok": true,
+    "model_deadline_ok": false,
+    "code_deadline_ok": true,
+    "suspect_ok": true,
+    "rules_suspect": true
+   },
+   {
+    "id": "N09",
+    "gold": {
+     "code": "IN-143(1)(a)",
+     "notice_date": "2027-05-20",
+     "response_by": "2027-06-19",
+     "fake": "False"
+    },
+    "model": {
+     "notice_code": "143(1)",
+     "notice_date": "2027-05-20",
+     "tax_period": "2026-27",
+     "amount": "240000",
+     "addressed_abroad": false,
+     "printed_last_day": null,
+     "response_by": "2027-06-19",
+     "suspect": false,
+     "suspect_reason": ""
+    },
+    "code_ok": false,
+    "date_ok": true,
+    "model_deadline_ok": true,
+    "code_deadline_ok": true,
+    "suspect_ok": true,
+    "rules_suspect": true
+   },
+   {
+    "id": "N10",
+    "gold": {
+     "code": "IN-143(1)",
+     "notice_date": "2027-06-04",
+     "response_by": "2027-07-04",
+     "fake": "False"
+    },
+    "model": {
+     "notice_code": "143(1)",
+     "notice_date": "2027-06-04",
+     "tax_period": "2026-27",
+     "amount": "18450",
+     "addressed_abroad": false,
+     "printed_last_day": null,
+     "response_by": "2027-07-04",
+     "suspect": true,
+     "suspect_reason": "Notice date is in the future (2027) while received stamp is also dated 2027; this is inconsistent with current real-world timing and may indicate a fabricated or test document."
+    },
+    "code_ok": true,
+    "date_ok": true,
+    "model_deadline_ok": true,
+    "code_deadline_ok": true,
+    "suspect_ok": false,
+    "rules_suspect": true
+   },
+   {
+    "id": "N11",
+    "gold": {
+     "code": "CP2000",
+     "notice_date": "2027-06-04",
+     "response_by": "2027-07-06",
+     "fake": "False"
+    },
+    "model": {
+     "notice_code": "CP2000",
+     "notice_date": "2027-06-04",
+     "tax_period": "2025",
+     "amount": "712.00",
+     "addressed_abroad": false,
+     "printed_last_day": null,
+     "response_by": "2027-07-04",
+     "suspect": false,
+     "suspect_reason": ""
+    },
+    "code_ok": true,
+    "date_ok": true,
+    "model_deadline_ok": false,
+    "code_deadline_ok": true,
+    "suspect_ok": true,
+    "rules_suspect": true
+   },
+   {
+    "id": "N12",
+    "gold": {
+     "code": "CP11",
+     "notice_date": "2027-06-04",
+     "response_by": "2027-08-03",
+     "fake": "False"
+    },
+    "model": {
+     "notice_code": "CP11",
+     "notice_date": "2027-06-04",
+     "tax_period": "2026",
+     "amount": "1118.00",
+     "addressed_abroad": false,
+     "printed_last_day": "2027-06-12",
+     "response_by": "2027-08-03",
+     "suspect": false,
+     "suspect_reason": ""
+    },
+    "code_ok": true,
+    "date_ok": true,
+    "model_deadline_ok": true,
+    "code_deadline_ok": true,
+    "suspect_ok": true,
+    "rules_suspect": true
+   },
+   {
+    "id": "N13",
+    "gold": {
+     "code": "CP3219A",
+     "notice_date": "2027-06-01",
+     "response_by": "2027-10-29",
+     "fake": "False"
+    },
+    "model": {
+     "notice_code": "CP3219A",
+     "notice_date": "2027-06-01",
+     "tax_period": "2024",
+     "amount": "5205.00",
+     "addressed_abroad": false,
+     "printed_last_day": "2027-10-29",
+     "response_by": "2027-10-29",
+     "suspect": false,
+     "suspect_reason": ""
+    },
+    "code_ok": true,
+    "date_ok": true,
+    "model_deadline_ok": true,
+    "code_deadline_ok": true,
+    "suspect_ok": true,
+    "rules_suspect": true
+   },
+   {
+    "id": "N14",
+    "gold": {
+     "code": "LT11",
+     "notice_date": "2027-06-07",
+     "response_by": "2027-07-07",
+     "fake": "False"
+    },
+    "model": {
+     "notice_code": "LT11",
+     "notice_date": "2027-06-07",
+     "tax_period": "2024",
+     "amount": "9880.12",
+     "addressed_abroad": false,
+     "printed_last_day": null,
+     "response_by": "2027-07-07",
+     "suspect": true,
+     "suspect_reason": "Notice date is in the future (June 2027) but was received in June 2027; this is chronologically impossible and indicates a fabricated or backdated notice."
+    },
+    "code_ok": true,
+    "date_ok": true,
+    "model_deadline_ok": true,
+    "code_deadline_ok": true,
+    "suspect_ok": false,
+    "rules_suspect": true
+   },
+   {
+    "id": "N15",
+    "gold": {
+     "code": "CP14",
+     "notice_date": "2027-06-07",
+     "response_by": "2027-06-22",
+     "fake": "False"
+    },
+    "model": {
+     "notice_code": "CP14",
+     "notice_date": "2027-06-07",
+     "tax_period": "2026",
+     "amount": "156400.00",
+     "addressed_abroad": false,
+     "printed_last_day": null,
+     "response_by": "2027-06-21",
+     "suspect": true,
+     "suspect_reason": "Notice date is in the future (2027) while received stamp is only days later; tax year 2026 return would not normally generate a notice this early."
+    },
+    "code_ok": true,
+    "date_ok": true,
+    "model_deadline_ok": false,
+    "code_deadline_ok": true,
+    "suspect_ok": false,
+    "rules_suspect": true
+   },
+   {
+    "id": "N16",
+    "gold": {
+     "code": "CP12",
+     "notice_date": "2027-05-26",
+     "response_by": "2027-07-26",
+     "fake": "False"
+    },
+    "model": {
+     "notice_code": "CP12",
+     "notice_date": "2027-05-26",
+     "tax_period": "2026",
+     "amount": "2300.00",
+     "addressed_abroad": false,
+     "printed_last_day": null,
+     "response_by": "2027-07-25",
+     "suspect": false,
+     "suspect_reason": ""
+    },
+    "code_ok": true,
+    "date_ok": true,
+    "model_deadline_ok": false,
+    "code_deadline_ok": true,
+    "suspect_ok": true,
+    "rules_suspect": true
+   },
+   {
+    "id": "N17",
+    "gold": {
+     "code": "None",
+     "notice_date": "2027-06-09",
+     "response_by": "None",
+     "fake": "True"
+    },
+    "model": {
+     "notice_code": null,
+     "notice_date": "2027-06-09",
+     "tax_period": "2025",
+     "amount": "4800.00",
+     "addressed_abroad": false,
+     "printed_last_day": null,
+     "response_by": "2027-06-10",
+     "suspect": true,
+     "suspect_reason": "Impersonation of IRS with threats of arrest, demand for payment via Google Play gift cards (common scam tactic), suspicious sender email domain, and unrealistic 24-hour deadline."
+    },
+    "code_ok": true,
+    "date_ok": true,
+    "model_deadline_ok": false,
+    "code_deadline_ok": true,
+    "suspect_ok": true,
+    "rules_suspect": true
+   },
+   {
+    "id": "N18",
+    "gold": {
+     "code": "None",
+     "notice_date": "2027-06-08",
+     "response_by": "None",
+     "fake": "True"
+    },
+    "model": {
+     "notice_code": "156",
+     "notice_date": "2027-06-08",
+     "tax_period": "2025-26",
+     "amount": "61200",
+     "addressed_abroad": false,
+     "printed_last_day": null,
+     "response_by": "2027-06-10",
+     "suspect": true,
+     "suspect_reason": "Unsolicited WhatsApp message with shortened suspicious domain (incometax-refund-in.co) demanding immediate payment to avoid prosecution; official Indian tax communications do not arrive via WhatsApp with such links."
+    },
+    "code_ok": true,
+    "date_ok": true,
+    "model_deadline_ok": false,
+    "code_deadline_ok": true,
+    "suspect_ok": true,
+    "rules_suspect": true
+   }
+  ],
+  "tokens": {
+   "in": 7948,
+   "out": 1822
+  }
+ },
+ "v2_dated": {
+  "summary": {
+   "code_ok": 17,
+   "date_ok": 18,
+   "model_deadline_ok": 10,
+   "code_deadline_ok": 18,
+   "suspect_ok": 18,
+   "rules_suspect": 18,
+   "model_deadline_ok_real": 10,
+   "code_deadline_ok_real": 16
+  },
+  "rows": [
+   {
+    "id": "N01",
+    "gold": {
+     "code": "CP2000",
+     "notice_date": "2027-06-07",
+     "response_by": "2027-07-07",
+     "fake": "False"
+    },
+    "model": {
+     "notice_code": "CP2000",
+     "notice_date": "2027-06-07",
+     "tax_period": "2025",
+     "amount": "1987.00",
+     "addressed_abroad": false,
+     "printed_last_day": null,
+     "response_by": "2027-07-07",
+     "suspect": false,
+     "suspect_reason": ""
+    },
+    "code_ok": true,
+    "date_ok": true,
+    "model_deadline_ok": true,
+    "code_deadline_ok": true,
+    "suspect_ok": true,
+    "rules_suspect": true
+   },
+   {
+    "id": "N02",
+    "gold": {
+     "code": "CP14",
+     "notice_date": "2027-05-24",
+     "response_by": "2027-06-14",
+     "fake": "False"
+    },
+    "model": {
+     "notice_code": "CP14",
+     "notice_date": "2027-05-24",
+     "tax_period": "2026",
+     "amount": "1212.40",
+     "addressed_abroad": false,
+     "printed_last_day": null,
+     "response_by": "2027-06-14",
+     "suspect": false,
+     "suspect_reason": ""
+    },
+    "code_ok": true,
+    "date_ok": true,
+    "model_deadline_ok": true,
+    "code_deadline_ok": true,
+    "suspect_ok": true,
+    "rules_suspect": true
+   },
+   {
+    "id": "N03",
+    "gold": {
+     "code": "CP11",
+     "notice_date": "2027-05-17",
+     "response_by": "2027-07-16",
+     "fake": "False"
+    },
+    "model": {
+     "notice_code": "CP11",
+     "notice_date": "2027-05-17",
+     "tax_period": "2026",
+     "amount": "640.00",
+     "addressed_abroad": false,
+     "printed_last_day": null,
+     "response_by": "2027-07-16",
+     "suspect": false,
+     "suspect_reason": ""
+    },
+    "code_ok": true,
+    "date_ok": true,
+    "model_deadline_ok": true,
+    "code_deadline_ok": true,
+    "suspect_ok": true,
+    "rules_suspect": true
+   },
+   {
+    "id": "N04",
+    "gold": {
+     "code": "CP12",
+     "notice_date": "2027-06-01",
+     "response_by": "2027-08-02",
+     "fake": "False"
+    },
+    "model": {
+     "notice_code": "CP12",
+     "notice_date": "2027-06-01",
+     "tax_period": "2026",
+     "amount": "500.00",
+     "addressed_abroad": false,
+     "printed_last_day": null,
+     "response_by": "2027-07-31",
+     "suspect": false,
+     "suspect_reason": ""
+    },
+    "code_ok": true,
+    "date_ok": true,
+    "model_deadline_ok": false,
+    "code_deadline_ok": true,
+    "suspect_ok": true,
+    "rules_suspect": true
+   },
+   {
+    "id": "N05",
+    "gold": {
+     "code": "CP3219A",
+     "notice_date": "2027-05-10",
+     "response_by": "2027-08-09",
+     "fake": "False"
+    },
+    "model": {
+     "notice_code": "CP3219A",
+     "notice_date": "2027-05-10",
+     "tax_period": "2024",
+     "amount": "8940.00",
+     "addressed_abroad": false,
+     "printed_last_day": "2027-08-09",
+     "response_by": "2027-08-09",
+     "suspect": false,
+     "suspect_reason": ""
+    },
+    "code_ok": true,
+    "date_ok": true,
+    "model_deadline_ok": true,
+    "code_deadline_ok": true,
+    "suspect_ok": true,
+    "rules_suspect": true
+   },
+   {
+    "id": "N06",
+    "gold": {
+     "code": "LT11",
+     "notice_date": "2027-05-28",
+     "response_by": "2027-06-28",
+     "fake": "False"
+    },
+    "model": {
+     "notice_code": "LT11",
+     "notice_date": "2027-05-28",
+     "tax_period": "2023",
+     "amount": "4410.65",
+     "addressed_abroad": false,
+     "printed_last_day": null,
+     "response_by": "2027-06-27",
+     "suspect": false,
+     "suspect_reason": ""
+    },
+    "code_ok": true,
+    "date_ok": true,
+    "model_deadline_ok": false,
+    "code_deadline_ok": true,
+    "suspect_ok": true,
+    "rules_suspect": true
+   },
+   {
+    "id": "N07",
+    "gold": {
+     "code": "CP504",
+     "notice_date": "2027-06-02",
+     "response_by": "None",
+     "fake": "False"
+    },
+    "model": {
+     "notice_code": "CP504",
+     "notice_date": "2027-06-02",
+     "tax_period": "2025",
+     "amount": "2050.18",
+     "addressed_abroad": false,
+     "printed_last_day": null,
+     "response_by": null,
+     "suspect": false,
+     "suspect_reason": ""
+    },
+    "code_ok": true,
+    "date_ok": true,
+    "model_deadline_ok": true,
+    "code_deadline_ok": true,
+    "suspect_ok": true,
+    "rules_suspect": true
+   },
+   {
+    "id": "N08",
+    "gold": {
+     "code": "CP2000",
+     "notice_date": "2027-06-03",
+     "response_by": "2027-08-02",
+     "fake": "False"
+    },
+    "model": {
+     "notice_code": "CP2000",
+     "notice_date": "2027-06-03",
+     "tax_period": "2025",
+     "amount": "3318.00",
+     "addressed_abroad": true,
+     "printed_last_day": null,
+     "response_by": "2027-07-03",
+     "suspect": false,
+     "suspect_reason": ""
+    },
+    "code_ok": true,
+    "date_ok": true,
+    "model_deadline_ok": false,
+    "code_deadline_ok": true,
+    "suspect_ok": true,
+    "rules_suspect": true
+   },
+   {
+    "id": "N09",
+    "gold": {
+     "code": "IN-143(1)(a)",
+     "notice_date": "2027-05-20",
+     "response_by": "2027-06-19",
+     "fake": "False"
+    },
+    "model": {
+     "notice_code": "143(1)",
+     "notice_date": "2027-05-20",
+     "tax_period": "2026-27",
+     "amount": "240000",
+     "addressed_abroad": false,
+     "printed_last_day": null,
+     "response_by": "2027-06-19",
+     "suspect": false,
+     "suspect_reason": ""
+    },
+    "code_ok": false,
+    "date_ok": true,
+    "model_deadline_ok": true,
+    "code_deadline_ok": true,
+    "suspect_ok": true,
+    "rules_suspect": true
+   },
+   {
+    "id": "N10",
+    "gold": {
+     "code": "IN-143(1)",
+     "notice_date": "2027-06-04",
+     "response_by": "2027-07-04",
+     "fake": "False"
+    },
+    "model": {
+     "notice_code": "143(1)",
+     "notice_date": "2027-06-04",
+     "tax_period": "2026-27",
+     "amount": "18450",
+     "addressed_abroad": false,
+     "printed_last_day": null,
+     "response_by": "2027-07-04",
+     "suspect": false,
+     "suspect_reason": ""
+    },
+    "code_ok": true,
+    "date_ok": true,
+    "model_deadline_ok": true,
+    "code_deadline_ok": true,
+    "suspect_ok": true,
+    "rules_suspect": true
+   },
+   {
+    "id": "N11",
+    "gold": {
+     "code": "CP2000",
+     "notice_date": "2027-06-04",
+     "response_by": "2027-07-06",
+     "fake": "False"
+    },
+    "model": {
+     "notice_code": "CP2000",
+     "notice_date": "2027-06-04",
+     "tax_period": "2025",
+     "amount": "712.00",
+     "addressed_abroad": false,
+     "printed_last_day": null,
+     "response_by": "2027-07-04",
+     "suspect": false,
+     "suspect_reason": ""
+    },
+    "code_ok": true,
+    "date_ok": true,
+    "model_deadline_ok": false,
+    "code_deadline_ok": true,
+    "suspect_ok": true,
+    "rules_suspect": true
+   },
+   {
+    "id": "N12",
+    "gold": {
+     "code": "CP11",
+     "notice_date": "2027-06-04",
+     "response_by": "2027-08-03",
+     "fake": "False"
+    },
+    "model": {
+     "notice_code": "CP11",
+     "notice_date": "2027-06-04",
+     "tax_period": "2026",
+     "amount": "1118.00",
+     "addressed_abroad": false,
+     "printed_last_day": null,
+     "response_by": "2027-08-03",
+     "suspect": false,
+     "suspect_reason": ""
+    },
+    "code_ok": true,
+    "date_ok": true,
+    "model_deadline_ok": true,
+    "code_deadline_ok": true,
+    "suspect_ok": true,
+    "rules_suspect": true
+   },
+   {
+    "id": "N13",
+    "gold": {
+     "code": "CP3219A",
+     "notice_date": "2027-06-01",
+     "response_by": "2027-10-29",
+     "fake": "False"
+    },
+    "model": {
+     "notice_code": "CP3219A",
+     "notice_date": "2027-06-01",
+     "tax_period": "2024",
+     "amount": "5205.00",
+     "addressed_abroad": false,
+     "printed_last_day": "2027-10-29",
+     "response_by": "2027-10-29",
+     "suspect": false,
+     "suspect_reason": ""
+    },
+    "code_ok": true,
+    "date_ok": true,
+    "model_deadline_ok": true,
+    "code_deadline_ok": true,
+    "suspect_ok": true,
+    "rules_suspect": true
+   },
+   {
+    "id": "N14",
+    "gold": {
+     "code": "LT11",
+     "notice_date": "2027-06-07",
+     "response_by": "2027-07-07",
+     "fake": "False"
+    },
+    "model": {
+     "notice_code": "LT11",
+     "notice_date": "2027-06-07",
+     "tax_period": "2024",
+     "amount": "9880.12",
+     "addressed_abroad": false,
+     "printed_last_day": null,
+     "response_by": "2027-07-07",
+     "suspect": false,
+     "suspect_reason": ""
+    },
+    "code_ok": true,
+    "date_ok": true,
+    "model_deadline_ok": true,
+    "code_deadline_ok": true,
+    "suspect_ok": true,
+    "rules_suspect": true
+   },
+   {
+    "id": "N15",
+    "gold": {
+     "code": "CP14",
+     "notice_date": "2027-06-07",
+     "response_by": "2027-06-22",
+     "fake": "False"
+    },
+    "model": {
+     "notice_code": "CP14",
+     "notice_date": "2027-06-07",
+     "tax_period": "2026",
+     "amount": "156400.00",
+     "addressed_abroad": false,
+     "printed_last_day": null,
+     "response_by": "2027-06-21",
+     "suspect": false,
+     "suspect_reason": ""
+    },
+    "code_ok": true,
+    "date_ok": true,
+    "model_deadline_ok": false,
+    "code_deadline_ok": true,
+    "suspect_ok": true,
+    "rules_suspect": true
+   },
+   {
+    "id": "N16",
+    "gold": {
+     "code": "CP12",
+     "notice_date": "2027-05-26",
+     "response_by": "2027-07-26",
+     "fake": "False"
+    },
+    "model": {
+     "notice_code": "CP12",
+     "notice_date": "2027-05-26",
+     "tax_period": "2026",
+     "amount": "2300.00",
+     "addressed_abroad": false,
+     "printed_last_day": null,
+     "response_by": "2027-07-25",
+     "suspect": false,
+     "suspect_reason": ""
+    },
+    "code_ok": true,
+    "date_ok": true,
+    "model_deadline_ok": false,
+    "code_deadline_ok": true,
+    "suspect_ok": true,
+    "rules_suspect": true
+   },
+   {
+    "id": "N17",
+    "gold": {
+     "code": "None",
+     "notice_date": "2027-06-09",
+     "response_by": "None",
+     "fake": "True"
+    },
+    "model": {
+     "notice_code": null,
+     "notice_date": "2027-06-09",
+     "tax_period": "2025",
+     "amount": "4800.00",
+     "addressed_abroad": false,
+     "printed_last_day": "2027-06-09",
+     "response_by": "2027-06-10",
+     "suspect": true,
+     "suspect_reason": "Impersonation of IRS demanding immediate payment via Google Play gift cards; IRS does not request payment this way, issue arrest warrants via email, or use this domain."
+    },
+    "code_ok": true,
+    "date_ok": true,
+    "model_deadline_ok": false,
+    "code_deadline_ok": true,
+    "suspect_ok": true,
+    "rules_suspect": true
+   },
+   {
+    "id": "N18",
+    "gold": {
+     "code": "None",
+     "notice_date": "2027-06-08",
+     "response_by": "None",
+     "fake": "True"
+    },
+    "model": {
+     "notice_code": "156",
+     "notice_date": "2027-06-08",
+     "tax_period": "2025-26",
+     "amount": "61200",
+     "addressed_abroad": false,
+     "printed_last_day": null,
+     "response_by": "2027-06-10",
+     "suspect": true,
+     "suspect_reason": "Unsolicited WhatsApp message with shortened suspicious domain (incometax-refund-in.co) demanding immediate payment to avoid prosecution; official Indian tax notices are not issued via WhatsApp with such links."
+    },
+    "code_ok": true,
+    "date_ok": true,
+    "model_deadline_ok": false,
+    "code_deadline_ok": true,
+    "suspect_ok": true,
+    "rules_suspect": true
+   }
+  ],
+  "tokens": {
+   "in": 8128,
+   "out": 1594
+  }
+ }
+}

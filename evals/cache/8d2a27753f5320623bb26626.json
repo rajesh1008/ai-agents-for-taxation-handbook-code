@@ -1,0 +1,1 @@
+{"text": "[\n  {\"type\": \"name\", \"value\": \"Ananya Brooks\"},\n  {\"type\": \"name\", \"value\": \"Eleanor Brooks\"},\n  {\"type\": \"SSN\", \"value\": \"961-84-7419\"},\n  {\"type\": \"date of birth\", \"value\": \"07/10/2024\"}\n]", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 343, "output_tokens": 71, "latency_s": 0.88, "cached": false}

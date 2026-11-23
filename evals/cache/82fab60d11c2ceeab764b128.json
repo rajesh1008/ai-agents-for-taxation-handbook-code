@@ -1,0 +1,1 @@
+{"text": "[\n  {\"type\": \"name\", \"value\": \"Oliver Chen\"},\n  {\"type\": \"street address\", \"value\": \"9314 Larch Street\"},\n  {\"type\": \"street address\", \"value\": \"Oak Park, IL 60302\"},\n  {\"type\": \"SSN\", \"value\": \"168-93-3707\"}\n]", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 365, "output_tokens": 73, "latency_s": 0.68, "cached": false}

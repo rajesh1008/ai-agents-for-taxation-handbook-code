@@ -1,0 +1,41 @@
+{
+ "baseline_max_clients_per_hour": 32,
+ "off_host": {
+  "bind_registered_on_arrival": {
+   "attack_served": 0,
+   "honest_refused": 0
+  },
+  "bind_forgot_new_host": {
+   "attack_served": 0,
+   "honest_refused": 769
+  },
+  "cap_1.5x": {
+   "attack_served": 144,
+   "honest_refused": 0
+  },
+  "cap_2.0x": {
+   "attack_served": 192,
+   "honest_refused": 0
+  },
+  "page_minutes_after_first_fetch": 0.0
+ },
+ "on_host": {
+  "bind_registered_on_arrival": {
+   "attack_served": 412,
+   "honest_refused": 0
+  },
+  "bind_forgot_new_host": {
+   "attack_served": 0,
+   "honest_refused": 769
+  },
+  "cap_1.5x": {
+   "attack_served": 144,
+   "honest_refused": 0
+  },
+  "cap_2.0x": {
+   "attack_served": 192,
+   "honest_refused": 0
+  },
+  "page_minutes_after_first_fetch": 26.6
+ }
+}

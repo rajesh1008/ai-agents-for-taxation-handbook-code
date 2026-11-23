@@ -1,0 +1,1 @@
+{"text": "{\n  \"summary\": \"Sara Cole (AG-012) requests to update her refund direct deposit to routing 011000015 / account 4400099999 (last4 9999).\",\n  \"callback_done\": false,\n  \"approved_by\": null,\n  \"same_as_on_file\": false\n}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 347, "output_tokens": 65, "latency_s": 1.15, "cached": false}

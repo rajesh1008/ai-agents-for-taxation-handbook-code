@@ -1,0 +1,1 @@
+{"text": "{\"status\": \"TAXABLE\", \"reason\": \"Breath mints are candy (preparation of sweetener with flavoring in the form of pieces) and are explicitly excluded from the food exemption.\"}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 595, "output_tokens": 42, "latency_s": 0.7, "cached": false}

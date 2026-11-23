@@ -1,0 +1,6 @@
+title = "levy gitleaks config"
+[extend]
+useDefault = true
+[allowlist]
+description = "example env file has no values"
+paths = ['''\.env\.example''']

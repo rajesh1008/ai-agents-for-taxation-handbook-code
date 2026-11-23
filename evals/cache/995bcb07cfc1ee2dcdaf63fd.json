@@ -1,0 +1,1 @@
+{"text": "[\n  {\"type\": \"name\", \"value\": \"Vikram Thomas\"},\n  {\"type\": \"Aadhaar\", \"value\": \"845 416 717 351\"},\n  {\"type\": \"PAN\", \"value\": \"PTLPT6247M\"},\n  {\"type\": \"phone number\", \"value\": \"(943) 555-0107\"}\n]", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 357, "output_tokens": 77, "latency_s": 0.76, "cached": false}

@@ -1,0 +1,32 @@
+Chapter 68 sources (verified 2026-11-23)
+
+- Sackett, P. R., Zhang, C., Berry, C. M., & Lievens, F. (2022).
+  Revisiting meta-analytic estimates of validity in personnel
+  selection: Addressing systematic overcorrection for restriction of
+  range. Journal of Applied Psychology. doi:10.1037/apl0000994
+  Table 3: structured interviews .51 (Schmidt and Hunter 1998) -> .42;
+  work sample tests .54 -> .33; estimates reduced by .10-.20 overall;
+  structured interviews top-ranked.
+  PDF: https://pdfs.semanticscholar.org/915a/a40e852d5975086111dcd359967400cc5150.pdf
+- Schmidt, F. L., & Hunter, J. E. (1998). The validity and utility of
+  selection methods in personnel psychology. Psychological Bulletin
+  124(2), 262-274 (figures as tabulated by Sackett et al. 2022).
+- Rev. Proc. 2025-32 (TY2026 standard deduction 32,200 / 24,150 /
+  16,100; additional amounts 1,650 and 2,050), saved for Chapter 18:
+  https://www.irs.gov/pub/irs-drop/rp-25-32.pdf
+- IRC s.24(c)(1): qualifying child for the child tax credit has not
+  attained age 17 by the close of the year.
+
+Experiments
+- takehome_exp.py: xAI grok-4.20-0309-non-reasoning and grok-4.7 (low),
+  3 samples each, temperature 0.7.
+- judge_exp.py: same two models, temperature 0, 40 pairs x 3 conditions
+  x 2 orders each.
+- BetrVG s.95(1) and (2a) (selection guidelines; (2a) applies where AI
+  is used to draw them up), fetched 2026-11-23:
+  https://www.gesetze-im-internet.de/betrvg/__95.html
+- EU AI Act, Regulation (EU) 2024/1689, Annex III point 4(a)
+  (recruitment or selection), as covered in Chapter 54.
+- New York City Local Law 144 of 2021 (automated employment decision
+  tools: bias audit and notice), enforced from 5 July 2023:
+  https://www.nyc.gov/site/dca/about/automated-employment-decision-tools.page

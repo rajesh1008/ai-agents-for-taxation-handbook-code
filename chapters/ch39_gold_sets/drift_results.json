@@ -1,0 +1,104 @@
+{
+ "ashgrove51": {
+  "drift": {
+   "2025->2026": {
+    "cases": 51,
+    "cases_changed": 51,
+    "lines_changed": 147,
+    "same_line16": 3,
+    "same_line16_ids": [
+     "AG-020",
+     "AG-022",
+     "AG-025"
+    ],
+    "identical": 0
+   },
+   "2026->2027": {
+    "cases": 51,
+    "cases_changed": 51,
+    "lines_changed": 147,
+    "same_line16": 3,
+    "same_line16_ids": [
+     "AG-020",
+     "AG-022",
+     "AG-025"
+    ],
+    "identical": 0
+   }
+  },
+  "edges": {
+   "2025": {
+    "bracket_edges": 24,
+    "both_sides_within_1": 0
+   },
+   "2026": {
+    "bracket_edges": 24,
+    "both_sides_within_1": 0
+   },
+   "2027": {
+    "bracket_edges": 24,
+    "both_sides_within_1": 0
+   }
+  }
+ },
+ "boundary": {
+  "drift": {
+   "2025->2026": {
+    "cases": 185,
+    "cases_changed": 185,
+    "lines_changed": 507,
+    "same_line16": 24,
+    "same_line16_ids": [
+     "B-SGL-AC2499",
+     "B-SGL-AC2500",
+     "B-SGL-AC2501",
+     "B-SGL-AC8000",
+     "B-SGL-AC13833",
+     "B-SGL-AC13834",
+     "B-MFJ-AC2499",
+     "B-MFJ-AC2500",
+     "B-MFJ-AC2501",
+     "B-MFJ-AC8000",
+     "B-MFJ-AC13833",
+     "B-MFJ-AC13834"
+    ],
+    "identical": 0
+   },
+   "2026->2027": {
+    "cases": 185,
+    "cases_changed": 185,
+    "lines_changed": 507,
+    "same_line16": 24,
+    "same_line16_ids": [
+     "B-SGL-AC2499",
+     "B-SGL-AC2500",
+     "B-SGL-AC2501",
+     "B-SGL-AC8000",
+     "B-SGL-AC13833",
+     "B-SGL-AC13834",
+     "B-MFJ-AC2499",
+     "B-MFJ-AC2500",
+     "B-MFJ-AC2501",
+     "B-MFJ-AC8000",
+     "B-MFJ-AC13833",
+     "B-MFJ-AC13834"
+    ],
+    "identical": 0
+   }
+  },
+  "edges": {
+   "2025": {
+    "bracket_edges": 24,
+    "both_sides_within_1": 24
+   },
+   "2026": {
+    "bracket_edges": 24,
+    "both_sides_within_1": 0
+   },
+   "2027": {
+    "bracket_edges": 24,
+    "both_sides_within_1": 0
+   }
+  }
+ }
+}

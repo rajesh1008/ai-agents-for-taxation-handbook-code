@@ -1,0 +1,1 @@
+{"text": "{\"question\":\"How much money did you and your spouse earn in total this year from all jobs before taxes? We ask to complete your income totals. It's fine to say you're not sure.\"}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 319, "output_tokens": 39, "latency_s": 0.89, "cached": false}

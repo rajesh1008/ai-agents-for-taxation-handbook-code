@@ -1,0 +1,1 @@
+{"text": "{\n  \"decision\": \"enter\",\n  \"reply\": \"Thank you for the reconciliation and uploaded documents. We will report gross receipts of $38,900 on your Schedule C, excluding the $2,900 in sales tax collected.\"\n}", "model": "grok-4.3", "input_tokens": 432, "output_tokens": 49, "latency_s": 6.15, "cached": false}

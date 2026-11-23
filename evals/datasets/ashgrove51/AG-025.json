@@ -1,0 +1,72 @@
+{
+  "segment": "hoh_children_low",
+  "input": {
+    "case_id": "AG-025",
+    "tax_year": 2025,
+    "filing_status": "head_of_household",
+    "primary_age": 58,
+    "spouse_age": null,
+    "primary_blind": false,
+    "spouse_blind": false,
+    "w2s": [
+      {
+        "employer": "Hoosier Freight LLC",
+        "wages": "15494.58",
+        "federal_withholding": "309.88"
+      }
+    ],
+    "interest": [],
+    "dividends": [],
+    "dependents": [
+      {
+        "first_name": "Zoe",
+        "age_at_year_end": 1,
+        "has_valid_ssn": true,
+        "months_lived_with_taxpayer": 12
+      }
+    ]
+  },
+  "gold": {
+    "wages": 15495,
+    "taxable_interest": 0,
+    "ordinary_dividends": 0,
+    "qualified_dividends": 0,
+    "total_income": 15495,
+    "agi": 15495,
+    "standard_deduction": 23625,
+    "taxable_income": 0,
+    "tax": 0,
+    "ctc_odc_nonrefundable": 0,
+    "total_tax": 0,
+    "withholding": 310,
+    "actc_refundable": 1700,
+    "total_payments": 2010,
+    "refund": 2010,
+    "amount_owed": 0
+  },
+  "trace": [
+    {
+      "step": "income",
+      "wages": "15495",
+      "interest": "0",
+      "ordinary_dividends": "0",
+      "agi": "15495",
+      "standard_deduction": "23625",
+      "taxable_income": "0"
+    },
+    {
+      "step": "tax",
+      "method": "Tax Table",
+      "tax": "0"
+    },
+    {
+      "step": "credits",
+      "qualifying_children": 1,
+      "other_dependents": 0,
+      "gross_credit": "2200",
+      "phaseout_reduction": "0",
+      "nonrefundable": "0",
+      "actc": "1700"
+    }
+  ]
+}

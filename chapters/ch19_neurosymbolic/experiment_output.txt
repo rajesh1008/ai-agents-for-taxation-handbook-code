@@ -1,0 +1,31 @@
+N01 18595 D 18656 None P 18595 18595  []
+N02 10314 D 10324 10852 P 10314 10314  []
+N03 16410 D 13884 16553 P 16410 16410  []
+N04 14478 D 14472 14472 P 14478 14478  []
+N05 2441 D 2438 2438 P 2441 2441  []
+N06 4590 D 4621 None P 4578 4578  ['wages']
+N07 0 D 0 0 P 0 0  []
+N08 3275 D 3516 3277 P 3275 3275  []
+N09 9297 D 9296 9296 P 9297 9297  []
+N10 21865 D 22143 21865 P 21865 21865  []
+N11 6011 D 5909 6020 P 6011 6011  []
+N12 563 D 562 562 P 563 563  []
+N13 17927 D 17904 17932 P 17927 17927  []
+N14 26114 D 26419 None P 26114 26114  []
+N15 0 D 0 0 P 0 0  []
+N16 8184 D 8314 None P 8184 8184  []
+N17 10573 D 10508 10576 P 10573 10573  []
+N18 5202 D 5213 5213 P 5202 5202  []
+N19 1243 D 1243 1243 P 1243 1243  []
+N20 2657 D 2419 2664 P 2657 2657  []
+N21 19535 D 19526 19547 P 19535 19535  []
+N22 11124 D 16112 11377 P 11124 11124  []
+N23 0 D 0 0 P 0 0  []
+N24 3179 D 2848 3180 P 3179 3179  []
+Direct             correct   4 incorrect  20 abstain   0  break-even $252.29
+Parsed             correct  23 incorrect   1 abstain   0  break-even $0.00
+Parsed + Parsed    correct  23 incorrect   1 abstain   0  break-even $0.00
+Direct + Direct    correct   4 incorrect   5 abstain  15  break-even $169.21
+Direct + Parsed    correct   4 incorrect   0 abstain  20  break-even $225.00
+Always abstain     correct   0 incorrect   0 abstain  24  break-even $270.00
+Always $0          correct   3 incorrect  21 abstain   0  break-even $1630.24

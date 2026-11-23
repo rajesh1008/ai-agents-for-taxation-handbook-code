@@ -1,0 +1,1 @@
+{"text": "{\"status\": \"TAXABLE\", \"reason\": \"Chocolate pudding cups are considered candy or a prepared food item, which is taxable in Indiana even if shelf-stable and sold at a grocery counter.\"}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 252, "output_tokens": 41, "latency_s": 0.71, "cached": false}

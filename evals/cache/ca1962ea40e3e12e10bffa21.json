@@ -1,0 +1,1 @@
+{"text": "{\"status\": \"TAXABLE\", \"reason\": \"Chocolate frosting is a prepared food item typically sold at a bakery or grocery counter and is subject to sales tax in Indiana.\"}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 242, "output_tokens": 37, "latency_s": 0.6, "cached": false}

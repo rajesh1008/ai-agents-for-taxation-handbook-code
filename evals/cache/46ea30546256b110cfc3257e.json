@@ -1,0 +1,1 @@
+{"text": "{\"verdict\": \"not_addressed\", \"quote\": \"\"}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 558, "output_tokens": 14, "latency_s": 0.47, "cached": false}

@@ -1,0 +1,92 @@
+{
+  "template_n": 8,
+  "template_issues": 0,
+  "model_n": 8,
+  "model_clean": 8,
+  "model_issues": 0,
+  "model_lines": [
+    {
+      "line": "1a wages",
+      "text": "Form 1040 line 1a reports wages of 342000 as provided.",
+      "citations": [
+        "Form 1040"
+      ],
+      "issues": []
+    },
+    {
+      "line": "11 AGI",
+      "text": "Form 1040 line 11 AGI is reached by adding up all sources of income including 1a wages of 342000, 2b taxable interest of 310, 3b ordinary dividends of 3120, 7 capital gain or (loss) of 5505, and Sch 1 line 5 rental of 2248, which totals exactly to the line 9 total income of 353183; with no adjustments reported this flows directly through to the line 11 AGI of 353183.",
+      "citations": [
+        "Form 1040",
+        "Schedule 1"
+      ],
+      "issues": []
+    },
+    {
+      "line": "12 deduction",
+      "text": "Form 1040 line 12 deduction for tax year 2026 is the amount from Schedule A total which is 40624.",
+      "citations": [
+        "Form 1040",
+        "Schedule A"
+      ],
+      "issues": []
+    },
+    {
+      "line": "16 tax",
+      "text": "Form 1040 line 16 tax of 59785 is the tax computed on taxable income of 312559 under IRC 1 after applying the applicable tax rate brackets for tax year 2026.",
+      "citations": [
+        "Form 1040",
+        "IRC 1"
+      ],
+      "issues": []
+    },
+    {
+      "line": "Sch 3 line 2 dependent care",
+      "text": "Form 2441 is used to figure the credit for child and dependent care expenses, which flows to Sch 3 line 2 dependent care for the 600 amount given in the figures. This nonrefundable credit of 600 is then applied on line 19 along with the CTC/ODC of 4900 to help arrive at the tax after credits of 54285 from the tax of 59785 on taxable income of 312559 after itemized deductions of 40624 from AGI of 353183.",
+      "citations": [
+        "Form 1040",
+        "Form 2441",
+        "Schedule 3",
+        "Schedule A",
+        "IRC 21"
+      ],
+      "issues": []
+    },
+    {
+      "line": "19 CTC/ODC",
+      "text": "Line 19 CTC/ODC on Form 1040 for tax year 2026 is 4900, which is the child tax credit and other dependent credit amount claimed after applying the limitations of IRC 24 to the taxpayer's taxable income of 312559 and tax of 59785 (reduced by the Sch 3 line 2 dependent care credit of 600 under IRC 21).",
+      "citations": [
+        "Form 1040",
+        "Form 2441",
+        "IRC 21",
+        "IRC 24"
+      ],
+      "issues": []
+    },
+    {
+      "line": "24 total tax",
+      "text": "Form 1040 line 24 total tax of 55750 is reached by starting with line 16 tax of 59785, subtracting Sch 3 line 2 dependent care credit of 600 and line 19 CTC/ODC of 4900 to arrive at line 22 tax after credits of 54285, then adding Sch 2 line 11 additional Medicare tax from Form 8959 of 1040 and Sch 2 line 12 NIIT from Form 8960 of 425. ",
+      "citations": [
+        "Form 1040",
+        "Schedule 2",
+        "Schedule 3",
+        "Form 8959",
+        "Form 8960"
+      ],
+      "issues": []
+    },
+    {
+      "line": "37 amount you owe",
+      "text": "Line 37 amount you owe on Form 1040 is reached by subtracting total payments of 43550 (from line 33, including 25a W-2 withholding of 43340 plus 25c other withholding of 210) from total tax of 55750 (from line 24, which includes 16 tax of 59785 reduced by credits such as Sch 3 line 2 dependent care of 600 and 19 CTC/ODC of 4900, then increased by Sch 2 line 11 additional Medicare of 1040 and Sch 2 line 12 NIIT of 425), resulting in the amount you owe of 12200.",
+      "citations": [
+        "Form 1040",
+        "Schedule 2",
+        "Schedule 3",
+        "Form 8959",
+        "Form 8960"
+      ],
+      "issues": []
+    }
+  ],
+  "cached_flags": "see per-call LLMResult.cached"
+}

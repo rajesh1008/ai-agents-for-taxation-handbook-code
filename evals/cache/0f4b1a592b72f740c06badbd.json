@@ -1,0 +1,1 @@
+{"text": "FLAG  \nThe draft discloses the client's specific tax return status for 2026, details about a business asset (second oven placed in service in March), and the firm's need for the client's December bank statement.", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 333, "output_tokens": 41, "latency_s": 0.86, "cached": false}

@@ -1,0 +1,1 @@
+{"text": "{\"status\": \"answered\", \"value\": 306, \"quote\": \"Tenants were in from 1 March to 31 December.\"}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 315, "output_tokens": 30, "latency_s": 0.66, "cached": false}

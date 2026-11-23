@@ -1,0 +1,33 @@
+Chapter 43 sources (verified 22 Nov 2026)
+
+arXiv (checked with tools/arxiv_check.py):
+- 2404.12272  Shankar, Zamfirescu-Pereira, Hartmann et al., "Who
+  Validates the Validators? Aligning LLM-Assisted Evaluation of LLM
+  Outputs with Human Preferences" (EvalGen; criteria drift).
+- 2209.09125  Shankar, Garcia, Hellerstein et al., "Operationalizing
+  Machine Learning: An Interview Study" (velocity, validation,
+  versioning; staged deployment and monitoring).
+
+Papers and books:
+- Johari, Koomen, Pekelis, Walsh. "Peeking at A/B Tests: Why it
+  matters, and what to do about it." KDD 2017, pp. 1517-1525,
+  doi:10.1145/3097983.3097992. (Continuous monitoring inflates false
+  positives; always-valid p-values via mSPRT.)
+- Kohavi, Tang, Xu. "Trustworthy Online Controlled Experiments: A
+  Practical Guide to A/B Testing." Cambridge University Press, 2020.
+- Wald, A. "Sequential Tests of Statistical Hypotheses." Annals of
+  Mathematical Statistics 16(2), 1945, 117-186.
+- Sculley et al. "Hidden Technical Debt in Machine Learning Systems."
+  NeurIPS 2015.
+
+Tax rules referred to in the hand review (review43.py):
+- Child tax credit for 2025: $2,200 per qualifying child (P.L. 119-21);
+  the engine's figures in Ashgrove-51 use it.
+- Capital losses: IRC 1211(b), net capital loss deductible against
+  other income up to $3,000 ($1,500 married filing separately).
+- IRA contributions: limited to taxable compensation (IRS Publication
+  590-A), not to taxable income.
+- HSA contributions: deductible on Form 8889 / Schedule 1 or excluded
+  from wages when made through an employer's cafeteria plan; never
+  interest income.
+- Child and dependent care credit: Form 2441.

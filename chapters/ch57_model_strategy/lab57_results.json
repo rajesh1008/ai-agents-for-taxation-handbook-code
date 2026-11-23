@@ -1,0 +1,86 @@
+{
+ "day_calls": 1801,
+ "redirected_calls": 1070,
+ "redirected_by_stage": {
+  "extract": 461,
+  "note": 203,
+  "review": 328,
+  "letter": 78
+ },
+ "returns_touched_day": 203,
+ "returns_touched_month": 4466,
+ "unapproved_calls": 609,
+ "cost_ratio_low_vs_incumbent": 3.493231729456289,
+ "cost_ratio_none_vs_incumbent": 1.0532462527815956,
+ "p50_s": {
+  "incumbent": 0.68,
+  "low": 3.74,
+  "none": 0.96
+ },
+ "first_flag": {
+  "time": "12:02:40",
+  "unit": "R014",
+  "stage": "extract"
+ },
+ "letters_g43_none": {
+  "right": 24,
+  "n": 24,
+  "silent": 0,
+  "usd": 0.0117469,
+  "reasoning": 0,
+  "output": 1864,
+  "models_reported": [
+   "grok-4.3"
+  ],
+  "p50_s": 1.35,
+  "p95_s": 1.61
+ },
+ "letters_gate": {
+  "diff": {
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0
+  },
+  "mcnemar": {
+   "only_a": 0,
+   "only_b": 0,
+   "p": 1.0
+  },
+  "gates": {
+   "non_inferior": true,
+   "no_new_silent": true,
+   "cost": true,
+   "latency": true
+  },
+  "approve": true
+ },
+ "extraction_gate_g43_none": {
+  "diff": {
+   "diff": 0.0,
+   "lo": 0.0,
+   "hi": 0.0
+  },
+  "mcnemar": {
+   "only_a": 0,
+   "only_b": 0,
+   "p": 1.0
+  },
+  "gates": {
+   "non_inferior": true,
+   "no_new_silent": true,
+   "cost": true,
+   "latency": true
+  },
+  "approve": true
+ },
+ "extraction_g43_none": {
+  "right": 71,
+  "silent": 1,
+  "usd": 0.02364185,
+  "p95_s": 1.58
+ },
+ "alias_probe": {
+  "requested": "grok-4.20-non-reasoning-latest",
+  "reported": "grok-4.20-0309-non-reasoning"
+ }
+}

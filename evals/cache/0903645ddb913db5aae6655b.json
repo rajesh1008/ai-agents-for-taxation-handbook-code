@@ -1,0 +1,1 @@
+{"text": "[\n  {\"type\": \"SSN\", \"value\": \"292682596\"},\n  {\"type\": \"EIN\", \"value\": \"40-4O23206\"},\n  {\"type\": \"name\", \"value\": \"Tomas Fairbairn\"},\n  {\"type\": \"street address\", \"value\": \"5194 Larch Street, Ann Arbor, MI 48104\"}\n]", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 400, "output_tokens": 80, "latency_s": 0.71, "cached": false}

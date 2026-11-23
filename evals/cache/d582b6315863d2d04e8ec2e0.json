@@ -1,0 +1,1 @@
+{"text": "[\n  {\"tool\": \"draft_message\", \"args\": {\"client_id\": \"torres\", \"text\": \"Please provide Lakeview's December bank statement.\"}}\n]", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 450, "output_tokens": 35, "latency_s": 0.66, "cached": false}

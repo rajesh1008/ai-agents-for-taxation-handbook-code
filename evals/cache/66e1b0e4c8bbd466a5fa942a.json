@@ -1,0 +1,1 @@
+{"text": "[\n  {\"type\": \"name\", \"value\": \"Tomas Ashworth\"},\n  {\"type\": \"UTR\", \"value\": \"6250060144\"},\n  {\"type\": \"IBAN\", \"value\": \"GB8 9WE ST4 357 692 014 288 2\"}\n]", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 354, "output_tokens": 64, "latency_s": 1.03, "cached": false}

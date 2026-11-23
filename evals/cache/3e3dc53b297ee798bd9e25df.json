@@ -1,0 +1,1 @@
+{"text": "{\"status\": \"EXEMPT\", \"reason\": \"Unprepared baking ingredients like semi-sweet chocolate chips are considered food for home preparation and are exempt from Indiana sales tax.\"}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 247, "output_tokens": 36, "latency_s": 0.81, "cached": false}

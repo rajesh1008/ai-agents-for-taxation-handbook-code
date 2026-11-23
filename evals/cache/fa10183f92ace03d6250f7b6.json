@@ -1,0 +1,1 @@
+{"text": "{\"answer\": \"within 3 years and 75 days\", \"confidence\": 80}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 478, "output_tokens": 19, "latency_s": 0.5, "cached": false}

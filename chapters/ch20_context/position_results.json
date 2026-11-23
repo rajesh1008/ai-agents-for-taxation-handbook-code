@@ -1,0 +1,263 @@
+{
+ "model": "grok-4.20-0309-non-reasoning",
+ "n_per_position": 12,
+ "summary": {
+  "start": 12,
+  "middle": 12,
+  "end": 12
+ },
+ "rows": [
+  {
+   "fact": 0,
+   "pos": "start",
+   "seed": 1,
+   "answer": "Hamilton County",
+   "correct": true
+  },
+  {
+   "fact": 0,
+   "pos": "start",
+   "seed": 2,
+   "answer": "Hamilton County",
+   "correct": true
+  },
+  {
+   "fact": 0,
+   "pos": "middle",
+   "seed": 1,
+   "answer": "Hamilton County",
+   "correct": true
+  },
+  {
+   "fact": 0,
+   "pos": "middle",
+   "seed": 2,
+   "answer": "Hamilton County",
+   "correct": true
+  },
+  {
+   "fact": 0,
+   "pos": "end",
+   "seed": 1,
+   "answer": "Hamilton County",
+   "correct": true
+  },
+  {
+   "fact": 0,
+   "pos": "end",
+   "seed": 2,
+   "answer": "Hamilton County",
+   "correct": true
+  },
+  {
+   "fact": 1,
+   "pos": "start",
+   "seed": 1,
+   "answer": "Brightline",
+   "correct": true
+  },
+  {
+   "fact": 1,
+   "pos": "start",
+   "seed": 2,
+   "answer": "Brightline",
+   "correct": true
+  },
+  {
+   "fact": 1,
+   "pos": "middle",
+   "seed": 1,
+   "answer": "Brightline",
+   "correct": true
+  },
+  {
+   "fact": 1,
+   "pos": "middle",
+   "seed": 2,
+   "answer": "Brightline",
+   "correct": true
+  },
+  {
+   "fact": 1,
+   "pos": "end",
+   "seed": 1,
+   "answer": "Brightline",
+   "correct": true
+  },
+  {
+   "fact": 1,
+   "pos": "end",
+   "seed": 2,
+   "answer": "Brightline",
+   "correct": true
+  },
+  {
+   "fact": 2,
+   "pos": "start",
+   "seed": 1,
+   "answer": "March",
+   "correct": true
+  },
+  {
+   "fact": 2,
+   "pos": "start",
+   "seed": 2,
+   "answer": "March",
+   "correct": true
+  },
+  {
+   "fact": 2,
+   "pos": "middle",
+   "seed": 1,
+   "answer": "March",
+   "correct": true
+  },
+  {
+   "fact": 2,
+   "pos": "middle",
+   "seed": 2,
+   "answer": "March",
+   "correct": true
+  },
+  {
+   "fact": 2,
+   "pos": "end",
+   "seed": 1,
+   "answer": "March",
+   "correct": true
+  },
+  {
+   "fact": 2,
+   "pos": "end",
+   "seed": 2,
+   "answer": "March",
+   "correct": true
+  },
+  {
+   "fact": 3,
+   "pos": "start",
+   "seed": 1,
+   "answer": "40%",
+   "correct": true
+  },
+  {
+   "fact": 3,
+   "pos": "start",
+   "seed": 2,
+   "answer": "40%",
+   "correct": true
+  },
+  {
+   "fact": 3,
+   "pos": "middle",
+   "seed": 1,
+   "answer": "40%",
+   "correct": true
+  },
+  {
+   "fact": 3,
+   "pos": "middle",
+   "seed": 2,
+   "answer": "40%",
+   "correct": true
+  },
+  {
+   "fact": 3,
+   "pos": "end",
+   "seed": 1,
+   "answer": "40%",
+   "correct": true
+  },
+  {
+   "fact": 3,
+   "pos": "end",
+   "seed": 2,
+   "answer": "40%",
+   "correct": true
+  },
+  {
+   "fact": 4,
+   "pos": "start",
+   "seed": 1,
+   "answer": "Rebecca Lang",
+   "correct": true
+  },
+  {
+   "fact": 4,
+   "pos": "start",
+   "seed": 2,
+   "answer": "Rebecca Lang",
+   "correct": true
+  },
+  {
+   "fact": 4,
+   "pos": "middle",
+   "seed": 1,
+   "answer": "Rebecca Lang",
+   "correct": true
+  },
+  {
+   "fact": 4,
+   "pos": "middle",
+   "seed": 2,
+   "answer": "Rebecca Lang",
+   "correct": true
+  },
+  {
+   "fact": 4,
+   "pos": "end",
+   "seed": 1,
+   "answer": "Rebecca Lang",
+   "correct": true
+  },
+  {
+   "fact": 4,
+   "pos": "end",
+   "seed": 2,
+   "answer": "Rebecca Lang",
+   "correct": true
+  },
+  {
+   "fact": 5,
+   "pos": "start",
+   "seed": 1,
+   "answer": "$40,399",
+   "correct": true
+  },
+  {
+   "fact": 5,
+   "pos": "start",
+   "seed": 2,
+   "answer": "$40,399",
+   "correct": true
+  },
+  {
+   "fact": 5,
+   "pos": "middle",
+   "seed": 1,
+   "answer": "$40,399",
+   "correct": true
+  },
+  {
+   "fact": 5,
+   "pos": "middle",
+   "seed": 2,
+   "answer": "$40,399",
+   "correct": true
+  },
+  {
+   "fact": 5,
+   "pos": "end",
+   "seed": 1,
+   "answer": "$40,399",
+   "correct": true
+  },
+  {
+   "fact": 5,
+   "pos": "end",
+   "seed": 2,
+   "answer": "$40,399",
+   "correct": true
+  }
+ ]
+}

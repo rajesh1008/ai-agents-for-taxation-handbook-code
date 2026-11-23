@@ -1,0 +1,1 @@
+{"text": "[\n  {\"type\": \"SSN\", \"value\": \"351409158\"},\n  {\"type\": \"EIN\", \"value\": \"954 513 484\"},\n  {\"type\": \"name\", \"value\": \"Keisha Lindqvist\"},\n  {\"type\": \"street address\", \"value\": \"7624 Maple Court, Columbus, OH 43215\"}\n]", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 401, "output_tokens": 75, "latency_s": 0.87, "cached": false}

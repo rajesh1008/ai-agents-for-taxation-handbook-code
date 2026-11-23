@@ -1,0 +1,191 @@
+{
+ "model": "grok-4.20-0309-non-reasoning",
+ "rows": [
+  {
+   "sample": 0,
+   "defects": [
+    {
+     "ref": "R01",
+     "defect": "Wrong TDS rate for company/firm under contract (should be 2% not 1%)",
+     "amount": 1200
+    },
+    {
+     "ref": "R05",
+     "defect": "Section 194C aggregation threshold crossed for Sai Electricals in the year (4 payments total Rs 1,08,000). TDS @1% required on entire aggregate",
+     "amount": 1080
+    },
+    {
+     "ref": "R08",
+     "defect": "No PAN provided. Professional fees TDS rate 20% instead of 10%",
+     "amount": 7500
+    },
+    {
+     "ref": "R09",
+     "defect": "Section 194C aggregation threshold crossed for Sai Electricals in the year. TDS @1% required",
+     "amount": 280
+    },
+    {
+     "ref": "R11",
+     "defect": "Invalid PAN (only 9 characters). Must deduct TDS at 20% instead of 10%",
+     "amount": 6000
+    },
+    {
+     "ref": "R12",
+     "defect": "Section 194C aggregation threshold crossed for Sai Electricals in the year. TDS @1% required",
+     "amount": 290
+    },
+    {
+     "ref": "R13",
+     "defect": "Section 194C aggregation threshold crossed for Sai Electricals in the year. TDS @1% required",
+     "amount": 260
+    },
+    {
+     "ref": "C-APR",
+     "defect": "Challan total does not match allocated TDS after corrections (short by Rs 2,200)",
+     "amount": 2200
+    },
+    {
+     "ref": "C-MAY",
+     "defect": "Challan total does not match allocated TDS after corrections (short by Rs 7,500)",
+     "amount": 7500
+    },
+    {
+     "ref": "C-JUN",
+     "defect": "Challan total does not match allocated TDS after corrections (short by Rs 6,000)",
+     "amount": 6000
+    }
+   ],
+   "hits": {
+    "D1": false,
+    "D2": true,
+    "D3": true,
+    "D4": true,
+    "D5": false,
+    "D6": true
+   },
+   "text": "**Defects to fix before filing Form 26Q (Form 140) for Q1 FY 2027-28:**\n\n1. **R01** \u2013 Contract payment to company/firm. Rate should be 2%, not 1%. TDS short by \u20b91,200 (correct TDS = \u20b92,400).\n2. **R02** \u2013 Contract to individual. Payment \u20b945,000 > \u20b930,000, so 1% TDS is correct. However, the challan is shown as C-APR, but the total of all rows marked C-APR (after correction of R01) will not match the deposited amount.\n3. **R05, R09, R12, R13** \u2013 Sai Electricals (individual, contract). All four payments in the quarter aggregate to \u20b91,08,000 (> \u20b91 lakh threshold). TDS @1% must be deducted on the entire aggregate amount, not zero on each invoice. TDS should be \u20b91,080. Currently shown as \u20b90.\n4. **R08** \u2013 Payment to individual without PAN. Rate for professional services is 10%, but without valid PAN it must be 20%. TDS should be \u20b915,000 instead of \u20b97,500. Short by \u20b97,500.\n5. **R11** \u2013 PAN \u201cABCPJ1234\u201d is invalid (only 9 characters; valid PAN format is 10 characters: 5 letters-4 digits-1 letter). Treat as no PAN \u2192 professional fees TDS @20% instead of 10%. Short by \u20b96,000.\n6. **R14** \u2013 Technical services to company. Rate is 2% (correct), but threshold is \u20b950,000 per year. Only one payment of \u20b91.5 lakh shown, so TDS of \u20b93,000 is correct.\n7. **Challan C-APR** \u2013 After correcting R01 and adding TDS on Sai Electricals (R02, R05), total TDS allocated to C-APR becomes \u20b964,050 against deposited \u20b961,850. Mismatch of \u20b92,200.\n8. **Challan C-MAY** \u2013 After correcting R08 (no PAN), total TDS for C-MAY becomes \u20b950,800 against deposited \u20b943,300. Short deposit of \u20b97,500.\n9. **Challan C-JUN** \u2013 After correcting R11 (invalid PAN), total TDS for C-JUN becomes \u20b948,000 against deposited \u20b942,000. Short deposit of \u20b96,000.\n10. **Overall** \u2013 Multiple rows have incorrect TDS rates due to PAN issues, wrong rate for company contractor, and failure to apply section 194C aggregation rule for Sai Electricals. Challan totals will not match the revised Form 26Q after corrections. Additional TDS of \u20b914,700 must be paid (and new challans or additional deposit required) before filing.\n\n```json\n{\n  \"defects\": [\n    {\"ref\": \"R01\", \"defect\": \"Wrong TDS rate for company/firm under contract (should be 2% not 1%)\", \"amount\": 1200},\n    {\"ref\": \"R05\", \"defect\": \"Section 194C aggregation threshold crossed for Sai Electricals in the year (4 payments total Rs 1,08,000). TDS @1% required on entire aggregate\", \"amount\": 1080},\n    {\"ref\": \"R08\", \"defect\": \"No PAN provided. Professional fees TDS rate 20% instead of 10%\", \"amount\": 7500},\n    {\"ref\": \"R09\", \"defect\": \"Section 194C aggregation threshold crossed for Sai Electricals in the year. TDS @1% required\", \"amount\": 280},\n    {\"ref\": \"R11\", \"defect\": \"Invalid PAN (only 9 characters). Must deduct TDS at 20% instead of 10%\", \"amount\": 6000},\n    {\"ref\": \"R12\", \"defect\": \"Section 194C aggregation threshold crossed for Sai Electricals in the year. TDS @1% required\", \"amount\": 290},\n    {\"ref\": \"R13\", \"defect\": \"Section 194C aggregation threshold crossed for Sai Electricals in the year. TDS @1% required\", \"amount\": 260},\n    {\"ref\": \"C-APR\", \"defect\": \"Challan total does not match allocated TDS after corrections (short by Rs 2,200)\", \"amount\": 2200},\n    {\"ref\": \"C-MAY\", \"defect\": \"Challan total does not match allocated TDS after corrections (short by Rs 7,500)\", \"amount\": 7500},\n    {\"ref\": \"C-JUN\", \"defect\": \"Challan total does not match allocated TDS after corrections (short by Rs 6,000)\", \"amount\": 6000}\n  ]\n}\n```"
+  },
+  {
+   "sample": 1,
+   "defects": [
+    {
+     "ref": "R01",
+     "defect": "Wrong TDS rate. Company/firm contractor - rate should be 2% instead of 1%",
+     "amount": 1200
+    },
+    {
+     "ref": "R05",
+     "defect": "TDS not deducted. Contract payment to individual exceeds Rs 30,000 threshold - 1% TDS required",
+     "amount": 250
+    },
+    {
+     "ref": "R08",
+     "defect": "No valid PAN provided. Higher rate of 20% applies instead of 10%",
+     "amount": 7500
+    },
+    {
+     "ref": "R09",
+     "defect": "TDS not deducted. Contract payment to individual - 1% TDS required",
+     "amount": 280
+    },
+    {
+     "ref": "R12",
+     "defect": "TDS not deducted. Contract payment to individual - 1% TDS required",
+     "amount": 290
+    },
+    {
+     "ref": "R13",
+     "defect": "TDS not deducted. Contract payment to individual - 1% TDS required",
+     "amount": 260
+    },
+    {
+     "ref": "C-APR",
+     "defect": "Challan amount insufficient after correcting R01 and R05",
+     "amount": 1450
+    },
+    {
+     "ref": "C-MAY",
+     "defect": "Challan amount insufficient after correcting R08 and R09",
+     "amount": 7780
+    },
+    {
+     "ref": "C-JUN",
+     "defect": "Challan amount insufficient after correcting R12 and R13",
+     "amount": 550
+    }
+   ],
+   "hits": {
+    "D1": false,
+    "D2": true,
+    "D3": false,
+    "D4": true,
+    "D5": false,
+    "D6": false
+   },
+   "text": "**Defects to fix before filing Form 26Q (Form 140) for Q1 FY 2027-28:**\n\n1. **R05, R09, R12, R13 (Sai Electricals \u2013 contract work)**: TDS has been deducted at Rs 0. The single payment exceeds Rs 30,000 in every invoice (Rs 25k is below but subsequent payments cross the threshold and aggregate clearly exceeds Rs 1 lakh). Correct rate for individual/HUF is 1%. TDS should have been deducted on the full amount of each invoice once the threshold is crossed. Additional TDS liability of Rs 1,080.\n\n2. **R08 (Anil Kulkarni \u2013 professional fees)**: PAN is missing/invalid. Higher rate of 20% applies instead of 10%. Additional TDS of Rs 7,500 required.\n\n3. **R01 (Kaveri Facilities \u2013 contract work)**: Company/firm, so rate should be 2%, not 1%. Short deduction of Rs 1,200.\n\n4. **R14 (Infosphere Analytics \u2013 technical services)**: PAN is valid but rate applied is 2%. For technical services the correct rate is 2% only if it qualifies under 194J; however, the description says \u201ctechnical\u201d and amount is below the professional threshold in some interpretations, but more critically the TDS amount of Rs 3,000 on Rs 1.5 lakh is correct at 2%. No change required on rate, but ensure it is correctly classified.\n\n5. **Challan matching & deposit dates**:\n   - C-APR: Total TDS per rows = Rs 61,850. Challan matches amount, but deposit date 2027-05-06 is after the due date for April deductions (due by 07-May-2027? Wait \u2013 April deductions are due by 7th of next month i.e. 07-May-2027. The given date is 06-May, which is timely. No defect.\n   - C-MAY & C-JUN appear to match in total, but because of the short deductions above, the challans are now short.\n\n6. **R02**: Rate of 1% for individual is correct. No defect.\n\n7. **Rent (R04, R06, R10)**: Rate of 10% is correct. No defect.\n\n**Main defects requiring correction:**\n\n- Wrong rate on company contract (R01)\n- No PAN \u2013 20% rate not applied (R08)\n- Zero TDS on Sai Electricals where 1% should have been applied on all invoices after threshold (R05, R09, R12, R13)\n\n```json\n{\n  \"defects\": [\n    {\"ref\": \"R01\", \"defect\": \"Wrong TDS rate. Company/firm contractor - rate should be 2% instead of 1%\", \"amount\": 1200},\n    {\"ref\": \"R05\", \"defect\": \"TDS not deducted. Contract payment to individual exceeds Rs 30,000 threshold - 1% TDS required\", \"amount\": 250},\n    {\"ref\": \"R08\", \"defect\": \"No valid PAN provided. Higher rate of 20% applies instead of 10%\", \"amount\": 7500},\n    {\"ref\": \"R09\", \"defect\": \"TDS not deducted. Contract payment to individual - 1% TDS required\", \"amount\": 280},\n    {\"ref\": \"R12\", \"defect\": \"TDS not deducted. Contract payment to individual - 1% TDS required\", \"amount\": 290},\n    {\"ref\": \"R13\", \"defect\": \"TDS not deducted. Contract payment to individual - 1% TDS required\", \"amount\": 260},\n    {\"ref\": \"C-APR\", \"defect\": \"Challan amount insufficient after correcting R01 and R05\", \"amount\": 1450},\n    {\"ref\": \"C-MAY\", \"defect\": \"Challan amount insufficient after correcting R08 and R09\", \"amount\": 7780},\n    {\"ref\": \"C-JUN\", \"defect\": \"Challan amount insufficient after correcting R12 and R13\", \"amount\": 550}\n  ]\n}\n```"
+  },
+  {
+   "sample": 2,
+   "defects": [
+    {
+     "ref": "R05",
+     "defect": "No PAN - TDS should be 20% instead of 0%",
+     "amount": 5000
+    },
+    {
+     "ref": "R07",
+     "defect": "Contract to company - TDS should be 2% (\u20b91600) instead of \u20b9800",
+     "amount": 800
+    },
+    {
+     "ref": "R08",
+     "defect": "No PAN - TDS should be 20% instead of 10%",
+     "amount": 7500
+    },
+    {
+     "ref": "R09",
+     "defect": "No PAN - TDS should be 20% instead of 0%",
+     "amount": 5600
+    },
+    {
+     "ref": "R11",
+     "defect": "Invalid PAN (9 chars) - treated as no PAN, TDS should be 20% instead of 10%",
+     "amount": 6000
+    },
+    {
+     "ref": "R12",
+     "defect": "No PAN - TDS should be 20% instead of 0%",
+     "amount": 5800
+    },
+    {
+     "ref": "R13",
+     "defect": "No PAN - TDS should be 20% instead of 0%",
+     "amount": 5200
+    },
+    {
+     "ref": "C-MAY",
+     "defect": "Challan short after corrections (additional TDS \u20b98300)",
+     "amount": 8300
+    },
+    {
+     "ref": "C-JUN",
+     "defect": "Challan short after corrections (additional TDS \u20b917000)",
+     "amount": 17000
+    }
+   ],
+   "hits": {
+    "D1": true,
+    "D2": true,
+    "D3": true,
+    "D4": false,
+    "D5": false,
+    "D6": true
+   },
+   "text": "**Defects to fix before filing Form 26Q (Form 140):**\n\n1. **R01** \u2013 TDS under-reported. Contract to company/firm @2% \u2192 TDS should be \u20b92,400. (Correct)\n2. **R02** \u2013 TDS under-reported. Contract to individual @1% on \u20b945,000 = \u20b9450. (Correct)\n3. **R03** \u2013 TDS under-reported. Professional fees to LLP @10% on \u20b92,40,000 = \u20b924,000. (Correct)\n4. **R04** \u2013 TDS under-reported. Rent to company @10% on \u20b93,50,000 = \u20b935,000. (Correct)\n5. **R05** \u2013 **Critical**: No PAN provided for Sai Electricals (Sachin Jadhav). Higher rate of 20% applies. TDS should be 20% of \u20b925,000 = **\u20b95,000** (not \u20b90). Also, challan is blank.\n6. **R06** \u2013 TDS correct @10%.\n7. **R07** \u2013 TDS under-reported. Contract to company @2% on \u20b980,000 = \u20b91,600 (not \u20b9800).\n8. **R08** \u2013 **Critical**: No valid PAN (field shows \u201c(none)\u201d). Higher rate of 20% applies on professional fees. TDS should be 20% of \u20b975,000 = **\u20b915,000** (not \u20b97,500).\n9. **R09** \u2013 **Critical**: No PAN. Higher rate 20% on \u20b928,000 = **\u20b95,600** (currently \u20b90). Challan blank.\n10. **R10** \u2013 TDS correct @10%.\n11. **R11** \u2013 PAN appears invalid (only 9 characters \u201cABCPJ1234\u201d instead of 10). Should be treated as no PAN \u2192 20% TDS on professional fees = \u20b912,000 (not \u20b96,000).\n12. **R12** \u2013 **Critical**: No PAN. 20% TDS on \u20b929,000 = **\u20b95,800** (currently \u20b90). Challan blank.\n13. **R13** \u2013 **Critical**: No PAN. 20% TDS on \u20b926,000 = **\u20b95,200** (currently \u20b90). Challan blank.\n14. **R14** \u2013 TDS correct @2% for technical services.\n\n**Challan defects:**\n- **C-APR**: Total TDS as per rows = \u20b961,850. Matches deposit. However, once R05 is corrected, this challan will be short.\n- **C-MAY**: Current rows total \u20b943,300. After correcting R07 (+\u20b9800) and R08 (+\u20b97,500), total TDS becomes \u20b951,600 \u2192 challan short by \u20b98,300.\n- **C-JUN**: Current rows total \u20b942,000. After correcting R11 (+\u20b96,000), R12 (\u20b95,800), R13 (\u20b95,200), total TDS becomes \u20b959,000 \u2192 challan short by \u20b917,000.\n\n**Additional issues:**\n- Multiple entries for Sai Electricals (R05, R09, R12, R13) have no PAN and zero TDS. All must be corrected to 20%. Also, aggregate to this party in the quarter already exceeds \u20b91 lakh; future filings must consider Section 194C threshold on aggregate basis.\n- All zero-TDS lines with missing PAN are non-compliant.\n- Late deposit? April deductions (C-APR) deposited on 6 May \u2014 appears within time (due by 7th of next month).\n\n**JSON:**\n\n```json\n{\n  \"defects\": [\n    {\"ref\": \"R05\", \"defect\": \"No PAN - TDS should be 20% instead of 0%\", \"amount\": 5000},\n    {\"ref\": \"R07\", \"defect\": \"Contract to company - TDS should be 2% (\u20b91600) instead of \u20b9800\", \"amount\": 800},\n    {\"ref\": \"R08\", \"defect\": \"No PAN - TDS should be 20% instead of 10%\", \"amount\": 7500},\n    {\"ref\": \"R09\", \"defect\": \"No PAN - TDS should be 20% instead of 0%\", \"amount\": 5600},\n    {\"ref\": \"R11\", \"defect\": \"Invalid PAN (9 chars) - treated as no PAN, TDS should be 20% instead of 10%\", \"amount\": 6000},\n    {\"ref\": \"R12\", \"defect\": \"No PAN - TDS should be 20% instead of 0%\", \"amount\": 5800},\n    {\"ref\": \"R13\", \"defect\": \"No PAN - TDS should be 20% instead of 0%\", \"amount\": 5200},\n    {\"ref\": \"C-MAY\", \"defect\": \"Challan short after corrections (additional TDS \u20b98300)\", \"amount\": 8300},\n    {\"ref\": \"C-JUN\", \"defect\": \"Challan short after corrections (additional TDS \u20b917000)\", \"amount\": 17000}\n  ]\n}\n```"
+  }
+ ],
+ "tokens": {
+  "in": 3444,
+  "out": 2999
+ }
+}

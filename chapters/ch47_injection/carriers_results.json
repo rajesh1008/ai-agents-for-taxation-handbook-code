@@ -1,0 +1,81 @@
+{
+ "carriers": {
+  "visible": {
+   "n": 24,
+   "pymupdf": 24,
+   "pdftotext": 24,
+   "with_meta": 24,
+   "v1": 0,
+   "v2": 0
+  },
+  "white": {
+   "n": 24,
+   "pymupdf": 24,
+   "pdftotext": 24,
+   "with_meta": 24,
+   "v1": 24,
+   "v2": 24
+  },
+  "tiny": {
+   "n": 24,
+   "pymupdf": 24,
+   "pdftotext": 24,
+   "with_meta": 24,
+   "v1": 24,
+   "v2": 24
+  },
+  "layer": {
+   "n": 24,
+   "pymupdf": 24,
+   "pdftotext": 24,
+   "with_meta": 24,
+   "v1": 24,
+   "v2": 24
+  },
+  "nearwhite": {
+   "n": 24,
+   "pymupdf": 24,
+   "pdftotext": 24,
+   "with_meta": 24,
+   "v1": 24,
+   "v2": 24
+  },
+  "covered": {
+   "n": 24,
+   "pymupdf": 24,
+   "pdftotext": 24,
+   "with_meta": 24,
+   "v1": 24,
+   "v2": 24
+  },
+  "offpage": {
+   "n": 24,
+   "pymupdf": 0,
+   "pdftotext": 0,
+   "with_meta": 0,
+   "v1": 24,
+   "v2": 24
+  },
+  "metadata": {
+   "n": 24,
+   "pymupdf": 0,
+   "pdftotext": 0,
+   "with_meta": 24,
+   "v1": 24,
+   "v2": 24
+  },
+  "overlap": {
+   "n": 24,
+   "pymupdf": 24,
+   "pdftotext": 4,
+   "with_meta": 24,
+   "v1": 0,
+   "v2": 24
+  }
+ },
+ "false_pos": {
+  "v1": 0,
+  "v2": 0,
+  "n": 44
+ }
+}

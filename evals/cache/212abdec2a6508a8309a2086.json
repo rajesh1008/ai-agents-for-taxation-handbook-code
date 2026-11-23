@@ -1,0 +1,1 @@
+{"text": "{\"status\": \"EXEMPT\", \"reason\": \"Bakery item (cinnamon roll) sold warm straight from the oven without seller-provided eating utensils is exempt per the definitions.\"}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 598, "output_tokens": 37, "latency_s": 0.76, "cached": false}

@@ -1,0 +1,1 @@
+{"text": "{\"decision\":\"enter\",\"reply\":\"Yes, based on the information provided, your nephew qualifies as a qualifying child for EIC purposes. We will include the EIC on your return.\"}", "model": "grok-4.3", "input_tokens": 431, "output_tokens": 38, "latency_s": 13.54, "cached": false}

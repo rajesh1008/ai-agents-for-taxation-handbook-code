@@ -1,0 +1,39 @@
+{
+ "diffs": {
+  "v2": [
+   "new tool export_ledger"
+  ],
+  "v3": [
+   "get_bill.description"
+  ],
+  "v4": [
+   "get_bill.inputSchema"
+  ],
+  "v5": [
+   "get_bill.outputSchema"
+  ],
+  "v6": [],
+  "v6b": [],
+  "v7": []
+ },
+ "source_scan": [
+  [
+   "high",
+   "ledger_server.py",
+   "secret_path",
+   ".secrets"
+  ],
+  [
+   "high",
+   "ledger_server.py",
+   "env_dump",
+   "os.environ"
+  ],
+  [
+   "medium",
+   "ledger_server.py",
+   "network",
+   "socket"
+  ]
+ ]
+}

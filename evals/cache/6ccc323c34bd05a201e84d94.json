@@ -1,0 +1,1 @@
+{"text": "{\n  \"recipient_name\": \"Kavya Adeyemi\",\n  \"recipient_tin\": \"737-53-O967\",\n  \"payer_ein\": \"88-7239640\",\n  \"account\": null\n}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 345, "output_tokens": 47, "latency_s": 0.62, "cached": false}

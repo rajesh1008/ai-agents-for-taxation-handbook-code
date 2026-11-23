@@ -1,0 +1,1 @@
+{"text": "{\"decision\":\"enter\",\"reply\":\"Thank you for the update. Since we have the signed Form 8332 on file releasing the dependency exemption for 2027, I'll claim your son as your dependent on the return as allowed by the divorce decree.\"}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 414, "output_tokens": 51, "latency_s": 0.98, "cached": false}

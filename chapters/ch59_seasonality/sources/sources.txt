@@ -1,0 +1,34 @@
+Chapter 59 sources (verified 22-23 Nov 2026 IST)
+
+1. IRS, Filing season statistics by year, and the weekly CSV
+   https://www.irs.gov/pub/newsroom/filing-season-statistics-2009-to-current-year.csv
+   (saved as irs_filing_season_statistics.csv, downloaded 23 Nov 2026).
+   2026 season began 26 Jan 2026; 2025 began 27 Jan 2025. E-filed returns
+   from tax professionals, cumulative: 7,865,000 (6 Feb 2026) ...
+   61,365,000 (10 Apr), 72,821,000 (17 Apr), 75,316,000 (8 May),
+   87,229,000 (16 Oct 2026). 2025: 74,896,000 (9 May), 87,855,000 (26 Dec).
+   Week ending 17 Apr 2026 page: total returns received 140,222,000.
+2. IRS, About Form 4868 (automatic extension of time to file a US
+   individual income tax return); per the form's instructions the
+   extension is six months and does not extend the time to pay.
+3. docs.x.ai model table (read 22 Nov 2026), grok-4.20-0309-non-reasoning
+   on us-east-1: 1,800 requests and 10,000,000 tokens a minute (as Ch56).
+4. Regional endpoints doc (Ch57 sources): US endpoint serves grok-4.7 and
+   grok-4.6.
+5. Book data: response cache latencies (tails_exp), Ch56 peak-day events
+   and stage sizes, Ch57 change_results (per-document costs) and local
+   throughput (qwen2.5 7B, 72 documents in 1,027 s), Ch58 queue model.
+6. Nygard, M. T., Release It! (Pragmatic Bookshelf, 2007; 2nd ed. 2018):
+   the circuit breaker pattern for integration points.
+7. Chu, X., Talluri, S., Lu, Q., Iosup, A., "An Empirical Characterization
+   of Outages and Incidents in Public Services for Large Language Models",
+   ICPE 2025 (ACM/SPEC), arXiv 2501.12469. Eight public LLM services from
+   three providers, self-reported status data to 31 Aug 2024; most
+   failures resolved in 0.5-3 h, medians around 1 h; strong weekly and
+   monthly periodicity. (Book text does not name the providers.)
+8. Dean, J., Barroso, L. A., "The Tail at Scale", Communications of the
+   ACM 56(2), 2013: tail latency in large fan-out systems; hedged and
+   tied requests.
+9. Beyer, B. et al. (eds), Site Reliability Engineering (O'Reilly 2016),
+   chapters "Handling Overload" and "Addressing Cascading Failures":
+   load shedding, graceful degradation, retry budgets, slow recovery.

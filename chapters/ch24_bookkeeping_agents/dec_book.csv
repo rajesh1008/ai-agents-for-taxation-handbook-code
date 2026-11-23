@@ -1,0 +1,41 @@
+id,date,amount,text
+K001,2026-12-14,2704.72,Gordon Food Service
+K002,2026-12-12,1280.42,Duke Energy In
+K003,2026-12-17,1279.86,Uline *Order
+K004,2026-12-05,89.93,Uline *Order
+K005,2026-12-19,2140.77,Pirate Ship Postage
+K006,2026-12-24,-184.21,Duke Energy In
+K007,2026-12-05,-642.40,Duke Energy In
+K008,2026-12-15,2022.62,Uline *Order
+K009,2026-12-20,-1777.62,Shopify Payout
+K010,2026-12-03,3199.08,Pirate Ship Postage
+K011,2026-12-12,2449.47,Shopify Payout
+K012,2026-12-09,445.90,Uline *Order
+K013,2026-12-16,-614.35,Uline *Order
+K014,2026-12-20,585.77,Uline *Order
+K015,2026-12-21,3297.78,Gordon Food Service
+K016,2026-12-01,1982.40,Duke Energy In
+K017,2026-12-25,-1480.43,Duke Energy In
+K018,2026-12-21,4011.56,Gordon Food Service
+K019,2026-12-25,3706.52,Gordon Food Service
+K020,2026-12-13,2406.40,Shopify Payout
+K021,2026-12-04,1489.98,Shopify Payout
+K022,2026-12-18,2970.19,Uline *Order
+K023,2026-12-03,2445.86,Sq *Square Inc Dep
+K024,2026-12-17,946.09,Gordon Food Service
+K025,2026-12-27,3324.35,Duke Energy In
+K026,2026-12-17,-1069.44,Shopify Payout
+K027,2026-12-04,-856.28,Sysco Indianapolis
+K028,2026-12-02,3501.34,Sysco Indianapolis
+K029,2026-12-26,-778.45,Gordon Food Service
+K030,2026-12-06,1380.31,Sq *Square Inc Dep
+K031,2026-12-02,108.59,Sq *Square Inc Dep
+K032,2026-12-01,2822.50,Pirate Ship Postage
+K033,2026-12-02,3556.94,Duke Energy In
+K034,2026-12-20,2935.55,Shopify Payout
+K106,2026-12-11,-2140.55,Sysco Indianapolis
+K101,2026-12-30,1240.00,Deposit wholesale Bean There Cafe
+K102,2026-12-28,-386.12,Check 2291 Parts Town
+K103,2026-12-29,-1150.00,Check 2292 Monon Coffee refund
+K104,2026-12-11,-2140.55,Sysco Indianapolis
+K105,2026-12-08,-1254.00,Gordon Food Service

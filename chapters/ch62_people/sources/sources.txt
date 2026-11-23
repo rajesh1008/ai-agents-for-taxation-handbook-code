@@ -1,0 +1,44 @@
+Chapter 62 sources (checked 23 Nov 2026, IST)
+
+Labour market
+- BLS Occupational Employment and Wage Statistics, national estimates,
+  May 2015, 2019, 2022, 2023, 2024 (national_M20YY_dl.xlsx from
+  https://www.bls.gov/oes/special-requests/oesmYYnat.zip); extracted to
+  oews_national.csv (13-2011, 13-2082, 43-3031, 00-0000). The 2016-18,
+  2020-21 and 2025 files were refused by the server on the day.
+- BLS Occupational Outlook Handbook, Accountants and Auditors (2025
+  median $83,680; 1,595,200 jobs; +5% 2025-35; 115,300 openings/yr).
+  https://www.bls.gov/ooh/business-and-financial/accountants-and-auditors.htm
+- BLS OOH, Bookkeeping, Accounting, and Auditing Clerks (2025 median
+  $50,670; 1,532,400 jobs; -6% 2025-35; 144,100 openings/yr).
+  https://www.bls.gov/ooh/office-and-administrative-support/bookkeeping-accounting-and-auditing-clerks.htm
+- O*NET 13-2082.00 Tax Preparers (2025 median $54,920; 95,800
+  employees; growth 5-6% 2025-35; 9,400 openings).
+  https://www.onetonline.org/link/details/13-2082.00
+- AICPA & CIMA, 2026 Trends (4 Nov 2026): bachelor's completions +8.5%
+  in 2024-25; first-time CPA candidates highest since 2018 excluding the
+  CPA Evolution surge.
+  https://www.aicpa-cima.com/resources/article/2026-trends-a-report-on-accounting-education-the-cpa-exam-and-public-accounting-firms-hiring-of-recent-graduates
+- NASBA press release, 18 Aug 2026: 87,660 candidates in 2025, 36,590
+  new, 23,978 passed final section.
+  https://nasba.org/wp-content/uploads/2026/08/Explore-the-Numbers-Behind-CPA-Exam-Success_-2026-NASBA-Report-Now-Available_Press-Release_Final-14Aug26.pdf
+- Intuit 2026 Accountants Technology Survey (77% of firms reported
+  hiring difficulty) - see Ch61 sources.
+
+Research
+- Brynjolfsson, Li, Raymond, "Generative AI at Work", QJE 140(2)
+  889-942, 2025; NBER w31161: 5,179 agents, +14% resolutions/hour,
+  +34% novice and low-skilled, minimal for experienced.
+  https://www.nber.org/papers/w31161
+- Dell'Acqua et al., "Navigating the Jagged Technological Frontier",
+  HBS Working Paper 24-013: 758 consultants; +12.2% tasks, 25.1%
+  faster, higher quality inside the frontier; 19 percentage points less
+  likely correct outside it.
+  https://www.hbs.edu/faculty/Pages/item.aspx?num=64700
+- Bainbridge, "Ironies of automation", Automatica 1983 (Ch58).
+- Parasuraman & Manzey 2010 (Ch58).
+
+Reused
+- Ch56 season assumptions (4,300 returns; 95 -> 38 preparer minutes).
+- Ch58 natural review set (seed 5801), review prompts and scoring.
+- levy/evals/stats.py (Wilson, McNemar).

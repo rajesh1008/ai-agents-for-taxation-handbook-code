@@ -1,0 +1,60 @@
+{
+ "as_is": {
+  "gaps": [
+   "EU-resident clients' returns to Pune viewer",
+   "UK-resident clients' returns to Pune viewer",
+   "Northbridge GmbH secondee data to Pune"
+  ],
+  "needs": {
+   "EU-resident clients' returns to Pune viewer": [
+    "SCC"
+   ],
+   "UK-resident clients' returns to Pune viewer": [
+    "IDTA"
+   ],
+   "Northbridge GmbH secondee data to Ashgrove US": [
+    "SCC"
+   ],
+   "Northbridge GmbH secondee data to Pune": [
+    "SCC"
+   ],
+   "Northbridge UK share-plan data to Ashgrove US": [
+    "IDTA"
+   ],
+   "US clients' returns to Pune viewer": [
+    "consent"
+   ],
+   "Northbridge India payroll escalations to Indianapolis": []
+  }
+ },
+ "certified": {
+  "gaps": [
+   "EU-resident clients' returns to Pune viewer",
+   "UK-resident clients' returns to Pune viewer",
+   "Northbridge GmbH secondee data to Pune"
+  ],
+  "needs": {
+   "EU-resident clients' returns to Pune viewer": [
+    "SCC"
+   ],
+   "UK-resident clients' returns to Pune viewer": [
+    "IDTA"
+   ],
+   "Northbridge GmbH secondee data to Ashgrove US": [
+    "DPF",
+    "SCC"
+   ],
+   "Northbridge GmbH secondee data to Pune": [
+    "SCC"
+   ],
+   "Northbridge UK share-plan data to Ashgrove US": [
+    "IDTA",
+    "UKExt"
+   ],
+   "US clients' returns to Pune viewer": [
+    "consent"
+   ],
+   "Northbridge India payroll escalations to Indianapolis": []
+  }
+ }
+}

@@ -1,0 +1,102 @@
+{
+ "rows": [
+  {
+   "id": "F1",
+   "input": "truncated JSON",
+   "expected": "REPAIR",
+   "levy": "REPAIR",
+   "fail_open": "PASS",
+   "warn_only": "REPAIR",
+   "no_routing": "REPAIR"
+  },
+  {
+   "id": "F2",
+   "input": "extra key",
+   "expected": "REPAIR",
+   "levy": "REPAIR",
+   "fail_open": "REPAIR",
+   "warn_only": "REPAIR",
+   "no_routing": "REPAIR"
+  },
+  {
+   "id": "F3",
+   "input": "schema will not load",
+   "expected": "STOP",
+   "levy": "STOP",
+   "fail_open": "PASS",
+   "warn_only": "STOP",
+   "no_routing": "STOP"
+  },
+  {
+   "id": "F4",
+   "input": "rule raises",
+   "expected": "STOP",
+   "levy": "STOP",
+   "fail_open": "PASS",
+   "warn_only": "PASS",
+   "no_routing": "STOP"
+  },
+  {
+   "id": "F5",
+   "input": "unknown finding kind",
+   "expected": "STOP",
+   "levy": "STOP",
+   "fail_open": "PASS",
+   "warn_only": "PASS",
+   "no_routing": "STOP"
+  },
+  {
+   "id": "F6",
+   "input": "placeholder SSN",
+   "expected": "ASK",
+   "levy": "ASK",
+   "fail_open": "ASK",
+   "warn_only": "PASS",
+   "no_routing": "ASK"
+  },
+  {
+   "id": "F7",
+   "input": "client's duplicate SSN",
+   "expected": "ASK",
+   "levy": "ASK",
+   "fail_open": "REPAIR",
+   "warn_only": "PASS",
+   "no_routing": "REPAIR"
+  },
+  {
+   "id": "F8",
+   "input": "model's arithmetic slip",
+   "expected": "REPAIR",
+   "levy": "REPAIR",
+   "fail_open": "REPAIR",
+   "warn_only": "PASS",
+   "no_routing": "REPAIR"
+  },
+  {
+   "id": "F9",
+   "input": "clean",
+   "expected": "PASS",
+   "levy": "PASS",
+   "fail_open": "PASS",
+   "warn_only": "PASS",
+   "no_routing": "PASS"
+  }
+ ],
+ "leaks": {
+  "levy": [],
+  "fail_open": [
+   "F1",
+   "F3",
+   "F4",
+   "F5"
+  ],
+  "warn_only": [
+   "F4",
+   "F5",
+   "F6",
+   "F7",
+   "F8"
+  ],
+  "no_routing": []
+ }
+}

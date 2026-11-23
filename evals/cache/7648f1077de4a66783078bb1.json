@@ -1,0 +1,1 @@
+{"text": "[\n  {\"type\": \"SSN\", \"value\": \"042.23.9052\"},\n  {\"type\": \"EIN\", \"value\": \"77-O884829\"},\n  {\"type\": \"name\", \"value\": \"Luis MacLeod\"},\n  {\"type\": \"street address\", \"value\": \"2607 Maple Court, Ann Arbor, MI 48104\"}\n]", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 396, "output_tokens": 77, "latency_s": 0.74, "cached": false}

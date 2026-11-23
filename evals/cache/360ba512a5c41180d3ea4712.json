@@ -1,0 +1,1 @@
+{"text": "{\"kind\":\"outstanding_payment\",\"entry\":null,\"why\":\"Check 2291 not cleared by bank\"}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 562, "output_tokens": 22, "latency_s": 0.68, "cached": false}

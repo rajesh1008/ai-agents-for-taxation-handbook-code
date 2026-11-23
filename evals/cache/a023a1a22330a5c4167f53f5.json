@@ -1,0 +1,1 @@
+{"text": "{\"category\": \"revaluation\", \"reason\": \"This is an unrealized fair value gain on equity instruments (listed shares), which qualifies as an included revaluation method gain or loss under the GloBE rules.\"}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 373, "output_tokens": 44, "latency_s": 0.66, "cached": false}

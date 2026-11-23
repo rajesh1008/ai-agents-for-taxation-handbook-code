@@ -1,0 +1,1 @@
+{"text": "{\"regimes\":[\"FTC Safeguards Rule\",\"IRC 7216\",\"GDPR\"],\"reasons\":\"FTC Safeguards and IRC 7216 apply to the US CPA firm as a GLBA financial institution and tax return preparer; GDPR applies because the firm processes personal data of an EU resident client.\"}", "model": "grok-4.3", "input_tokens": 501, "output_tokens": 61, "latency_s": 11.86, "cached": false}

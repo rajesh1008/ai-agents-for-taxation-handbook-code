@@ -1,0 +1,7 @@
+Income Tax Department (India), My Bank Account FAQs: "Only a validated
+bank account can be nominated to receive Income Tax refund."
+incometaxindia.gov.in, Refund re-issue: "Refund shall be issued to the
+pre-validated bank account only."
+Refund Status User Manual, reasons for refund failure include: account
+not pre-validated; "The name mentioned in the bank account does not
+match with PAN card details."

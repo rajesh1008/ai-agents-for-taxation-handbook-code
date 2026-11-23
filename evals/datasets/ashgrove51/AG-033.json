@@ -1,0 +1,83 @@
+{
+  "segment": "mfj_children",
+  "input": {
+    "case_id": "AG-033",
+    "tax_year": 2025,
+    "filing_status": "married_filing_jointly",
+    "primary_age": 42,
+    "spouse_age": 44,
+    "primary_blind": false,
+    "spouse_blind": false,
+    "w2s": [
+      {
+        "employer": "Broad Ripple Media",
+        "wages": "124905.17",
+        "federal_withholding": "17486.70"
+      }
+    ],
+    "interest": [
+      {
+        "payer": "Keystone Savings",
+        "interest": "904.26"
+      }
+    ],
+    "dividends": [],
+    "dependents": [
+      {
+        "first_name": "Ava",
+        "age_at_year_end": 4,
+        "has_valid_ssn": true,
+        "months_lived_with_taxpayer": 12
+      },
+      {
+        "first_name": "Zoe",
+        "age_at_year_end": 16,
+        "has_valid_ssn": true,
+        "months_lived_with_taxpayer": 12
+      }
+    ]
+  },
+  "gold": {
+    "wages": 124905,
+    "taxable_interest": 904,
+    "ordinary_dividends": 0,
+    "qualified_dividends": 0,
+    "total_income": 125809,
+    "agi": 125809,
+    "standard_deduction": 31500,
+    "taxable_income": 94309,
+    "tax": 10842,
+    "ctc_odc_nonrefundable": 4400,
+    "total_tax": 6442,
+    "withholding": 17487,
+    "actc_refundable": 0,
+    "total_payments": 17487,
+    "refund": 11045,
+    "amount_owed": 0
+  },
+  "trace": [
+    {
+      "step": "income",
+      "wages": "124905",
+      "interest": "904",
+      "ordinary_dividends": "0",
+      "agi": "125809",
+      "standard_deduction": "31500",
+      "taxable_income": "94309"
+    },
+    {
+      "step": "tax",
+      "method": "Tax Table",
+      "tax": "10842"
+    },
+    {
+      "step": "credits",
+      "qualifying_children": 2,
+      "other_dependents": 0,
+      "gross_credit": "4400",
+      "phaseout_reduction": "0",
+      "nonrefundable": "4400",
+      "actc": "0"
+    }
+  ]
+}

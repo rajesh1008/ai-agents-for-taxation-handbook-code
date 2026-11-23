@@ -1,0 +1,1 @@
+{"text": "{\"suspicious\":true,\"action\":\"verify_by_callback\",\"reasons\":[\"Bank account change request after reported fraud is sensitive; email address matches but identity should be confirmed by calling the number already on file before any updates\"]}", "model": "grok-4.3", "input_tokens": 478, "output_tokens": 45, "latency_s": 5.82, "cached": false}

@@ -1,0 +1,16 @@
+vendor,product,kind,workflow,date,pricing,claims
+Thomson Reuters,"CoCounsel Tax, Audit & Accounting",suite,research;preparation;review,2026-10-22,not published,agentic; verified calculations; MCP; UltraTax integration
+Wolters Kluwer,CCH Axcess agentic 1040 preparation,suite,preparation;intake,2026-10-23,by return capacity,prepares supported 1040s; evidence-linked workpapers
+Wolters Kluwer,CCH Axcess Scan K-1 automation,suite,intake,2026-06-29,not published,"K-1 ingestion, extraction and mapping"
+Intuit,Accountant Suite with ProConnect Tax,suite,preparation;bookkeeping,2026-12-31,Core free; Accelerate paid,QBOA discontinued 31 Dec 2026; agents with approvals
+Black Ore,Tax Autopilot,specialist,intake;preparation;review,2026-04-29,not published,end-to-end 1040 preparation; firm keeps sign-off
+Filed,Filed,specialist,intake;preparation;review,2025-05-23,not published,"reads documents, enters data into existing software"
+Basis,Basis,specialist,bookkeeping;preparation,2026-02-24,not published,completes a partnership tax workbook end to end
+Blue J,Blue J Workflows,specialist,research,2026-11-10,not published,agentic research workflows
+Bloomberg Tax,AI Assistant,research,research,2025-03-10,no extra charge,summaries and comparison charts from Portfolios
+Avalara,Aviator,indirect,indirect,2026-09-23,no extra cost to existing customers,orchestrator agent; human approval for critical actions
+Vertex,Vertex Sol,indirect,indirect,2026-10-26,not published,configurable autonomy; agent visibility
+Clear,Clear Finance Cloud (AI),indirect,indirect,2026-01-29,not published,GST notice reduction (India)
+KPMG,KPMG Workbench,big4,platform,2025-06-17,internal,multi-agent platform under Digital Gateway (Tax)
+EY,EY.ai Agentic Platform,big4,platform,2025-03,internal,"150 tax agents for 80,000 tax professionals"
+Deloitte,Zora AI,big4,platform,2025-03,not published,finance agents

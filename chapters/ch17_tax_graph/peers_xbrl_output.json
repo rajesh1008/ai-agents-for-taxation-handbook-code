@@ -1,0 +1,184 @@
+{
+ "peers": {
+  "Gentex": {
+   "accession": "0000355811-26-000010",
+   "IncomeTaxExpenseBenefit": "76380338",
+   "Pretax": "461062415",
+   "EffectiveIncomeTaxRateContinuingOperations": "0.166",
+   "IncomeTaxesPaidNet": "78699665",
+   "IncomeTaxPaidFederalAfterRefundReceived": "72050000",
+   "IncomeTaxPaidStateAndLocalAfterRefundReceived": "3035054",
+   "IncomeTaxPaidForeignAfterRefundReceived": "3614611",
+   "computed ETR": "0.1657",
+   "reported ETR": "0.166",
+   "api: paid by jurisdiction ties": true
+  },
+  "Lear": {
+   "accession": "0000842162-26-000011",
+   "IncomeTaxExpenseBenefit": "150000000",
+   "Pretax": "625100000",
+   "PretaxDomestic": "-105900000",
+   "PretaxForeign": "731000000",
+   "EffectiveIncomeTaxRateContinuingOperations": "0.24",
+   "IncomeTaxesPaidNet": "276800000",
+   "IncomeTaxPaidFederalAfterRefundReceived": "-300000",
+   "IncomeTaxPaidStateAndLocalAfterRefundReceived": "4500000",
+   "computed ETR": "0.2400",
+   "reported ETR": "0.24",
+   "api: paid by jurisdiction ties": false
+  },
+  "Gentherm": {
+   "accession": "0001193125-26-059602",
+   "IncomeTaxExpenseBenefit": "17550000",
+   "Pretax": "35835000",
+   "PretaxDomestic": "-104058000",
+   "PretaxForeign": "139893000",
+   "EffectiveIncomeTaxRateContinuingOperations": "0.49",
+   "IncomeTaxesPaidNet": "37209000",
+   "computed ETR": "0.4897",
+   "reported ETR": "0.49",
+   "api: paid by jurisdiction ties": false
+  },
+  "BorgWarner": {
+   "accession": "0000908255-26-000011",
+   "IncomeTaxExpenseBenefit": "189000000",
+   "Pretax": "524000000",
+   "PretaxDomestic": "-177000000",
+   "PretaxForeign": "701000000",
+   "EffectiveIncomeTaxRateContinuingOperations": "0.361",
+   "IncomeTaxesPaidNet": "372000000",
+   "IncomeTaxPaidFederalAfterRefundReceived": "0",
+   "IncomeTaxPaidStateAndLocalAfterRefundReceived": "1000000",
+   "IncomeTaxPaidForeignAfterRefundReceived": "371000000",
+   "computed ETR": "0.3607",
+   "reported ETR": "0.361",
+   "api: paid by jurisdiction ties": true
+  }
+ },
+ "iXBRL paid by jurisdiction": {
+  "Lear": {
+   "parts": {
+    "IncomeTaxPaidFederalAfterRefundReceived": "-300000.0",
+    "IncomeTaxPaidStateAndLocalAfterRefundReceived": "4500000.0",
+    "IncomeTaxPaidForeignAfterRefundReceived": "272600000.0"
+   },
+   "sum": "276800000.0",
+   "reported": "276800000.0",
+   "ties": true,
+   "naive foreign sum": "272600000.0",
+   "foreign facts": [
+    [
+     "17600000.0",
+     [
+      "country:CA"
+     ]
+    ],
+    [
+     "113400000.0",
+     [
+      "country:CN"
+     ]
+    ],
+    [
+     "15100000.0",
+     [
+      "country:CZ"
+     ]
+    ],
+    [
+     "14500000.0",
+     [
+      "country:IN"
+     ]
+    ],
+    [
+     "45300000.0",
+     [
+      "country:MX"
+     ]
+    ],
+    [
+     "66700000.0",
+     [
+      "us-gaap:ForeignTaxJurisdictionOtherMember"
+     ]
+    ]
+   ]
+  },
+  "Gentherm": {
+   "parts": {
+    "IncomeTaxPaidFederalAfterRefundReceived": "687000",
+    "IncomeTaxPaidStateAndLocalAfterRefundReceived": "-110000",
+    "IncomeTaxPaidForeignAfterRefundReceived": "36632000"
+   },
+   "sum": "37209000",
+   "reported": "37209000",
+   "ties": true,
+   "naive foreign sum": "73264000",
+   "foreign facts": [
+    [
+     "-2003000",
+     [
+      "us-gaap:ForeignCountryMember",
+      "country:CA"
+     ]
+    ],
+    [
+     "11903000",
+     [
+      "country:CN",
+      "us-gaap:ForeignCountryMember"
+     ]
+    ],
+    [
+     "3337000",
+     [
+      "country:DE",
+      "us-gaap:ForeignCountryMember"
+     ]
+    ],
+    [
+     "7676000",
+     [
+      "country:HU",
+      "us-gaap:ForeignCountryMember"
+     ]
+    ],
+    [
+     "3606000",
+     [
+      "country:KR",
+      "us-gaap:ForeignCountryMember"
+     ]
+    ],
+    [
+     "4997000",
+     [
+      "country:MT",
+      "us-gaap:ForeignCountryMember"
+     ]
+    ],
+    [
+     "3296000",
+     [
+      "country:MX",
+      "us-gaap:ForeignCountryMember"
+     ]
+    ],
+    [
+     "3820000",
+     [
+      "us-gaap:ForeignTaxJurisdictionOtherMember"
+     ]
+    ],
+    [
+     "36632000",
+     [
+      "us-gaap:ForeignCountryMember"
+     ]
+    ]
+   ]
+  }
+ },
+ "northbridge ETR (synthetic, Chapter 12)": "0.2358"
+}

@@ -1,0 +1,65 @@
+{
+  "segment": "single_wages",
+  "input": {
+    "case_id": "AG-001",
+    "tax_year": 2025,
+    "filing_status": "single",
+    "primary_age": 35,
+    "spouse_age": null,
+    "primary_blind": false,
+    "spouse_blind": false,
+    "w2s": [
+      {
+        "employer": "Castleton Retail Inc",
+        "wages": "91105.82",
+        "federal_withholding": "6377.35"
+      }
+    ],
+    "interest": [],
+    "dividends": [],
+    "dependents": []
+  },
+  "gold": {
+    "wages": 91106,
+    "taxable_interest": 0,
+    "ordinary_dividends": 0,
+    "qualified_dividends": 0,
+    "total_income": 91106,
+    "agi": 91106,
+    "standard_deduction": 15750,
+    "taxable_income": 75356,
+    "tax": 11497,
+    "ctc_odc_nonrefundable": 0,
+    "total_tax": 11497,
+    "withholding": 6377,
+    "actc_refundable": 0,
+    "total_payments": 6377,
+    "refund": 0,
+    "amount_owed": 5120
+  },
+  "trace": [
+    {
+      "step": "income",
+      "wages": "91106",
+      "interest": "0",
+      "ordinary_dividends": "0",
+      "agi": "91106",
+      "standard_deduction": "15750",
+      "taxable_income": "75356"
+    },
+    {
+      "step": "tax",
+      "method": "Tax Table",
+      "tax": "11497"
+    },
+    {
+      "step": "credits",
+      "qualifying_children": 0,
+      "other_dependents": 0,
+      "gross_credit": "0",
+      "phaseout_reduction": "0",
+      "nonrefundable": "0",
+      "actc": "0"
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+{"text": "[\n  {\"type\": \"name\", \"value\": \"Bethan Ferreira\"},\n  {\"type\": \"street address\", \"value\": \"4517 Larch Street, Ann Arbor, MI 48104\"},\n  {\"type\": \"SSN\", \"value\": \"472-35-3482\"}\n]", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 366, "output_tokens": 62, "latency_s": 0.88, "cached": false}

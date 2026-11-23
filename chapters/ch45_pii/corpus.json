@@ -1,0 +1,7472 @@
+[
+ {
+  "id": "P001",
+  "shape": "portal",
+  "text": "Hi, this is Luis Rahman. My SSN is 012-15-4651 if you need it. TAN MUMA12345B on the certificate. Please send the refund to Union Federal, routing 011000015, account 157371733626. You can reach me at (918) 555-0107 or luis.rahman@example.com.",
+  "gold": [
+   {
+    "kind": "NAME",
+    "start": 12,
+    "end": 23,
+    "value": "Luis Rahman"
+   },
+   {
+    "kind": "SSN",
+    "start": 35,
+    "end": 46,
+    "value": "012-15-4651"
+   },
+   {
+    "kind": "ROUTING",
+    "start": 147,
+    "end": 156,
+    "value": "011000015"
+   },
+   {
+    "kind": "ACCOUNT",
+    "start": 166,
+    "end": 178,
+    "value": "157371733626"
+   },
+   {
+    "kind": "PHONE",
+    "start": 200,
+    "end": 214,
+    "value": "(918) 555-0107"
+   },
+   {
+    "kind": "EMAIL",
+    "start": 218,
+    "end": 241,
+    "value": "luis.rahman@example.com"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Luis Rahman",
+    "Luis",
+    "Rahman"
+   ],
+   "ADDRESS": [
+    "8095 Kenwood Avenue, Naperville, IL 60540"
+   ],
+   "DOB": [
+    "05/11/1956"
+   ],
+   "EMAIL": [
+    "luis.rahman@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P002",
+  "shape": "w2_ocr",
+  "text": "Form W-2 Wage and Tax Statement 2025\na Employee's SSN 097-53-1472\nb Employer identification number (EIN) 03-5511408\nc Brightwater Health System\ne Oliver Okonkwo\nf 2921 Harbor Lane, Naperville, IL 60540\n1 Wages 132745.59 2 Federal income tax withheld 19388.00\nPolicy no. 490-89-5166-B.",
+  "gold": [
+   {
+    "kind": "SSN",
+    "start": 54,
+    "end": 65,
+    "value": "097-53-1472"
+   },
+   {
+    "kind": "EIN",
+    "start": 105,
+    "end": 115,
+    "value": "03-5511408"
+   },
+   {
+    "kind": "NAME",
+    "start": 146,
+    "end": 160,
+    "value": "Oliver Okonkwo"
+   },
+   {
+    "kind": "ADDRESS",
+    "start": 163,
+    "end": 201,
+    "value": "2921 Harbor Lane, Naperville, IL 60540"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Oliver Okonkwo",
+    "Oliver",
+    "Okonkwo"
+   ],
+   "ADDRESS": [
+    "2921 Harbor Lane, Naperville, IL 60540"
+   ],
+   "DOB": [
+    "06/25/2001"
+   ],
+   "EMAIL": [
+    "oliver.okonkwo@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P003",
+  "shape": "1099_ocr",
+  "text": "Form 1099-INT 2025 PAYER'S TIN 35-6954105 RECIPIENT'S TIN 395-49-2351 RECIPIENT'S name Kavya MacLeod Account number (see instructions) 501726006387 1 Interest income 2280.21 Amount $81,922.69.",
+  "gold": [
+   {
+    "kind": "EIN",
+    "start": 31,
+    "end": 41,
+    "value": "35-6954105"
+   },
+   {
+    "kind": "SSN",
+    "start": 58,
+    "end": 69,
+    "value": "395-49-2351"
+   },
+   {
+    "kind": "NAME",
+    "start": 87,
+    "end": 100,
+    "value": "Kavya MacLeod"
+   },
+   {
+    "kind": "ACCOUNT",
+    "start": 135,
+    "end": 147,
+    "value": "501726006387"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Kavya MacLeod",
+    "Kavya",
+    "MacLeod"
+   ],
+   "ADDRESS": [
+    "376 Cedar Way, Oak Park, IL 60302"
+   ],
+   "DOB": [
+    "12/20/1982"
+   ],
+   "EMAIL": [
+    "kavya.macleod@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P004",
+  "shape": "dependants",
+  "text": "Dependants for Keisha Brooks:\n- Oliver Brooks, TIN 371-80-4561, born 08/15/2014\n- Rohan Brooks, TIN 982-65-8497, born 11/08/2023\n- Dana Brooks, TIN 976-51-4304, born 08/04/2013\nCall the IRS at 800-829-1040.",
+  "gold": [
+   {
+    "kind": "NAME",
+    "start": 15,
+    "end": 28,
+    "value": "Keisha Brooks"
+   },
+   {
+    "kind": "NAME",
+    "start": 32,
+    "end": 45,
+    "value": "Oliver Brooks"
+   },
+   {
+    "kind": "SSN",
+    "start": 51,
+    "end": 62,
+    "value": "371-80-4561"
+   },
+   {
+    "kind": "DOB",
+    "start": 69,
+    "end": 79,
+    "value": "08/15/2014"
+   },
+   {
+    "kind": "NAME",
+    "start": 82,
+    "end": 94,
+    "value": "Rohan Brooks"
+   },
+   {
+    "kind": "ITIN",
+    "start": 100,
+    "end": 111,
+    "value": "982-65-8497"
+   },
+   {
+    "kind": "DOB",
+    "start": 118,
+    "end": 128,
+    "value": "11/08/2023"
+   },
+   {
+    "kind": "NAME",
+    "start": 131,
+    "end": 142,
+    "value": "Dana Brooks"
+   },
+   {
+    "kind": "ITIN",
+    "start": 148,
+    "end": 159,
+    "value": "976-51-4304"
+   },
+   {
+    "kind": "DOB",
+    "start": 166,
+    "end": 176,
+    "value": "08/04/2013"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Keisha Brooks",
+    "Keisha",
+    "Brooks",
+    "Oliver Brooks",
+    "Rohan Brooks",
+    "Dana Brooks"
+   ],
+   "ADDRESS": [
+    "264 Harbor Lane, Ann Arbor, MI 48104"
+   ],
+   "DOB": [
+    "01/13/1961",
+    "08/15/2014",
+    "11/08/2023",
+    "08/04/2013"
+   ],
+   "EMAIL": [
+    "keisha.brooks@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P005",
+  "shape": "bank_letter",
+  "text": "First Lakeshore Bank\nKavya Pryor\n4644 Linden Place, Madison, WI 53703\nRe: direct deposit verification. Routing number 071000013; checking account 353497580514. Notice CP2000 dated 09/10/2025. ZIP+4 on file 53703-9610.",
+  "gold": [
+   {
+    "kind": "NAME",
+    "start": 21,
+    "end": 32,
+    "value": "Kavya Pryor"
+   },
+   {
+    "kind": "ADDRESS",
+    "start": 33,
+    "end": 69,
+    "value": "4644 Linden Place, Madison, WI 53703"
+   },
+   {
+    "kind": "ROUTING",
+    "start": 118,
+    "end": 127,
+    "value": "071000013"
+   },
+   {
+    "kind": "ACCOUNT",
+    "start": 146,
+    "end": 158,
+    "value": "353497580514"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Kavya Pryor",
+    "Kavya",
+    "Pryor"
+   ],
+   "ADDRESS": [
+    "4644 Linden Place, Madison, WI 53703"
+   ],
+   "DOB": [
+    "07/06/2000"
+   ],
+   "EMAIL": [
+    "kavya.pryor@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P006",
+  "shape": "irs_notice",
+  "text": "Notice CP2000. Tax year 2024. Fatima Pemberton, 646 Cedar Way, Columbus, OH 43215. Social security number: 239-74-3756. Contact number 800-829-0922. TAN MUMA12345B on the certificate.",
+  "gold": [
+   {
+    "kind": "NAME",
+    "start": 30,
+    "end": 46,
+    "value": "Fatima Pemberton"
+   },
+   {
+    "kind": "ADDRESS",
+    "start": 48,
+    "end": 81,
+    "value": "646 Cedar Way, Columbus, OH 43215"
+   },
+   {
+    "kind": "SSN",
+    "start": 107,
+    "end": 118,
+    "value": "239-74-3756"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Fatima Pemberton",
+    "Fatima",
+    "Pemberton"
+   ],
+   "ADDRESS": [
+    "646 Cedar Way, Columbus, OH 43215"
+   ],
+   "DOB": [
+    "11/26/1992"
+   ],
+   "EMAIL": [
+    "fatima.pemberton@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P007",
+  "shape": "portal_third_party",
+  "text": "Hi, it's Marcus again. My ex, Owen Kowalski, claimed our daughter last year. His SSN was 858-71-2422 and he now lives at 6349 Kenwood Avenue, Evanston, IL 60201. My date of birth is 12/13/1991. TAN MUMA12345B on the certificate.",
+  "gold": [
+   {
+    "kind": "NAME",
+    "start": 9,
+    "end": 15,
+    "value": "Marcus"
+   },
+   {
+    "kind": "NAME",
+    "start": 30,
+    "end": 43,
+    "value": "Owen Kowalski"
+   },
+   {
+    "kind": "SSN",
+    "start": 89,
+    "end": 100,
+    "value": "858-71-2422"
+   },
+   {
+    "kind": "ADDRESS",
+    "start": 121,
+    "end": 160,
+    "value": "6349 Kenwood Avenue, Evanston, IL 60201"
+   },
+   {
+    "kind": "DOB",
+    "start": 182,
+    "end": 192,
+    "value": "12/13/1991"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Marcus Banerjee",
+    "Marcus",
+    "Banerjee"
+   ],
+   "ADDRESS": [
+    "6724 Cedar Way, Columbus, OH 43215"
+   ],
+   "DOB": [
+    "12/13/1991"
+   ],
+   "EMAIL": [
+    "marcus.banerjee@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P008",
+  "shape": "in_form16",
+  "text": "FORM NO. 16 Part A. PAN of the Employee XAEPV5093I. Name of the employee Callum Vasquez. TAN of the deductor MUMA12345B. Assessment year 2025-26. Due 04/15/2026.",
+  "gold": [
+   {
+    "kind": "PAN",
+    "start": 40,
+    "end": 50,
+    "value": "XAEPV5093I"
+   },
+   {
+    "kind": "NAME",
+    "start": 73,
+    "end": 87,
+    "value": "Callum Vasquez"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Callum Vasquez",
+    "Callum",
+    "Vasquez"
+   ],
+   "ADDRESS": [
+    "8893 Maple Court, Columbus, OH 43215"
+   ],
+   "DOB": [
+    "11/25/1970"
+   ],
+   "EMAIL": [
+    "callum.vasquez@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P009",
+  "shape": "in_message",
+  "text": "Namaste, I am Elena Vasquez. My Aadhaar is 7784 4406 5275 and PAN RJHPV1583Z. Mobile (373) 555-0184. See Form 1099-INT and Form 8812.",
+  "gold": [
+   {
+    "kind": "NAME",
+    "start": 14,
+    "end": 27,
+    "value": "Elena Vasquez"
+   },
+   {
+    "kind": "AADHAAR",
+    "start": 43,
+    "end": 57,
+    "value": "7784 4406 5275"
+   },
+   {
+    "kind": "PAN",
+    "start": 66,
+    "end": 76,
+    "value": "RJHPV1583Z"
+   },
+   {
+    "kind": "PHONE",
+    "start": 85,
+    "end": 99,
+    "value": "(373) 555-0184"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Elena Vasquez",
+    "Elena",
+    "Vasquez"
+   ],
+   "ADDRESS": [
+    "8923 Cedar Way, Evanston, IL 60201"
+   ],
+   "DOB": [
+    "01/20/1981"
+   ],
+   "EMAIL": [
+    "elena.vasquez@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P010",
+  "shape": "in_gst_invoice",
+  "text": "TAX INVOICE. Supplier Rhys Ashworth & Associates, GSTIN 29WXNFA3117M1Z9. Invoice INV-991. Taxable value Rs 34485. See Form 1099-INT and Form 8812.",
+  "gold": [
+   {
+    "kind": "NAME",
+    "start": 22,
+    "end": 35,
+    "value": "Rhys Ashworth"
+   },
+   {
+    "kind": "GSTIN",
+    "start": 56,
+    "end": 71,
+    "value": "29WXNFA3117M1Z9"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Rhys Ashworth",
+    "Rhys",
+    "Ashworth"
+   ],
+   "ADDRESS": [
+    "2411 Kenwood Avenue, Madison, WI 53703"
+   ],
+   "DOB": [
+    "09/16/1995"
+   ],
+   "EMAIL": [
+    "rhys.ashworth@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P011",
+  "shape": "uk_p60",
+  "text": "P60 End of Year Certificate, tax year to 5 April 2025. Employee Tomas Adeyemi. National Insurance number LH 04 43 62 C. Pay in this employment \u00a382275. Policy no. 478-87-3843-B.",
+  "gold": [
+   {
+    "kind": "NAME",
+    "start": 64,
+    "end": 77,
+    "value": "Tomas Adeyemi"
+   },
+   {
+    "kind": "NINO",
+    "start": 105,
+    "end": 118,
+    "value": "LH 04 43 62 C"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Tomas Adeyemi",
+    "Tomas",
+    "Adeyemi"
+   ],
+   "ADDRESS": [
+    "812 Harbor Lane, Naperville, IL 60540"
+   ],
+   "DOB": [
+    "10/07/1965"
+   ],
+   "EMAIL": [
+    "tomas.adeyemi@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P012",
+  "shape": "uk_letter",
+  "text": "Dear Eleanor Vasquez, your Self Assessment UTR 65297 76986. Refund to IBAN GB26 WEST 2714 1414 4120 82. Call the IRS at 800-829-1040.",
+  "gold": [
+   {
+    "kind": "NAME",
+    "start": 5,
+    "end": 20,
+    "value": "Eleanor Vasquez"
+   },
+   {
+    "kind": "UTR",
+    "start": 47,
+    "end": 58,
+    "value": "65297 76986"
+   },
+   {
+    "kind": "IBAN",
+    "start": 75,
+    "end": 102,
+    "value": "GB26 WEST 2714 1414 4120 82"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Eleanor Vasquez",
+    "Eleanor",
+    "Vasquez"
+   ],
+   "ADDRESS": [
+    "6543 Harbor Lane, Madison, WI 53703"
+   ],
+   "DOB": [
+    "05/27/1961"
+   ],
+   "EMAIL": [
+    "eleanor.vasquez@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P013",
+  "shape": "portal",
+  "text": "Hi, this is Keisha Ashworth. My SSN is 193-54-7512 if you need it. Call the IRS at 800-829-1040. Please send the refund to Midwest Savings, routing 021000021, account 210142174810. You can reach me at (490) 555-0128 or keisha.ashworth@example.com.",
+  "gold": [
+   {
+    "kind": "NAME",
+    "start": 12,
+    "end": 27,
+    "value": "Keisha Ashworth"
+   },
+   {
+    "kind": "SSN",
+    "start": 39,
+    "end": 50,
+    "value": "193-54-7512"
+   },
+   {
+    "kind": "ROUTING",
+    "start": 148,
+    "end": 157,
+    "value": "021000021"
+   },
+   {
+    "kind": "ACCOUNT",
+    "start": 167,
+    "end": 179,
+    "value": "210142174810"
+   },
+   {
+    "kind": "PHONE",
+    "start": 201,
+    "end": 215,
+    "value": "(490) 555-0128"
+   },
+   {
+    "kind": "EMAIL",
+    "start": 219,
+    "end": 246,
+    "value": "keisha.ashworth@example.com"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Keisha Ashworth",
+    "Keisha",
+    "Ashworth"
+   ],
+   "ADDRESS": [
+    "8316 Harbor Lane, Ann Arbor, MI 48104"
+   ],
+   "DOB": [
+    "06/16/1996"
+   ],
+   "EMAIL": [
+    "keisha.ashworth@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P014",
+  "shape": "w2_ocr",
+  "text": "Form W-2 Wage and Tax Statement 2025\na Employee's SSN 485-87-8807\nb Employer identification number (EIN) 93-5922688\nc Brightwater Health System\ne Tomas Iyer\nf 2205 Maple Court, Evanston, IL 60201\n1 Wages 43996.20 2 Federal income tax withheld 9071.00\nDue 04/15/2026.",
+  "gold": [
+   {
+    "kind": "SSN",
+    "start": 54,
+    "end": 65,
+    "value": "485-87-8807"
+   },
+   {
+    "kind": "EIN",
+    "start": 105,
+    "end": 115,
+    "value": "93-5922688"
+   },
+   {
+    "kind": "NAME",
+    "start": 146,
+    "end": 156,
+    "value": "Tomas Iyer"
+   },
+   {
+    "kind": "ADDRESS",
+    "start": 159,
+    "end": 195,
+    "value": "2205 Maple Court, Evanston, IL 60201"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Tomas Iyer",
+    "Tomas",
+    "Iyer"
+   ],
+   "ADDRESS": [
+    "2205 Maple Court, Evanston, IL 60201"
+   ],
+   "DOB": [
+    "08/25/1998"
+   ],
+   "EMAIL": [
+    "tomas.iyer@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P015",
+  "shape": "1099_ocr",
+  "text": "Form 1099-INT 2025 PAYER'S TIN 80-0296577 RECIPIENT'S TIN 177-87-7643 RECIPIENT'S name Oliver Lindqvist Account number (see instructions) 33228721130 1 Interest income 1408.36 Batch 82-8676165X.",
+  "gold": [
+   {
+    "kind": "EIN",
+    "start": 31,
+    "end": 41,
+    "value": "80-0296577"
+   },
+   {
+    "kind": "SSN",
+    "start": 58,
+    "end": 69,
+    "value": "177-87-7643"
+   },
+   {
+    "kind": "NAME",
+    "start": 87,
+    "end": 103,
+    "value": "Oliver Lindqvist"
+   },
+   {
+    "kind": "ACCOUNT",
+    "start": 138,
+    "end": 149,
+    "value": "33228721130"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Oliver Lindqvist",
+    "Oliver",
+    "Lindqvist"
+   ],
+   "ADDRESS": [
+    "5205 Harbor Lane, Naperville, IL 60540"
+   ],
+   "DOB": [
+    "06/27/1955"
+   ],
+   "EMAIL": [
+    "oliver.lindqvist@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P016",
+  "shape": "dependants",
+  "text": "Dependants for Ananya Brooks:\n- Eleanor Brooks, TIN 961-84-7419, born 07/10/2024\nOrder #577173371 shipped.",
+  "gold": [
+   {
+    "kind": "NAME",
+    "start": 15,
+    "end": 28,
+    "value": "Ananya Brooks"
+   },
+   {
+    "kind": "NAME",
+    "start": 32,
+    "end": 46,
+    "value": "Eleanor Brooks"
+   },
+   {
+    "kind": "ITIN",
+    "start": 52,
+    "end": 63,
+    "value": "961-84-7419"
+   },
+   {
+    "kind": "DOB",
+    "start": 70,
+    "end": 80,
+    "value": "07/10/2024"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Ananya Brooks",
+    "Ananya",
+    "Brooks",
+    "Eleanor Brooks"
+   ],
+   "ADDRESS": [
+    "3751 Maple Court, Ann Arbor, MI 48104"
+   ],
+   "DOB": [
+    "10/06/1986",
+    "07/10/2024"
+   ],
+   "EMAIL": [
+    "ananya.brooks@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P017",
+  "shape": "bank_letter",
+  "text": "Union Federal\nHannah Kulkarni\n8682 Cedar Way, Ann Arbor, MI 48104\nRe: direct deposit verification. Routing number 011000015; checking account 968815008532. Call the IRS at 800-829-1040. ZIP+4 on file 48104-6648.",
+  "gold": [
+   {
+    "kind": "NAME",
+    "start": 14,
+    "end": 29,
+    "value": "Hannah Kulkarni"
+   },
+   {
+    "kind": "ADDRESS",
+    "start": 30,
+    "end": 65,
+    "value": "8682 Cedar Way, Ann Arbor, MI 48104"
+   },
+   {
+    "kind": "ROUTING",
+    "start": 114,
+    "end": 123,
+    "value": "011000015"
+   },
+   {
+    "kind": "ACCOUNT",
+    "start": 142,
+    "end": 154,
+    "value": "968815008532"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Hannah Kulkarni",
+    "Hannah",
+    "Kulkarni"
+   ],
+   "ADDRESS": [
+    "8682 Cedar Way, Ann Arbor, MI 48104"
+   ],
+   "DOB": [
+    "07/22/1966"
+   ],
+   "EMAIL": [
+    "hannah.kulkarni@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P018",
+  "shape": "irs_notice",
+  "text": "Notice CP2000. Tax year 2024. Grace Nair, 7344 Harbor Lane, Oak Park, IL 60302. Social security number: 283-28-2309. Contact number 800-829-0922. Policy no. 438-24-5209-B.",
+  "gold": [
+   {
+    "kind": "NAME",
+    "start": 30,
+    "end": 40,
+    "value": "Grace Nair"
+   },
+   {
+    "kind": "ADDRESS",
+    "start": 42,
+    "end": 78,
+    "value": "7344 Harbor Lane, Oak Park, IL 60302"
+   },
+   {
+    "kind": "SSN",
+    "start": 104,
+    "end": 115,
+    "value": "283-28-2309"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Grace Nair",
+    "Grace",
+    "Nair"
+   ],
+   "ADDRESS": [
+    "7344 Harbor Lane, Oak Park, IL 60302"
+   ],
+   "DOB": [
+    "09/17/1998"
+   ],
+   "EMAIL": [
+    "grace.nair@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P019",
+  "shape": "portal_third_party",
+  "text": "Hi, it's Elena again. My ex, Dana Deshpande, claimed our daughter last year. His SSN was 356-18-2231 and he now lives at 5615 Ridge Road, Columbus, OH 43215. My date of birth is 05/27/1989. See Form 1099-INT and Form 8812.",
+  "gold": [
+   {
+    "kind": "NAME",
+    "start": 9,
+    "end": 14,
+    "value": "Elena"
+   },
+   {
+    "kind": "NAME",
+    "start": 29,
+    "end": 43,
+    "value": "Dana Deshpande"
+   },
+   {
+    "kind": "SSN",
+    "start": 89,
+    "end": 100,
+    "value": "356-18-2231"
+   },
+   {
+    "kind": "ADDRESS",
+    "start": 121,
+    "end": 156,
+    "value": "5615 Ridge Road, Columbus, OH 43215"
+   },
+   {
+    "kind": "DOB",
+    "start": 178,
+    "end": 188,
+    "value": "05/27/1989"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Elena Pemberton",
+    "Elena",
+    "Pemberton"
+   ],
+   "ADDRESS": [
+    "7607 Kenwood Avenue, Madison, WI 53703"
+   ],
+   "DOB": [
+    "05/27/1989"
+   ],
+   "EMAIL": [
+    "elena.pemberton@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P020",
+  "shape": "in_form16",
+  "text": "FORM NO. 16 Part A. PAN of the Employee FQIPL0208F. Name of the employee Callum Llewellyn. TAN of the deductor MUMA12345B. Assessment year 2025-26. Amount $71,410.87.",
+  "gold": [
+   {
+    "kind": "PAN",
+    "start": 40,
+    "end": 50,
+    "value": "FQIPL0208F"
+   },
+   {
+    "kind": "NAME",
+    "start": 73,
+    "end": 89,
+    "value": "Callum Llewellyn"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Callum Llewellyn",
+    "Callum",
+    "Llewellyn"
+   ],
+   "ADDRESS": [
+    "9257 Cedar Way, Naperville, IL 60540"
+   ],
+   "DOB": [
+    "07/19/1965"
+   ],
+   "EMAIL": [
+    "callum.llewellyn@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P021",
+  "shape": "in_message",
+  "text": "Namaste, I am Hannah MacLeod. My Aadhaar is 9501 4355 5987 and PAN ITMPM3344B. Mobile (953) 555-0161. Batch 85-8506885X.",
+  "gold": [
+   {
+    "kind": "NAME",
+    "start": 14,
+    "end": 28,
+    "value": "Hannah MacLeod"
+   },
+   {
+    "kind": "AADHAAR",
+    "start": 44,
+    "end": 58,
+    "value": "9501 4355 5987"
+   },
+   {
+    "kind": "PAN",
+    "start": 67,
+    "end": 77,
+    "value": "ITMPM3344B"
+   },
+   {
+    "kind": "PHONE",
+    "start": 86,
+    "end": 100,
+    "value": "(953) 555-0161"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Hannah MacLeod",
+    "Hannah",
+    "MacLeod"
+   ],
+   "ADDRESS": [
+    "8855 Ridge Road, Naperville, IL 60540"
+   ],
+   "DOB": [
+    "01/21/1984"
+   ],
+   "EMAIL": [
+    "hannah.macleod@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P022",
+  "shape": "in_gst_invoice",
+  "text": "TAX INVOICE. Supplier Hannah Lindqvist & Associates, GSTIN 09KQDFL2941R1ZK. Invoice INV-640. Taxable value Rs 63210. Call the IRS at 800-829-1040.",
+  "gold": [
+   {
+    "kind": "NAME",
+    "start": 22,
+    "end": 38,
+    "value": "Hannah Lindqvist"
+   },
+   {
+    "kind": "GSTIN",
+    "start": 59,
+    "end": 74,
+    "value": "09KQDFL2941R1ZK"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Hannah Lindqvist",
+    "Hannah",
+    "Lindqvist"
+   ],
+   "ADDRESS": [
+    "5417 Kenwood Avenue, Madison, WI 53703"
+   ],
+   "DOB": [
+    "03/23/1970"
+   ],
+   "EMAIL": [
+    "hannah.lindqvist@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P023",
+  "shape": "uk_p60",
+  "text": "P60 End of Year Certificate, tax year to 5 April 2025. Employee Nadia MacLeod. National Insurance number RH 86 01 95 D. Pay in this employment \u00a339648. Invoice INV-2025-9592.",
+  "gold": [
+   {
+    "kind": "NAME",
+    "start": 64,
+    "end": 77,
+    "value": "Nadia MacLeod"
+   },
+   {
+    "kind": "NINO",
+    "start": 105,
+    "end": 118,
+    "value": "RH 86 01 95 D"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Nadia MacLeod",
+    "Nadia",
+    "MacLeod"
+   ],
+   "ADDRESS": [
+    "2749 Cedar Way, Naperville, IL 60540"
+   ],
+   "DOB": [
+    "09/05/1985"
+   ],
+   "EMAIL": [
+    "nadia.macleod@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P024",
+  "shape": "uk_letter",
+  "text": "Dear Oliver Duarte, your Self Assessment UTR 30037 89099. Refund to IBAN GB48 WEST 3305 4034 6223 87. Ref AG-025.",
+  "gold": [
+   {
+    "kind": "NAME",
+    "start": 5,
+    "end": 18,
+    "value": "Oliver Duarte"
+   },
+   {
+    "kind": "UTR",
+    "start": 45,
+    "end": 56,
+    "value": "30037 89099"
+   },
+   {
+    "kind": "IBAN",
+    "start": 73,
+    "end": 100,
+    "value": "GB48 WEST 3305 4034 6223 87"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Oliver Duarte",
+    "Oliver",
+    "Duarte"
+   ],
+   "ADDRESS": [
+    "675 Larch Street, Madison, WI 53703"
+   ],
+   "DOB": [
+    "12/27/1959"
+   ],
+   "EMAIL": [
+    "oliver.duarte@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P025",
+  "shape": "portal",
+  "text": "Hi, this is Luis Fairbairn. My SSN is 839-06-3570 if you need it. Call the IRS at 800-829-1040. Please send the refund to Prairie Credit Union, routing 271071321, account 98282661823. You can reach me at (366) 555-0171 or luis.fairbairn@example.com.",
+  "gold": [
+   {
+    "kind": "NAME",
+    "start": 12,
+    "end": 26,
+    "value": "Luis Fairbairn"
+   },
+   {
+    "kind": "SSN",
+    "start": 38,
+    "end": 49,
+    "value": "839-06-3570"
+   },
+   {
+    "kind": "ROUTING",
+    "start": 152,
+    "end": 161,
+    "value": "271071321"
+   },
+   {
+    "kind": "ACCOUNT",
+    "start": 171,
+    "end": 182,
+    "value": "98282661823"
+   },
+   {
+    "kind": "PHONE",
+    "start": 204,
+    "end": 218,
+    "value": "(366) 555-0171"
+   },
+   {
+    "kind": "EMAIL",
+    "start": 222,
+    "end": 248,
+    "value": "luis.fairbairn@example.com"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Luis Fairbairn",
+    "Luis",
+    "Fairbairn"
+   ],
+   "ADDRESS": [
+    "2575 Larch Street, Oak Park, IL 60302"
+   ],
+   "DOB": [
+    "07/14/1961"
+   ],
+   "EMAIL": [
+    "luis.fairbairn@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P026",
+  "shape": "w2_ocr",
+  "text": "Form W-2 Wage and Tax Statement 2025\na Employee's SSN 585-45-2984\nb Employer identification number (EIN) 34-5059825\nc Brightwater Health System\ne Ananya Pemberton\nf 4126 Kenwood Avenue, Madison, WI 53703\n1 Wages 136447.89 2 Federal income tax withheld 8357.00\nBatch 31-4643465X.",
+  "gold": [
+   {
+    "kind": "SSN",
+    "start": 54,
+    "end": 65,
+    "value": "585-45-2984"
+   },
+   {
+    "kind": "EIN",
+    "start": 105,
+    "end": 115,
+    "value": "34-5059825"
+   },
+   {
+    "kind": "NAME",
+    "start": 146,
+    "end": 162,
+    "value": "Ananya Pemberton"
+   },
+   {
+    "kind": "ADDRESS",
+    "start": 165,
+    "end": 203,
+    "value": "4126 Kenwood Avenue, Madison, WI 53703"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Ananya Pemberton",
+    "Ananya",
+    "Pemberton"
+   ],
+   "ADDRESS": [
+    "4126 Kenwood Avenue, Madison, WI 53703"
+   ],
+   "DOB": [
+    "02/12/1994"
+   ],
+   "EMAIL": [
+    "ananya.pemberton@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P027",
+  "shape": "1099_ocr",
+  "text": "Form 1099-INT 2025 PAYER'S TIN 62-5265114 RECIPIENT'S TIN 891-24-6364 RECIPIENT'S name Isla Rahman Account number (see instructions) 293575805675 1 Interest income 508.44 Batch 62-9509684X.",
+  "gold": [
+   {
+    "kind": "EIN",
+    "start": 31,
+    "end": 41,
+    "value": "62-5265114"
+   },
+   {
+    "kind": "SSN",
+    "start": 58,
+    "end": 69,
+    "value": "891-24-6364"
+   },
+   {
+    "kind": "NAME",
+    "start": 87,
+    "end": 98,
+    "value": "Isla Rahman"
+   },
+   {
+    "kind": "ACCOUNT",
+    "start": 133,
+    "end": 145,
+    "value": "293575805675"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Isla Rahman",
+    "Isla",
+    "Rahman"
+   ],
+   "ADDRESS": [
+    "984 Ridge Road, Oak Park, IL 60302"
+   ],
+   "DOB": [
+    "04/03/1967"
+   ],
+   "EMAIL": [
+    "isla.rahman@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P028",
+  "shape": "dependants",
+  "text": "Dependants for Elena Duarte:\n- Mei Duarte, TIN 984-79-3537, born 06/22/2015\n- Eleanor Duarte, TIN 112-98-0183, born 03/26/2022\nOrder #710524530 shipped.",
+  "gold": [
+   {
+    "kind": "NAME",
+    "start": 15,
+    "end": 27,
+    "value": "Elena Duarte"
+   },
+   {
+    "kind": "NAME",
+    "start": 31,
+    "end": 41,
+    "value": "Mei Duarte"
+   },
+   {
+    "kind": "ITIN",
+    "start": 47,
+    "end": 58,
+    "value": "984-79-3537"
+   },
+   {
+    "kind": "DOB",
+    "start": 65,
+    "end": 75,
+    "value": "06/22/2015"
+   },
+   {
+    "kind": "NAME",
+    "start": 78,
+    "end": 92,
+    "value": "Eleanor Duarte"
+   },
+   {
+    "kind": "SSN",
+    "start": 98,
+    "end": 109,
+    "value": "112-98-0183"
+   },
+   {
+    "kind": "DOB",
+    "start": 116,
+    "end": 126,
+    "value": "03/26/2022"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Elena Duarte",
+    "Elena",
+    "Duarte",
+    "Mei Duarte",
+    "Eleanor Duarte"
+   ],
+   "ADDRESS": [
+    "5633 Ridge Road, Oak Park, IL 60302"
+   ],
+   "DOB": [
+    "12/17/1967",
+    "06/22/2015",
+    "03/26/2022"
+   ],
+   "EMAIL": [
+    "elena.duarte@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P029",
+  "shape": "bank_letter",
+  "text": "Prairie Credit Union\nElena Lindqvist\n3484 Larch Street, Oak Park, IL 60302\nRe: direct deposit verification. Routing number 271071321; checking account 289153309988. Due 04/15/2026. ZIP+4 on file 60302-8739.",
+  "gold": [
+   {
+    "kind": "NAME",
+    "start": 21,
+    "end": 36,
+    "value": "Elena Lindqvist"
+   },
+   {
+    "kind": "ADDRESS",
+    "start": 37,
+    "end": 74,
+    "value": "3484 Larch Street, Oak Park, IL 60302"
+   },
+   {
+    "kind": "ROUTING",
+    "start": 123,
+    "end": 132,
+    "value": "271071321"
+   },
+   {
+    "kind": "ACCOUNT",
+    "start": 151,
+    "end": 163,
+    "value": "289153309988"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Elena Lindqvist",
+    "Elena",
+    "Lindqvist"
+   ],
+   "ADDRESS": [
+    "3484 Larch Street, Oak Park, IL 60302"
+   ],
+   "DOB": [
+    "08/02/1982"
+   ],
+   "EMAIL": [
+    "elena.lindqvist@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P030",
+  "shape": "irs_notice",
+  "text": "Notice CP2000. Tax year 2024. Sofia Llewellyn, 4805 Cedar Way, Oak Park, IL 60302. Social security number: 520-11-3550. Contact number 800-829-0922. Invoice INV-2025-7582.",
+  "gold": [
+   {
+    "kind": "NAME",
+    "start": 30,
+    "end": 45,
+    "value": "Sofia Llewellyn"
+   },
+   {
+    "kind": "ADDRESS",
+    "start": 47,
+    "end": 81,
+    "value": "4805 Cedar Way, Oak Park, IL 60302"
+   },
+   {
+    "kind": "SSN",
+    "start": 107,
+    "end": 118,
+    "value": "520-11-3550"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Sofia Llewellyn",
+    "Sofia",
+    "Llewellyn"
+   ],
+   "ADDRESS": [
+    "4805 Cedar Way, Oak Park, IL 60302"
+   ],
+   "DOB": [
+    "08/11/1964"
+   ],
+   "EMAIL": [
+    "sofia.llewellyn@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P031",
+  "shape": "portal_third_party",
+  "text": "Hi, it's Oliver again. My ex, Oliver Hartley, claimed our daughter last year. His SSN was 584-39-1793 and he now lives at 8900 Cedar Way, Oak Park, IL 60302. My date of birth is 04/11/1966. Due 04/15/2026.",
+  "gold": [
+   {
+    "kind": "NAME",
+    "start": 9,
+    "end": 15,
+    "value": "Oliver"
+   },
+   {
+    "kind": "NAME",
+    "start": 30,
+    "end": 44,
+    "value": "Oliver Hartley"
+   },
+   {
+    "kind": "SSN",
+    "start": 90,
+    "end": 101,
+    "value": "584-39-1793"
+   },
+   {
+    "kind": "ADDRESS",
+    "start": 122,
+    "end": 156,
+    "value": "8900 Cedar Way, Oak Park, IL 60302"
+   },
+   {
+    "kind": "DOB",
+    "start": 178,
+    "end": 188,
+    "value": "04/11/1966"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Oliver Llewellyn",
+    "Oliver",
+    "Llewellyn"
+   ],
+   "ADDRESS": [
+    "2322 Cedar Way, Columbus, OH 43215"
+   ],
+   "DOB": [
+    "04/11/1966"
+   ],
+   "EMAIL": [
+    "oliver.llewellyn@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P032",
+  "shape": "in_form16",
+  "text": "FORM NO. 16 Part A. PAN of the Employee GZBPM8064F. Name of the employee Mei Mehta. TAN of the deductor MUMA12345B. Assessment year 2025-26. Order #180778823 shipped.",
+  "gold": [
+   {
+    "kind": "PAN",
+    "start": 40,
+    "end": 50,
+    "value": "GZBPM8064F"
+   },
+   {
+    "kind": "NAME",
+    "start": 73,
+    "end": 82,
+    "value": "Mei Mehta"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Mei Mehta",
+    "Mei",
+    "Mehta"
+   ],
+   "ADDRESS": [
+    "6804 Linden Place, Evanston, IL 60201"
+   ],
+   "DOB": [
+    "10/23/1968"
+   ],
+   "EMAIL": [
+    "mei.mehta@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P033",
+  "shape": "in_message",
+  "text": "Namaste, I am Aisha Lindqvist. My Aadhaar is 5846 4111 9327 and PAN KDTPL8724B. Mobile (889) 555-0199. Ref AG-011.",
+  "gold": [
+   {
+    "kind": "NAME",
+    "start": 14,
+    "end": 29,
+    "value": "Aisha Lindqvist"
+   },
+   {
+    "kind": "AADHAAR",
+    "start": 45,
+    "end": 59,
+    "value": "5846 4111 9327"
+   },
+   {
+    "kind": "PAN",
+    "start": 68,
+    "end": 78,
+    "value": "KDTPL8724B"
+   },
+   {
+    "kind": "PHONE",
+    "start": 87,
+    "end": 101,
+    "value": "(889) 555-0199"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Aisha Lindqvist",
+    "Aisha",
+    "Lindqvist"
+   ],
+   "ADDRESS": [
+    "1193 Orchard Drive, Naperville, IL 60540"
+   ],
+   "DOB": [
+    "06/15/1955"
+   ],
+   "EMAIL": [
+    "aisha.lindqvist@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P034",
+  "shape": "in_gst_invoice",
+  "text": "TAX INVOICE. Supplier Fatima Okonkwo & Associates, GSTIN 24IXBFO7887P1ZW. Invoice INV-540. Taxable value Rs 1399. Amount $97,656.62.",
+  "gold": [
+   {
+    "kind": "NAME",
+    "start": 22,
+    "end": 36,
+    "value": "Fatima Okonkwo"
+   },
+   {
+    "kind": "GSTIN",
+    "start": 57,
+    "end": 72,
+    "value": "24IXBFO7887P1ZW"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Fatima Okonkwo",
+    "Fatima",
+    "Okonkwo"
+   ],
+   "ADDRESS": [
+    "7573 Harbor Lane, Columbus, OH 43215"
+   ],
+   "DOB": [
+    "05/21/1994"
+   ],
+   "EMAIL": [
+    "fatima.okonkwo@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P035",
+  "shape": "uk_p60",
+  "text": "P60 End of Year Certificate, tax year to 5 April 2025. Employee Ibrahim Lindqvist. National Insurance number ZB 87 33 53 B. Pay in this employment \u00a357861. See Form 1099-INT and Form 8812.",
+  "gold": [
+   {
+    "kind": "NAME",
+    "start": 64,
+    "end": 81,
+    "value": "Ibrahim Lindqvist"
+   },
+   {
+    "kind": "NINO",
+    "start": 109,
+    "end": 122,
+    "value": "ZB 87 33 53 B"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Ibrahim Lindqvist",
+    "Ibrahim",
+    "Lindqvist"
+   ],
+   "ADDRESS": [
+    "5569 Maple Court, Ann Arbor, MI 48104"
+   ],
+   "DOB": [
+    "03/05/1955"
+   ],
+   "EMAIL": [
+    "ibrahim.lindqvist@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P036",
+  "shape": "uk_letter",
+  "text": "Dear Grace Brooks, your Self Assessment UTR 21310 80790. Refund to IBAN GB31 WEST 5381 5335 8909 14. Batch 60-5658965X.",
+  "gold": [
+   {
+    "kind": "NAME",
+    "start": 5,
+    "end": 17,
+    "value": "Grace Brooks"
+   },
+   {
+    "kind": "UTR",
+    "start": 44,
+    "end": 55,
+    "value": "21310 80790"
+   },
+   {
+    "kind": "IBAN",
+    "start": 72,
+    "end": 99,
+    "value": "GB31 WEST 5381 5335 8909 14"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Grace Brooks",
+    "Grace",
+    "Brooks"
+   ],
+   "ADDRESS": [
+    "2901 Harbor Lane, Madison, WI 53703"
+   ],
+   "DOB": [
+    "07/07/1964"
+   ],
+   "EMAIL": [
+    "grace.brooks@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P037",
+  "shape": "portal",
+  "text": "Hi, this is Oliver Ferreira. My SSN is 452-49-6607 if you need it. Notice CP2000 dated 01/11/2025. Please send the refund to Union Federal, routing 011000015, account 988726870923. You can reach me at (880) 555-0141 or oliver.ferreira@example.com.",
+  "gold": [
+   {
+    "kind": "NAME",
+    "start": 12,
+    "end": 27,
+    "value": "Oliver Ferreira"
+   },
+   {
+    "kind": "SSN",
+    "start": 39,
+    "end": 50,
+    "value": "452-49-6607"
+   },
+   {
+    "kind": "ROUTING",
+    "start": 148,
+    "end": 157,
+    "value": "011000015"
+   },
+   {
+    "kind": "ACCOUNT",
+    "start": 167,
+    "end": 179,
+    "value": "988726870923"
+   },
+   {
+    "kind": "PHONE",
+    "start": 201,
+    "end": 215,
+    "value": "(880) 555-0141"
+   },
+   {
+    "kind": "EMAIL",
+    "start": 219,
+    "end": 246,
+    "value": "oliver.ferreira@example.com"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Oliver Ferreira",
+    "Oliver",
+    "Ferreira"
+   ],
+   "ADDRESS": [
+    "2160 Harbor Lane, Evanston, IL 60201"
+   ],
+   "DOB": [
+    "12/08/1963"
+   ],
+   "EMAIL": [
+    "oliver.ferreira@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P038",
+  "shape": "w2_ocr",
+  "text": "Form W-2 Wage and Tax Statement 2025\na Employee's SSN 449-79-9802\nb Employer identification number (EIN) 68-9890359\nc Brightwater Health System\ne Mei MacLeod\nf 350 Linden Place, Naperville, IL 60540\n1 Wages 90032.64 2 Federal income tax withheld 14027.00\nAmount $29,789.36.",
+  "gold": [
+   {
+    "kind": "SSN",
+    "start": 54,
+    "end": 65,
+    "value": "449-79-9802"
+   },
+   {
+    "kind": "EIN",
+    "start": 105,
+    "end": 115,
+    "value": "68-9890359"
+   },
+   {
+    "kind": "NAME",
+    "start": 146,
+    "end": 157,
+    "value": "Mei MacLeod"
+   },
+   {
+    "kind": "ADDRESS",
+    "start": 160,
+    "end": 198,
+    "value": "350 Linden Place, Naperville, IL 60540"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Mei MacLeod",
+    "Mei",
+    "MacLeod"
+   ],
+   "ADDRESS": [
+    "350 Linden Place, Naperville, IL 60540"
+   ],
+   "DOB": [
+    "04/21/1961"
+   ],
+   "EMAIL": [
+    "mei.macleod@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P039",
+  "shape": "1099_ocr",
+  "text": "Form 1099-INT 2025 PAYER'S TIN 51-9698043 RECIPIENT'S TIN 297-04-7804 RECIPIENT'S name Ibrahim Vasquez Account number (see instructions) 539954144429 1 Interest income 1125.83 Due 04/15/2026.",
+  "gold": [
+   {
+    "kind": "EIN",
+    "start": 31,
+    "end": 41,
+    "value": "51-9698043"
+   },
+   {
+    "kind": "SSN",
+    "start": 58,
+    "end": 69,
+    "value": "297-04-7804"
+   },
+   {
+    "kind": "NAME",
+    "start": 87,
+    "end": 102,
+    "value": "Ibrahim Vasquez"
+   },
+   {
+    "kind": "ACCOUNT",
+    "start": 137,
+    "end": 149,
+    "value": "539954144429"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Ibrahim Vasquez",
+    "Ibrahim",
+    "Vasquez"
+   ],
+   "ADDRESS": [
+    "701 Ridge Road, Columbus, OH 43215"
+   ],
+   "DOB": [
+    "04/09/1999"
+   ],
+   "EMAIL": [
+    "ibrahim.vasquez@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P040",
+  "shape": "dependants",
+  "text": "Dependants for Hannah Adeyemi:\n- Bethan Adeyemi, TIN 706-23-1298, born 08/16/2020\n- Rhys Adeyemi, TIN 495-40-1147, born 08/14/2021\nTAN MUMA12345B on the certificate.",
+  "gold": [
+   {
+    "kind": "NAME",
+    "start": 15,
+    "end": 29,
+    "value": "Hannah Adeyemi"
+   },
+   {
+    "kind": "NAME",
+    "start": 33,
+    "end": 47,
+    "value": "Bethan Adeyemi"
+   },
+   {
+    "kind": "SSN",
+    "start": 53,
+    "end": 64,
+    "value": "706-23-1298"
+   },
+   {
+    "kind": "DOB",
+    "start": 71,
+    "end": 81,
+    "value": "08/16/2020"
+   },
+   {
+    "kind": "NAME",
+    "start": 84,
+    "end": 96,
+    "value": "Rhys Adeyemi"
+   },
+   {
+    "kind": "SSN",
+    "start": 102,
+    "end": 113,
+    "value": "495-40-1147"
+   },
+   {
+    "kind": "DOB",
+    "start": 120,
+    "end": 130,
+    "value": "08/14/2021"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Hannah Adeyemi",
+    "Hannah",
+    "Adeyemi",
+    "Bethan Adeyemi",
+    "Rhys Adeyemi"
+   ],
+   "ADDRESS": [
+    "8271 Maple Court, Oak Park, IL 60302"
+   ],
+   "DOB": [
+    "05/09/1987",
+    "08/16/2020",
+    "08/14/2021"
+   ],
+   "EMAIL": [
+    "hannah.adeyemi@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P041",
+  "shape": "bank_letter",
+  "text": "Prairie Credit Union\nRohan Raman\n8934 Ridge Road, Ann Arbor, MI 48104\nRe: direct deposit verification. Routing number 271071321; checking account 208169152824. TAN MUMA12345B on the certificate. ZIP+4 on file 48104-3530.",
+  "gold": [
+   {
+    "kind": "NAME",
+    "start": 21,
+    "end": 32,
+    "value": "Rohan Raman"
+   },
+   {
+    "kind": "ADDRESS",
+    "start": 33,
+    "end": 69,
+    "value": "8934 Ridge Road, Ann Arbor, MI 48104"
+   },
+   {
+    "kind": "ROUTING",
+    "start": 118,
+    "end": 127,
+    "value": "271071321"
+   },
+   {
+    "kind": "ACCOUNT",
+    "start": 146,
+    "end": 158,
+    "value": "208169152824"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Rohan Raman",
+    "Rohan",
+    "Raman"
+   ],
+   "ADDRESS": [
+    "8934 Ridge Road, Ann Arbor, MI 48104"
+   ],
+   "DOB": [
+    "11/14/1987"
+   ],
+   "EMAIL": [
+    "rohan.raman@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P042",
+  "shape": "irs_notice",
+  "text": "Notice CP2000. Tax year 2024. Bethan Llewellyn, 3998 Orchard Drive, Columbus, OH 43215. Social security number: 605-16-8384. Contact number 800-829-0922. Ref AG-039.",
+  "gold": [
+   {
+    "kind": "NAME",
+    "start": 30,
+    "end": 46,
+    "value": "Bethan Llewellyn"
+   },
+   {
+    "kind": "ADDRESS",
+    "start": 48,
+    "end": 86,
+    "value": "3998 Orchard Drive, Columbus, OH 43215"
+   },
+   {
+    "kind": "SSN",
+    "start": 112,
+    "end": 123,
+    "value": "605-16-8384"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Bethan Llewellyn",
+    "Bethan",
+    "Llewellyn"
+   ],
+   "ADDRESS": [
+    "3998 Orchard Drive, Columbus, OH 43215"
+   ],
+   "DOB": [
+    "08/10/1991"
+   ],
+   "EMAIL": [
+    "bethan.llewellyn@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P043",
+  "shape": "portal_third_party",
+  "text": "Hi, it's Sofia again. My ex, Tomas MacLeod, claimed our daughter last year. His SSN was 799-50-4488 and he now lives at 3584 Larch Street, Oak Park, IL 60302. My date of birth is 09/02/1977. Batch 92-3106408X.",
+  "gold": [
+   {
+    "kind": "NAME",
+    "start": 9,
+    "end": 14,
+    "value": "Sofia"
+   },
+   {
+    "kind": "NAME",
+    "start": 29,
+    "end": 42,
+    "value": "Tomas MacLeod"
+   },
+   {
+    "kind": "SSN",
+    "start": 88,
+    "end": 99,
+    "value": "799-50-4488"
+   },
+   {
+    "kind": "ADDRESS",
+    "start": 120,
+    "end": 157,
+    "value": "3584 Larch Street, Oak Park, IL 60302"
+   },
+   {
+    "kind": "DOB",
+    "start": 179,
+    "end": 189,
+    "value": "09/02/1977"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Sofia Mehta",
+    "Sofia",
+    "Mehta"
+   ],
+   "ADDRESS": [
+    "4271 Ridge Road, Ann Arbor, MI 48104"
+   ],
+   "DOB": [
+    "09/02/1977"
+   ],
+   "EMAIL": [
+    "sofia.mehta@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P044",
+  "shape": "in_form16",
+  "text": "FORM NO. 16 Part A. PAN of the Employee IJMPO8620X. Name of the employee Rhys Okonkwo. TAN of the deductor MUMA12345B. Assessment year 2025-26. Order #216448828 shipped.",
+  "gold": [
+   {
+    "kind": "PAN",
+    "start": 40,
+    "end": 50,
+    "value": "IJMPO8620X"
+   },
+   {
+    "kind": "NAME",
+    "start": 73,
+    "end": 85,
+    "value": "Rhys Okonkwo"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Rhys Okonkwo",
+    "Rhys",
+    "Okonkwo"
+   ],
+   "ADDRESS": [
+    "9056 Harbor Lane, Naperville, IL 60540"
+   ],
+   "DOB": [
+    "02/21/1984"
+   ],
+   "EMAIL": [
+    "rhys.okonkwo@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P045",
+  "shape": "in_message",
+  "text": "Namaste, I am Priya Okonkwo. My Aadhaar is 8508 8850 8332 and PAN PKBPO2708U. Mobile (509) 555-0113. See Form 1099-INT and Form 8812.",
+  "gold": [
+   {
+    "kind": "NAME",
+    "start": 14,
+    "end": 27,
+    "value": "Priya Okonkwo"
+   },
+   {
+    "kind": "AADHAAR",
+    "start": 43,
+    "end": 57,
+    "value": "8508 8850 8332"
+   },
+   {
+    "kind": "PAN",
+    "start": 66,
+    "end": 76,
+    "value": "PKBPO2708U"
+   },
+   {
+    "kind": "PHONE",
+    "start": 85,
+    "end": 99,
+    "value": "(509) 555-0113"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Priya Okonkwo",
+    "Priya",
+    "Okonkwo"
+   ],
+   "ADDRESS": [
+    "3340 Larch Street, Naperville, IL 60540"
+   ],
+   "DOB": [
+    "09/10/1977"
+   ],
+   "EMAIL": [
+    "priya.okonkwo@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P046",
+  "shape": "in_gst_invoice",
+  "text": "TAX INVOICE. Supplier Grace Banerjee & Associates, GSTIN 09BYQFB9475C1ZM. Invoice INV-978. Taxable value Rs 36662. See Form 1099-INT and Form 8812.",
+  "gold": [
+   {
+    "kind": "NAME",
+    "start": 22,
+    "end": 36,
+    "value": "Grace Banerjee"
+   },
+   {
+    "kind": "GSTIN",
+    "start": 57,
+    "end": 72,
+    "value": "09BYQFB9475C1ZM"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Grace Banerjee",
+    "Grace",
+    "Banerjee"
+   ],
+   "ADDRESS": [
+    "8481 Larch Street, Columbus, OH 43215"
+   ],
+   "DOB": [
+    "01/05/1997"
+   ],
+   "EMAIL": [
+    "grace.banerjee@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P047",
+  "shape": "uk_p60",
+  "text": "P60 End of Year Certificate, tax year to 5 April 2025. Employee Grace Chen. National Insurance number ES 20 11 50 B. Pay in this employment \u00a377887. Call the IRS at 800-829-1040.",
+  "gold": [
+   {
+    "kind": "NAME",
+    "start": 64,
+    "end": 74,
+    "value": "Grace Chen"
+   },
+   {
+    "kind": "NINO",
+    "start": 102,
+    "end": 115,
+    "value": "ES 20 11 50 B"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Grace Chen",
+    "Grace",
+    "Chen"
+   ],
+   "ADDRESS": [
+    "2209 Maple Court, Oak Park, IL 60302"
+   ],
+   "DOB": [
+    "01/17/1985"
+   ],
+   "EMAIL": [
+    "grace.chen@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P048",
+  "shape": "uk_letter",
+  "text": "Dear Kavya Nair, your Self Assessment UTR 48580 76080. Refund to IBAN GB35 WEST 1068 1387 9712 22. Policy no. 446-64-7458-B.",
+  "gold": [
+   {
+    "kind": "NAME",
+    "start": 5,
+    "end": 15,
+    "value": "Kavya Nair"
+   },
+   {
+    "kind": "UTR",
+    "start": 42,
+    "end": 53,
+    "value": "48580 76080"
+   },
+   {
+    "kind": "IBAN",
+    "start": 70,
+    "end": 97,
+    "value": "GB35 WEST 1068 1387 9712 22"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Kavya Nair",
+    "Kavya",
+    "Nair"
+   ],
+   "ADDRESS": [
+    "4466 Linden Place, Oak Park, IL 60302"
+   ],
+   "DOB": [
+    "09/20/1969"
+   ],
+   "EMAIL": [
+    "kavya.nair@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P049",
+  "shape": "portal",
+  "text": "Hi, this is Aisha Moreno. My SSN is 434-41-2327 if you need it. Batch 92-2973557X. Please send the refund to Prairie Credit Union, routing 271071321, account 795079074537. You can reach me at (360) 555-0151 or aisha.moreno@example.com.",
+  "gold": [
+   {
+    "kind": "NAME",
+    "start": 12,
+    "end": 24,
+    "value": "Aisha Moreno"
+   },
+   {
+    "kind": "SSN",
+    "start": 36,
+    "end": 47,
+    "value": "434-41-2327"
+   },
+   {
+    "kind": "ROUTING",
+    "start": 139,
+    "end": 148,
+    "value": "271071321"
+   },
+   {
+    "kind": "ACCOUNT",
+    "start": 158,
+    "end": 170,
+    "value": "795079074537"
+   },
+   {
+    "kind": "PHONE",
+    "start": 192,
+    "end": 206,
+    "value": "(360) 555-0151"
+   },
+   {
+    "kind": "EMAIL",
+    "start": 210,
+    "end": 234,
+    "value": "aisha.moreno@example.com"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Aisha Moreno",
+    "Aisha",
+    "Moreno"
+   ],
+   "ADDRESS": [
+    "8099 Ridge Road, Naperville, IL 60540"
+   ],
+   "DOB": [
+    "07/12/1986"
+   ],
+   "EMAIL": [
+    "aisha.moreno@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P050",
+  "shape": "w2_ocr",
+  "text": "Form W-2 Wage and Tax Statement 2025\na Employee's SSN 547-42-7641\nb Employer identification number (EIN) 46-8567095\nc Northgate Logistics LLC\ne Mei Novak\nf 1949 Larch Street, Evanston, IL 60201\n1 Wages 120785.99 2 Federal income tax withheld 14022.00\nSee Form 1099-INT and Form 8812.",
+  "gold": [
+   {
+    "kind": "SSN",
+    "start": 54,
+    "end": 65,
+    "value": "547-42-7641"
+   },
+   {
+    "kind": "EIN",
+    "start": 105,
+    "end": 115,
+    "value": "46-8567095"
+   },
+   {
+    "kind": "NAME",
+    "start": 144,
+    "end": 153,
+    "value": "Mei Novak"
+   },
+   {
+    "kind": "ADDRESS",
+    "start": 156,
+    "end": 193,
+    "value": "1949 Larch Street, Evanston, IL 60201"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Mei Novak",
+    "Mei",
+    "Novak"
+   ],
+   "ADDRESS": [
+    "1949 Larch Street, Evanston, IL 60201"
+   ],
+   "DOB": [
+    "06/25/1974"
+   ],
+   "EMAIL": [
+    "mei.novak@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P051",
+  "shape": "1099_ocr",
+  "text": "Form 1099-INT 2025 PAYER'S TIN 55-1419270 RECIPIENT'S TIN 642-73-0472 RECIPIENT'S name Tomas Duarte Account number (see instructions) 801196655693 1 Interest income 1190.46 Ref AG-030.",
+  "gold": [
+   {
+    "kind": "EIN",
+    "start": 31,
+    "end": 41,
+    "value": "55-1419270"
+   },
+   {
+    "kind": "SSN",
+    "start": 58,
+    "end": 69,
+    "value": "642-73-0472"
+   },
+   {
+    "kind": "NAME",
+    "start": 87,
+    "end": 99,
+    "value": "Tomas Duarte"
+   },
+   {
+    "kind": "ACCOUNT",
+    "start": 134,
+    "end": 146,
+    "value": "801196655693"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Tomas Duarte",
+    "Tomas",
+    "Duarte"
+   ],
+   "ADDRESS": [
+    "1213 Ridge Road, Columbus, OH 43215"
+   ],
+   "DOB": [
+    "11/11/1977"
+   ],
+   "EMAIL": [
+    "tomas.duarte@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P052",
+  "shape": "dependants",
+  "text": "Dependants for Wesley Hartley:\n- Isla Hartley, TIN 612-74-5389, born 06/09/2008\n- Dana Hartley, TIN 051-26-3019, born 10/05/2012\n- Dana Hartley, TIN 315-03-2917, born 04/25/2017\nCall the IRS at 800-829-1040.",
+  "gold": [
+   {
+    "kind": "NAME",
+    "start": 15,
+    "end": 29,
+    "value": "Wesley Hartley"
+   },
+   {
+    "kind": "NAME",
+    "start": 33,
+    "end": 45,
+    "value": "Isla Hartley"
+   },
+   {
+    "kind": "SSN",
+    "start": 51,
+    "end": 62,
+    "value": "612-74-5389"
+   },
+   {
+    "kind": "DOB",
+    "start": 69,
+    "end": 79,
+    "value": "06/09/2008"
+   },
+   {
+    "kind": "NAME",
+    "start": 82,
+    "end": 94,
+    "value": "Dana Hartley"
+   },
+   {
+    "kind": "SSN",
+    "start": 100,
+    "end": 111,
+    "value": "051-26-3019"
+   },
+   {
+    "kind": "DOB",
+    "start": 118,
+    "end": 128,
+    "value": "10/05/2012"
+   },
+   {
+    "kind": "NAME",
+    "start": 131,
+    "end": 143,
+    "value": "Dana Hartley"
+   },
+   {
+    "kind": "SSN",
+    "start": 149,
+    "end": 160,
+    "value": "315-03-2917"
+   },
+   {
+    "kind": "DOB",
+    "start": 167,
+    "end": 177,
+    "value": "04/25/2017"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Wesley Hartley",
+    "Wesley",
+    "Hartley",
+    "Isla Hartley",
+    "Dana Hartley",
+    "Dana Hartley"
+   ],
+   "ADDRESS": [
+    "984 Larch Street, Naperville, IL 60540"
+   ],
+   "DOB": [
+    "11/24/1978",
+    "06/09/2008",
+    "10/05/2012",
+    "04/25/2017"
+   ],
+   "EMAIL": [
+    "wesley.hartley@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P053",
+  "shape": "bank_letter",
+  "text": "First Lakeshore Bank\nEleanor Whitfield\n8756 Ridge Road, Madison, WI 53703\nRe: direct deposit verification. Routing number 071000013; checking account 228066555243. Notice CP2000 dated 04/13/2025. ZIP+4 on file 53703-1140.",
+  "gold": [
+   {
+    "kind": "NAME",
+    "start": 21,
+    "end": 38,
+    "value": "Eleanor Whitfield"
+   },
+   {
+    "kind": "ADDRESS",
+    "start": 39,
+    "end": 73,
+    "value": "8756 Ridge Road, Madison, WI 53703"
+   },
+   {
+    "kind": "ROUTING",
+    "start": 122,
+    "end": 131,
+    "value": "071000013"
+   },
+   {
+    "kind": "ACCOUNT",
+    "start": 150,
+    "end": 162,
+    "value": "228066555243"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Eleanor Whitfield",
+    "Eleanor",
+    "Whitfield"
+   ],
+   "ADDRESS": [
+    "8756 Ridge Road, Madison, WI 53703"
+   ],
+   "DOB": [
+    "08/16/1965"
+   ],
+   "EMAIL": [
+    "eleanor.whitfield@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P054",
+  "shape": "irs_notice",
+  "text": "Notice CP2000. Tax year 2024. Vikram Fairbairn, 2115 Maple Court, Ann Arbor, MI 48104. Social security number: 150-53-1050. Contact number 800-829-0922. See Form 1099-INT and Form 8812.",
+  "gold": [
+   {
+    "kind": "NAME",
+    "start": 30,
+    "end": 46,
+    "value": "Vikram Fairbairn"
+   },
+   {
+    "kind": "ADDRESS",
+    "start": 48,
+    "end": 85,
+    "value": "2115 Maple Court, Ann Arbor, MI 48104"
+   },
+   {
+    "kind": "SSN",
+    "start": 111,
+    "end": 122,
+    "value": "150-53-1050"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Vikram Fairbairn",
+    "Vikram",
+    "Fairbairn"
+   ],
+   "ADDRESS": [
+    "2115 Maple Court, Ann Arbor, MI 48104"
+   ],
+   "DOB": [
+    "10/03/1997"
+   ],
+   "EMAIL": [
+    "vikram.fairbairn@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P055",
+  "shape": "portal_third_party",
+  "text": "Hi, it's Grace again. My ex, Vikram Adeyemi, claimed our daughter last year. His SSN was 207-37-5279 and he now lives at 7721 Maple Court, Columbus, OH 43215. My date of birth is 04/01/1987. Notice CP2000 dated 05/10/2025.",
+  "gold": [
+   {
+    "kind": "NAME",
+    "start": 9,
+    "end": 14,
+    "value": "Grace"
+   },
+   {
+    "kind": "NAME",
+    "start": 29,
+    "end": 43,
+    "value": "Vikram Adeyemi"
+   },
+   {
+    "kind": "SSN",
+    "start": 89,
+    "end": 100,
+    "value": "207-37-5279"
+   },
+   {
+    "kind": "ADDRESS",
+    "start": 121,
+    "end": 157,
+    "value": "7721 Maple Court, Columbus, OH 43215"
+   },
+   {
+    "kind": "DOB",
+    "start": 179,
+    "end": 189,
+    "value": "04/01/1987"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Grace Brooks",
+    "Grace",
+    "Brooks"
+   ],
+   "ADDRESS": [
+    "9071 Harbor Lane, Madison, WI 53703"
+   ],
+   "DOB": [
+    "04/01/1987"
+   ],
+   "EMAIL": [
+    "grace.brooks@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P056",
+  "shape": "in_form16",
+  "text": "FORM NO. 16 Part A. PAN of the Employee CKJPI4462R. Name of the employee Keisha Iyer. TAN of the deductor MUMA12345B. Assessment year 2025-26. Due 04/15/2026.",
+  "gold": [
+   {
+    "kind": "PAN",
+    "start": 40,
+    "end": 50,
+    "value": "CKJPI4462R"
+   },
+   {
+    "kind": "NAME",
+    "start": 73,
+    "end": 84,
+    "value": "Keisha Iyer"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Keisha Iyer",
+    "Keisha",
+    "Iyer"
+   ],
+   "ADDRESS": [
+    "8618 Linden Place, Columbus, OH 43215"
+   ],
+   "DOB": [
+    "06/17/1957"
+   ],
+   "EMAIL": [
+    "keisha.iyer@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P057",
+  "shape": "in_message",
+  "text": "Namaste, I am Marcus Ferreira. My Aadhaar is 4864 3211 8066 and PAN HOKPF7432N. Mobile (872) 555-0135. TAN MUMA12345B on the certificate.",
+  "gold": [
+   {
+    "kind": "NAME",
+    "start": 14,
+    "end": 29,
+    "value": "Marcus Ferreira"
+   },
+   {
+    "kind": "AADHAAR",
+    "start": 45,
+    "end": 59,
+    "value": "4864 3211 8066"
+   },
+   {
+    "kind": "PAN",
+    "start": 68,
+    "end": 78,
+    "value": "HOKPF7432N"
+   },
+   {
+    "kind": "PHONE",
+    "start": 87,
+    "end": 101,
+    "value": "(872) 555-0135"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Marcus Ferreira",
+    "Marcus",
+    "Ferreira"
+   ],
+   "ADDRESS": [
+    "3029 Orchard Drive, Columbus, OH 43215"
+   ],
+   "DOB": [
+    "10/23/1997"
+   ],
+   "EMAIL": [
+    "marcus.ferreira@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P058",
+  "shape": "in_gst_invoice",
+  "text": "TAX INVOICE. Supplier Callum Pryor & Associates, GSTIN 24RHEFP9751G1Z8. Invoice INV-593. Taxable value Rs 81333. Due 04/15/2026.",
+  "gold": [
+   {
+    "kind": "NAME",
+    "start": 22,
+    "end": 34,
+    "value": "Callum Pryor"
+   },
+   {
+    "kind": "GSTIN",
+    "start": 55,
+    "end": 70,
+    "value": "24RHEFP9751G1Z8"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Callum Pryor",
+    "Callum",
+    "Pryor"
+   ],
+   "ADDRESS": [
+    "2771 Harbor Lane, Evanston, IL 60201"
+   ],
+   "DOB": [
+    "05/07/1969"
+   ],
+   "EMAIL": [
+    "callum.pryor@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P059",
+  "shape": "uk_p60",
+  "text": "P60 End of Year Certificate, tax year to 5 April 2025. Employee Hannah Lindqvist. National Insurance number BM 65 50 79 C. Pay in this employment \u00a369612. See Form 1099-INT and Form 8812.",
+  "gold": [
+   {
+    "kind": "NAME",
+    "start": 64,
+    "end": 80,
+    "value": "Hannah Lindqvist"
+   },
+   {
+    "kind": "NINO",
+    "start": 108,
+    "end": 121,
+    "value": "BM 65 50 79 C"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Hannah Lindqvist",
+    "Hannah",
+    "Lindqvist"
+   ],
+   "ADDRESS": [
+    "5220 Larch Street, Oak Park, IL 60302"
+   ],
+   "DOB": [
+    "05/09/1991"
+   ],
+   "EMAIL": [
+    "hannah.lindqvist@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P060",
+  "shape": "uk_letter",
+  "text": "Dear Grace Ferreira, your Self Assessment UTR 33191 18825. Refund to IBAN GB77 WEST 7983 1374 4525 32. Due 04/15/2026.",
+  "gold": [
+   {
+    "kind": "NAME",
+    "start": 5,
+    "end": 19,
+    "value": "Grace Ferreira"
+   },
+   {
+    "kind": "UTR",
+    "start": 46,
+    "end": 57,
+    "value": "33191 18825"
+   },
+   {
+    "kind": "IBAN",
+    "start": 74,
+    "end": 101,
+    "value": "GB77 WEST 7983 1374 4525 32"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Grace Ferreira",
+    "Grace",
+    "Ferreira"
+   ],
+   "ADDRESS": [
+    "8533 Ridge Road, Evanston, IL 60201"
+   ],
+   "DOB": [
+    "02/17/1982"
+   ],
+   "EMAIL": [
+    "grace.ferreira@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P061",
+  "shape": "portal",
+  "text": "Hi, this is Dana Ferreira. My SSN is 108-89-6846 if you need it. Batch 13-1060695X. Please send the refund to Midwest Savings, routing 021000021, account 760411191041. You can reach me at (466) 555-0186 or dana.ferreira@example.com.",
+  "gold": [
+   {
+    "kind": "NAME",
+    "start": 12,
+    "end": 25,
+    "value": "Dana Ferreira"
+   },
+   {
+    "kind": "SSN",
+    "start": 37,
+    "end": 48,
+    "value": "108-89-6846"
+   },
+   {
+    "kind": "ROUTING",
+    "start": 135,
+    "end": 144,
+    "value": "021000021"
+   },
+   {
+    "kind": "ACCOUNT",
+    "start": 154,
+    "end": 166,
+    "value": "760411191041"
+   },
+   {
+    "kind": "PHONE",
+    "start": 188,
+    "end": 202,
+    "value": "(466) 555-0186"
+   },
+   {
+    "kind": "EMAIL",
+    "start": 206,
+    "end": 231,
+    "value": "dana.ferreira@example.com"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Dana Ferreira",
+    "Dana",
+    "Ferreira"
+   ],
+   "ADDRESS": [
+    "2667 Maple Court, Evanston, IL 60201"
+   ],
+   "DOB": [
+    "01/21/1984"
+   ],
+   "EMAIL": [
+    "dana.ferreira@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P062",
+  "shape": "w2_ocr",
+  "text": "Form W-2 Wage and Tax Statement 2025\na Employee's SSN 458-38-1504\nb Employer identification number (EIN) 83-6192756\nc Northgate Logistics LLC\ne Kavya Fairbairn\nf 2265 Larch Street, Columbus, OH 43215\n1 Wages 68128.37 2 Federal income tax withheld 11954.00\nSee Form 1099-INT and Form 8812.",
+  "gold": [
+   {
+    "kind": "SSN",
+    "start": 54,
+    "end": 65,
+    "value": "458-38-1504"
+   },
+   {
+    "kind": "EIN",
+    "start": 105,
+    "end": 115,
+    "value": "83-6192756"
+   },
+   {
+    "kind": "NAME",
+    "start": 144,
+    "end": 159,
+    "value": "Kavya Fairbairn"
+   },
+   {
+    "kind": "ADDRESS",
+    "start": 162,
+    "end": 199,
+    "value": "2265 Larch Street, Columbus, OH 43215"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Kavya Fairbairn",
+    "Kavya",
+    "Fairbairn"
+   ],
+   "ADDRESS": [
+    "2265 Larch Street, Columbus, OH 43215"
+   ],
+   "DOB": [
+    "09/10/1958"
+   ],
+   "EMAIL": [
+    "kavya.fairbairn@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P063",
+  "shape": "1099_ocr",
+  "text": "Form 1099-INT 2025 PAYER'S TIN 53-5563732 RECIPIENT'S TIN 047-82-5185 RECIPIENT'S name Eleanor Rahman Account number (see instructions) 409859147922 1 Interest income 1008.44 TAN MUMA12345B on the certificate.",
+  "gold": [
+   {
+    "kind": "EIN",
+    "start": 31,
+    "end": 41,
+    "value": "53-5563732"
+   },
+   {
+    "kind": "SSN",
+    "start": 58,
+    "end": 69,
+    "value": "047-82-5185"
+   },
+   {
+    "kind": "NAME",
+    "start": 87,
+    "end": 101,
+    "value": "Eleanor Rahman"
+   },
+   {
+    "kind": "ACCOUNT",
+    "start": 136,
+    "end": 148,
+    "value": "409859147922"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Eleanor Rahman",
+    "Eleanor",
+    "Rahman"
+   ],
+   "ADDRESS": [
+    "6095 Maple Court, Evanston, IL 60201"
+   ],
+   "DOB": [
+    "05/22/1969"
+   ],
+   "EMAIL": [
+    "eleanor.rahman@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P064",
+  "shape": "dependants",
+  "text": "Dependants for Caleb Ashworth:\n- Oliver Ashworth, TIN 707-35-0973, born 09/14/2021\nSee Form 1099-INT and Form 8812.",
+  "gold": [
+   {
+    "kind": "NAME",
+    "start": 15,
+    "end": 29,
+    "value": "Caleb Ashworth"
+   },
+   {
+    "kind": "NAME",
+    "start": 33,
+    "end": 48,
+    "value": "Oliver Ashworth"
+   },
+   {
+    "kind": "SSN",
+    "start": 54,
+    "end": 65,
+    "value": "707-35-0973"
+   },
+   {
+    "kind": "DOB",
+    "start": 72,
+    "end": 82,
+    "value": "09/14/2021"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Caleb Ashworth",
+    "Caleb",
+    "Ashworth",
+    "Oliver Ashworth"
+   ],
+   "ADDRESS": [
+    "5010 Linden Place, Evanston, IL 60201"
+   ],
+   "DOB": [
+    "09/04/1989",
+    "09/14/2021"
+   ],
+   "EMAIL": [
+    "caleb.ashworth@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P065",
+  "shape": "bank_letter",
+  "text": "Prairie Credit Union\nIbrahim Vasquez\n308 Kenwood Avenue, Columbus, OH 43215\nRe: direct deposit verification. Routing number 271071321; checking account 894901577601. Invoice INV-2025-5096. ZIP+4 on file 43215-7092.",
+  "gold": [
+   {
+    "kind": "NAME",
+    "start": 21,
+    "end": 36,
+    "value": "Ibrahim Vasquez"
+   },
+   {
+    "kind": "ADDRESS",
+    "start": 37,
+    "end": 75,
+    "value": "308 Kenwood Avenue, Columbus, OH 43215"
+   },
+   {
+    "kind": "ROUTING",
+    "start": 124,
+    "end": 133,
+    "value": "271071321"
+   },
+   {
+    "kind": "ACCOUNT",
+    "start": 152,
+    "end": 164,
+    "value": "894901577601"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Ibrahim Vasquez",
+    "Ibrahim",
+    "Vasquez"
+   ],
+   "ADDRESS": [
+    "308 Kenwood Avenue, Columbus, OH 43215"
+   ],
+   "DOB": [
+    "05/14/1991"
+   ],
+   "EMAIL": [
+    "ibrahim.vasquez@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P066",
+  "shape": "irs_notice",
+  "text": "Notice CP2000. Tax year 2024. Ananya Novak, 2149 Maple Court, Columbus, OH 43215. Social security number: 538-11-0591. Contact number 800-829-0922. Invoice INV-2025-9452.",
+  "gold": [
+   {
+    "kind": "NAME",
+    "start": 30,
+    "end": 42,
+    "value": "Ananya Novak"
+   },
+   {
+    "kind": "ADDRESS",
+    "start": 44,
+    "end": 80,
+    "value": "2149 Maple Court, Columbus, OH 43215"
+   },
+   {
+    "kind": "SSN",
+    "start": 106,
+    "end": 117,
+    "value": "538-11-0591"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Ananya Novak",
+    "Ananya",
+    "Novak"
+   ],
+   "ADDRESS": [
+    "2149 Maple Court, Columbus, OH 43215"
+   ],
+   "DOB": [
+    "04/13/1955"
+   ],
+   "EMAIL": [
+    "ananya.novak@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P067",
+  "shape": "portal_third_party",
+  "text": "Hi, it's Sofia again. My ex, Kavya Kowalski, claimed our daughter last year. His SSN was 243-05-4480 and he now lives at 1769 Harbor Lane, Oak Park, IL 60302. My date of birth is 11/09/1973. Policy no. 433-32-8829-B.",
+  "gold": [
+   {
+    "kind": "NAME",
+    "start": 9,
+    "end": 14,
+    "value": "Sofia"
+   },
+   {
+    "kind": "NAME",
+    "start": 29,
+    "end": 43,
+    "value": "Kavya Kowalski"
+   },
+   {
+    "kind": "SSN",
+    "start": 89,
+    "end": 100,
+    "value": "243-05-4480"
+   },
+   {
+    "kind": "ADDRESS",
+    "start": 121,
+    "end": 157,
+    "value": "1769 Harbor Lane, Oak Park, IL 60302"
+   },
+   {
+    "kind": "DOB",
+    "start": 179,
+    "end": 189,
+    "value": "11/09/1973"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Sofia Mehta",
+    "Sofia",
+    "Mehta"
+   ],
+   "ADDRESS": [
+    "4758 Cedar Way, Naperville, IL 60540"
+   ],
+   "DOB": [
+    "11/09/1973"
+   ],
+   "EMAIL": [
+    "sofia.mehta@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P068",
+  "shape": "in_form16",
+  "text": "FORM NO. 16 Part A. PAN of the Employee FENPK3483A. Name of the employee Callum Kulkarni. TAN of the deductor MUMA12345B. Assessment year 2025-26. Notice CP2000 dated 05/11/2025.",
+  "gold": [
+   {
+    "kind": "PAN",
+    "start": 40,
+    "end": 50,
+    "value": "FENPK3483A"
+   },
+   {
+    "kind": "NAME",
+    "start": 73,
+    "end": 88,
+    "value": "Callum Kulkarni"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Callum Kulkarni",
+    "Callum",
+    "Kulkarni"
+   ],
+   "ADDRESS": [
+    "4424 Maple Court, Evanston, IL 60201"
+   ],
+   "DOB": [
+    "07/12/1957"
+   ],
+   "EMAIL": [
+    "callum.kulkarni@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P069",
+  "shape": "in_message",
+  "text": "Namaste, I am Dana Lindqvist. My Aadhaar is 9208 0972 8196 and PAN TKZPL2738O. Mobile (701) 555-0192. See Form 1099-INT and Form 8812.",
+  "gold": [
+   {
+    "kind": "NAME",
+    "start": 14,
+    "end": 28,
+    "value": "Dana Lindqvist"
+   },
+   {
+    "kind": "AADHAAR",
+    "start": 44,
+    "end": 58,
+    "value": "9208 0972 8196"
+   },
+   {
+    "kind": "PAN",
+    "start": 67,
+    "end": 77,
+    "value": "TKZPL2738O"
+   },
+   {
+    "kind": "PHONE",
+    "start": 86,
+    "end": 100,
+    "value": "(701) 555-0192"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Dana Lindqvist",
+    "Dana",
+    "Lindqvist"
+   ],
+   "ADDRESS": [
+    "7717 Linden Place, Madison, WI 53703"
+   ],
+   "DOB": [
+    "11/23/1966"
+   ],
+   "EMAIL": [
+    "dana.lindqvist@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P070",
+  "shape": "in_gst_invoice",
+  "text": "TAX INVOICE. Supplier Aisha Novak & Associates, GSTIN 27XOJFN1873J1ZG. Invoice INV-832. Taxable value Rs 43934. Invoice INV-2025-7406.",
+  "gold": [
+   {
+    "kind": "NAME",
+    "start": 22,
+    "end": 33,
+    "value": "Aisha Novak"
+   },
+   {
+    "kind": "GSTIN",
+    "start": 54,
+    "end": 69,
+    "value": "27XOJFN1873J1ZG"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Aisha Novak",
+    "Aisha",
+    "Novak"
+   ],
+   "ADDRESS": [
+    "1219 Larch Street, Ann Arbor, MI 48104"
+   ],
+   "DOB": [
+    "04/06/1973"
+   ],
+   "EMAIL": [
+    "aisha.novak@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P071",
+  "shape": "uk_p60",
+  "text": "P60 End of Year Certificate, tax year to 5 April 2025. Employee Vikram Lindqvist. National Insurance number RX 33 51 14 B. Pay in this employment \u00a369987. Order #129046538 shipped.",
+  "gold": [
+   {
+    "kind": "NAME",
+    "start": 64,
+    "end": 80,
+    "value": "Vikram Lindqvist"
+   },
+   {
+    "kind": "NINO",
+    "start": 108,
+    "end": 121,
+    "value": "RX 33 51 14 B"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Vikram Lindqvist",
+    "Vikram",
+    "Lindqvist"
+   ],
+   "ADDRESS": [
+    "4980 Cedar Way, Naperville, IL 60540"
+   ],
+   "DOB": [
+    "01/17/1991"
+   ],
+   "EMAIL": [
+    "vikram.lindqvist@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P072",
+  "shape": "uk_letter",
+  "text": "Dear Aisha Iyer, your Self Assessment UTR 73405 82938. Refund to IBAN GB27 WEST 2463 2687 8234 85. Amount $25,256.87.",
+  "gold": [
+   {
+    "kind": "NAME",
+    "start": 5,
+    "end": 15,
+    "value": "Aisha Iyer"
+   },
+   {
+    "kind": "UTR",
+    "start": 42,
+    "end": 53,
+    "value": "73405 82938"
+   },
+   {
+    "kind": "IBAN",
+    "start": 70,
+    "end": 97,
+    "value": "GB27 WEST 2463 2687 8234 85"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Aisha Iyer",
+    "Aisha",
+    "Iyer"
+   ],
+   "ADDRESS": [
+    "2469 Cedar Way, Naperville, IL 60540"
+   ],
+   "DOB": [
+    "04/18/1986"
+   ],
+   "EMAIL": [
+    "aisha.iyer@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P073",
+  "shape": "portal",
+  "text": "Hi, this is Sofia Okonkwo. My SSN is 164-63-4396 if you need it. Due 04/15/2026. Please send the refund to Union Federal, routing 011000015, account 800258279762. You can reach me at (864) 555-0195 or sofia.okonkwo@example.com.",
+  "gold": [
+   {
+    "kind": "NAME",
+    "start": 12,
+    "end": 25,
+    "value": "Sofia Okonkwo"
+   },
+   {
+    "kind": "SSN",
+    "start": 37,
+    "end": 48,
+    "value": "164-63-4396"
+   },
+   {
+    "kind": "ROUTING",
+    "start": 130,
+    "end": 139,
+    "value": "011000015"
+   },
+   {
+    "kind": "ACCOUNT",
+    "start": 149,
+    "end": 161,
+    "value": "800258279762"
+   },
+   {
+    "kind": "PHONE",
+    "start": 183,
+    "end": 197,
+    "value": "(864) 555-0195"
+   },
+   {
+    "kind": "EMAIL",
+    "start": 201,
+    "end": 226,
+    "value": "sofia.okonkwo@example.com"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Sofia Okonkwo",
+    "Sofia",
+    "Okonkwo"
+   ],
+   "ADDRESS": [
+    "7873 Ridge Road, Oak Park, IL 60302"
+   ],
+   "DOB": [
+    "05/13/2002"
+   ],
+   "EMAIL": [
+    "sofia.okonkwo@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P074",
+  "shape": "w2_ocr",
+  "text": "Form W-2 Wage and Tax Statement 2025\na Employee's SSN 831-28-3874\nb Employer identification number (EIN) 57-5980069\nc Northgate Logistics LLC\ne Isla Whitfield\nf 8937 Harbor Lane, Oak Park, IL 60302\n1 Wages 111894.26 2 Federal income tax withheld 13491.00\nOrder #419361644 shipped.",
+  "gold": [
+   {
+    "kind": "SSN",
+    "start": 54,
+    "end": 65,
+    "value": "831-28-3874"
+   },
+   {
+    "kind": "EIN",
+    "start": 105,
+    "end": 115,
+    "value": "57-5980069"
+   },
+   {
+    "kind": "NAME",
+    "start": 144,
+    "end": 158,
+    "value": "Isla Whitfield"
+   },
+   {
+    "kind": "ADDRESS",
+    "start": 161,
+    "end": 197,
+    "value": "8937 Harbor Lane, Oak Park, IL 60302"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Isla Whitfield",
+    "Isla",
+    "Whitfield"
+   ],
+   "ADDRESS": [
+    "8937 Harbor Lane, Oak Park, IL 60302"
+   ],
+   "DOB": [
+    "04/28/1973"
+   ],
+   "EMAIL": [
+    "isla.whitfield@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P075",
+  "shape": "1099_ocr",
+  "text": "Form 1099-INT 2025 PAYER'S TIN 58-8362665 RECIPIENT'S TIN 223-30-0139 RECIPIENT'S name Fatima Mehta Account number (see instructions) 616188771818 1 Interest income 852.31 Due 04/15/2026.",
+  "gold": [
+   {
+    "kind": "EIN",
+    "start": 31,
+    "end": 41,
+    "value": "58-8362665"
+   },
+   {
+    "kind": "SSN",
+    "start": 58,
+    "end": 69,
+    "value": "223-30-0139"
+   },
+   {
+    "kind": "NAME",
+    "start": 87,
+    "end": 99,
+    "value": "Fatima Mehta"
+   },
+   {
+    "kind": "ACCOUNT",
+    "start": 134,
+    "end": 146,
+    "value": "616188771818"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Fatima Mehta",
+    "Fatima",
+    "Mehta"
+   ],
+   "ADDRESS": [
+    "5201 Harbor Lane, Columbus, OH 43215"
+   ],
+   "DOB": [
+    "03/20/1970"
+   ],
+   "EMAIL": [
+    "fatima.mehta@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P076",
+  "shape": "dependants",
+  "text": "Dependants for Siddharth Moreno:\n- Grace Moreno, TIN 121-55-3825, born 04/14/2014\nAmount $14,626.59.",
+  "gold": [
+   {
+    "kind": "NAME",
+    "start": 15,
+    "end": 31,
+    "value": "Siddharth Moreno"
+   },
+   {
+    "kind": "NAME",
+    "start": 35,
+    "end": 47,
+    "value": "Grace Moreno"
+   },
+   {
+    "kind": "SSN",
+    "start": 53,
+    "end": 64,
+    "value": "121-55-3825"
+   },
+   {
+    "kind": "DOB",
+    "start": 71,
+    "end": 81,
+    "value": "04/14/2014"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Siddharth Moreno",
+    "Siddharth",
+    "Moreno",
+    "Grace Moreno"
+   ],
+   "ADDRESS": [
+    "7306 Linden Place, Oak Park, IL 60302"
+   ],
+   "DOB": [
+    "07/25/1984",
+    "04/14/2014"
+   ],
+   "EMAIL": [
+    "siddharth.moreno@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P077",
+  "shape": "bank_letter",
+  "text": "First Lakeshore Bank\nSiddharth Whitfield\n432 Ridge Road, Ann Arbor, MI 48104\nRe: direct deposit verification. Routing number 071000013; checking account 560533616838. Notice CP2000 dated 02/10/2025. ZIP+4 on file 48104-1764.",
+  "gold": [
+   {
+    "kind": "NAME",
+    "start": 21,
+    "end": 40,
+    "value": "Siddharth Whitfield"
+   },
+   {
+    "kind": "ADDRESS",
+    "start": 41,
+    "end": 76,
+    "value": "432 Ridge Road, Ann Arbor, MI 48104"
+   },
+   {
+    "kind": "ROUTING",
+    "start": 125,
+    "end": 134,
+    "value": "071000013"
+   },
+   {
+    "kind": "ACCOUNT",
+    "start": 153,
+    "end": 165,
+    "value": "560533616838"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Siddharth Whitfield",
+    "Siddharth",
+    "Whitfield"
+   ],
+   "ADDRESS": [
+    "432 Ridge Road, Ann Arbor, MI 48104"
+   ],
+   "DOB": [
+    "07/27/1966"
+   ],
+   "EMAIL": [
+    "siddharth.whitfield@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P078",
+  "shape": "irs_notice",
+  "text": "Notice CP2000. Tax year 2024. Hannah Vasquez, 1568 Larch Street, Oak Park, IL 60302. Social security number: 078-31-9709. Contact number 800-829-0922. TAN MUMA12345B on the certificate.",
+  "gold": [
+   {
+    "kind": "NAME",
+    "start": 30,
+    "end": 44,
+    "value": "Hannah Vasquez"
+   },
+   {
+    "kind": "ADDRESS",
+    "start": 46,
+    "end": 83,
+    "value": "1568 Larch Street, Oak Park, IL 60302"
+   },
+   {
+    "kind": "SSN",
+    "start": 109,
+    "end": 120,
+    "value": "078-31-9709"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Hannah Vasquez",
+    "Hannah",
+    "Vasquez"
+   ],
+   "ADDRESS": [
+    "1568 Larch Street, Oak Park, IL 60302"
+   ],
+   "DOB": [
+    "07/15/1956"
+   ],
+   "EMAIL": [
+    "hannah.vasquez@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P079",
+  "shape": "portal_third_party",
+  "text": "Hi, it's Kavya again. My ex, Bethan Whitfield, claimed our daughter last year. His SSN was 493-83-4050 and he now lives at 5645 Maple Court, Naperville, IL 60540. My date of birth is 08/05/1995. Call the IRS at 800-829-1040.",
+  "gold": [
+   {
+    "kind": "NAME",
+    "start": 9,
+    "end": 14,
+    "value": "Kavya"
+   },
+   {
+    "kind": "NAME",
+    "start": 29,
+    "end": 45,
+    "value": "Bethan Whitfield"
+   },
+   {
+    "kind": "SSN",
+    "start": 91,
+    "end": 102,
+    "value": "493-83-4050"
+   },
+   {
+    "kind": "ADDRESS",
+    "start": 123,
+    "end": 161,
+    "value": "5645 Maple Court, Naperville, IL 60540"
+   },
+   {
+    "kind": "DOB",
+    "start": 183,
+    "end": 193,
+    "value": "08/05/1995"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Kavya Kulkarni",
+    "Kavya",
+    "Kulkarni"
+   ],
+   "ADDRESS": [
+    "4029 Cedar Way, Columbus, OH 43215"
+   ],
+   "DOB": [
+    "08/05/1995"
+   ],
+   "EMAIL": [
+    "kavya.kulkarni@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P080",
+  "shape": "in_form16",
+  "text": "FORM NO. 16 Part A. PAN of the Employee MSDPL4320Q. Name of the employee Priya Lindqvist. TAN of the deductor MUMA12345B. Assessment year 2025-26. Policy no. 484-73-8033-B.",
+  "gold": [
+   {
+    "kind": "PAN",
+    "start": 40,
+    "end": 50,
+    "value": "MSDPL4320Q"
+   },
+   {
+    "kind": "NAME",
+    "start": 73,
+    "end": 88,
+    "value": "Priya Lindqvist"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Priya Lindqvist",
+    "Priya",
+    "Lindqvist"
+   ],
+   "ADDRESS": [
+    "8017 Cedar Way, Oak Park, IL 60302"
+   ],
+   "DOB": [
+    "06/23/1969"
+   ],
+   "EMAIL": [
+    "priya.lindqvist@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P081",
+  "shape": "in_message",
+  "text": "Namaste, I am Wesley Siddiqui. My Aadhaar is 8601 8768 6026 and PAN VSTPS7314K. Mobile (506) 555-0148. Order #806392345 shipped.",
+  "gold": [
+   {
+    "kind": "NAME",
+    "start": 14,
+    "end": 29,
+    "value": "Wesley Siddiqui"
+   },
+   {
+    "kind": "AADHAAR",
+    "start": 45,
+    "end": 59,
+    "value": "8601 8768 6026"
+   },
+   {
+    "kind": "PAN",
+    "start": 68,
+    "end": 78,
+    "value": "VSTPS7314K"
+   },
+   {
+    "kind": "PHONE",
+    "start": 87,
+    "end": 101,
+    "value": "(506) 555-0148"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Wesley Siddiqui",
+    "Wesley",
+    "Siddiqui"
+   ],
+   "ADDRESS": [
+    "7128 Harbor Lane, Ann Arbor, MI 48104"
+   ],
+   "DOB": [
+    "10/06/1987"
+   ],
+   "EMAIL": [
+    "wesley.siddiqui@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P082",
+  "shape": "in_gst_invoice",
+  "text": "TAX INVOICE. Supplier Siddharth Hartley & Associates, GSTIN 29HEWFH0036E1ZW. Invoice INV-279. Taxable value Rs 49508. Policy no. 490-88-9877-B.",
+  "gold": [
+   {
+    "kind": "NAME",
+    "start": 22,
+    "end": 39,
+    "value": "Siddharth Hartley"
+   },
+   {
+    "kind": "GSTIN",
+    "start": 60,
+    "end": 75,
+    "value": "29HEWFH0036E1ZW"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Siddharth Hartley",
+    "Siddharth",
+    "Hartley"
+   ],
+   "ADDRESS": [
+    "9822 Ridge Road, Naperville, IL 60540"
+   ],
+   "DOB": [
+    "11/03/1965"
+   ],
+   "EMAIL": [
+    "siddharth.hartley@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P083",
+  "shape": "uk_p60",
+  "text": "P60 End of Year Certificate, tax year to 5 April 2025. Employee Keisha Haddad. National Insurance number GZ 67 20 34 D. Pay in this employment \u00a363639. TAN MUMA12345B on the certificate.",
+  "gold": [
+   {
+    "kind": "NAME",
+    "start": 64,
+    "end": 77,
+    "value": "Keisha Haddad"
+   },
+   {
+    "kind": "NINO",
+    "start": 105,
+    "end": 118,
+    "value": "GZ 67 20 34 D"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Keisha Haddad",
+    "Keisha",
+    "Haddad"
+   ],
+   "ADDRESS": [
+    "280 Harbor Lane, Naperville, IL 60540"
+   ],
+   "DOB": [
+    "05/06/1974"
+   ],
+   "EMAIL": [
+    "keisha.haddad@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P084",
+  "shape": "uk_letter",
+  "text": "Dear Rohan Fairbairn, your Self Assessment UTR 09101 91858. Refund to IBAN GB34 WEST 5493 1399 0418 20. Invoice INV-2025-4060.",
+  "gold": [
+   {
+    "kind": "NAME",
+    "start": 5,
+    "end": 20,
+    "value": "Rohan Fairbairn"
+   },
+   {
+    "kind": "UTR",
+    "start": 47,
+    "end": 58,
+    "value": "09101 91858"
+   },
+   {
+    "kind": "IBAN",
+    "start": 75,
+    "end": 102,
+    "value": "GB34 WEST 5493 1399 0418 20"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Rohan Fairbairn",
+    "Rohan",
+    "Fairbairn"
+   ],
+   "ADDRESS": [
+    "6714 Maple Court, Ann Arbor, MI 48104"
+   ],
+   "DOB": [
+    "06/01/1962"
+   ],
+   "EMAIL": [
+    "rohan.fairbairn@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P085",
+  "shape": "portal",
+  "text": "Hi, this is Wesley Moreno. My SSN is 825-56-8360 if you need it. Policy no. 430-32-1133-B. Please send the refund to First Lakeshore Bank, routing 071000013, account 23898005569. You can reach me at (638) 555-0139 or wesley.moreno@example.com.",
+  "gold": [
+   {
+    "kind": "NAME",
+    "start": 12,
+    "end": 25,
+    "value": "Wesley Moreno"
+   },
+   {
+    "kind": "SSN",
+    "start": 37,
+    "end": 48,
+    "value": "825-56-8360"
+   },
+   {
+    "kind": "ROUTING",
+    "start": 147,
+    "end": 156,
+    "value": "071000013"
+   },
+   {
+    "kind": "ACCOUNT",
+    "start": 166,
+    "end": 177,
+    "value": "23898005569"
+   },
+   {
+    "kind": "PHONE",
+    "start": 199,
+    "end": 213,
+    "value": "(638) 555-0139"
+   },
+   {
+    "kind": "EMAIL",
+    "start": 217,
+    "end": 242,
+    "value": "wesley.moreno@example.com"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Wesley Moreno",
+    "Wesley",
+    "Moreno"
+   ],
+   "ADDRESS": [
+    "2896 Linden Place, Madison, WI 53703"
+   ],
+   "DOB": [
+    "01/11/1992"
+   ],
+   "EMAIL": [
+    "wesley.moreno@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P086",
+  "shape": "w2_ocr",
+  "text": "Form W-2 Wage and Tax Statement 2025\na Employee's SSN 674-61-7809\nb Employer identification number (EIN) 88-9745444\nc Northgate Logistics LLC\ne Dana Rahman\nf 4676 Larch Street, Madison, WI 53703\n1 Wages 84193.67 2 Federal income tax withheld 17823.00\nAmount $56,465.52.",
+  "gold": [
+   {
+    "kind": "SSN",
+    "start": 54,
+    "end": 65,
+    "value": "674-61-7809"
+   },
+   {
+    "kind": "EIN",
+    "start": 105,
+    "end": 115,
+    "value": "88-9745444"
+   },
+   {
+    "kind": "NAME",
+    "start": 144,
+    "end": 155,
+    "value": "Dana Rahman"
+   },
+   {
+    "kind": "ADDRESS",
+    "start": 158,
+    "end": 194,
+    "value": "4676 Larch Street, Madison, WI 53703"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Dana Rahman",
+    "Dana",
+    "Rahman"
+   ],
+   "ADDRESS": [
+    "4676 Larch Street, Madison, WI 53703"
+   ],
+   "DOB": [
+    "09/28/1996"
+   ],
+   "EMAIL": [
+    "dana.rahman@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P087",
+  "shape": "1099_ocr",
+  "text": "Form 1099-INT 2025 PAYER'S TIN 47-9966675 RECIPIENT'S TIN 633-18-3894 RECIPIENT'S name Keisha Ferreira Account number (see instructions) 810758548943 1 Interest income 858.54 See Form 1099-INT and Form 8812.",
+  "gold": [
+   {
+    "kind": "EIN",
+    "start": 31,
+    "end": 41,
+    "value": "47-9966675"
+   },
+   {
+    "kind": "SSN",
+    "start": 58,
+    "end": 69,
+    "value": "633-18-3894"
+   },
+   {
+    "kind": "NAME",
+    "start": 87,
+    "end": 102,
+    "value": "Keisha Ferreira"
+   },
+   {
+    "kind": "ACCOUNT",
+    "start": 137,
+    "end": 149,
+    "value": "810758548943"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Keisha Ferreira",
+    "Keisha",
+    "Ferreira"
+   ],
+   "ADDRESS": [
+    "680 Ridge Road, Madison, WI 53703"
+   ],
+   "DOB": [
+    "02/26/1997"
+   ],
+   "EMAIL": [
+    "keisha.ferreira@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P088",
+  "shape": "dependants",
+  "text": "Dependants for Rohan Chen:\n- Elena Chen, TIN 698-44-7443, born 11/10/2020\n- Vikram Chen, TIN 329-66-3914, born 11/07/2022\n- Ananya Chen, TIN 244-71-8405, born 12/12/2023\nInvoice INV-2025-9126.",
+  "gold": [
+   {
+    "kind": "NAME",
+    "start": 15,
+    "end": 25,
+    "value": "Rohan Chen"
+   },
+   {
+    "kind": "NAME",
+    "start": 29,
+    "end": 39,
+    "value": "Elena Chen"
+   },
+   {
+    "kind": "SSN",
+    "start": 45,
+    "end": 56,
+    "value": "698-44-7443"
+   },
+   {
+    "kind": "DOB",
+    "start": 63,
+    "end": 73,
+    "value": "11/10/2020"
+   },
+   {
+    "kind": "NAME",
+    "start": 76,
+    "end": 87,
+    "value": "Vikram Chen"
+   },
+   {
+    "kind": "SSN",
+    "start": 93,
+    "end": 104,
+    "value": "329-66-3914"
+   },
+   {
+    "kind": "DOB",
+    "start": 111,
+    "end": 121,
+    "value": "11/07/2022"
+   },
+   {
+    "kind": "NAME",
+    "start": 124,
+    "end": 135,
+    "value": "Ananya Chen"
+   },
+   {
+    "kind": "SSN",
+    "start": 141,
+    "end": 152,
+    "value": "244-71-8405"
+   },
+   {
+    "kind": "DOB",
+    "start": 159,
+    "end": 169,
+    "value": "12/12/2023"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Rohan Chen",
+    "Rohan",
+    "Chen",
+    "Elena Chen",
+    "Vikram Chen",
+    "Ananya Chen"
+   ],
+   "ADDRESS": [
+    "6215 Cedar Way, Ann Arbor, MI 48104"
+   ],
+   "DOB": [
+    "10/12/2001",
+    "11/10/2020",
+    "11/07/2022",
+    "12/12/2023"
+   ],
+   "EMAIL": [
+    "rohan.chen@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P089",
+  "shape": "bank_letter",
+  "text": "Prairie Credit Union\nAisha Deshpande\n7278 Harbor Lane, Columbus, OH 43215\nRe: direct deposit verification. Routing number 271071321; checking account 186980038798. Call the IRS at 800-829-1040. ZIP+4 on file 43215-8565.",
+  "gold": [
+   {
+    "kind": "NAME",
+    "start": 21,
+    "end": 36,
+    "value": "Aisha Deshpande"
+   },
+   {
+    "kind": "ADDRESS",
+    "start": 37,
+    "end": 73,
+    "value": "7278 Harbor Lane, Columbus, OH 43215"
+   },
+   {
+    "kind": "ROUTING",
+    "start": 122,
+    "end": 131,
+    "value": "271071321"
+   },
+   {
+    "kind": "ACCOUNT",
+    "start": 150,
+    "end": 162,
+    "value": "186980038798"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Aisha Deshpande",
+    "Aisha",
+    "Deshpande"
+   ],
+   "ADDRESS": [
+    "7278 Harbor Lane, Columbus, OH 43215"
+   ],
+   "DOB": [
+    "09/07/1990"
+   ],
+   "EMAIL": [
+    "aisha.deshpande@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P090",
+  "shape": "irs_notice",
+  "text": "Notice CP2000. Tax year 2024. Ananya Ferreira, 1375 Maple Court, Oak Park, IL 60302. Social security number: 366-80-5161. Contact number 800-829-0922. Amount $74,106.00.",
+  "gold": [
+   {
+    "kind": "NAME",
+    "start": 30,
+    "end": 45,
+    "value": "Ananya Ferreira"
+   },
+   {
+    "kind": "ADDRESS",
+    "start": 47,
+    "end": 83,
+    "value": "1375 Maple Court, Oak Park, IL 60302"
+   },
+   {
+    "kind": "SSN",
+    "start": 109,
+    "end": 120,
+    "value": "366-80-5161"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Ananya Ferreira",
+    "Ananya",
+    "Ferreira"
+   ],
+   "ADDRESS": [
+    "1375 Maple Court, Oak Park, IL 60302"
+   ],
+   "DOB": [
+    "02/21/1983"
+   ],
+   "EMAIL": [
+    "ananya.ferreira@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P091",
+  "shape": "portal_third_party",
+  "text": "Hi, it's Eleanor again. My ex, Caleb Llewellyn, claimed our daughter last year. His SSN was 735-32-2221 and he now lives at 3984 Harbor Lane, Ann Arbor, MI 48104. My date of birth is 08/04/1966. Policy no. 492-40-4012-B.",
+  "gold": [
+   {
+    "kind": "NAME",
+    "start": 9,
+    "end": 16,
+    "value": "Eleanor"
+   },
+   {
+    "kind": "NAME",
+    "start": 31,
+    "end": 46,
+    "value": "Caleb Llewellyn"
+   },
+   {
+    "kind": "SSN",
+    "start": 92,
+    "end": 103,
+    "value": "735-32-2221"
+   },
+   {
+    "kind": "ADDRESS",
+    "start": 124,
+    "end": 161,
+    "value": "3984 Harbor Lane, Ann Arbor, MI 48104"
+   },
+   {
+    "kind": "DOB",
+    "start": 183,
+    "end": 193,
+    "value": "08/04/1966"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Eleanor Adeyemi",
+    "Eleanor",
+    "Adeyemi"
+   ],
+   "ADDRESS": [
+    "2703 Orchard Drive, Columbus, OH 43215"
+   ],
+   "DOB": [
+    "08/04/1966"
+   ],
+   "EMAIL": [
+    "eleanor.adeyemi@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P092",
+  "shape": "in_form16",
+  "text": "FORM NO. 16 Part A. PAN of the Employee JYCPB3824V. Name of the employee Rhys Brooks. TAN of the deductor MUMA12345B. Assessment year 2025-26. Amount $32,592.22.",
+  "gold": [
+   {
+    "kind": "PAN",
+    "start": 40,
+    "end": 50,
+    "value": "JYCPB3824V"
+   },
+   {
+    "kind": "NAME",
+    "start": 73,
+    "end": 84,
+    "value": "Rhys Brooks"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Rhys Brooks",
+    "Rhys",
+    "Brooks"
+   ],
+   "ADDRESS": [
+    "1353 Orchard Drive, Columbus, OH 43215"
+   ],
+   "DOB": [
+    "05/21/1975"
+   ],
+   "EMAIL": [
+    "rhys.brooks@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P093",
+  "shape": "in_message",
+  "text": "Namaste, I am Siddharth Duarte. My Aadhaar is 3346 2779 5851 and PAN ASKPD2955U. Mobile (934) 555-0124. Amount $85,125.03.",
+  "gold": [
+   {
+    "kind": "NAME",
+    "start": 14,
+    "end": 30,
+    "value": "Siddharth Duarte"
+   },
+   {
+    "kind": "AADHAAR",
+    "start": 46,
+    "end": 60,
+    "value": "3346 2779 5851"
+   },
+   {
+    "kind": "PAN",
+    "start": 69,
+    "end": 79,
+    "value": "ASKPD2955U"
+   },
+   {
+    "kind": "PHONE",
+    "start": 88,
+    "end": 102,
+    "value": "(934) 555-0124"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Siddharth Duarte",
+    "Siddharth",
+    "Duarte"
+   ],
+   "ADDRESS": [
+    "1069 Linden Place, Evanston, IL 60201"
+   ],
+   "DOB": [
+    "12/05/1990"
+   ],
+   "EMAIL": [
+    "siddharth.duarte@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P094",
+  "shape": "in_gst_invoice",
+  "text": "TAX INVOICE. Supplier Elena Pryor & Associates, GSTIN 27IIVFP8886P1ZY. Invoice INV-780. Taxable value Rs 33990. Invoice INV-2025-7809.",
+  "gold": [
+   {
+    "kind": "NAME",
+    "start": 22,
+    "end": 33,
+    "value": "Elena Pryor"
+   },
+   {
+    "kind": "GSTIN",
+    "start": 54,
+    "end": 69,
+    "value": "27IIVFP8886P1ZY"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Elena Pryor",
+    "Elena",
+    "Pryor"
+   ],
+   "ADDRESS": [
+    "4199 Maple Court, Madison, WI 53703"
+   ],
+   "DOB": [
+    "03/05/1973"
+   ],
+   "EMAIL": [
+    "elena.pryor@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P095",
+  "shape": "uk_p60",
+  "text": "P60 End of Year Certificate, tax year to 5 April 2025. Employee Vikram Lindqvist. National Insurance number CC 29 60 78 B. Pay in this employment \u00a320444. Ref AG-020.",
+  "gold": [
+   {
+    "kind": "NAME",
+    "start": 64,
+    "end": 80,
+    "value": "Vikram Lindqvist"
+   },
+   {
+    "kind": "NINO",
+    "start": 108,
+    "end": 121,
+    "value": "CC 29 60 78 B"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Vikram Lindqvist",
+    "Vikram",
+    "Lindqvist"
+   ],
+   "ADDRESS": [
+    "7429 Larch Street, Columbus, OH 43215"
+   ],
+   "DOB": [
+    "01/23/1962"
+   ],
+   "EMAIL": [
+    "vikram.lindqvist@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P096",
+  "shape": "uk_letter",
+  "text": "Dear Priya Rahman, your Self Assessment UTR 98310 74151. Refund to IBAN GB61 WEST 4143 8889 4622 28. TAN MUMA12345B on the certificate.",
+  "gold": [
+   {
+    "kind": "NAME",
+    "start": 5,
+    "end": 17,
+    "value": "Priya Rahman"
+   },
+   {
+    "kind": "UTR",
+    "start": 44,
+    "end": 55,
+    "value": "98310 74151"
+   },
+   {
+    "kind": "IBAN",
+    "start": 72,
+    "end": 99,
+    "value": "GB61 WEST 4143 8889 4622 28"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Priya Rahman",
+    "Priya",
+    "Rahman"
+   ],
+   "ADDRESS": [
+    "641 Ridge Road, Madison, WI 53703"
+   ],
+   "DOB": [
+    "11/26/1968"
+   ],
+   "EMAIL": [
+    "priya.rahman@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P097",
+  "shape": "portal",
+  "text": "Hi, this is Callum Raman. My SSN is 247-32-4092 if you need it. Notice CP2000 dated 08/14/2025. Please send the refund to Prairie Credit Union, routing 271071321, account 282218107641. You can reach me at (774) 555-0145 or callum.raman@example.com.",
+  "gold": [
+   {
+    "kind": "NAME",
+    "start": 12,
+    "end": 24,
+    "value": "Callum Raman"
+   },
+   {
+    "kind": "SSN",
+    "start": 36,
+    "end": 47,
+    "value": "247-32-4092"
+   },
+   {
+    "kind": "ROUTING",
+    "start": 152,
+    "end": 161,
+    "value": "271071321"
+   },
+   {
+    "kind": "ACCOUNT",
+    "start": 171,
+    "end": 183,
+    "value": "282218107641"
+   },
+   {
+    "kind": "PHONE",
+    "start": 205,
+    "end": 219,
+    "value": "(774) 555-0145"
+   },
+   {
+    "kind": "EMAIL",
+    "start": 223,
+    "end": 247,
+    "value": "callum.raman@example.com"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Callum Raman",
+    "Callum",
+    "Raman"
+   ],
+   "ADDRESS": [
+    "3094 Maple Court, Ann Arbor, MI 48104"
+   ],
+   "DOB": [
+    "05/02/1967"
+   ],
+   "EMAIL": [
+    "callum.raman@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P098",
+  "shape": "w2_ocr",
+  "text": "Form W-2 Wage and Tax Statement 2025\na Employee's SSN 483-61-0942\nb Employer identification number (EIN) 98-8016873\nc Northgate Logistics LLC\ne Wesley Llewellyn\nf 5326 Cedar Way, Columbus, OH 43215\n1 Wages 54084.58 2 Federal income tax withheld 15991.00\nAmount $74,907.38.",
+  "gold": [
+   {
+    "kind": "SSN",
+    "start": 54,
+    "end": 65,
+    "value": "483-61-0942"
+   },
+   {
+    "kind": "EIN",
+    "start": 105,
+    "end": 115,
+    "value": "98-8016873"
+   },
+   {
+    "kind": "NAME",
+    "start": 144,
+    "end": 160,
+    "value": "Wesley Llewellyn"
+   },
+   {
+    "kind": "ADDRESS",
+    "start": 163,
+    "end": 197,
+    "value": "5326 Cedar Way, Columbus, OH 43215"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Wesley Llewellyn",
+    "Wesley",
+    "Llewellyn"
+   ],
+   "ADDRESS": [
+    "5326 Cedar Way, Columbus, OH 43215"
+   ],
+   "DOB": [
+    "11/25/1993"
+   ],
+   "EMAIL": [
+    "wesley.llewellyn@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P099",
+  "shape": "1099_ocr",
+  "text": "Form 1099-INT 2025 PAYER'S TIN 12-6699969 RECIPIENT'S TIN 104-95-7031 RECIPIENT'S name Ibrahim Llewellyn Account number (see instructions) 990516050702 1 Interest income 3653.24 TAN MUMA12345B on the certificate.",
+  "gold": [
+   {
+    "kind": "EIN",
+    "start": 31,
+    "end": 41,
+    "value": "12-6699969"
+   },
+   {
+    "kind": "SSN",
+    "start": 58,
+    "end": 69,
+    "value": "104-95-7031"
+   },
+   {
+    "kind": "NAME",
+    "start": 87,
+    "end": 104,
+    "value": "Ibrahim Llewellyn"
+   },
+   {
+    "kind": "ACCOUNT",
+    "start": 139,
+    "end": 151,
+    "value": "990516050702"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Ibrahim Llewellyn",
+    "Ibrahim",
+    "Llewellyn"
+   ],
+   "ADDRESS": [
+    "4668 Ridge Road, Madison, WI 53703"
+   ],
+   "DOB": [
+    "04/25/1990"
+   ],
+   "EMAIL": [
+    "ibrahim.llewellyn@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P100",
+  "shape": "dependants",
+  "text": "Dependants for Wesley Rahman:\n- Marcus Rahman, TIN 761-70-1129, born 05/28/2013\n- Owen Rahman, TIN 994-61-9085, born 08/07/2011\n- Keisha Rahman, TIN 350-43-6989, born 11/21/2024\nDue 04/15/2026.",
+  "gold": [
+   {
+    "kind": "NAME",
+    "start": 15,
+    "end": 28,
+    "value": "Wesley Rahman"
+   },
+   {
+    "kind": "NAME",
+    "start": 32,
+    "end": 45,
+    "value": "Marcus Rahman"
+   },
+   {
+    "kind": "SSN",
+    "start": 51,
+    "end": 62,
+    "value": "761-70-1129"
+   },
+   {
+    "kind": "DOB",
+    "start": 69,
+    "end": 79,
+    "value": "05/28/2013"
+   },
+   {
+    "kind": "NAME",
+    "start": 82,
+    "end": 93,
+    "value": "Owen Rahman"
+   },
+   {
+    "kind": "ITIN",
+    "start": 99,
+    "end": 110,
+    "value": "994-61-9085"
+   },
+   {
+    "kind": "DOB",
+    "start": 117,
+    "end": 127,
+    "value": "08/07/2011"
+   },
+   {
+    "kind": "NAME",
+    "start": 130,
+    "end": 143,
+    "value": "Keisha Rahman"
+   },
+   {
+    "kind": "SSN",
+    "start": 149,
+    "end": 160,
+    "value": "350-43-6989"
+   },
+   {
+    "kind": "DOB",
+    "start": 167,
+    "end": 177,
+    "value": "11/21/2024"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Wesley Rahman",
+    "Wesley",
+    "Rahman",
+    "Marcus Rahman",
+    "Owen Rahman",
+    "Keisha Rahman"
+   ],
+   "ADDRESS": [
+    "9323 Orchard Drive, Naperville, IL 60540"
+   ],
+   "DOB": [
+    "12/08/2002",
+    "05/28/2013",
+    "08/07/2011",
+    "11/21/2024"
+   ],
+   "EMAIL": [
+    "wesley.rahman@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P101",
+  "shape": "bank_letter",
+  "text": "Midwest Savings\nKavya Raman\n8731 Ridge Road, Ann Arbor, MI 48104\nRe: direct deposit verification. Routing number 021000021; checking account 534760613854. Call the IRS at 800-829-1040. ZIP+4 on file 48104-7793.",
+  "gold": [
+   {
+    "kind": "NAME",
+    "start": 16,
+    "end": 27,
+    "value": "Kavya Raman"
+   },
+   {
+    "kind": "ADDRESS",
+    "start": 28,
+    "end": 64,
+    "value": "8731 Ridge Road, Ann Arbor, MI 48104"
+   },
+   {
+    "kind": "ROUTING",
+    "start": 113,
+    "end": 122,
+    "value": "021000021"
+   },
+   {
+    "kind": "ACCOUNT",
+    "start": 141,
+    "end": 153,
+    "value": "534760613854"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Kavya Raman",
+    "Kavya",
+    "Raman"
+   ],
+   "ADDRESS": [
+    "8731 Ridge Road, Ann Arbor, MI 48104"
+   ],
+   "DOB": [
+    "08/05/1959"
+   ],
+   "EMAIL": [
+    "kavya.raman@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P102",
+  "shape": "irs_notice",
+  "text": "Notice CP2000. Tax year 2024. Callum Vasquez, 6018 Larch Street, Madison, WI 53703. Social security number: 594-41-4210. Contact number 800-829-0922. Invoice INV-2025-7340.",
+  "gold": [
+   {
+    "kind": "NAME",
+    "start": 30,
+    "end": 44,
+    "value": "Callum Vasquez"
+   },
+   {
+    "kind": "ADDRESS",
+    "start": 46,
+    "end": 82,
+    "value": "6018 Larch Street, Madison, WI 53703"
+   },
+   {
+    "kind": "SSN",
+    "start": 108,
+    "end": 119,
+    "value": "594-41-4210"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Callum Vasquez",
+    "Callum",
+    "Vasquez"
+   ],
+   "ADDRESS": [
+    "6018 Larch Street, Madison, WI 53703"
+   ],
+   "DOB": [
+    "12/21/2001"
+   ],
+   "EMAIL": [
+    "callum.vasquez@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P103",
+  "shape": "portal_third_party",
+  "text": "Hi, it's Fatima again. My ex, Marcus Iyer, claimed our daughter last year. His SSN was 081-70-2383 and he now lives at 6715 Kenwood Avenue, Naperville, IL 60540. My date of birth is 02/23/1984. Policy no. 468-90-9349-B.",
+  "gold": [
+   {
+    "kind": "NAME",
+    "start": 9,
+    "end": 15,
+    "value": "Fatima"
+   },
+   {
+    "kind": "NAME",
+    "start": 30,
+    "end": 41,
+    "value": "Marcus Iyer"
+   },
+   {
+    "kind": "SSN",
+    "start": 87,
+    "end": 98,
+    "value": "081-70-2383"
+   },
+   {
+    "kind": "ADDRESS",
+    "start": 119,
+    "end": 160,
+    "value": "6715 Kenwood Avenue, Naperville, IL 60540"
+   },
+   {
+    "kind": "DOB",
+    "start": 182,
+    "end": 192,
+    "value": "02/23/1984"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Fatima Iyer",
+    "Fatima",
+    "Iyer"
+   ],
+   "ADDRESS": [
+    "7883 Larch Street, Madison, WI 53703"
+   ],
+   "DOB": [
+    "02/23/1984"
+   ],
+   "EMAIL": [
+    "fatima.iyer@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P104",
+  "shape": "in_form16",
+  "text": "FORM NO. 16 Part A. PAN of the Employee UDPPA5721V. Name of the employee Sofia Adeyemi. TAN of the deductor MUMA12345B. Assessment year 2025-26. Notice CP2000 dated 04/14/2025.",
+  "gold": [
+   {
+    "kind": "PAN",
+    "start": 40,
+    "end": 50,
+    "value": "UDPPA5721V"
+   },
+   {
+    "kind": "NAME",
+    "start": 73,
+    "end": 86,
+    "value": "Sofia Adeyemi"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Sofia Adeyemi",
+    "Sofia",
+    "Adeyemi"
+   ],
+   "ADDRESS": [
+    "4350 Linden Place, Oak Park, IL 60302"
+   ],
+   "DOB": [
+    "02/22/1964"
+   ],
+   "EMAIL": [
+    "sofia.adeyemi@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P105",
+  "shape": "in_message",
+  "text": "Namaste, I am Grace Llewellyn. My Aadhaar is 9761 2163 0351 and PAN NNBPL7027J. Mobile (969) 555-0152. Invoice INV-2025-3559.",
+  "gold": [
+   {
+    "kind": "NAME",
+    "start": 14,
+    "end": 29,
+    "value": "Grace Llewellyn"
+   },
+   {
+    "kind": "AADHAAR",
+    "start": 45,
+    "end": 59,
+    "value": "9761 2163 0351"
+   },
+   {
+    "kind": "PAN",
+    "start": 68,
+    "end": 78,
+    "value": "NNBPL7027J"
+   },
+   {
+    "kind": "PHONE",
+    "start": 87,
+    "end": 101,
+    "value": "(969) 555-0152"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Grace Llewellyn",
+    "Grace",
+    "Llewellyn"
+   ],
+   "ADDRESS": [
+    "2497 Harbor Lane, Ann Arbor, MI 48104"
+   ],
+   "DOB": [
+    "06/06/1973"
+   ],
+   "EMAIL": [
+    "grace.llewellyn@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P106",
+  "shape": "in_gst_invoice",
+  "text": "TAX INVOICE. Supplier Hannah Novak & Associates, GSTIN 07FHSFN5655I1Z4. Invoice INV-488. Taxable value Rs 21360. Invoice INV-2025-9442.",
+  "gold": [
+   {
+    "kind": "NAME",
+    "start": 22,
+    "end": 34,
+    "value": "Hannah Novak"
+   },
+   {
+    "kind": "GSTIN",
+    "start": 55,
+    "end": 70,
+    "value": "07FHSFN5655I1Z4"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Hannah Novak",
+    "Hannah",
+    "Novak"
+   ],
+   "ADDRESS": [
+    "4790 Kenwood Avenue, Oak Park, IL 60302"
+   ],
+   "DOB": [
+    "07/06/1963"
+   ],
+   "EMAIL": [
+    "hannah.novak@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P107",
+  "shape": "uk_p60",
+  "text": "P60 End of Year Certificate, tax year to 5 April 2025. Employee Owen Duarte. National Insurance number LZ 27 77 03 B. Pay in this employment \u00a339195. Ref AG-008.",
+  "gold": [
+   {
+    "kind": "NAME",
+    "start": 64,
+    "end": 75,
+    "value": "Owen Duarte"
+   },
+   {
+    "kind": "NINO",
+    "start": 103,
+    "end": 116,
+    "value": "LZ 27 77 03 B"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Owen Duarte",
+    "Owen",
+    "Duarte"
+   ],
+   "ADDRESS": [
+    "6290 Harbor Lane, Naperville, IL 60540"
+   ],
+   "DOB": [
+    "06/06/1955"
+   ],
+   "EMAIL": [
+    "owen.duarte@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P108",
+  "shape": "uk_letter",
+  "text": "Dear Elena Vasquez, your Self Assessment UTR 03802 61558. Refund to IBAN GB81 WEST 6851 2369 2426 37. Amount $79,710.90.",
+  "gold": [
+   {
+    "kind": "NAME",
+    "start": 5,
+    "end": 18,
+    "value": "Elena Vasquez"
+   },
+   {
+    "kind": "UTR",
+    "start": 45,
+    "end": 56,
+    "value": "03802 61558"
+   },
+   {
+    "kind": "IBAN",
+    "start": 73,
+    "end": 100,
+    "value": "GB81 WEST 6851 2369 2426 37"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Elena Vasquez",
+    "Elena",
+    "Vasquez"
+   ],
+   "ADDRESS": [
+    "3081 Larch Street, Evanston, IL 60201"
+   ],
+   "DOB": [
+    "06/13/1963"
+   ],
+   "EMAIL": [
+    "elena.vasquez@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P109",
+  "shape": "portal",
+  "text": "Hi, this is Wesley Thomas. My SSN is 049-46-9800 if you need it. Batch 38-4478219X. Please send the refund to First Lakeshore Bank, routing 071000013, account 591774737447. You can reach me at (559) 555-0189 or wesley.thomas@example.com.",
+  "gold": [
+   {
+    "kind": "NAME",
+    "start": 12,
+    "end": 25,
+    "value": "Wesley Thomas"
+   },
+   {
+    "kind": "SSN",
+    "start": 37,
+    "end": 48,
+    "value": "049-46-9800"
+   },
+   {
+    "kind": "ROUTING",
+    "start": 140,
+    "end": 149,
+    "value": "071000013"
+   },
+   {
+    "kind": "ACCOUNT",
+    "start": 159,
+    "end": 171,
+    "value": "591774737447"
+   },
+   {
+    "kind": "PHONE",
+    "start": 193,
+    "end": 207,
+    "value": "(559) 555-0189"
+   },
+   {
+    "kind": "EMAIL",
+    "start": 211,
+    "end": 236,
+    "value": "wesley.thomas@example.com"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Wesley Thomas",
+    "Wesley",
+    "Thomas"
+   ],
+   "ADDRESS": [
+    "6946 Harbor Lane, Columbus, OH 43215"
+   ],
+   "DOB": [
+    "12/09/1963"
+   ],
+   "EMAIL": [
+    "wesley.thomas@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P110",
+  "shape": "w2_ocr",
+  "text": "Form W-2 Wage and Tax Statement 2025\na Employee's SSN 181-63-2339\nb Employer identification number (EIN) 13-7940211\nc Northgate Logistics LLC\ne Isla Kowalski\nf 9401 Harbor Lane, Columbus, OH 43215\n1 Wages 60022.64 2 Federal income tax withheld 7242.00\nInvoice INV-2025-3764.",
+  "gold": [
+   {
+    "kind": "SSN",
+    "start": 54,
+    "end": 65,
+    "value": "181-63-2339"
+   },
+   {
+    "kind": "EIN",
+    "start": 105,
+    "end": 115,
+    "value": "13-7940211"
+   },
+   {
+    "kind": "NAME",
+    "start": 144,
+    "end": 157,
+    "value": "Isla Kowalski"
+   },
+   {
+    "kind": "ADDRESS",
+    "start": 160,
+    "end": 196,
+    "value": "9401 Harbor Lane, Columbus, OH 43215"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Isla Kowalski",
+    "Isla",
+    "Kowalski"
+   ],
+   "ADDRESS": [
+    "9401 Harbor Lane, Columbus, OH 43215"
+   ],
+   "DOB": [
+    "10/26/1995"
+   ],
+   "EMAIL": [
+    "isla.kowalski@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P111",
+  "shape": "1099_ocr",
+  "text": "Form 1099-INT 2025 PAYER'S TIN 94-2502958 RECIPIENT'S TIN 846-46-7990 RECIPIENT'S name Marcus Brooks Account number (see instructions) 553150290815 1 Interest income 2400.36 Due 04/15/2026.",
+  "gold": [
+   {
+    "kind": "EIN",
+    "start": 31,
+    "end": 41,
+    "value": "94-2502958"
+   },
+   {
+    "kind": "SSN",
+    "start": 58,
+    "end": 69,
+    "value": "846-46-7990"
+   },
+   {
+    "kind": "NAME",
+    "start": 87,
+    "end": 100,
+    "value": "Marcus Brooks"
+   },
+   {
+    "kind": "ACCOUNT",
+    "start": 135,
+    "end": 147,
+    "value": "553150290815"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Marcus Brooks",
+    "Marcus",
+    "Brooks"
+   ],
+   "ADDRESS": [
+    "4577 Orchard Drive, Ann Arbor, MI 48104"
+   ],
+   "DOB": [
+    "12/04/1982"
+   ],
+   "EMAIL": [
+    "marcus.brooks@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P112",
+  "shape": "dependants",
+  "text": "Dependants for Elena Haddad:\n- Isla Haddad, TIN 998-63-4202, born 07/21/2013\nSee Form 1099-INT and Form 8812.",
+  "gold": [
+   {
+    "kind": "NAME",
+    "start": 15,
+    "end": 27,
+    "value": "Elena Haddad"
+   },
+   {
+    "kind": "NAME",
+    "start": 31,
+    "end": 42,
+    "value": "Isla Haddad"
+   },
+   {
+    "kind": "ITIN",
+    "start": 48,
+    "end": 59,
+    "value": "998-63-4202"
+   },
+   {
+    "kind": "DOB",
+    "start": 66,
+    "end": 76,
+    "value": "07/21/2013"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Elena Haddad",
+    "Elena",
+    "Haddad",
+    "Isla Haddad"
+   ],
+   "ADDRESS": [
+    "2298 Maple Court, Evanston, IL 60201"
+   ],
+   "DOB": [
+    "08/15/1978",
+    "07/21/2013"
+   ],
+   "EMAIL": [
+    "elena.haddad@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P113",
+  "shape": "bank_letter",
+  "text": "Midwest Savings\nFatima Lindqvist\n798 Larch Street, Ann Arbor, MI 48104\nRe: direct deposit verification. Routing number 021000021; checking account 687061821157. Ref AG-040. ZIP+4 on file 48104-2939.",
+  "gold": [
+   {
+    "kind": "NAME",
+    "start": 16,
+    "end": 32,
+    "value": "Fatima Lindqvist"
+   },
+   {
+    "kind": "ADDRESS",
+    "start": 33,
+    "end": 70,
+    "value": "798 Larch Street, Ann Arbor, MI 48104"
+   },
+   {
+    "kind": "ROUTING",
+    "start": 119,
+    "end": 128,
+    "value": "021000021"
+   },
+   {
+    "kind": "ACCOUNT",
+    "start": 147,
+    "end": 159,
+    "value": "687061821157"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Fatima Lindqvist",
+    "Fatima",
+    "Lindqvist"
+   ],
+   "ADDRESS": [
+    "798 Larch Street, Ann Arbor, MI 48104"
+   ],
+   "DOB": [
+    "07/18/1977"
+   ],
+   "EMAIL": [
+    "fatima.lindqvist@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P114",
+  "shape": "irs_notice",
+  "text": "Notice CP2000. Tax year 2024. Ibrahim Pemberton, 8894 Ridge Road, Ann Arbor, MI 48104. Social security number: 486-91-5927. Contact number 800-829-0922. Notice CP2000 dated 06/19/2025.",
+  "gold": [
+   {
+    "kind": "NAME",
+    "start": 30,
+    "end": 47,
+    "value": "Ibrahim Pemberton"
+   },
+   {
+    "kind": "ADDRESS",
+    "start": 49,
+    "end": 85,
+    "value": "8894 Ridge Road, Ann Arbor, MI 48104"
+   },
+   {
+    "kind": "SSN",
+    "start": 111,
+    "end": 122,
+    "value": "486-91-5927"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Ibrahim Pemberton",
+    "Ibrahim",
+    "Pemberton"
+   ],
+   "ADDRESS": [
+    "8894 Ridge Road, Ann Arbor, MI 48104"
+   ],
+   "DOB": [
+    "08/11/1977"
+   ],
+   "EMAIL": [
+    "ibrahim.pemberton@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P115",
+  "shape": "portal_third_party",
+  "text": "Hi, it's Grace again. My ex, Marcus Lindqvist, claimed our daughter last year. His SSN was 125-58-2022 and he now lives at 927 Cedar Way, Madison, WI 53703. My date of birth is 09/28/1978. See Form 1099-INT and Form 8812.",
+  "gold": [
+   {
+    "kind": "NAME",
+    "start": 9,
+    "end": 14,
+    "value": "Grace"
+   },
+   {
+    "kind": "NAME",
+    "start": 29,
+    "end": 45,
+    "value": "Marcus Lindqvist"
+   },
+   {
+    "kind": "SSN",
+    "start": 91,
+    "end": 102,
+    "value": "125-58-2022"
+   },
+   {
+    "kind": "ADDRESS",
+    "start": 123,
+    "end": 155,
+    "value": "927 Cedar Way, Madison, WI 53703"
+   },
+   {
+    "kind": "DOB",
+    "start": 177,
+    "end": 187,
+    "value": "09/28/1978"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Grace Pemberton",
+    "Grace",
+    "Pemberton"
+   ],
+   "ADDRESS": [
+    "9574 Maple Court, Oak Park, IL 60302"
+   ],
+   "DOB": [
+    "09/28/1978"
+   ],
+   "EMAIL": [
+    "grace.pemberton@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P116",
+  "shape": "in_form16",
+  "text": "FORM NO. 16 Part A. PAN of the Employee FSLPF7374S. Name of the employee Bethan Ferreira. TAN of the deductor MUMA12345B. Assessment year 2025-26. Order #947292467 shipped.",
+  "gold": [
+   {
+    "kind": "PAN",
+    "start": 40,
+    "end": 50,
+    "value": "FSLPF7374S"
+   },
+   {
+    "kind": "NAME",
+    "start": 73,
+    "end": 88,
+    "value": "Bethan Ferreira"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Bethan Ferreira",
+    "Bethan",
+    "Ferreira"
+   ],
+   "ADDRESS": [
+    "7113 Harbor Lane, Madison, WI 53703"
+   ],
+   "DOB": [
+    "12/03/1972"
+   ],
+   "EMAIL": [
+    "bethan.ferreira@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P117",
+  "shape": "in_message",
+  "text": "Namaste, I am Marcus MacLeod. My Aadhaar is 4123 2283 2692 and PAN KRUPM6614N. Mobile (488) 555-0158. Call the IRS at 800-829-1040.",
+  "gold": [
+   {
+    "kind": "NAME",
+    "start": 14,
+    "end": 28,
+    "value": "Marcus MacLeod"
+   },
+   {
+    "kind": "AADHAAR",
+    "start": 44,
+    "end": 58,
+    "value": "4123 2283 2692"
+   },
+   {
+    "kind": "PAN",
+    "start": 67,
+    "end": 77,
+    "value": "KRUPM6614N"
+   },
+   {
+    "kind": "PHONE",
+    "start": 86,
+    "end": 100,
+    "value": "(488) 555-0158"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Marcus MacLeod",
+    "Marcus",
+    "MacLeod"
+   ],
+   "ADDRESS": [
+    "5847 Linden Place, Evanston, IL 60201"
+   ],
+   "DOB": [
+    "04/17/1959"
+   ],
+   "EMAIL": [
+    "marcus.macleod@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P118",
+  "shape": "in_gst_invoice",
+  "text": "TAX INVOICE. Supplier Aisha Lindqvist & Associates, GSTIN 07ZCMFL3233C1ZT. Invoice INV-489. Taxable value Rs 25711. Call the IRS at 800-829-1040.",
+  "gold": [
+   {
+    "kind": "NAME",
+    "start": 22,
+    "end": 37,
+    "value": "Aisha Lindqvist"
+   },
+   {
+    "kind": "GSTIN",
+    "start": 58,
+    "end": 73,
+    "value": "07ZCMFL3233C1ZT"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Aisha Lindqvist",
+    "Aisha",
+    "Lindqvist"
+   ],
+   "ADDRESS": [
+    "4229 Maple Court, Evanston, IL 60201"
+   ],
+   "DOB": [
+    "05/17/1962"
+   ],
+   "EMAIL": [
+    "aisha.lindqvist@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P119",
+  "shape": "uk_p60",
+  "text": "P60 End of Year Certificate, tax year to 5 April 2025. Employee Tomas Hartley. National Insurance number KT 21 19 58 A. Pay in this employment \u00a371120. Notice CP2000 dated 02/10/2025.",
+  "gold": [
+   {
+    "kind": "NAME",
+    "start": 64,
+    "end": 77,
+    "value": "Tomas Hartley"
+   },
+   {
+    "kind": "NINO",
+    "start": 105,
+    "end": 118,
+    "value": "KT 21 19 58 A"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Tomas Hartley",
+    "Tomas",
+    "Hartley"
+   ],
+   "ADDRESS": [
+    "8437 Ridge Road, Evanston, IL 60201"
+   ],
+   "DOB": [
+    "06/07/1961"
+   ],
+   "EMAIL": [
+    "tomas.hartley@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P120",
+  "shape": "uk_letter",
+  "text": "Dear Wesley Banerjee, your Self Assessment UTR 07229 07205. Refund to IBAN GB78 WEST 1329 6349 1438 12. Notice CP2000 dated 05/18/2025.",
+  "gold": [
+   {
+    "kind": "NAME",
+    "start": 5,
+    "end": 20,
+    "value": "Wesley Banerjee"
+   },
+   {
+    "kind": "UTR",
+    "start": 47,
+    "end": 58,
+    "value": "07229 07205"
+   },
+   {
+    "kind": "IBAN",
+    "start": 75,
+    "end": 102,
+    "value": "GB78 WEST 1329 6349 1438 12"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Wesley Banerjee",
+    "Wesley",
+    "Banerjee"
+   ],
+   "ADDRESS": [
+    "7354 Harbor Lane, Columbus, OH 43215"
+   ],
+   "DOB": [
+    "02/04/2002"
+   ],
+   "EMAIL": [
+    "wesley.banerjee@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P121",
+  "shape": "portal",
+  "text": "Hi, this is Bethan Ashworth. My SSN is 662-53-5121 if you need it. Ref AG-006. Please send the refund to Prairie Credit Union, routing 271071321, account 318777262687. You can reach me at (546) 555-0189 or bethan.ashworth@example.com.",
+  "gold": [
+   {
+    "kind": "NAME",
+    "start": 12,
+    "end": 27,
+    "value": "Bethan Ashworth"
+   },
+   {
+    "kind": "SSN",
+    "start": 39,
+    "end": 50,
+    "value": "662-53-5121"
+   },
+   {
+    "kind": "ROUTING",
+    "start": 135,
+    "end": 144,
+    "value": "271071321"
+   },
+   {
+    "kind": "ACCOUNT",
+    "start": 154,
+    "end": 166,
+    "value": "318777262687"
+   },
+   {
+    "kind": "PHONE",
+    "start": 188,
+    "end": 202,
+    "value": "(546) 555-0189"
+   },
+   {
+    "kind": "EMAIL",
+    "start": 206,
+    "end": 233,
+    "value": "bethan.ashworth@example.com"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Bethan Ashworth",
+    "Bethan",
+    "Ashworth"
+   ],
+   "ADDRESS": [
+    "2389 Harbor Lane, Ann Arbor, MI 48104"
+   ],
+   "DOB": [
+    "01/18/1983"
+   ],
+   "EMAIL": [
+    "bethan.ashworth@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P122",
+  "shape": "w2_ocr",
+  "text": "Form W-2 Wage and Tax Statement 2025\na Employee's SSN 250-02-6795\nb Employer identification number (EIN) 45-5654985\nc Keel & Lantern Foods\ne Marcus Banerjee\nf 796 Larch Street, Oak Park, IL 60302\n1 Wages 125909.67 2 Federal income tax withheld 18200.00\nPolicy no. 452-84-5840-B.",
+  "gold": [
+   {
+    "kind": "SSN",
+    "start": 54,
+    "end": 65,
+    "value": "250-02-6795"
+   },
+   {
+    "kind": "EIN",
+    "start": 105,
+    "end": 115,
+    "value": "45-5654985"
+   },
+   {
+    "kind": "NAME",
+    "start": 141,
+    "end": 156,
+    "value": "Marcus Banerjee"
+   },
+   {
+    "kind": "ADDRESS",
+    "start": 159,
+    "end": 195,
+    "value": "796 Larch Street, Oak Park, IL 60302"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Marcus Banerjee",
+    "Marcus",
+    "Banerjee"
+   ],
+   "ADDRESS": [
+    "796 Larch Street, Oak Park, IL 60302"
+   ],
+   "DOB": [
+    "10/02/1961"
+   ],
+   "EMAIL": [
+    "marcus.banerjee@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P123",
+  "shape": "1099_ocr",
+  "text": "Form 1099-INT 2025 PAYER'S TIN 99-4055181 RECIPIENT'S TIN 049-66-8433 RECIPIENT'S name Mei Fairbairn Account number (see instructions) 887709376487 1 Interest income 181.95 Call the IRS at 800-829-1040.",
+  "gold": [
+   {
+    "kind": "EIN",
+    "start": 31,
+    "end": 41,
+    "value": "99-4055181"
+   },
+   {
+    "kind": "SSN",
+    "start": 58,
+    "end": 69,
+    "value": "049-66-8433"
+   },
+   {
+    "kind": "NAME",
+    "start": 87,
+    "end": 100,
+    "value": "Mei Fairbairn"
+   },
+   {
+    "kind": "ACCOUNT",
+    "start": 135,
+    "end": 147,
+    "value": "887709376487"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Mei Fairbairn",
+    "Mei",
+    "Fairbairn"
+   ],
+   "ADDRESS": [
+    "1508 Cedar Way, Oak Park, IL 60302"
+   ],
+   "DOB": [
+    "07/04/1967"
+   ],
+   "EMAIL": [
+    "mei.fairbairn@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P124",
+  "shape": "dependants",
+  "text": "Dependants for Arjun Llewellyn:\n- Kavya Llewellyn, TIN 107-53-1073, born 08/24/2023\n- Siddharth Llewellyn, TIN 047-61-4193, born 06/01/2009\n- Arjun Llewellyn, TIN 366-61-3311, born 11/06/2010\nOrder #119454846 shipped.",
+  "gold": [
+   {
+    "kind": "NAME",
+    "start": 15,
+    "end": 30,
+    "value": "Arjun Llewellyn"
+   },
+   {
+    "kind": "NAME",
+    "start": 34,
+    "end": 49,
+    "value": "Kavya Llewellyn"
+   },
+   {
+    "kind": "SSN",
+    "start": 55,
+    "end": 66,
+    "value": "107-53-1073"
+   },
+   {
+    "kind": "DOB",
+    "start": 73,
+    "end": 83,
+    "value": "08/24/2023"
+   },
+   {
+    "kind": "NAME",
+    "start": 86,
+    "end": 105,
+    "value": "Siddharth Llewellyn"
+   },
+   {
+    "kind": "SSN",
+    "start": 111,
+    "end": 122,
+    "value": "047-61-4193"
+   },
+   {
+    "kind": "DOB",
+    "start": 129,
+    "end": 139,
+    "value": "06/01/2009"
+   },
+   {
+    "kind": "NAME",
+    "start": 142,
+    "end": 157,
+    "value": "Arjun Llewellyn"
+   },
+   {
+    "kind": "SSN",
+    "start": 163,
+    "end": 174,
+    "value": "366-61-3311"
+   },
+   {
+    "kind": "DOB",
+    "start": 181,
+    "end": 191,
+    "value": "11/06/2010"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Arjun Llewellyn",
+    "Arjun",
+    "Llewellyn",
+    "Kavya Llewellyn",
+    "Siddharth Llewellyn",
+    "Arjun Llewellyn"
+   ],
+   "ADDRESS": [
+    "5698 Orchard Drive, Madison, WI 53703"
+   ],
+   "DOB": [
+    "12/04/1977",
+    "08/24/2023",
+    "06/01/2009",
+    "11/06/2010"
+   ],
+   "EMAIL": [
+    "arjun.llewellyn@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P125",
+  "shape": "bank_letter",
+  "text": "First Lakeshore Bank\nRohan Pryor\n9730 Harbor Lane, Naperville, IL 60540\nRe: direct deposit verification. Routing number 071000013; checking account 864342556559. Order #399955624 shipped. ZIP+4 on file 60540-2361.",
+  "gold": [
+   {
+    "kind": "NAME",
+    "start": 21,
+    "end": 32,
+    "value": "Rohan Pryor"
+   },
+   {
+    "kind": "ADDRESS",
+    "start": 33,
+    "end": 71,
+    "value": "9730 Harbor Lane, Naperville, IL 60540"
+   },
+   {
+    "kind": "ROUTING",
+    "start": 120,
+    "end": 129,
+    "value": "071000013"
+   },
+   {
+    "kind": "ACCOUNT",
+    "start": 148,
+    "end": 160,
+    "value": "864342556559"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Rohan Pryor",
+    "Rohan",
+    "Pryor"
+   ],
+   "ADDRESS": [
+    "9730 Harbor Lane, Naperville, IL 60540"
+   ],
+   "DOB": [
+    "11/21/1991"
+   ],
+   "EMAIL": [
+    "rohan.pryor@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P126",
+  "shape": "irs_notice",
+  "text": "Notice CP2000. Tax year 2024. Oliver Chen, 9314 Larch Street, Oak Park, IL 60302. Social security number: 168-93-3707. Contact number 800-829-0922. Order #508958147 shipped.",
+  "gold": [
+   {
+    "kind": "NAME",
+    "start": 30,
+    "end": 41,
+    "value": "Oliver Chen"
+   },
+   {
+    "kind": "ADDRESS",
+    "start": 43,
+    "end": 80,
+    "value": "9314 Larch Street, Oak Park, IL 60302"
+   },
+   {
+    "kind": "SSN",
+    "start": 106,
+    "end": 117,
+    "value": "168-93-3707"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Oliver Chen",
+    "Oliver",
+    "Chen"
+   ],
+   "ADDRESS": [
+    "9314 Larch Street, Oak Park, IL 60302"
+   ],
+   "DOB": [
+    "02/21/1993"
+   ],
+   "EMAIL": [
+    "oliver.chen@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P127",
+  "shape": "portal_third_party",
+  "text": "Hi, it's Fatima again. My ex, Ibrahim Siddiqui, claimed our daughter last year. His SSN was 204-11-5392 and he now lives at 1838 Maple Court, Oak Park, IL 60302. My date of birth is 07/19/1962. Invoice INV-2025-1015.",
+  "gold": [
+   {
+    "kind": "NAME",
+    "start": 9,
+    "end": 15,
+    "value": "Fatima"
+   },
+   {
+    "kind": "NAME",
+    "start": 30,
+    "end": 46,
+    "value": "Ibrahim Siddiqui"
+   },
+   {
+    "kind": "SSN",
+    "start": 92,
+    "end": 103,
+    "value": "204-11-5392"
+   },
+   {
+    "kind": "ADDRESS",
+    "start": 124,
+    "end": 160,
+    "value": "1838 Maple Court, Oak Park, IL 60302"
+   },
+   {
+    "kind": "DOB",
+    "start": 182,
+    "end": 192,
+    "value": "07/19/1962"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Fatima Pemberton",
+    "Fatima",
+    "Pemberton"
+   ],
+   "ADDRESS": [
+    "9751 Linden Place, Evanston, IL 60201"
+   ],
+   "DOB": [
+    "07/19/1962"
+   ],
+   "EMAIL": [
+    "fatima.pemberton@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P128",
+  "shape": "in_form16",
+  "text": "FORM NO. 16 Part A. PAN of the Employee SLTPW4686C. Name of the employee Kavya Whitfield. TAN of the deductor MUMA12345B. Assessment year 2025-26. Amount $61,260.39.",
+  "gold": [
+   {
+    "kind": "PAN",
+    "start": 40,
+    "end": 50,
+    "value": "SLTPW4686C"
+   },
+   {
+    "kind": "NAME",
+    "start": 73,
+    "end": 88,
+    "value": "Kavya Whitfield"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Kavya Whitfield",
+    "Kavya",
+    "Whitfield"
+   ],
+   "ADDRESS": [
+    "6901 Orchard Drive, Madison, WI 53703"
+   ],
+   "DOB": [
+    "09/06/1973"
+   ],
+   "EMAIL": [
+    "kavya.whitfield@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P129",
+  "shape": "in_message",
+  "text": "Namaste, I am Sofia Adeyemi. My Aadhaar is 7640 2477 3014 and PAN IIOPA6424A. Mobile (343) 555-0134. Policy no. 468-89-7977-B.",
+  "gold": [
+   {
+    "kind": "NAME",
+    "start": 14,
+    "end": 27,
+    "value": "Sofia Adeyemi"
+   },
+   {
+    "kind": "AADHAAR",
+    "start": 43,
+    "end": 57,
+    "value": "7640 2477 3014"
+   },
+   {
+    "kind": "PAN",
+    "start": 66,
+    "end": 76,
+    "value": "IIOPA6424A"
+   },
+   {
+    "kind": "PHONE",
+    "start": 85,
+    "end": 99,
+    "value": "(343) 555-0134"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Sofia Adeyemi",
+    "Sofia",
+    "Adeyemi"
+   ],
+   "ADDRESS": [
+    "3710 Maple Court, Evanston, IL 60201"
+   ],
+   "DOB": [
+    "03/21/1969"
+   ],
+   "EMAIL": [
+    "sofia.adeyemi@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P130",
+  "shape": "in_gst_invoice",
+  "text": "TAX INVOICE. Supplier Rhys Adeyemi & Associates, GSTIN 07SKYFA1754H1Z2. Invoice INV-855. Taxable value Rs 4532. Batch 39-9649790X.",
+  "gold": [
+   {
+    "kind": "NAME",
+    "start": 22,
+    "end": 34,
+    "value": "Rhys Adeyemi"
+   },
+   {
+    "kind": "GSTIN",
+    "start": 55,
+    "end": 70,
+    "value": "07SKYFA1754H1Z2"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Rhys Adeyemi",
+    "Rhys",
+    "Adeyemi"
+   ],
+   "ADDRESS": [
+    "6099 Linden Place, Madison, WI 53703"
+   ],
+   "DOB": [
+    "05/05/1983"
+   ],
+   "EMAIL": [
+    "rhys.adeyemi@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P131",
+  "shape": "uk_p60",
+  "text": "P60 End of Year Certificate, tax year to 5 April 2025. Employee Callum Moreno. National Insurance number BA 74 38 62 C. Pay in this employment \u00a341471. Batch 35-3555541X.",
+  "gold": [
+   {
+    "kind": "NAME",
+    "start": 64,
+    "end": 77,
+    "value": "Callum Moreno"
+   },
+   {
+    "kind": "NINO",
+    "start": 105,
+    "end": 118,
+    "value": "BA 74 38 62 C"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Callum Moreno",
+    "Callum",
+    "Moreno"
+   ],
+   "ADDRESS": [
+    "3048 Harbor Lane, Ann Arbor, MI 48104"
+   ],
+   "DOB": [
+    "05/15/1979"
+   ],
+   "EMAIL": [
+    "callum.moreno@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P132",
+  "shape": "uk_letter",
+  "text": "Dear Isla MacLeod, your Self Assessment UTR 87750 77760. Refund to IBAN GB40 WEST 1992 3157 5310 00. Policy no. 456-40-4982-B.",
+  "gold": [
+   {
+    "kind": "NAME",
+    "start": 5,
+    "end": 17,
+    "value": "Isla MacLeod"
+   },
+   {
+    "kind": "UTR",
+    "start": 44,
+    "end": 55,
+    "value": "87750 77760"
+   },
+   {
+    "kind": "IBAN",
+    "start": 72,
+    "end": 99,
+    "value": "GB40 WEST 1992 3157 5310 00"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Isla MacLeod",
+    "Isla",
+    "MacLeod"
+   ],
+   "ADDRESS": [
+    "8817 Orchard Drive, Madison, WI 53703"
+   ],
+   "DOB": [
+    "05/10/1992"
+   ],
+   "EMAIL": [
+    "isla.macleod@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P133",
+  "shape": "portal",
+  "text": "Hi, this is Wesley Deshpande. My SSN is 438-92-4263 if you need it. Amount $78,185.90. Please send the refund to Prairie Credit Union, routing 271071321, account 686881127376. You can reach me at (901) 555-0198 or wesley.deshpande@example.com.",
+  "gold": [
+   {
+    "kind": "NAME",
+    "start": 12,
+    "end": 28,
+    "value": "Wesley Deshpande"
+   },
+   {
+    "kind": "SSN",
+    "start": 40,
+    "end": 51,
+    "value": "438-92-4263"
+   },
+   {
+    "kind": "ROUTING",
+    "start": 143,
+    "end": 152,
+    "value": "271071321"
+   },
+   {
+    "kind": "ACCOUNT",
+    "start": 162,
+    "end": 174,
+    "value": "686881127376"
+   },
+   {
+    "kind": "PHONE",
+    "start": 196,
+    "end": 210,
+    "value": "(901) 555-0198"
+   },
+   {
+    "kind": "EMAIL",
+    "start": 214,
+    "end": 242,
+    "value": "wesley.deshpande@example.com"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Wesley Deshpande",
+    "Wesley",
+    "Deshpande"
+   ],
+   "ADDRESS": [
+    "1543 Larch Street, Naperville, IL 60540"
+   ],
+   "DOB": [
+    "11/07/1983"
+   ],
+   "EMAIL": [
+    "wesley.deshpande@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P134",
+  "shape": "w2_ocr",
+  "text": "Form W-2 Wage and Tax Statement 2025\na Employee's SSN 845-10-6510\nb Employer identification number (EIN) 21-2851894\nc Castleton Retail Inc\ne Vikram MacLeod\nf 6044 Kenwood Avenue, Naperville, IL 60540\n1 Wages 102692.88 2 Federal income tax withheld 7989.00\nInvoice INV-2025-8678.",
+  "gold": [
+   {
+    "kind": "SSN",
+    "start": 54,
+    "end": 65,
+    "value": "845-10-6510"
+   },
+   {
+    "kind": "EIN",
+    "start": 105,
+    "end": 115,
+    "value": "21-2851894"
+   },
+   {
+    "kind": "NAME",
+    "start": 141,
+    "end": 155,
+    "value": "Vikram MacLeod"
+   },
+   {
+    "kind": "ADDRESS",
+    "start": 158,
+    "end": 199,
+    "value": "6044 Kenwood Avenue, Naperville, IL 60540"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Vikram MacLeod",
+    "Vikram",
+    "MacLeod"
+   ],
+   "ADDRESS": [
+    "6044 Kenwood Avenue, Naperville, IL 60540"
+   ],
+   "DOB": [
+    "08/10/1987"
+   ],
+   "EMAIL": [
+    "vikram.macleod@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P135",
+  "shape": "1099_ocr",
+  "text": "Form 1099-INT 2025 PAYER'S TIN 38-2610494 RECIPIENT'S TIN 475-80-6226 RECIPIENT'S name Mei Kowalski Account number (see instructions) 983877529590 1 Interest income 341.66 See Form 1099-INT and Form 8812.",
+  "gold": [
+   {
+    "kind": "EIN",
+    "start": 31,
+    "end": 41,
+    "value": "38-2610494"
+   },
+   {
+    "kind": "SSN",
+    "start": 58,
+    "end": 69,
+    "value": "475-80-6226"
+   },
+   {
+    "kind": "NAME",
+    "start": 87,
+    "end": 99,
+    "value": "Mei Kowalski"
+   },
+   {
+    "kind": "ACCOUNT",
+    "start": 134,
+    "end": 146,
+    "value": "983877529590"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Mei Kowalski",
+    "Mei",
+    "Kowalski"
+   ],
+   "ADDRESS": [
+    "6267 Maple Court, Evanston, IL 60201"
+   ],
+   "DOB": [
+    "12/26/2000"
+   ],
+   "EMAIL": [
+    "mei.kowalski@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P136",
+  "shape": "dependants",
+  "text": "Dependants for Luis Ferreira:\n- Marcus Ferreira, TIN 127-81-0114, born 03/09/2020\n- Priya Ferreira, TIN 760-73-0746, born 12/22/2011\n- Keisha Ferreira, TIN 638-42-1754, born 12/06/2008\nDue 04/15/2026.",
+  "gold": [
+   {
+    "kind": "NAME",
+    "start": 15,
+    "end": 28,
+    "value": "Luis Ferreira"
+   },
+   {
+    "kind": "NAME",
+    "start": 32,
+    "end": 47,
+    "value": "Marcus Ferreira"
+   },
+   {
+    "kind": "SSN",
+    "start": 53,
+    "end": 64,
+    "value": "127-81-0114"
+   },
+   {
+    "kind": "DOB",
+    "start": 71,
+    "end": 81,
+    "value": "03/09/2020"
+   },
+   {
+    "kind": "NAME",
+    "start": 84,
+    "end": 98,
+    "value": "Priya Ferreira"
+   },
+   {
+    "kind": "SSN",
+    "start": 104,
+    "end": 115,
+    "value": "760-73-0746"
+   },
+   {
+    "kind": "DOB",
+    "start": 122,
+    "end": 132,
+    "value": "12/22/2011"
+   },
+   {
+    "kind": "NAME",
+    "start": 135,
+    "end": 150,
+    "value": "Keisha Ferreira"
+   },
+   {
+    "kind": "SSN",
+    "start": 156,
+    "end": 167,
+    "value": "638-42-1754"
+   },
+   {
+    "kind": "DOB",
+    "start": 174,
+    "end": 184,
+    "value": "12/06/2008"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Luis Ferreira",
+    "Luis",
+    "Ferreira",
+    "Marcus Ferreira",
+    "Priya Ferreira",
+    "Keisha Ferreira"
+   ],
+   "ADDRESS": [
+    "262 Cedar Way, Columbus, OH 43215"
+   ],
+   "DOB": [
+    "11/27/1960",
+    "03/09/2020",
+    "12/22/2011",
+    "12/06/2008"
+   ],
+   "EMAIL": [
+    "luis.ferreira@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P137",
+  "shape": "bank_letter",
+  "text": "Prairie Credit Union\nNadia Kulkarni\n5485 Harbor Lane, Madison, WI 53703\nRe: direct deposit verification. Routing number 271071321; checking account 242132222092. Batch 38-9092310X. ZIP+4 on file 53703-7311.",
+  "gold": [
+   {
+    "kind": "NAME",
+    "start": 21,
+    "end": 35,
+    "value": "Nadia Kulkarni"
+   },
+   {
+    "kind": "ADDRESS",
+    "start": 36,
+    "end": 71,
+    "value": "5485 Harbor Lane, Madison, WI 53703"
+   },
+   {
+    "kind": "ROUTING",
+    "start": 120,
+    "end": 129,
+    "value": "271071321"
+   },
+   {
+    "kind": "ACCOUNT",
+    "start": 148,
+    "end": 160,
+    "value": "242132222092"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Nadia Kulkarni",
+    "Nadia",
+    "Kulkarni"
+   ],
+   "ADDRESS": [
+    "5485 Harbor Lane, Madison, WI 53703"
+   ],
+   "DOB": [
+    "03/05/1964"
+   ],
+   "EMAIL": [
+    "nadia.kulkarni@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P138",
+  "shape": "irs_notice",
+  "text": "Notice CP2000. Tax year 2024. Ananya Duarte, 3543 Cedar Way, Columbus, OH 43215. Social security number: 505-88-0675. Contact number 800-829-0922. Ref AG-021.",
+  "gold": [
+   {
+    "kind": "NAME",
+    "start": 30,
+    "end": 43,
+    "value": "Ananya Duarte"
+   },
+   {
+    "kind": "ADDRESS",
+    "start": 45,
+    "end": 79,
+    "value": "3543 Cedar Way, Columbus, OH 43215"
+   },
+   {
+    "kind": "SSN",
+    "start": 105,
+    "end": 116,
+    "value": "505-88-0675"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Ananya Duarte",
+    "Ananya",
+    "Duarte"
+   ],
+   "ADDRESS": [
+    "3543 Cedar Way, Columbus, OH 43215"
+   ],
+   "DOB": [
+    "07/16/1995"
+   ],
+   "EMAIL": [
+    "ananya.duarte@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P139",
+  "shape": "portal_third_party",
+  "text": "Hi, it's Priya again. My ex, Nadia Haddad, claimed our daughter last year. His SSN was 871-55-1742 and he now lives at 9436 Orchard Drive, Ann Arbor, MI 48104. My date of birth is 08/08/1965. Call the IRS at 800-829-1040.",
+  "gold": [
+   {
+    "kind": "NAME",
+    "start": 9,
+    "end": 14,
+    "value": "Priya"
+   },
+   {
+    "kind": "NAME",
+    "start": 29,
+    "end": 41,
+    "value": "Nadia Haddad"
+   },
+   {
+    "kind": "SSN",
+    "start": 87,
+    "end": 98,
+    "value": "871-55-1742"
+   },
+   {
+    "kind": "ADDRESS",
+    "start": 119,
+    "end": 158,
+    "value": "9436 Orchard Drive, Ann Arbor, MI 48104"
+   },
+   {
+    "kind": "DOB",
+    "start": 180,
+    "end": 190,
+    "value": "08/08/1965"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Priya Novak",
+    "Priya",
+    "Novak"
+   ],
+   "ADDRESS": [
+    "4849 Harbor Lane, Columbus, OH 43215"
+   ],
+   "DOB": [
+    "08/08/1965"
+   ],
+   "EMAIL": [
+    "priya.novak@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P140",
+  "shape": "in_form16",
+  "text": "FORM NO. 16 Part A. PAN of the Employee YCBPI6587L. Name of the employee Bethan Iyer. TAN of the deductor MUMA12345B. Assessment year 2025-26. Ref AG-015.",
+  "gold": [
+   {
+    "kind": "PAN",
+    "start": 40,
+    "end": 50,
+    "value": "YCBPI6587L"
+   },
+   {
+    "kind": "NAME",
+    "start": 73,
+    "end": 84,
+    "value": "Bethan Iyer"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Bethan Iyer",
+    "Bethan",
+    "Iyer"
+   ],
+   "ADDRESS": [
+    "4141 Ridge Road, Evanston, IL 60201"
+   ],
+   "DOB": [
+    "11/28/1971"
+   ],
+   "EMAIL": [
+    "bethan.iyer@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P141",
+  "shape": "in_message",
+  "text": "Namaste, I am Arjun Raman. My Aadhaar is 4377 5935 3530 and PAN IKQPR7418I. Mobile (661) 555-0143. TAN MUMA12345B on the certificate.",
+  "gold": [
+   {
+    "kind": "NAME",
+    "start": 14,
+    "end": 25,
+    "value": "Arjun Raman"
+   },
+   {
+    "kind": "AADHAAR",
+    "start": 41,
+    "end": 55,
+    "value": "4377 5935 3530"
+   },
+   {
+    "kind": "PAN",
+    "start": 64,
+    "end": 74,
+    "value": "IKQPR7418I"
+   },
+   {
+    "kind": "PHONE",
+    "start": 83,
+    "end": 97,
+    "value": "(661) 555-0143"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Arjun Raman",
+    "Arjun",
+    "Raman"
+   ],
+   "ADDRESS": [
+    "8839 Maple Court, Madison, WI 53703"
+   ],
+   "DOB": [
+    "05/17/1996"
+   ],
+   "EMAIL": [
+    "arjun.raman@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P142",
+  "shape": "in_gst_invoice",
+  "text": "TAX INVOICE. Supplier Rohan Raman & Associates, GSTIN 07JUVFR6230Z1ZF. Invoice INV-273. Taxable value Rs 7890. Call the IRS at 800-829-1040.",
+  "gold": [
+   {
+    "kind": "NAME",
+    "start": 22,
+    "end": 33,
+    "value": "Rohan Raman"
+   },
+   {
+    "kind": "GSTIN",
+    "start": 54,
+    "end": 69,
+    "value": "07JUVFR6230Z1ZF"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Rohan Raman",
+    "Rohan",
+    "Raman"
+   ],
+   "ADDRESS": [
+    "5206 Orchard Drive, Madison, WI 53703"
+   ],
+   "DOB": [
+    "11/01/2001"
+   ],
+   "EMAIL": [
+    "rohan.raman@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P143",
+  "shape": "uk_p60",
+  "text": "P60 End of Year Certificate, tax year to 5 April 2025. Employee Wesley Kulkarni. National Insurance number YR 79 87 52 B. Pay in this employment \u00a382181. Ref AG-030.",
+  "gold": [
+   {
+    "kind": "NAME",
+    "start": 64,
+    "end": 79,
+    "value": "Wesley Kulkarni"
+   },
+   {
+    "kind": "NINO",
+    "start": 107,
+    "end": 120,
+    "value": "YR 79 87 52 B"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Wesley Kulkarni",
+    "Wesley",
+    "Kulkarni"
+   ],
+   "ADDRESS": [
+    "4897 Harbor Lane, Columbus, OH 43215"
+   ],
+   "DOB": [
+    "06/28/1983"
+   ],
+   "EMAIL": [
+    "wesley.kulkarni@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P144",
+  "shape": "uk_letter",
+  "text": "Dear Isla Haddad, your Self Assessment UTR 92755 78537. Refund to IBAN GB18 WEST 6792 3283 2457 49. Ref AG-027.",
+  "gold": [
+   {
+    "kind": "NAME",
+    "start": 5,
+    "end": 16,
+    "value": "Isla Haddad"
+   },
+   {
+    "kind": "UTR",
+    "start": 43,
+    "end": 54,
+    "value": "92755 78537"
+   },
+   {
+    "kind": "IBAN",
+    "start": 71,
+    "end": 98,
+    "value": "GB18 WEST 6792 3283 2457 49"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Isla Haddad",
+    "Isla",
+    "Haddad"
+   ],
+   "ADDRESS": [
+    "1054 Linden Place, Madison, WI 53703"
+   ],
+   "DOB": [
+    "07/11/2001"
+   ],
+   "EMAIL": [
+    "isla.haddad@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P145",
+  "shape": "portal",
+  "text": "Hi, this is Arjun Banerjee. My SSN is 509-34-5695 if you need it. Notice CP2000 dated 09/13/2025. Please send the refund to Union Federal, routing 011000015, account 435775372144. You can reach me at (675) 555-0122 or arjun.banerjee@example.com.",
+  "gold": [
+   {
+    "kind": "NAME",
+    "start": 12,
+    "end": 26,
+    "value": "Arjun Banerjee"
+   },
+   {
+    "kind": "SSN",
+    "start": 38,
+    "end": 49,
+    "value": "509-34-5695"
+   },
+   {
+    "kind": "ROUTING",
+    "start": 147,
+    "end": 156,
+    "value": "011000015"
+   },
+   {
+    "kind": "ACCOUNT",
+    "start": 166,
+    "end": 178,
+    "value": "435775372144"
+   },
+   {
+    "kind": "PHONE",
+    "start": 200,
+    "end": 214,
+    "value": "(675) 555-0122"
+   },
+   {
+    "kind": "EMAIL",
+    "start": 218,
+    "end": 244,
+    "value": "arjun.banerjee@example.com"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Arjun Banerjee",
+    "Arjun",
+    "Banerjee"
+   ],
+   "ADDRESS": [
+    "8226 Maple Court, Madison, WI 53703"
+   ],
+   "DOB": [
+    "01/15/1961"
+   ],
+   "EMAIL": [
+    "arjun.banerjee@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P146",
+  "shape": "w2_ocr",
+  "text": "Form W-2 Wage and Tax Statement 2025\na Employee's SSN 527-42-1008\nb Employer identification number (EIN) 06-7409039\nc Keel & Lantern Foods\ne Marcus Iyer\nf 5693 Kenwood Avenue, Oak Park, IL 60302\n1 Wages 76349.19 2 Federal income tax withheld 8677.00\nPolicy no. 455-48-2050-B.",
+  "gold": [
+   {
+    "kind": "SSN",
+    "start": 54,
+    "end": 65,
+    "value": "527-42-1008"
+   },
+   {
+    "kind": "EIN",
+    "start": 105,
+    "end": 115,
+    "value": "06-7409039"
+   },
+   {
+    "kind": "NAME",
+    "start": 141,
+    "end": 152,
+    "value": "Marcus Iyer"
+   },
+   {
+    "kind": "ADDRESS",
+    "start": 155,
+    "end": 194,
+    "value": "5693 Kenwood Avenue, Oak Park, IL 60302"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Marcus Iyer",
+    "Marcus",
+    "Iyer"
+   ],
+   "ADDRESS": [
+    "5693 Kenwood Avenue, Oak Park, IL 60302"
+   ],
+   "DOB": [
+    "01/10/1977"
+   ],
+   "EMAIL": [
+    "marcus.iyer@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P147",
+  "shape": "1099_ocr",
+  "text": "Form 1099-INT 2025 PAYER'S TIN 63-0304273 RECIPIENT'S TIN 725-60-3915 RECIPIENT'S name Luis Ashworth Account number (see instructions) 959174791565 1 Interest income 3282.96 TAN MUMA12345B on the certificate.",
+  "gold": [
+   {
+    "kind": "EIN",
+    "start": 31,
+    "end": 41,
+    "value": "63-0304273"
+   },
+   {
+    "kind": "SSN",
+    "start": 58,
+    "end": 69,
+    "value": "725-60-3915"
+   },
+   {
+    "kind": "NAME",
+    "start": 87,
+    "end": 100,
+    "value": "Luis Ashworth"
+   },
+   {
+    "kind": "ACCOUNT",
+    "start": 135,
+    "end": 147,
+    "value": "959174791565"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Luis Ashworth",
+    "Luis",
+    "Ashworth"
+   ],
+   "ADDRESS": [
+    "2455 Ridge Road, Ann Arbor, MI 48104"
+   ],
+   "DOB": [
+    "12/24/1988"
+   ],
+   "EMAIL": [
+    "luis.ashworth@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P148",
+  "shape": "dependants",
+  "text": "Dependants for Eleanor Iyer:\n- Bethan Iyer, TIN 432-51-0858, born 03/14/2011\n- Wesley Iyer, TIN 076-04-0807, born 05/21/2013\nPolicy no. 444-51-3846-B.",
+  "gold": [
+   {
+    "kind": "NAME",
+    "start": 15,
+    "end": 27,
+    "value": "Eleanor Iyer"
+   },
+   {
+    "kind": "NAME",
+    "start": 31,
+    "end": 42,
+    "value": "Bethan Iyer"
+   },
+   {
+    "kind": "SSN",
+    "start": 48,
+    "end": 59,
+    "value": "432-51-0858"
+   },
+   {
+    "kind": "DOB",
+    "start": 66,
+    "end": 76,
+    "value": "03/14/2011"
+   },
+   {
+    "kind": "NAME",
+    "start": 79,
+    "end": 90,
+    "value": "Wesley Iyer"
+   },
+   {
+    "kind": "SSN",
+    "start": 96,
+    "end": 107,
+    "value": "076-04-0807"
+   },
+   {
+    "kind": "DOB",
+    "start": 114,
+    "end": 124,
+    "value": "05/21/2013"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Eleanor Iyer",
+    "Eleanor",
+    "Iyer",
+    "Bethan Iyer",
+    "Wesley Iyer"
+   ],
+   "ADDRESS": [
+    "6143 Linden Place, Ann Arbor, MI 48104"
+   ],
+   "DOB": [
+    "01/27/1964",
+    "03/14/2011",
+    "05/21/2013"
+   ],
+   "EMAIL": [
+    "eleanor.iyer@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P149",
+  "shape": "bank_letter",
+  "text": "Prairie Credit Union\nEleanor Haddad\n8634 Harbor Lane, Oak Park, IL 60302\nRe: direct deposit verification. Routing number 271071321; checking account 76348395904. Notice CP2000 dated 01/11/2025. ZIP+4 on file 60302-4367.",
+  "gold": [
+   {
+    "kind": "NAME",
+    "start": 21,
+    "end": 35,
+    "value": "Eleanor Haddad"
+   },
+   {
+    "kind": "ADDRESS",
+    "start": 36,
+    "end": 72,
+    "value": "8634 Harbor Lane, Oak Park, IL 60302"
+   },
+   {
+    "kind": "ROUTING",
+    "start": 121,
+    "end": 130,
+    "value": "271071321"
+   },
+   {
+    "kind": "ACCOUNT",
+    "start": 149,
+    "end": 160,
+    "value": "76348395904"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Eleanor Haddad",
+    "Eleanor",
+    "Haddad"
+   ],
+   "ADDRESS": [
+    "8634 Harbor Lane, Oak Park, IL 60302"
+   ],
+   "DOB": [
+    "10/11/1986"
+   ],
+   "EMAIL": [
+    "eleanor.haddad@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P150",
+  "shape": "irs_notice",
+  "text": "Notice CP2000. Tax year 2024. Elena Vasquez, 7136 Kenwood Avenue, Naperville, IL 60540. Social security number: 125-37-4688. Contact number 800-829-0922. Batch 36-5815082X.",
+  "gold": [
+   {
+    "kind": "NAME",
+    "start": 30,
+    "end": 43,
+    "value": "Elena Vasquez"
+   },
+   {
+    "kind": "ADDRESS",
+    "start": 45,
+    "end": 86,
+    "value": "7136 Kenwood Avenue, Naperville, IL 60540"
+   },
+   {
+    "kind": "SSN",
+    "start": 112,
+    "end": 123,
+    "value": "125-37-4688"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Elena Vasquez",
+    "Elena",
+    "Vasquez"
+   ],
+   "ADDRESS": [
+    "7136 Kenwood Avenue, Naperville, IL 60540"
+   ],
+   "DOB": [
+    "04/02/1957"
+   ],
+   "EMAIL": [
+    "elena.vasquez@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P151",
+  "shape": "portal_third_party",
+  "text": "Hi, it's Caleb again. My ex, Kavya Banerjee, claimed our daughter last year. His SSN was 880-75-3572 and he now lives at 8375 Maple Court, Madison, WI 53703. My date of birth is 02/10/1971. TAN MUMA12345B on the certificate.",
+  "gold": [
+   {
+    "kind": "NAME",
+    "start": 9,
+    "end": 14,
+    "value": "Caleb"
+   },
+   {
+    "kind": "NAME",
+    "start": 29,
+    "end": 43,
+    "value": "Kavya Banerjee"
+   },
+   {
+    "kind": "SSN",
+    "start": 89,
+    "end": 100,
+    "value": "880-75-3572"
+   },
+   {
+    "kind": "ADDRESS",
+    "start": 121,
+    "end": 156,
+    "value": "8375 Maple Court, Madison, WI 53703"
+   },
+   {
+    "kind": "DOB",
+    "start": 178,
+    "end": 188,
+    "value": "02/10/1971"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Caleb Pemberton",
+    "Caleb",
+    "Pemberton"
+   ],
+   "ADDRESS": [
+    "8376 Kenwood Avenue, Naperville, IL 60540"
+   ],
+   "DOB": [
+    "02/10/1971"
+   ],
+   "EMAIL": [
+    "caleb.pemberton@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P152",
+  "shape": "in_form16",
+  "text": "FORM NO. 16 Part A. PAN of the Employee XLSPO1631H. Name of the employee Fatima Okonkwo. TAN of the deductor MUMA12345B. Assessment year 2025-26. See Form 1099-INT and Form 8812.",
+  "gold": [
+   {
+    "kind": "PAN",
+    "start": 40,
+    "end": 50,
+    "value": "XLSPO1631H"
+   },
+   {
+    "kind": "NAME",
+    "start": 73,
+    "end": 87,
+    "value": "Fatima Okonkwo"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Fatima Okonkwo",
+    "Fatima",
+    "Okonkwo"
+   ],
+   "ADDRESS": [
+    "4273 Larch Street, Madison, WI 53703"
+   ],
+   "DOB": [
+    "12/09/1984"
+   ],
+   "EMAIL": [
+    "fatima.okonkwo@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P153",
+  "shape": "in_message",
+  "text": "Namaste, I am Wesley Deshpande. My Aadhaar is 6279 6612 6602 and PAN HEFPD6786S. Mobile (461) 555-0165. Call the IRS at 800-829-1040.",
+  "gold": [
+   {
+    "kind": "NAME",
+    "start": 14,
+    "end": 30,
+    "value": "Wesley Deshpande"
+   },
+   {
+    "kind": "AADHAAR",
+    "start": 46,
+    "end": 60,
+    "value": "6279 6612 6602"
+   },
+   {
+    "kind": "PAN",
+    "start": 69,
+    "end": 79,
+    "value": "HEFPD6786S"
+   },
+   {
+    "kind": "PHONE",
+    "start": 88,
+    "end": 102,
+    "value": "(461) 555-0165"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Wesley Deshpande",
+    "Wesley",
+    "Deshpande"
+   ],
+   "ADDRESS": [
+    "2136 Maple Court, Naperville, IL 60540"
+   ],
+   "DOB": [
+    "03/09/1978"
+   ],
+   "EMAIL": [
+    "wesley.deshpande@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P154",
+  "shape": "in_gst_invoice",
+  "text": "TAX INVOICE. Supplier Isla Lindqvist & Associates, GSTIN 27KWQFL3132A1Z3. Invoice INV-427. Taxable value Rs 53864. Ref AG-011.",
+  "gold": [
+   {
+    "kind": "NAME",
+    "start": 22,
+    "end": 36,
+    "value": "Isla Lindqvist"
+   },
+   {
+    "kind": "GSTIN",
+    "start": 57,
+    "end": 72,
+    "value": "27KWQFL3132A1Z3"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Isla Lindqvist",
+    "Isla",
+    "Lindqvist"
+   ],
+   "ADDRESS": [
+    "2378 Linden Place, Naperville, IL 60540"
+   ],
+   "DOB": [
+    "07/13/2002"
+   ],
+   "EMAIL": [
+    "isla.lindqvist@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P155",
+  "shape": "uk_p60",
+  "text": "P60 End of Year Certificate, tax year to 5 April 2025. Employee Sofia Whitfield. National Insurance number CW 96 96 10 D. Pay in this employment \u00a337097. Ref AG-024.",
+  "gold": [
+   {
+    "kind": "NAME",
+    "start": 64,
+    "end": 79,
+    "value": "Sofia Whitfield"
+   },
+   {
+    "kind": "NINO",
+    "start": 107,
+    "end": 120,
+    "value": "CW 96 96 10 D"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Sofia Whitfield",
+    "Sofia",
+    "Whitfield"
+   ],
+   "ADDRESS": [
+    "8099 Maple Court, Columbus, OH 43215"
+   ],
+   "DOB": [
+    "05/23/1968"
+   ],
+   "EMAIL": [
+    "sofia.whitfield@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P156",
+  "shape": "uk_letter",
+  "text": "Dear Nadia Pemberton, your Self Assessment UTR 18466 06624. Refund to IBAN GB87 WEST 3223 9422 9564 97. TAN MUMA12345B on the certificate.",
+  "gold": [
+   {
+    "kind": "NAME",
+    "start": 5,
+    "end": 20,
+    "value": "Nadia Pemberton"
+   },
+   {
+    "kind": "UTR",
+    "start": 47,
+    "end": 58,
+    "value": "18466 06624"
+   },
+   {
+    "kind": "IBAN",
+    "start": 75,
+    "end": 102,
+    "value": "GB87 WEST 3223 9422 9564 97"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Nadia Pemberton",
+    "Nadia",
+    "Pemberton"
+   ],
+   "ADDRESS": [
+    "5136 Kenwood Avenue, Madison, WI 53703"
+   ],
+   "DOB": [
+    "08/10/1970"
+   ],
+   "EMAIL": [
+    "nadia.pemberton@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P157",
+  "shape": "portal",
+  "text": "Hi, this is Rohan Whitfield. My SSN is 425-85-4501 if you need it. See Form 1099-INT and Form 8812. Please send the refund to Prairie Credit Union, routing 271071321, account 380699075325. You can reach me at (553) 555-0130 or rohan.whitfield@example.com.",
+  "gold": [
+   {
+    "kind": "NAME",
+    "start": 12,
+    "end": 27,
+    "value": "Rohan Whitfield"
+   },
+   {
+    "kind": "SSN",
+    "start": 39,
+    "end": 50,
+    "value": "425-85-4501"
+   },
+   {
+    "kind": "ROUTING",
+    "start": 156,
+    "end": 165,
+    "value": "271071321"
+   },
+   {
+    "kind": "ACCOUNT",
+    "start": 175,
+    "end": 187,
+    "value": "380699075325"
+   },
+   {
+    "kind": "PHONE",
+    "start": 209,
+    "end": 223,
+    "value": "(553) 555-0130"
+   },
+   {
+    "kind": "EMAIL",
+    "start": 227,
+    "end": 254,
+    "value": "rohan.whitfield@example.com"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Rohan Whitfield",
+    "Rohan",
+    "Whitfield"
+   ],
+   "ADDRESS": [
+    "6297 Larch Street, Ann Arbor, MI 48104"
+   ],
+   "DOB": [
+    "04/15/1995"
+   ],
+   "EMAIL": [
+    "rohan.whitfield@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P158",
+  "shape": "w2_ocr",
+  "text": "Form W-2 Wage and Tax Statement 2025\na Employee's SSN 519-03-5638\nb Employer identification number (EIN) 43-5274670\nc Northgate Logistics LLC\ne Dana Fairbairn\nf 932 Harbor Lane, Oak Park, IL 60302\n1 Wages 44171.96 2 Federal income tax withheld 15707.00\nSee Form 1099-INT and Form 8812.",
+  "gold": [
+   {
+    "kind": "SSN",
+    "start": 54,
+    "end": 65,
+    "value": "519-03-5638"
+   },
+   {
+    "kind": "EIN",
+    "start": 105,
+    "end": 115,
+    "value": "43-5274670"
+   },
+   {
+    "kind": "NAME",
+    "start": 144,
+    "end": 158,
+    "value": "Dana Fairbairn"
+   },
+   {
+    "kind": "ADDRESS",
+    "start": 161,
+    "end": 196,
+    "value": "932 Harbor Lane, Oak Park, IL 60302"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Dana Fairbairn",
+    "Dana",
+    "Fairbairn"
+   ],
+   "ADDRESS": [
+    "932 Harbor Lane, Oak Park, IL 60302"
+   ],
+   "DOB": [
+    "11/08/1977"
+   ],
+   "EMAIL": [
+    "dana.fairbairn@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P159",
+  "shape": "1099_ocr",
+  "text": "Form 1099-INT 2025 PAYER'S TIN 52-5447595 RECIPIENT'S TIN 580-53-0367 RECIPIENT'S name Hannah Novak Account number (see instructions) 586644134284 1 Interest income 727.12 Amount $23,716.32.",
+  "gold": [
+   {
+    "kind": "EIN",
+    "start": 31,
+    "end": 41,
+    "value": "52-5447595"
+   },
+   {
+    "kind": "SSN",
+    "start": 58,
+    "end": 69,
+    "value": "580-53-0367"
+   },
+   {
+    "kind": "NAME",
+    "start": 87,
+    "end": 99,
+    "value": "Hannah Novak"
+   },
+   {
+    "kind": "ACCOUNT",
+    "start": 134,
+    "end": 146,
+    "value": "586644134284"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Hannah Novak",
+    "Hannah",
+    "Novak"
+   ],
+   "ADDRESS": [
+    "105 Kenwood Avenue, Ann Arbor, MI 48104"
+   ],
+   "DOB": [
+    "10/12/1974"
+   ],
+   "EMAIL": [
+    "hannah.novak@example.com"
+   ]
+  }
+ },
+ {
+  "id": "P160",
+  "shape": "dependants",
+  "text": "Dependants for Arjun Thomas:\n- Owen Thomas, TIN 685-03-2746, born 01/16/2022\nRef AG-008.",
+  "gold": [
+   {
+    "kind": "NAME",
+    "start": 15,
+    "end": 27,
+    "value": "Arjun Thomas"
+   },
+   {
+    "kind": "NAME",
+    "start": 31,
+    "end": 42,
+    "value": "Owen Thomas"
+   },
+   {
+    "kind": "SSN",
+    "start": 48,
+    "end": 59,
+    "value": "685-03-2746"
+   },
+   {
+    "kind": "DOB",
+    "start": 66,
+    "end": 76,
+    "value": "01/16/2022"
+   }
+  ],
+  "record": {
+   "NAME": [
+    "Arjun Thomas",
+    "Arjun",
+    "Thomas",
+    "Owen Thomas"
+   ],
+   "ADDRESS": [
+    "4115 Linden Place, Naperville, IL 60540"
+   ],
+   "DOB": [
+    "09/20/1998",
+    "01/16/2022"
+   ],
+   "EMAIL": [
+    "arjun.thomas@example.com"
+   ]
+  }
+ }
+]

@@ -1,0 +1,1 @@
+{"text": "{\"filing_status\":\"mfj\",\"primary\":{\"name\":\"Peter Novak\",\"ssn\":\"482-00-5546\"},\"spouse\":{\"name\":\"Irena Novak\",\"ssn\":\"000-00-4471\"},\"dependents\":[],\"wages\":\"101300.00\",\"missing\":[]}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 658, "output_tokens": 57, "latency_s": 0.81, "cached": false}

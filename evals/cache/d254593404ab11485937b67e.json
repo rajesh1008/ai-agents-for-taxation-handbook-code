@@ -1,0 +1,1 @@
+{"text": "Wages $44,250  \n+ Ord div $3,980  \nAGI $48,230  \n- Std ded $15,750  \nTaxable income $32,480  \n\nQualified div $3,184 taxed at 0% (under $48,350)  \nOrdinary income $29,296 \u00d7 12% = $3,516 (after 10% bracket)  \n\nANSWER: 3516", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 444, "output_tokens": 84, "latency_s": 1.0, "cached": false}

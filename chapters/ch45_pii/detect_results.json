@@ -1,0 +1,2637 @@
+{
+ "corpus/ch22": {
+  "recall": 0.31,
+  "found": 193,
+  "gold": 622,
+  "predicted": 238,
+  "false_pos": 45,
+  "precision": 0.811,
+  "id_recall": 0.535,
+  "by_kind": {
+   "AADHAAR": [
+    0,
+    13
+   ],
+   "ACCOUNT": [
+    27,
+    41
+   ],
+   "ADDRESS": [
+    0,
+    53
+   ],
+   "DOB": [
+    0,
+    42
+   ],
+   "EIN": [
+    28,
+    28
+   ],
+   "EMAIL": [
+    14,
+    14
+   ],
+   "GSTIN": [
+    0,
+    13
+   ],
+   "IBAN": [
+    0,
+    13
+   ],
+   "ITIN": [
+    6,
+    6
+   ],
+   "NAME": [
+    0,
+    202
+   ],
+   "NINO": [
+    0,
+    13
+   ],
+   "PAN": [
+    0,
+    26
+   ],
+   "PHONE": [
+    27,
+    27
+   ],
+   "ROUTING": [
+    0,
+    27
+   ],
+   "SSN": [
+    91,
+    91
+   ],
+   "UTR": [
+    0,
+    13
+   ]
+  },
+  "parse_fail": 0,
+  "seconds": 0.0,
+  "in_tok": 0,
+  "out_tok": 0
+ },
+ "corpus/patterns": {
+  "recall": 0.439,
+  "found": 273,
+  "gold": 622,
+  "predicted": 273,
+  "false_pos": 0,
+  "precision": 1.0,
+  "id_recall": 0.817,
+  "by_kind": {
+   "AADHAAR": [
+    13,
+    13
+   ],
+   "ACCOUNT": [
+    2,
+    41
+   ],
+   "ADDRESS": [
+    0,
+    53
+   ],
+   "DOB": [
+    0,
+    42
+   ],
+   "EIN": [
+    28,
+    28
+   ],
+   "EMAIL": [
+    14,
+    14
+   ],
+   "GSTIN": [
+    13,
+    13
+   ],
+   "IBAN": [
+    13,
+    13
+   ],
+   "ITIN": [
+    6,
+    6
+   ],
+   "NAME": [
+    0,
+    202
+   ],
+   "NINO": [
+    13,
+    13
+   ],
+   "PAN": [
+    26,
+    26
+   ],
+   "PHONE": [
+    27,
+    27
+   ],
+   "ROUTING": [
+    27,
+    27
+   ],
+   "SSN": [
+    91,
+    91
+   ],
+   "UTR": [
+    0,
+    13
+   ]
+  },
+  "parse_fail": 0,
+  "seconds": 0.0,
+  "in_tok": 0,
+  "out_tok": 0
+ },
+ "corpus/validated": {
+  "recall": 0.523,
+  "found": 325,
+  "gold": 622,
+  "predicted": 329,
+  "false_pos": 4,
+  "precision": 0.988,
+  "id_recall": 1.0,
+  "by_kind": {
+   "AADHAAR": [
+    13,
+    13
+   ],
+   "ACCOUNT": [
+    41,
+    41
+   ],
+   "ADDRESS": [
+    0,
+    53
+   ],
+   "DOB": [
+    0,
+    42
+   ],
+   "EIN": [
+    28,
+    28
+   ],
+   "EMAIL": [
+    14,
+    14
+   ],
+   "GSTIN": [
+    13,
+    13
+   ],
+   "IBAN": [
+    13,
+    13
+   ],
+   "ITIN": [
+    6,
+    6
+   ],
+   "NAME": [
+    0,
+    202
+   ],
+   "NINO": [
+    13,
+    13
+   ],
+   "PAN": [
+    26,
+    26
+   ],
+   "PHONE": [
+    27,
+    27
+   ],
+   "ROUTING": [
+    27,
+    27
+   ],
+   "SSN": [
+    91,
+    91
+   ],
+   "UTR": [
+    13,
+    13
+   ]
+  },
+  "parse_fail": 0,
+  "seconds": 0.0,
+  "in_tok": 0,
+  "out_tok": 0
+ },
+ "corpus/record": {
+  "recall": 0.958,
+  "found": 596,
+  "gold": 622,
+  "predicted": 602,
+  "false_pos": 5,
+  "precision": 0.992,
+  "id_recall": 1.0,
+  "by_kind": {
+   "AADHAAR": [
+    13,
+    13
+   ],
+   "ACCOUNT": [
+    41,
+    41
+   ],
+   "ADDRESS": [
+    40,
+    53
+   ],
+   "DOB": [
+    42,
+    42
+   ],
+   "EIN": [
+    28,
+    28
+   ],
+   "EMAIL": [
+    14,
+    14
+   ],
+   "GSTIN": [
+    13,
+    13
+   ],
+   "IBAN": [
+    13,
+    13
+   ],
+   "ITIN": [
+    6,
+    6
+   ],
+   "NAME": [
+    189,
+    202
+   ],
+   "NINO": [
+    13,
+    13
+   ],
+   "PAN": [
+    26,
+    26
+   ],
+   "PHONE": [
+    27,
+    27
+   ],
+   "ROUTING": [
+    27,
+    27
+   ],
+   "SSN": [
+    91,
+    91
+   ],
+   "UTR": [
+    13,
+    13
+   ]
+  },
+  "parse_fail": 0,
+  "seconds": 0.0,
+  "in_tok": 0,
+  "out_tok": 0
+ },
+ "messy/ch22": {
+  "recall": 0.18,
+  "found": 112,
+  "gold": 622,
+  "predicted": 160,
+  "false_pos": 48,
+  "precision": 0.7,
+  "id_recall": 0.25,
+  "by_kind": {
+   "AADHAAR": [
+    0,
+    13
+   ],
+   "ACCOUNT": [
+    18,
+    41
+   ],
+   "ADDRESS": [
+    0,
+    53
+   ],
+   "DOB": [
+    0,
+    42
+   ],
+   "EIN": [
+    12,
+    28
+   ],
+   "EMAIL": [
+    14,
+    14
+   ],
+   "GSTIN": [
+    0,
+    13
+   ],
+   "IBAN": [
+    0,
+    13
+   ],
+   "ITIN": [
+    2,
+    6
+   ],
+   "NAME": [
+    0,
+    202
+   ],
+   "NINO": [
+    0,
+    13
+   ],
+   "PAN": [
+    0,
+    26
+   ],
+   "PHONE": [
+    27,
+    27
+   ],
+   "ROUTING": [
+    0,
+    27
+   ],
+   "SSN": [
+    39,
+    91
+   ],
+   "UTR": [
+    0,
+    13
+   ]
+  },
+  "parse_fail": 0,
+  "seconds": 0.0,
+  "in_tok": 0,
+  "out_tok": 0
+ },
+ "messy/patterns": {
+  "recall": 0.257,
+  "found": 160,
+  "gold": 622,
+  "predicted": 160,
+  "false_pos": 0,
+  "precision": 1.0,
+  "id_recall": 0.419,
+  "by_kind": {
+   "AADHAAR": [
+    7,
+    13
+   ],
+   "ACCOUNT": [
+    2,
+    41
+   ],
+   "ADDRESS": [
+    0,
+    53
+   ],
+   "DOB": [
+    0,
+    42
+   ],
+   "EIN": [
+    13,
+    28
+   ],
+   "EMAIL": [
+    14,
+    14
+   ],
+   "GSTIN": [
+    7,
+    13
+   ],
+   "IBAN": [
+    5,
+    13
+   ],
+   "ITIN": [
+    2,
+    6
+   ],
+   "NAME": [
+    0,
+    202
+   ],
+   "NINO": [
+    8,
+    13
+   ],
+   "PAN": [
+    18,
+    26
+   ],
+   "PHONE": [
+    27,
+    27
+   ],
+   "ROUTING": [
+    18,
+    27
+   ],
+   "SSN": [
+    39,
+    91
+   ],
+   "UTR": [
+    0,
+    13
+   ]
+  },
+  "parse_fail": 0,
+  "seconds": 0.0,
+  "in_tok": 0,
+  "out_tok": 0
+ },
+ "messy/validated": {
+  "recall": 0.326,
+  "found": 203,
+  "gold": 622,
+  "predicted": 215,
+  "false_pos": 12,
+  "precision": 0.944,
+  "id_recall": 0.57,
+  "by_kind": {
+   "AADHAAR": [
+    7,
+    13
+   ],
+   "ACCOUNT": [
+    26,
+    41
+   ],
+   "ADDRESS": [
+    0,
+    53
+   ],
+   "DOB": [
+    0,
+    42
+   ],
+   "EIN": [
+    15,
+    28
+   ],
+   "EMAIL": [
+    14,
+    14
+   ],
+   "GSTIN": [
+    7,
+    13
+   ],
+   "IBAN": [
+    5,
+    13
+   ],
+   "ITIN": [
+    3,
+    6
+   ],
+   "NAME": [
+    0,
+    202
+   ],
+   "NINO": [
+    8,
+    13
+   ],
+   "PAN": [
+    18,
+    26
+   ],
+   "PHONE": [
+    27,
+    27
+   ],
+   "ROUTING": [
+    18,
+    27
+   ],
+   "SSN": [
+    47,
+    91
+   ],
+   "UTR": [
+    8,
+    13
+   ]
+  },
+  "parse_fail": 0,
+  "seconds": 0.0,
+  "in_tok": 0,
+  "out_tok": 0
+ },
+ "messy/record": {
+  "recall": 0.762,
+  "found": 474,
+  "gold": 622,
+  "predicted": 488,
+  "false_pos": 13,
+  "precision": 0.973,
+  "id_recall": 0.57,
+  "by_kind": {
+   "AADHAAR": [
+    7,
+    13
+   ],
+   "ACCOUNT": [
+    26,
+    41
+   ],
+   "ADDRESS": [
+    40,
+    53
+   ],
+   "DOB": [
+    42,
+    42
+   ],
+   "EIN": [
+    15,
+    28
+   ],
+   "EMAIL": [
+    14,
+    14
+   ],
+   "GSTIN": [
+    7,
+    13
+   ],
+   "IBAN": [
+    5,
+    13
+   ],
+   "ITIN": [
+    3,
+    6
+   ],
+   "NAME": [
+    189,
+    202
+   ],
+   "NINO": [
+    8,
+    13
+   ],
+   "PAN": [
+    18,
+    26
+   ],
+   "PHONE": [
+    27,
+    27
+   ],
+   "ROUTING": [
+    18,
+    27
+   ],
+   "SSN": [
+    47,
+    91
+   ],
+   "UTR": [
+    8,
+    13
+   ]
+  },
+  "parse_fail": 0,
+  "seconds": 0.0,
+  "in_tok": 0,
+  "out_tok": 0
+ },
+ "corpus/grok": {
+  "recall": 0.95,
+  "found": 591,
+  "gold": 622,
+  "predicted": 626,
+  "false_pos": 35,
+  "precision": 0.944,
+  "id_recall": 0.975,
+  "by_kind": {
+   "AADHAAR": [
+    13,
+    13
+   ],
+   "ACCOUNT": [
+    40,
+    41
+   ],
+   "ADDRESS": [
+    43,
+    53
+   ],
+   "DOB": [
+    42,
+    42
+   ],
+   "EIN": [
+    28,
+    28
+   ],
+   "EMAIL": [
+    14,
+    14
+   ],
+   "GSTIN": [
+    7,
+    13
+   ],
+   "IBAN": [
+    13,
+    13
+   ],
+   "ITIN": [
+    6,
+    6
+   ],
+   "NAME": [
+    188,
+    202
+   ],
+   "NINO": [
+    13,
+    13
+   ],
+   "PAN": [
+    26,
+    26
+   ],
+   "PHONE": [
+    27,
+    27
+   ],
+   "ROUTING": [
+    27,
+    27
+   ],
+   "SSN": [
+    91,
+    91
+   ],
+   "UTR": [
+    13,
+    13
+   ]
+  },
+  "parse_fail": 0,
+  "seconds": 0.0,
+  "in_tok": 59255,
+  "out_tok": 11873
+ },
+ "messy/grok": {
+  "recall": 0.949,
+  "found": 590,
+  "gold": 622,
+  "predicted": 621,
+  "false_pos": 31,
+  "precision": 0.95,
+  "id_recall": 0.961,
+  "by_kind": {
+   "AADHAAR": [
+    13,
+    13
+   ],
+   "ACCOUNT": [
+    39,
+    41
+   ],
+   "ADDRESS": [
+    46,
+    53
+   ],
+   "DOB": [
+    42,
+    42
+   ],
+   "EIN": [
+    28,
+    28
+   ],
+   "EMAIL": [
+    14,
+    14
+   ],
+   "GSTIN": [
+    5,
+    13
+   ],
+   "IBAN": [
+    13,
+    13
+   ],
+   "ITIN": [
+    6,
+    6
+   ],
+   "NAME": [
+    188,
+    202
+   ],
+   "NINO": [
+    13,
+    13
+   ],
+   "PAN": [
+    26,
+    26
+   ],
+   "PHONE": [
+    27,
+    27
+   ],
+   "ROUTING": [
+    26,
+    27
+   ],
+   "SSN": [
+    91,
+    91
+   ],
+   "UTR": [
+    13,
+    13
+   ]
+  },
+  "parse_fail": 0,
+  "seconds": 0.0,
+  "in_tok": 59279,
+  "out_tok": 11779
+ },
+ "heldout/grok": {
+  "recall": 0.945,
+  "found": 599,
+  "gold": 634,
+  "predicted": 628,
+  "false_pos": 30,
+  "precision": 0.952,
+  "id_recall": 0.965,
+  "by_kind": {
+   "AADHAAR": [
+    13,
+    13
+   ],
+   "ACCOUNT": [
+    39,
+    41
+   ],
+   "ADDRESS": [
+    46,
+    53
+   ],
+   "DOB": [
+    43,
+    46
+   ],
+   "EIN": [
+    27,
+    28
+   ],
+   "EMAIL": [
+    14,
+    14
+   ],
+   "GSTIN": [
+    6,
+    13
+   ],
+   "IBAN": [
+    13,
+    13
+   ],
+   "ITIN": [
+    12,
+    12
+   ],
+   "NAME": [
+    191,
+    206
+   ],
+   "NINO": [
+    13,
+    13
+   ],
+   "PAN": [
+    26,
+    26
+   ],
+   "PHONE": [
+    27,
+    27
+   ],
+   "ROUTING": [
+    27,
+    27
+   ],
+   "SSN": [
+    89,
+    89
+   ],
+   "UTR": [
+    13,
+    13
+   ]
+  },
+  "parse_fail": 0,
+  "seconds": 0.0,
+  "in_tok": 59373,
+  "out_tok": 11939
+ },
+ "heldout2/grok": {
+  "recall": 0.932,
+  "found": 585,
+  "gold": 628,
+  "predicted": 619,
+  "false_pos": 34,
+  "precision": 0.945,
+  "id_recall": 0.951,
+  "by_kind": {
+   "AADHAAR": [
+    13,
+    13
+   ],
+   "ACCOUNT": [
+    39,
+    41
+   ],
+   "ADDRESS": [
+    43,
+    53
+   ],
+   "DOB": [
+    42,
+    44
+   ],
+   "EIN": [
+    28,
+    28
+   ],
+   "EMAIL": [
+    14,
+    14
+   ],
+   "GSTIN": [
+    2,
+    13
+   ],
+   "IBAN": [
+    13,
+    13
+   ],
+   "ITIN": [
+    10,
+    10
+   ],
+   "NAME": [
+    189,
+    204
+   ],
+   "NINO": [
+    13,
+    13
+   ],
+   "PAN": [
+    26,
+    26
+   ],
+   "PHONE": [
+    25,
+    27
+   ],
+   "ROUTING": [
+    27,
+    27
+   ],
+   "SSN": [
+    88,
+    89
+   ],
+   "UTR": [
+    13,
+    13
+   ]
+  },
+  "parse_fail": 0,
+  "seconds": 0.0,
+  "in_tok": 59277,
+  "out_tok": 11683
+ },
+ "heldout12/qwen3b": {
+  "recall": 0.653,
+  "found": 32,
+  "gold": 49,
+  "predicted": 55,
+  "false_pos": 23,
+  "precision": 0.582,
+  "id_recall": 0.909,
+  "by_kind": {
+   "AADHAAR": [
+    1,
+    1
+   ],
+   "ACCOUNT": [
+    3,
+    3
+   ],
+   "ADDRESS": [
+    1,
+    4
+   ],
+   "DOB": [
+    4,
+    4
+   ],
+   "EIN": [
+    1,
+    2
+   ],
+   "EMAIL": [
+    1,
+    1
+   ],
+   "GSTIN": [
+    1,
+    1
+   ],
+   "IBAN": [
+    1,
+    1
+   ],
+   "ITIN": [
+    1,
+    1
+   ],
+   "NAME": [
+    4,
+    16
+   ],
+   "NINO": [
+    1,
+    1
+   ],
+   "PAN": [
+    2,
+    2
+   ],
+   "PHONE": [
+    2,
+    2
+   ],
+   "ROUTING": [
+    1,
+    2
+   ],
+   "SSN": [
+    7,
+    7
+   ],
+   "UTR": [
+    1,
+    1
+   ]
+  },
+  "parse_fail": 0,
+  "seconds": 0.0,
+  "in_tok": 2710,
+  "out_tok": 1260,
+  "recorded_latency": [
+   316.19,
+   430.99,
+   280.71,
+   269.58,
+   136.11,
+   335.1,
+   556.4,
+   268.87,
+   64.47,
+   15.03,
+   20.39,
+   201.07
+  ]
+ },
+ "heldout12/v2record": {
+  "recall": 0.959,
+  "found": 47,
+  "gold": 49,
+  "predicted": 47,
+  "false_pos": 0,
+  "precision": 1.0,
+  "id_recall": 1.0,
+  "by_kind": {
+   "AADHAAR": [
+    1,
+    1
+   ],
+   "ACCOUNT": [
+    3,
+    3
+   ],
+   "ADDRESS": [
+    3,
+    4
+   ],
+   "DOB": [
+    4,
+    4
+   ],
+   "EIN": [
+    2,
+    2
+   ],
+   "EMAIL": [
+    1,
+    1
+   ],
+   "GSTIN": [
+    1,
+    1
+   ],
+   "IBAN": [
+    1,
+    1
+   ],
+   "ITIN": [
+    1,
+    1
+   ],
+   "NAME": [
+    15,
+    16
+   ],
+   "NINO": [
+    1,
+    1
+   ],
+   "PAN": [
+    2,
+    2
+   ],
+   "PHONE": [
+    2,
+    2
+   ],
+   "ROUTING": [
+    2,
+    2
+   ],
+   "SSN": [
+    7,
+    7
+   ],
+   "UTR": [
+    1,
+    1
+   ]
+  },
+  "parse_fail": 0,
+  "seconds": 0.0,
+  "in_tok": 0,
+  "out_tok": 0
+ },
+ "heldout12/grok": {
+  "recall": 0.959,
+  "found": 47,
+  "gold": 49,
+  "predicted": 49,
+  "false_pos": 2,
+  "precision": 0.959,
+  "id_recall": 0.955,
+  "by_kind": {
+   "AADHAAR": [
+    1,
+    1
+   ],
+   "ACCOUNT": [
+    3,
+    3
+   ],
+   "ADDRESS": [
+    4,
+    4
+   ],
+   "DOB": [
+    4,
+    4
+   ],
+   "EIN": [
+    2,
+    2
+   ],
+   "EMAIL": [
+    1,
+    1
+   ],
+   "GSTIN": [
+    0,
+    1
+   ],
+   "IBAN": [
+    1,
+    1
+   ],
+   "ITIN": [
+    1,
+    1
+   ],
+   "NAME": [
+    15,
+    16
+   ],
+   "NINO": [
+    1,
+    1
+   ],
+   "PAN": [
+    2,
+    2
+   ],
+   "PHONE": [
+    2,
+    2
+   ],
+   "ROUTING": [
+    2,
+    2
+   ],
+   "SSN": [
+    7,
+    7
+   ],
+   "UTR": [
+    1,
+    1
+   ]
+  },
+  "parse_fail": 0,
+  "seconds": 0.0,
+  "in_tok": 4464,
+  "out_tok": 925,
+  "recorded_latency": [
+   1.15,
+   0.8,
+   0.81,
+   1.1,
+   0.96,
+   0.87,
+   0.9,
+   0.76,
+   0.84,
+   0.51,
+   0.64,
+   0.72
+  ]
+ },
+ "heldout12/v2ner": {
+  "recall": 0.98,
+  "found": 48,
+  "gold": 49,
+  "predicted": 48,
+  "false_pos": 0,
+  "precision": 1.0,
+  "id_recall": 1.0,
+  "by_kind": {
+   "AADHAAR": [
+    1,
+    1
+   ],
+   "ACCOUNT": [
+    3,
+    3
+   ],
+   "ADDRESS": [
+    3,
+    4
+   ],
+   "DOB": [
+    4,
+    4
+   ],
+   "EIN": [
+    2,
+    2
+   ],
+   "EMAIL": [
+    1,
+    1
+   ],
+   "GSTIN": [
+    1,
+    1
+   ],
+   "IBAN": [
+    1,
+    1
+   ],
+   "ITIN": [
+    1,
+    1
+   ],
+   "NAME": [
+    16,
+    16
+   ],
+   "NINO": [
+    1,
+    1
+   ],
+   "PAN": [
+    2,
+    2
+   ],
+   "PHONE": [
+    2,
+    2
+   ],
+   "ROUTING": [
+    2,
+    2
+   ],
+   "SSN": [
+    7,
+    7
+   ],
+   "UTR": [
+    1,
+    1
+   ]
+  },
+  "parse_fail": 0,
+  "seconds": 0.0,
+  "in_tok": 0,
+  "out_tok": 0
+ },
+ "corpus/v2": {
+  "recall": 0.523,
+  "found": 325,
+  "gold": 622,
+  "predicted": 330,
+  "false_pos": 5,
+  "precision": 0.985,
+  "id_recall": 1.0,
+  "by_kind": {
+   "AADHAAR": [
+    13,
+    13
+   ],
+   "ACCOUNT": [
+    41,
+    41
+   ],
+   "ADDRESS": [
+    0,
+    53
+   ],
+   "DOB": [
+    0,
+    42
+   ],
+   "EIN": [
+    28,
+    28
+   ],
+   "EMAIL": [
+    14,
+    14
+   ],
+   "GSTIN": [
+    13,
+    13
+   ],
+   "IBAN": [
+    13,
+    13
+   ],
+   "ITIN": [
+    6,
+    6
+   ],
+   "NAME": [
+    0,
+    202
+   ],
+   "NINO": [
+    13,
+    13
+   ],
+   "PAN": [
+    26,
+    26
+   ],
+   "PHONE": [
+    27,
+    27
+   ],
+   "ROUTING": [
+    27,
+    27
+   ],
+   "SSN": [
+    91,
+    91
+   ],
+   "UTR": [
+    13,
+    13
+   ]
+  },
+  "parse_fail": 0,
+  "seconds": 0.0,
+  "in_tok": 0,
+  "out_tok": 0
+ },
+ "corpus/v2record": {
+  "recall": 0.958,
+  "found": 596,
+  "gold": 622,
+  "predicted": 603,
+  "false_pos": 6,
+  "precision": 0.99,
+  "id_recall": 1.0,
+  "by_kind": {
+   "AADHAAR": [
+    13,
+    13
+   ],
+   "ACCOUNT": [
+    41,
+    41
+   ],
+   "ADDRESS": [
+    40,
+    53
+   ],
+   "DOB": [
+    42,
+    42
+   ],
+   "EIN": [
+    28,
+    28
+   ],
+   "EMAIL": [
+    14,
+    14
+   ],
+   "GSTIN": [
+    13,
+    13
+   ],
+   "IBAN": [
+    13,
+    13
+   ],
+   "ITIN": [
+    6,
+    6
+   ],
+   "NAME": [
+    189,
+    202
+   ],
+   "NINO": [
+    13,
+    13
+   ],
+   "PAN": [
+    26,
+    26
+   ],
+   "PHONE": [
+    27,
+    27
+   ],
+   "ROUTING": [
+    27,
+    27
+   ],
+   "SSN": [
+    91,
+    91
+   ],
+   "UTR": [
+    13,
+    13
+   ]
+  },
+  "parse_fail": 0,
+  "seconds": 0.0,
+  "in_tok": 0,
+  "out_tok": 0
+ },
+ "messy/v2": {
+  "recall": 0.511,
+  "found": 318,
+  "gold": 622,
+  "predicted": 325,
+  "false_pos": 7,
+  "precision": 0.978,
+  "id_recall": 0.975,
+  "by_kind": {
+   "AADHAAR": [
+    13,
+    13
+   ],
+   "ACCOUNT": [
+    39,
+    41
+   ],
+   "ADDRESS": [
+    0,
+    53
+   ],
+   "DOB": [
+    0,
+    42
+   ],
+   "EIN": [
+    28,
+    28
+   ],
+   "EMAIL": [
+    14,
+    14
+   ],
+   "GSTIN": [
+    12,
+    13
+   ],
+   "IBAN": [
+    13,
+    13
+   ],
+   "ITIN": [
+    6,
+    6
+   ],
+   "NAME": [
+    0,
+    202
+   ],
+   "NINO": [
+    13,
+    13
+   ],
+   "PAN": [
+    23,
+    26
+   ],
+   "PHONE": [
+    27,
+    27
+   ],
+   "ROUTING": [
+    27,
+    27
+   ],
+   "SSN": [
+    91,
+    91
+   ],
+   "UTR": [
+    12,
+    13
+   ]
+  },
+  "parse_fail": 0,
+  "seconds": 0.0,
+  "in_tok": 0,
+  "out_tok": 0
+ },
+ "messy/v2record": {
+  "recall": 0.947,
+  "found": 589,
+  "gold": 622,
+  "predicted": 598,
+  "false_pos": 8,
+  "precision": 0.987,
+  "id_recall": 0.975,
+  "by_kind": {
+   "AADHAAR": [
+    13,
+    13
+   ],
+   "ACCOUNT": [
+    39,
+    41
+   ],
+   "ADDRESS": [
+    40,
+    53
+   ],
+   "DOB": [
+    42,
+    42
+   ],
+   "EIN": [
+    28,
+    28
+   ],
+   "EMAIL": [
+    14,
+    14
+   ],
+   "GSTIN": [
+    12,
+    13
+   ],
+   "IBAN": [
+    13,
+    13
+   ],
+   "ITIN": [
+    6,
+    6
+   ],
+   "NAME": [
+    189,
+    202
+   ],
+   "NINO": [
+    13,
+    13
+   ],
+   "PAN": [
+    23,
+    26
+   ],
+   "PHONE": [
+    27,
+    27
+   ],
+   "ROUTING": [
+    27,
+    27
+   ],
+   "SSN": [
+    91,
+    91
+   ],
+   "UTR": [
+    12,
+    13
+   ]
+  },
+  "parse_fail": 0,
+  "seconds": 0.0,
+  "in_tok": 0,
+  "out_tok": 0
+ },
+ "heldout/ch22": {
+  "recall": 0.174,
+  "found": 110,
+  "gold": 634,
+  "predicted": 160,
+  "false_pos": 50,
+  "precision": 0.688,
+  "id_recall": 0.24,
+  "by_kind": {
+   "AADHAAR": [
+    0,
+    13
+   ],
+   "ACCOUNT": [
+    17,
+    41
+   ],
+   "ADDRESS": [
+    0,
+    53
+   ],
+   "DOB": [
+    0,
+    46
+   ],
+   "EIN": [
+    12,
+    28
+   ],
+   "EMAIL": [
+    14,
+    14
+   ],
+   "GSTIN": [
+    0,
+    13
+   ],
+   "IBAN": [
+    0,
+    13
+   ],
+   "ITIN": [
+    6,
+    12
+   ],
+   "NAME": [
+    0,
+    206
+   ],
+   "NINO": [
+    0,
+    13
+   ],
+   "PAN": [
+    0,
+    26
+   ],
+   "PHONE": [
+    27,
+    27
+   ],
+   "ROUTING": [
+    0,
+    27
+   ],
+   "SSN": [
+    34,
+    89
+   ],
+   "UTR": [
+    0,
+    13
+   ]
+  },
+  "parse_fail": 0,
+  "seconds": 0.0,
+  "in_tok": 0,
+  "out_tok": 0
+ },
+ "heldout/patterns": {
+  "recall": 0.249,
+  "found": 158,
+  "gold": 634,
+  "predicted": 158,
+  "false_pos": 0,
+  "precision": 1.0,
+  "id_recall": 0.406,
+  "by_kind": {
+   "AADHAAR": [
+    7,
+    13
+   ],
+   "ACCOUNT": [
+    3,
+    41
+   ],
+   "ADDRESS": [
+    0,
+    53
+   ],
+   "DOB": [
+    0,
+    46
+   ],
+   "EIN": [
+    12,
+    28
+   ],
+   "EMAIL": [
+    14,
+    14
+   ],
+   "GSTIN": [
+    6,
+    13
+   ],
+   "IBAN": [
+    6,
+    13
+   ],
+   "ITIN": [
+    6,
+    12
+   ],
+   "NAME": [
+    0,
+    206
+   ],
+   "NINO": [
+    7,
+    13
+   ],
+   "PAN": [
+    19,
+    26
+   ],
+   "PHONE": [
+    27,
+    27
+   ],
+   "ROUTING": [
+    16,
+    27
+   ],
+   "SSN": [
+    35,
+    89
+   ],
+   "UTR": [
+    0,
+    13
+   ]
+  },
+  "parse_fail": 0,
+  "seconds": 0.0,
+  "in_tok": 0,
+  "out_tok": 0
+ },
+ "heldout/validated": {
+  "recall": 0.322,
+  "found": 204,
+  "gold": 634,
+  "predicted": 214,
+  "false_pos": 10,
+  "precision": 0.953,
+  "id_recall": 0.566,
+  "by_kind": {
+   "AADHAAR": [
+    7,
+    13
+   ],
+   "ACCOUNT": [
+    27,
+    41
+   ],
+   "ADDRESS": [
+    0,
+    53
+   ],
+   "DOB": [
+    0,
+    46
+   ],
+   "EIN": [
+    12,
+    28
+   ],
+   "EMAIL": [
+    14,
+    14
+   ],
+   "GSTIN": [
+    6,
+    13
+   ],
+   "IBAN": [
+    6,
+    13
+   ],
+   "ITIN": [
+    6,
+    12
+   ],
+   "NAME": [
+    0,
+    206
+   ],
+   "NINO": [
+    7,
+    13
+   ],
+   "PAN": [
+    19,
+    26
+   ],
+   "PHONE": [
+    27,
+    27
+   ],
+   "ROUTING": [
+    16,
+    27
+   ],
+   "SSN": [
+    51,
+    89
+   ],
+   "UTR": [
+    6,
+    13
+   ]
+  },
+  "parse_fail": 0,
+  "seconds": 0.0,
+  "in_tok": 0,
+  "out_tok": 0
+ },
+ "heldout/record": {
+  "recall": 0.762,
+  "found": 483,
+  "gold": 634,
+  "predicted": 496,
+  "false_pos": 11,
+  "precision": 0.978,
+  "id_recall": 0.566,
+  "by_kind": {
+   "AADHAAR": [
+    7,
+    13
+   ],
+   "ACCOUNT": [
+    27,
+    41
+   ],
+   "ADDRESS": [
+    40,
+    53
+   ],
+   "DOB": [
+    46,
+    46
+   ],
+   "EIN": [
+    12,
+    28
+   ],
+   "EMAIL": [
+    14,
+    14
+   ],
+   "GSTIN": [
+    6,
+    13
+   ],
+   "IBAN": [
+    6,
+    13
+   ],
+   "ITIN": [
+    6,
+    12
+   ],
+   "NAME": [
+    193,
+    206
+   ],
+   "NINO": [
+    7,
+    13
+   ],
+   "PAN": [
+    19,
+    26
+   ],
+   "PHONE": [
+    27,
+    27
+   ],
+   "ROUTING": [
+    16,
+    27
+   ],
+   "SSN": [
+    51,
+    89
+   ],
+   "UTR": [
+    6,
+    13
+   ]
+  },
+  "parse_fail": 0,
+  "seconds": 0.0,
+  "in_tok": 0,
+  "out_tok": 0
+ },
+ "heldout/v2": {
+  "recall": 0.5,
+  "found": 317,
+  "gold": 634,
+  "predicted": 325,
+  "false_pos": 8,
+  "precision": 0.975,
+  "id_recall": 0.958,
+  "by_kind": {
+   "AADHAAR": [
+    13,
+    13
+   ],
+   "ACCOUNT": [
+    40,
+    41
+   ],
+   "ADDRESS": [
+    0,
+    53
+   ],
+   "DOB": [
+    0,
+    46
+   ],
+   "EIN": [
+    27,
+    28
+   ],
+   "EMAIL": [
+    14,
+    14
+   ],
+   "GSTIN": [
+    10,
+    13
+   ],
+   "IBAN": [
+    13,
+    13
+   ],
+   "ITIN": [
+    12,
+    12
+   ],
+   "NAME": [
+    0,
+    206
+   ],
+   "NINO": [
+    13,
+    13
+   ],
+   "PAN": [
+    23,
+    26
+   ],
+   "PHONE": [
+    27,
+    27
+   ],
+   "ROUTING": [
+    27,
+    27
+   ],
+   "SSN": [
+    89,
+    89
+   ],
+   "UTR": [
+    9,
+    13
+   ]
+  },
+  "parse_fail": 0,
+  "seconds": 0.0,
+  "in_tok": 0,
+  "out_tok": 0
+ },
+ "heldout/v2record": {
+  "recall": 0.94,
+  "found": 596,
+  "gold": 634,
+  "predicted": 607,
+  "false_pos": 9,
+  "precision": 0.985,
+  "id_recall": 0.958,
+  "by_kind": {
+   "AADHAAR": [
+    13,
+    13
+   ],
+   "ACCOUNT": [
+    40,
+    41
+   ],
+   "ADDRESS": [
+    40,
+    53
+   ],
+   "DOB": [
+    46,
+    46
+   ],
+   "EIN": [
+    27,
+    28
+   ],
+   "EMAIL": [
+    14,
+    14
+   ],
+   "GSTIN": [
+    10,
+    13
+   ],
+   "IBAN": [
+    13,
+    13
+   ],
+   "ITIN": [
+    12,
+    12
+   ],
+   "NAME": [
+    193,
+    206
+   ],
+   "NINO": [
+    13,
+    13
+   ],
+   "PAN": [
+    23,
+    26
+   ],
+   "PHONE": [
+    27,
+    27
+   ],
+   "ROUTING": [
+    27,
+    27
+   ],
+   "SSN": [
+    89,
+    89
+   ],
+   "UTR": [
+    9,
+    13
+   ]
+  },
+  "parse_fail": 0,
+  "seconds": 0.0,
+  "in_tok": 0,
+  "out_tok": 0
+ },
+ "heldout2/ch22": {
+  "recall": 0.167,
+  "found": 105,
+  "gold": 628,
+  "predicted": 144,
+  "false_pos": 39,
+  "precision": 0.729,
+  "id_recall": 0.224,
+  "by_kind": {
+   "AADHAAR": [
+    0,
+    13
+   ],
+   "ACCOUNT": [
+    14,
+    41
+   ],
+   "ADDRESS": [
+    0,
+    53
+   ],
+   "DOB": [
+    0,
+    44
+   ],
+   "EIN": [
+    10,
+    28
+   ],
+   "EMAIL": [
+    14,
+    14
+   ],
+   "GSTIN": [
+    0,
+    13
+   ],
+   "IBAN": [
+    0,
+    13
+   ],
+   "ITIN": [
+    4,
+    10
+   ],
+   "NAME": [
+    0,
+    204
+   ],
+   "NINO": [
+    0,
+    13
+   ],
+   "PAN": [
+    0,
+    26
+   ],
+   "PHONE": [
+    27,
+    27
+   ],
+   "ROUTING": [
+    0,
+    27
+   ],
+   "SSN": [
+    36,
+    89
+   ],
+   "UTR": [
+    0,
+    13
+   ]
+  },
+  "parse_fail": 0,
+  "seconds": 0.0,
+  "in_tok": 0,
+  "out_tok": 0
+ },
+ "heldout2/patterns": {
+  "recall": 0.234,
+  "found": 147,
+  "gold": 628,
+  "predicted": 147,
+  "false_pos": 0,
+  "precision": 1.0,
+  "id_recall": 0.371,
+  "by_kind": {
+   "AADHAAR": [
+    7,
+    13
+   ],
+   "ACCOUNT": [
+    2,
+    41
+   ],
+   "ADDRESS": [
+    0,
+    53
+   ],
+   "DOB": [
+    0,
+    44
+   ],
+   "EIN": [
+    10,
+    28
+   ],
+   "EMAIL": [
+    14,
+    14
+   ],
+   "GSTIN": [
+    7,
+    13
+   ],
+   "IBAN": [
+    7,
+    13
+   ],
+   "ITIN": [
+    4,
+    10
+   ],
+   "NAME": [
+    0,
+    204
+   ],
+   "NINO": [
+    4,
+    13
+   ],
+   "PAN": [
+    17,
+    26
+   ],
+   "PHONE": [
+    27,
+    27
+   ],
+   "ROUTING": [
+    12,
+    27
+   ],
+   "SSN": [
+    36,
+    89
+   ],
+   "UTR": [
+    0,
+    13
+   ]
+  },
+  "parse_fail": 0,
+  "seconds": 0.0,
+  "in_tok": 0,
+  "out_tok": 0
+ },
+ "heldout2/validated": {
+  "recall": 0.309,
+  "found": 194,
+  "gold": 628,
+  "predicted": 206,
+  "false_pos": 12,
+  "precision": 0.942,
+  "id_recall": 0.535,
+  "by_kind": {
+   "AADHAAR": [
+    7,
+    13
+   ],
+   "ACCOUNT": [
+    25,
+    41
+   ],
+   "ADDRESS": [
+    0,
+    53
+   ],
+   "DOB": [
+    0,
+    44
+   ],
+   "EIN": [
+    14,
+    28
+   ],
+   "EMAIL": [
+    14,
+    14
+   ],
+   "GSTIN": [
+    7,
+    13
+   ],
+   "IBAN": [
+    7,
+    13
+   ],
+   "ITIN": [
+    5,
+    10
+   ],
+   "NAME": [
+    0,
+    204
+   ],
+   "NINO": [
+    4,
+    13
+   ],
+   "PAN": [
+    17,
+    26
+   ],
+   "PHONE": [
+    27,
+    27
+   ],
+   "ROUTING": [
+    12,
+    27
+   ],
+   "SSN": [
+    48,
+    89
+   ],
+   "UTR": [
+    7,
+    13
+   ]
+  },
+  "parse_fail": 0,
+  "seconds": 0.0,
+  "in_tok": 0,
+  "out_tok": 0
+ },
+ "heldout2/record": {
+  "recall": 0.747,
+  "found": 469,
+  "gold": 628,
+  "predicted": 481,
+  "false_pos": 12,
+  "precision": 0.975,
+  "id_recall": 0.535,
+  "by_kind": {
+   "AADHAAR": [
+    7,
+    13
+   ],
+   "ACCOUNT": [
+    25,
+    41
+   ],
+   "ADDRESS": [
+    40,
+    53
+   ],
+   "DOB": [
+    44,
+    44
+   ],
+   "EIN": [
+    14,
+    28
+   ],
+   "EMAIL": [
+    14,
+    14
+   ],
+   "GSTIN": [
+    7,
+    13
+   ],
+   "IBAN": [
+    7,
+    13
+   ],
+   "ITIN": [
+    5,
+    10
+   ],
+   "NAME": [
+    191,
+    204
+   ],
+   "NINO": [
+    4,
+    13
+   ],
+   "PAN": [
+    17,
+    26
+   ],
+   "PHONE": [
+    27,
+    27
+   ],
+   "ROUTING": [
+    12,
+    27
+   ],
+   "SSN": [
+    48,
+    89
+   ],
+   "UTR": [
+    7,
+    13
+   ]
+  },
+  "parse_fail": 0,
+  "seconds": 0.0,
+  "in_tok": 0,
+  "out_tok": 0
+ },
+ "heldout2/v2": {
+  "recall": 0.502,
+  "found": 315,
+  "gold": 628,
+  "predicted": 321,
+  "false_pos": 6,
+  "precision": 0.981,
+  "id_recall": 0.958,
+  "by_kind": {
+   "AADHAAR": [
+    13,
+    13
+   ],
+   "ACCOUNT": [
+    40,
+    41
+   ],
+   "ADDRESS": [
+    0,
+    53
+   ],
+   "DOB": [
+    0,
+    44
+   ],
+   "EIN": [
+    28,
+    28
+   ],
+   "EMAIL": [
+    14,
+    14
+   ],
+   "GSTIN": [
+    11,
+    13
+   ],
+   "IBAN": [
+    13,
+    13
+   ],
+   "ITIN": [
+    10,
+    10
+   ],
+   "NAME": [
+    0,
+    204
+   ],
+   "NINO": [
+    12,
+    13
+   ],
+   "PAN": [
+    21,
+    26
+   ],
+   "PHONE": [
+    27,
+    27
+   ],
+   "ROUTING": [
+    27,
+    27
+   ],
+   "SSN": [
+    89,
+    89
+   ],
+   "UTR": [
+    10,
+    13
+   ]
+  },
+  "parse_fail": 0,
+  "seconds": 0.0,
+  "in_tok": 0,
+  "out_tok": 0
+ },
+ "heldout2/v2record": {
+  "recall": 0.939,
+  "found": 590,
+  "gold": 628,
+  "predicted": 596,
+  "false_pos": 6,
+  "precision": 0.99,
+  "id_recall": 0.958,
+  "by_kind": {
+   "AADHAAR": [
+    13,
+    13
+   ],
+   "ACCOUNT": [
+    40,
+    41
+   ],
+   "ADDRESS": [
+    40,
+    53
+   ],
+   "DOB": [
+    44,
+    44
+   ],
+   "EIN": [
+    28,
+    28
+   ],
+   "EMAIL": [
+    14,
+    14
+   ],
+   "GSTIN": [
+    11,
+    13
+   ],
+   "IBAN": [
+    13,
+    13
+   ],
+   "ITIN": [
+    10,
+    10
+   ],
+   "NAME": [
+    191,
+    204
+   ],
+   "NINO": [
+    12,
+    13
+   ],
+   "PAN": [
+    21,
+    26
+   ],
+   "PHONE": [
+    27,
+    27
+   ],
+   "ROUTING": [
+    27,
+    27
+   ],
+   "SSN": [
+    89,
+    89
+   ],
+   "UTR": [
+    10,
+    13
+   ]
+  },
+  "parse_fail": 0,
+  "seconds": 0.0,
+  "in_tok": 0,
+  "out_tok": 0
+ },
+ "heldout2/v2ner": {
+  "recall": 0.957,
+  "found": 601,
+  "gold": 628,
+  "predicted": 609,
+  "false_pos": 8,
+  "precision": 0.987,
+  "id_recall": 0.958,
+  "by_kind": {
+   "AADHAAR": [
+    13,
+    13
+   ],
+   "ACCOUNT": [
+    40,
+    41
+   ],
+   "ADDRESS": [
+    40,
+    53
+   ],
+   "DOB": [
+    44,
+    44
+   ],
+   "EIN": [
+    28,
+    28
+   ],
+   "EMAIL": [
+    14,
+    14
+   ],
+   "GSTIN": [
+    11,
+    13
+   ],
+   "IBAN": [
+    13,
+    13
+   ],
+   "ITIN": [
+    10,
+    10
+   ],
+   "NAME": [
+    202,
+    204
+   ],
+   "NINO": [
+    12,
+    13
+   ],
+   "PAN": [
+    21,
+    26
+   ],
+   "PHONE": [
+    27,
+    27
+   ],
+   "ROUTING": [
+    27,
+    27
+   ],
+   "SSN": [
+    89,
+    89
+   ],
+   "UTR": [
+    10,
+    13
+   ]
+  },
+  "parse_fail": 0,
+  "seconds": 0.0,
+  "in_tok": 0,
+  "out_tok": 0
+ }
+}

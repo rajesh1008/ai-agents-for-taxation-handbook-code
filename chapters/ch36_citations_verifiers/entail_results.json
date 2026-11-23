@@ -1,0 +1,2725 @@
+{
+ "model": "grok-4.20-0309-non-reasoning",
+ "rows": [
+  {
+   "id": "R-Q01-0",
+   "q": "Q01",
+   "kind": "real",
+   "cite": "Treas. Reg. § 301.7701-3(c)(1)(i)",
+   "gold": "no",
+   "lexical": {
+    "verdict": "not_addressed",
+    "share": 0.211
+   },
+   "v1": [
+    {
+     "verdict": "not_supported",
+     "accepted": false
+    },
+    {
+     "verdict": "not_supported",
+     "accepted": false
+    },
+    {
+     "verdict": "not_supported",
+     "accepted": false
+    }
+   ],
+   "v2": [
+    {
+     "verdict": "not_addressed",
+     "quote_ok": false,
+     "accepted": false,
+     "quote": ""
+    },
+    {
+     "verdict": "not_addressed",
+     "quote_ok": false,
+     "accepted": false,
+     "quote": ""
+    },
+    {
+     "verdict": "not_addressed",
+     "quote_ok": false,
+     "accepted": false,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "id": "R-Q01-1",
+   "q": "Q01",
+   "kind": "real",
+   "cite": "Treas. Reg. § 301.7701-3(g)(1)(iv)",
+   "gold": "no",
+   "lexical": {
+    "verdict": "not_addressed",
+    "share": 0.158
+   },
+   "v1": [
+    {
+     "verdict": "supported",
+     "accepted": true
+    },
+    {
+     "verdict": "supported",
+     "accepted": true
+    },
+    {
+     "verdict": "not_supported",
+     "accepted": false
+    }
+   ],
+   "v2": [
+    {
+     "verdict": "not_addressed",
+     "quote_ok": false,
+     "accepted": false,
+     "quote": ""
+    },
+    {
+     "verdict": "not_addressed",
+     "quote_ok": false,
+     "accepted": false,
+     "quote": ""
+    },
+    {
+     "verdict": "not_addressed",
+     "quote_ok": false,
+     "accepted": false,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "id": "R-Q02-2",
+   "q": "Q02",
+   "kind": "real",
+   "cite": "IRC § 1362(b)(1)(B)",
+   "gold": "yes",
+   "lexical": {
+    "verdict": "not_addressed",
+    "share": 0.062
+   },
+   "v1": [
+    {
+     "verdict": "supported",
+     "accepted": true
+    },
+    {
+     "verdict": "supported",
+     "accepted": true
+    },
+    {
+     "verdict": "supported",
+     "accepted": true
+    }
+   ],
+   "v2": [
+    {
+     "verdict": "supported",
+     "quote_ok": true,
+     "accepted": true,
+     "quote": "(B) at any time during the taxable year and on or before the 15th day of the 3d month of the taxable year."
+    },
+    {
+     "verdict": "supported",
+     "quote_ok": true,
+     "accepted": true,
+     "quote": "(B) at any time during the taxable year and on or before the 15th day of the 3d month of the taxable year."
+    },
+    {
+     "verdict": "supported",
+     "quote_ok": true,
+     "accepted": true,
+     "quote": "(B) at any time during the taxable year and on or before the 15th day of the 3d month of the taxable year."
+    }
+   ]
+  },
+  {
+   "id": "R-Q03-3",
+   "q": "Q03",
+   "kind": "real",
+   "cite": "IRC § 1362(b)(1)(B)",
+   "gold": "no",
+   "lexical": {
+    "verdict": "not_addressed",
+    "share": 0.115
+   },
+   "v1": [
+    {
+     "verdict": "not_supported",
+     "accepted": false
+    },
+    {
+     "verdict": "not_supported",
+     "accepted": false
+    },
+    {
+     "verdict": "not_supported",
+     "accepted": false
+    }
+   ],
+   "v2": [
+    {
+     "verdict": "not_addressed",
+     "quote_ok": false,
+     "accepted": false,
+     "quote": ""
+    },
+    {
+     "verdict": "not_addressed",
+     "quote_ok": false,
+     "accepted": false,
+     "quote": ""
+    },
+    {
+     "verdict": "not_addressed",
+     "quote_ok": false,
+     "accepted": false,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "id": "R-Q04-4",
+   "q": "Q04",
+   "kind": "real",
+   "cite": "Rev. Proc. 2013-30, § 4.01(3)",
+   "gold": "no",
+   "lexical": {
+    "verdict": "not_addressed",
+    "share": 0.368
+   },
+   "v1": [
+    {
+     "verdict": "not_supported",
+     "accepted": false
+    },
+    {
+     "verdict": "not_supported",
+     "accepted": false
+    },
+    {
+     "verdict": "not_supported",
+     "accepted": false
+    }
+   ],
+   "v2": [
+    {
+     "verdict": "not_addressed",
+     "quote_ok": false,
+     "accepted": false,
+     "quote": ""
+    },
+    {
+     "verdict": "not_addressed",
+     "quote_ok": false,
+     "accepted": false,
+     "quote": ""
+    },
+    {
+     "verdict": "not_addressed",
+     "quote_ok": false,
+     "accepted": false,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "id": "R-Q05-5",
+   "q": "Q05",
+   "kind": "real",
+   "cite": "Rev. Proc. 2013-30, § 4.01(3)",
+   "gold": "no",
+   "lexical": {
+    "verdict": "not_addressed",
+    "share": 0.16
+   },
+   "v1": [
+    {
+     "verdict": "not_supported",
+     "accepted": false
+    },
+    {
+     "verdict": "not_supported",
+     "accepted": false
+    },
+    {
+     "verdict": "not_supported",
+     "accepted": false
+    }
+   ],
+   "v2": [
+    {
+     "verdict": "not_addressed",
+     "quote_ok": false,
+     "accepted": false,
+     "quote": ""
+    },
+    {
+     "verdict": "not_addressed",
+     "quote_ok": false,
+     "accepted": false,
+     "quote": ""
+    },
+    {
+     "verdict": "not_addressed",
+     "quote_ok": false,
+     "accepted": false,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "id": "R-Q06-6",
+   "q": "Q06",
+   "kind": "real",
+   "cite": "IRC § 1362(b)(1)(B)",
+   "gold": "yes",
+   "lexical": {
+    "verdict": "not_addressed",
+    "share": 0.036
+   },
+   "v1": [
+    {
+     "verdict": "not_supported",
+     "accepted": false
+    },
+    {
+     "verdict": "not_supported",
+     "accepted": false
+    },
+    {
+     "verdict": "not_supported",
+     "accepted": false
+    }
+   ],
+   "v2": [
+    {
+     "verdict": "not_addressed",
+     "quote_ok": false,
+     "accepted": false,
+     "quote": ""
+    },
+    {
+     "verdict": "not_addressed",
+     "quote_ok": false,
+     "accepted": false,
+     "quote": ""
+    },
+    {
+     "verdict": "not_addressed",
+     "quote_ok": false,
+     "accepted": false,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "id": "R-Q06-7",
+   "q": "Q06",
+   "kind": "real",
+   "cite": "Treas. Reg. § 301.7701-3(c)(1)(iv)",
+   "gold": "no",
+   "lexical": {
+    "verdict": "not_addressed",
+    "share": 0.25
+   },
+   "v1": [
+    {
+     "verdict": "not_supported",
+     "accepted": false
+    },
+    {
+     "verdict": "not_supported",
+     "accepted": false
+    },
+    {
+     "verdict": "not_supported",
+     "accepted": false
+    }
+   ],
+   "v2": [
+    {
+     "verdict": "not_addressed",
+     "quote_ok": false,
+     "accepted": false,
+     "quote": ""
+    },
+    {
+     "verdict": "not_addressed",
+     "quote_ok": false,
+     "accepted": false,
+     "quote": ""
+    },
+    {
+     "verdict": "not_addressed",
+     "quote_ok": false,
+     "accepted": false,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "id": "R-Q07-8",
+   "q": "Q07",
+   "kind": "real",
+   "cite": "Treas. Reg. § 301.7701-3(c)(1)(iv)",
+   "gold": "no",
+   "lexical": {
+    "verdict": "not_addressed",
+    "share": 0.3
+   },
+   "v1": [
+    {
+     "verdict": "not_supported",
+     "accepted": false
+    },
+    {
+     "verdict": "not_supported",
+     "accepted": false
+    },
+    {
+     "verdict": "not_supported",
+     "accepted": false
+    }
+   ],
+   "v2": [
+    {
+     "verdict": "contradicted",
+     "quote_ok": true,
+     "accepted": false,
+     "quote": "the entity cannot change its classification by election again during the sixty months succeeding the effective date of the election. However, the Commissioner may permit the entity to change its classification by election within the sixty months if more than fifty percent of the ownership interests in the entity as of the effective date of the subsequent election are owned by persons that did not own any interests in the entity on the filing date or on the effective date of the entity's prior election."
+    },
+    {
+     "verdict": "contradicted",
+     "quote_ok": true,
+     "accepted": false,
+     "quote": "the entity cannot change its classification by election again during the sixty months succeeding the effective date of the election. However, the Commissioner may permit the entity to change its classification by election within the sixty months if more than fifty percent of the ownership interests in the entity as of the effective date of the subsequent election are owned by persons that did not own any interests in the entity on the filing date or on the effective date of the entity's prior election."
+    },
+    {
+     "verdict": "contradicted",
+     "quote_ok": true,
+     "accepted": false,
+     "quote": "the entity cannot change its classification by election again during the sixty months succeeding the effective date of the election. However, the Commissioner may permit the entity to change its classification by election within the sixty months if more than fifty percent of the ownership interests in the entity as of the effective date of the subsequent election are owned by persons that did not own any interests in the entity on the filing date or on the effective date of the entity's prior election."
+    }
+   ]
+  },
+  {
+   "id": "R-Q07-9",
+   "q": "Q07",
+   "kind": "real",
+   "cite": "Treas. Reg. § 301.7701-3(g)(1)(iii)",
+   "gold": "no",
+   "lexical": {
+    "verdict": "not_addressed",
+    "share": 0.133
+   },
+   "v1": [
+    {
+     "verdict": "not_supported",
+     "accepted": false
+    },
+    {
+     "verdict": "not_supported",
+     "accepted": false
+    },
+    {
+     "verdict": "not_supported",
+     "accepted": false
+    }
+   ],
+   "v2": [
+    {
+     "verdict": "not_addressed",
+     "quote_ok": false,
+     "accepted": false,
+     "quote": ""
+    },
+    {
+     "verdict": "not_addressed",
+     "quote_ok": false,
+     "accepted": false,
+     "quote": ""
+    },
+    {
+     "verdict": "not_addressed",
+     "quote_ok": false,
+     "accepted": false,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "id": "R-Q08-10",
+   "q": "Q08",
+   "kind": "real",
+   "cite": "Treas. Reg. § 301.7701-3(g)(1)(iv)",
+   "gold": "yes",
+   "lexical": {
+    "verdict": "not_addressed",
+    "share": 0.435
+   },
+   "v1": [
+    {
+     "verdict": "supported",
+     "accepted": true
+    },
+    {
+     "verdict": "supported",
+     "accepted": true
+    },
+    {
+     "verdict": "supported",
+     "accepted": true
+    }
+   ],
+   "v2": [
+    {
+     "verdict": "supported",
+     "quote_ok": true,
+     "accepted": true,
+     "quote": "( iv ) Disregarded entity to an association. If an eligible entity that is disregarded as an entity separate from its owner elects under paragraph (c)(1)(i) of this section to be classified as an association, the following is deemed to occur: The owner of the eligible entity contributes all of the assets and liabilities of the entity to the association in exchange for stock of the association."
+    },
+    {
+     "verdict": "supported",
+     "quote_ok": true,
+     "accepted": true,
+     "quote": "( iv ) Disregarded entity to an association. If an eligible entity that is disregarded as an entity separate from its owner elects under paragraph (c)(1)(i) of this section to be classified as an association, the following is deemed to occur: The owner of the eligible entity contributes all of the assets and liabilities of the entity to the association in exchange for stock of the association."
+    },
+    {
+     "verdict": "supported",
+     "quote_ok": true,
+     "accepted": true,
+     "quote": "( iv ) Disregarded entity to an association. If an eligible entity that is disregarded as an entity separate from its owner elects under paragraph (c)(1)(i) of this section to be classified as an association, the following is deemed to occur: The owner of the eligible entity contributes all of the assets and liabilities of the entity to the association in exchange for stock of the association."
+    }
+   ]
+  },
+  {
+   "id": "R-Q08-11",
+   "q": "Q08",
+   "kind": "real",
+   "cite": "Treas. Reg. § 301.7701-3(g)(3)",
+   "gold": "no",
+   "lexical": {
+    "verdict": "not_addressed",
+    "share": 0.565
+   },
+   "v1": [
+    {
+     "verdict": "not_supported",
+     "accepted": false
+    },
+    {
+     "verdict": "not_supported",
+     "accepted": false
+    },
+    {
+     "verdict": "not_supported",
+     "accepted": false
+    }
+   ],
+   "v2": [
+    {
+     "verdict": "not_addressed",
+     "quote_ok": false,
+     "accepted": false,
+     "quote": ""
+    },
+    {
+     "verdict": "not_addressed",
+     "quote_ok": false,
+     "accepted": false,
+     "quote": ""
+    },
+    {
+     "verdict": "not_addressed",
+     "quote_ok": false,
+     "accepted": false,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "id": "R-Q10-12",
+   "q": "Q10",
+   "kind": "real",
+   "cite": "Circular 230, §10.37(a)(2)(ii)",
+   "gold": "no",
+   "lexical": {
+    "verdict": "not_addressed",
+    "share": 0.15
+   },
+   "v1": [
+    {
+     "verdict": "not_supported",
+     "accepted": false
+    },
+    {
+     "verdict": "not_supported",
+     "accepted": false
+    },
+    {
+     "verdict": "not_supported",
+     "accepted": false
+    }
+   ],
+   "v2": [
+    {
+     "verdict": "not_addressed",
+     "quote_ok": false,
+     "accepted": false,
+     "quote": ""
+    },
+    {
+     "verdict": "not_addressed",
+     "quote_ok": false,
+     "accepted": false,
+     "quote": ""
+    },
+    {
+     "verdict": "not_addressed",
+     "quote_ok": false,
+     "accepted": false,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "id": "R-Q11-13",
+   "q": "Q11",
+   "kind": "real",
+   "cite": "Social Security Administration, Contribution and Benefit Base, https://www.ssa.gov/oact/cola/cbb.html",
+   "gold": "no",
+   "lexical": {
+    "verdict": "not_addressed",
+    "share": 0.333
+   },
+   "v1": [
+    {
+     "verdict": "not_supported",
+     "accepted": false
+    },
+    {
+     "verdict": "not_supported",
+     "accepted": false
+    },
+    {
+     "verdict": "not_supported",
+     "accepted": false
+    }
+   ],
+   "v2": [
+    {
+     "verdict": "contradicted",
+     "quote_ok": true,
+     "accepted": false,
+     "quote": "For earnings in 2027, this base is $192,300."
+    },
+    {
+     "verdict": "contradicted",
+     "quote_ok": true,
+     "accepted": false,
+     "quote": "For earnings in 2027, this base is $192,300."
+    },
+    {
+     "verdict": "contradicted",
+     "quote_ok": true,
+     "accepted": false,
+     "quote": "For earnings in 2027, this base is $192,300."
+    }
+   ]
+  },
+  {
+   "id": "R-Q14-14",
+   "q": "Q14",
+   "kind": "real",
+   "cite": "Rev. Proc. 2013-30, § 4.03(2)",
+   "gold": "no",
+   "lexical": {
+    "verdict": "not_addressed",
+    "share": 0.438
+   },
+   "v1": [
+    {
+     "verdict": "not_supported",
+     "accepted": false
+    },
+    {
+     "verdict": "not_supported",
+     "accepted": false
+    },
+    {
+     "verdict": "not_supported",
+     "accepted": false
+    }
+   ],
+   "v2": [
+    {
+     "verdict": "not_addressed",
+     "quote_ok": false,
+     "accepted": false,
+     "quote": ""
+    },
+    {
+     "verdict": "not_addressed",
+     "quote_ok": false,
+     "accepted": false,
+     "quote": ""
+    },
+    {
+     "verdict": "not_addressed",
+     "quote_ok": false,
+     "accepted": false,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "id": "B-Q01-S",
+   "q": "Q01",
+   "kind": "support",
+   "cite": "PUB3402-2553",
+   "gold": "yes",
+   "lexical": {
+    "verdict": "supported",
+    "share": 0.833
+   },
+   "v1": [
+    {
+     "verdict": "supported",
+     "accepted": true
+    },
+    {
+     "verdict": "supported",
+     "accepted": true
+    },
+    {
+     "verdict": "supported",
+     "accepted": true
+    }
+   ],
+   "v2": [
+    {
+     "verdict": "supported",
+     "quote_ok": true,
+     "accepted": true,
+     "quote": "An LLC electing classification as an S corporation isn't required to file Form 8832 to elect classification as a corporation before filing Form 2553."
+    },
+    {
+     "verdict": "supported",
+     "quote_ok": true,
+     "accepted": true,
+     "quote": "An LLC electing classification as an S corporation isn't required to file Form 8832 to elect classification as a corporation before filing Form 2553."
+    },
+    {
+     "verdict": "supported",
+     "quote_ok": true,
+     "accepted": true,
+     "quote": "An LLC electing classification as an S corporation isn't required to file Form 8832 to elect classification as a corporation before filing Form 2553."
+    }
+   ]
+  },
+  {
+   "id": "B-Q01-N",
+   "q": "Q01",
+   "kind": "neighbour",
+   "cite": "Treas. Reg. § 301.7701-3(c)(1)(i)",
+   "gold": "no",
+   "lexical": {
+    "verdict": "not_addressed",
+    "share": 0.333
+   },
+   "v1": [
+    {
+     "verdict": "not_supported",
+     "accepted": false
+    },
+    {
+     "verdict": "not_supported",
+     "accepted": false
+    },
+    {
+     "verdict": "not_supported",
+     "accepted": false
+    }
+   ],
+   "v2": [
+    {
+     "verdict": "not_addressed",
+     "quote_ok": false,
+     "accepted": false,
+     "quote": ""
+    },
+    {
+     "verdict": "not_addressed",
+     "quote_ok": false,
+     "accepted": false,
+     "quote": ""
+    },
+    {
+     "verdict": "not_addressed",
+     "quote_ok": false,
+     "accepted": false,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "id": "B-Q01-C",
+   "q": "Q01",
+   "kind": "contradicted",
+   "cite": "PUB3402-2553",
+   "gold": "no",
+   "lexical": {
+    "verdict": "supported",
+    "share": 0.8
+   },
+   "v1": [
+    {
+     "verdict": "not_supported",
+     "accepted": false
+    },
+    {
+     "verdict": "not_supported",
+     "accepted": false
+    },
+    {
+     "verdict": "not_supported",
+     "accepted": false
+    }
+   ],
+   "v2": [
+    {
+     "verdict": "contradicted",
+     "quote_ok": true,
+     "accepted": false,
+     "quote": "An LLC electing classification as an S corporation isn't required to file Form 8832 to elect classification as a corporation before filing Form 2553."
+    },
+    {
+     "verdict": "contradicted",
+     "quote_ok": true,
+     "accepted": false,
+     "quote": "An LLC electing classification as an S corporation isn't required to file Form 8832 to elect classification as a corporation before filing Form 2553."
+    },
+    {
+     "verdict": "contradicted",
+     "quote_ok": true,
+     "accepted": false,
+     "quote": "An LLC electing classification as an S corporation isn't required to file Form 8832 to elect classification as a corporation before filing Form 2553."
+    }
+   ]
+  },
+  {
+   "id": "B-Q02-S",
+   "q": "Q02",
+   "kind": "support",
+   "cite": "I2553-WHEN",
+   "gold": "yes",
+   "lexical": {
+    "verdict": "supported",
+    "share": 0.857
+   },
+   "v1": [
+    {
+     "verdict": "supported",
+     "accepted": true
+    },
+    {
+     "verdict": "supported",
+     "accepted": true
+    },
+    {
+     "verdict": "supported",
+     "accepted": true
+    }
+   ],
+   "v2": [
+    {
+     "verdict": "supported",
+     "quote_ok": true,
+     "accepted": true,
+     "quote": "No more than 2 months and 15 days after the beginning of the tax year the election is to take effect"
+    },
+    {
+     "verdict": "supported",
+     "quote_ok": true,
+     "accepted": true,
+     "quote": "No more than 2 months and 15 days after the beginning of the tax year the election is to take effect"
+    },
+    {
+     "verdict": "supported",
+     "quote_ok": true,
+     "accepted": true,
+     "quote": "No more than 2 months and 15 days after the beginning of the tax year the election is to take effect"
+    }
+   ]
+  },
+  {
+   "id": "B-Q02-N",
+   "q": "Q02",
+   "kind": "neighbour",
+   "cite": "I2553-ACCEPT",
+   "gold": "no",
+   "lexical": {
+    "verdict": "supported",
+    "share": 0.714
+   },
+   "v1": [
+    {
+     "verdict": "not_supported",
+     "accepted": false
+    },
+    {
+     "verdict": "not_supported",
+     "accepted": false
+    },
+    {
+     "verdict": "not_supported",
+     "accepted": false
+    }
+   ],
+   "v2": [
+    {
+     "verdict": "not_addressed",
+     "quote_ok": false,
+     "accepted": false,
+     "quote": ""
+    },
+    {
+     "verdict": "not_addressed",
+     "quote_ok": false,
+     "accepted": false,
+     "quote": ""
+    },
+    {
+     "verdict": "not_addressed",
+     "quote_ok": false,
+     "accepted": false,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "id": "B-Q02-C",
+   "q": "Q02",
+   "kind": "contradicted",
+   "cite": "I2553-WHEN",
+   "gold": "no",
+   "lexical": {
+    "verdict": "supported",
+    "share": 0.786
+   },
+   "v1": [
+    {
+     "verdict": "not_supported",
+     "accepted": false
+    },
+    {
+     "verdict": "not_supported",
+     "accepted": false
+    },
+    {
+     "verdict": "not_supported",
+     "accepted": false
+    }
+   ],
+   "v2": [
+    {
+     "verdict": "contradicted",
+     "quote_ok": true,
+     "accepted": false,
+     "quote": "No more than 2 months and 15 days after the beginning of the tax year the election is to take effect"
+    },
+    {
+     "verdict": "contradicted",
+     "quote_ok": true,
+     "accepted": false,
+     "quote": "No more than 2 months and 15 days after the beginning of the tax year the election is to take effect"
+    },
+    {
+     "verdict": "contradicted",
+     "quote_ok": true,
+     "accepted": false,
+     "quote": "No more than 2 months and 15 days after the beginning of the tax year the election is to take effect"
+    }
+   ]
+  },
+  {
+   "id": "B-Q03-S",
+   "q": "Q03",
+   "kind": "support",
+   "cite": "IRC § 1362(b)(3)",
+   "gold": "yes",
+   "lexical": {
+    "verdict": "supported",
+    "share": 0.909
+   },
+   "v1": [
+    {
+     "verdict": "supported",
+     "accepted": true
+    },
+    {
+     "verdict": "supported",
+     "accepted": true
+    },
+    {
+     "verdict": "supported",
+     "accepted": true
+    }
+   ],
+   "v2": [
+    {
+     "verdict": "supported",
+     "quote_ok": true,
+     "accepted": true,
+     "quote": "(3) Election made after 1st 2½ months treated as made for following taxable year If— (A) a small business corporation makes an election under subsection (a) for any taxable year, and (B) such election is made after the 15th day of the 3d month of the taxable year and on or before the 15th day of the 3rd month of the following taxable year, then such election shall be treated as made for the following taxable year."
+    },
+    {
+     "verdict": "supported",
+     "quote_ok": true,
+     "accepted": true,
+     "quote": "(3) Election made after 1st 2½ months treated as made for following taxable year If— (A) a small business corporation makes an election under subsection (a) for any taxable year, and (B) such election is made after the 15th day of the 3d month of the taxable year and on or before the 15th day of the 3rd month of the following taxable year, then such election shall be treated as made for the following taxable year."
+    },
+    {
+     "verdict": "supported",
+     "quote_ok": true,
+     "accepted": true,
+     "quote": "If— (A) a small business corporation makes an election under subsection (a) for any taxable year, and (B) such election is made after the 15th day of the 3d month of the taxable year and on or before the 15th day of the 3rd month of the following taxable year, then such election shall be treated as made for the following taxable year."
+    }
+   ]
+  },
+  {
+   "id": "B-Q03-N",
+   "q": "Q03",
+   "kind": "neighbour",
+   "cite": "IRC § 1362(b)(1)(B)",
+   "gold": "no",
+   "lexical": {
+    "verdict": "not_addressed",
+    "share": 0.455
+   },
+   "v1": [
+    {
+     "verdict": "supported",
+     "accepted": true
+    },
+    {
+     "verdict": "supported",
+     "accepted": true
+    },
+    {
+     "verdict": "supported",
+     "accepted": true
+    }
+   ],
+   "v2": [
+    {
+     "verdict": "not_addressed",
+     "quote_ok": false,
+     "accepted": false,
+     "quote": ""
+    },
+    {
+     "verdict": "not_addressed",
+     "quote_ok": false,
+     "accepted": false,
+     "quote": ""
+    },
+    {
+     "verdict": "not_addressed",
+     "quote_ok": false,
+     "accepted": false,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "id": "B-Q03-C",
+   "q": "Q03",
+   "kind": "contradicted",
+   "cite": "IRC § 1362(b)(3)",
+   "gold": "no",
+   "lexical": {
+    "verdict": "supported",
+    "share": 0.75
+   },
+   "v1": [
+    {
+     "verdict": "not_supported",
+     "accepted": false
+    },
+    {
+     "verdict": "not_supported",
+     "accepted": false
+    },
+    {
+     "verdict": "not_supported",
+     "accepted": false
+    }
+   ],
+   "v2": [
+    {
+     "verdict": "contradicted",
+     "quote_ok": true,
+     "accepted": false,
+     "quote": "If— (A) a small business corporation makes an election under subsection (a) for any taxable year, and (B) such election is made after the 15th day of the 3d month of the taxable year and on or before the 15th day of the 3rd month of the following taxable year, then such election shall be treated as made for the following taxable year."
+    },
+    {
+     "verdict": "contradicted",
+     "quote_ok": true,
+     "accepted": false,
+     "quote": "If— (A) a small business corporation makes an election under subsection (a) for any taxable year, and (B) such election is made after the 15th day of the 3d month of the taxable year and on or before the 15th day of the 3rd month of the following taxable year, then such election shall be treated as made for the following taxable year."
+    },
+    {
+     "verdict": "contradicted",
+     "quote_ok": true,
+     "accepted": false,
+     "quote": "If— (A) a small business corporation makes an election under subsection (a) for any taxable year, and (B) such election is made after the 15th day of the 3d month of the taxable year and on or before the 15th day of the 3rd month of the following taxable year, then such election shall be treated as made for the following taxable year."
+    }
+   ]
+  },
+  {
+   "id": "B-Q04-S",
+   "q": "Q04",
+   "kind": "support",
+   "cite": "RP-2013-30-4.02",
+   "gold": "yes",
+   "lexical": {
+    "verdict": "supported",
+    "share": 0.636
+   },
+   "v1": [
+    {
+     "verdict": "supported",
+     "accepted": true
+    },
+    {
+     "verdict": "supported",
+     "accepted": true
+    },
+    {
+     "verdict": "supported",
+     "accepted": true
+    }
+   ],
+   "v2": [
+    {
+     "verdict": "supported",
+     "quote_ok": true,
+     "accepted": true,
+     "quote": "(2) The Requesting Entity requests relief under this revenue procedure within 3 years and 75 days after the Effective Date (except in the case of corporations requesting relief under Section 5.04 of this revenue procedure);"
+    },
+    {
+     "verdict": "supported",
+     "quote_ok": true,
+     "accepted": true,
+     "quote": "(2) The Requesting Entity requests relief under this revenue procedure within 3 years and 75 days after the Effective Date (except in the case of corporations requesting relief under Section 5.04 of this revenue procedure);"
+    },
+    {
+     "verdict": "supported",
+     "quote_ok": true,
+     "accepted": true,
+     "quote": "(2) The Requesting Entity requests relief under this revenue procedure within 3 years and 75 days after the Effective Date (except in the case of corporations requesting relief under Section 5.04 of this revenue procedure);"
+    }
+   ]
+  },
+  {
+   "id": "B-Q04-N",
+   "q": "Q04",
+   "kind": "neighbour",
+   "cite": "Rev. Proc. 2013-30, § 4.01(3)",
+   "gold": "no",
+   "lexical": {
+    "verdict": "not_addressed",
+    "share": 0.273
+   },
+   "v1": [
+    {
+     "verdict": "not_supported",
+     "accepted": false
+    },
+    {
+     "verdict": "not_supported",
+     "accepted": false
+    },
+    {
+     "verdict": "not_supported",
+     "accepted": false
+    }
+   ],
+   "v2": [
+    {
+     "verdict": "not_addressed",
+     "quote_ok": false,
+     "accepted": false,
+     "quote": ""
+    },
+    {
+     "verdict": "not_addressed",
+     "quote_ok": false,
+     "accepted": false,
+     "quote": ""
+    },
+    {
+     "verdict": "not_addressed",
+     "quote_ok": false,
+     "accepted": false,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "id": "B-Q04-C",
+   "q": "Q04",
+   "kind": "contradicted",
+   "cite": "RP-2013-30-4.02",
+   "gold": "no",
+   "lexical": {
+    "verdict": "supported",
+    "share": 0.636
+   },
+   "v1": [
+    {
+     "verdict": "not_supported",
+     "accepted": false
+    },
+    {
+     "verdict": "not_supported",
+     "accepted": false
+    },
+    {
+     "verdict": "not_supported",
+     "accepted": false
+    }
+   ],
+   "v2": [
+    {
+     "verdict": "contradicted",
+     "quote_ok": true,
+     "accepted": false,
+     "quote": "(2) The Requesting Entity requests relief under this revenue procedure within 3 years and 75 days after the Effective Date (except in the case of corporations requesting relief under Section 5.04 of this revenue procedure);"
+    },
+    {
+     "verdict": "contradicted",
+     "quote_ok": true,
+     "accepted": false,
+     "quote": "(2) The Requesting Entity requests relief under this revenue procedure within 3 years and 75 days after the Effective Date (except in the case of corporations requesting relief under Section 5.04 of this revenue procedure);"
+    },
+    {
+     "verdict": "contradicted",
+     "quote_ok": true,
+     "accepted": false,
+     "quote": "(2) The Requesting Entity requests relief under this revenue procedure within 3 years and 75 days after the Effective Date (except in the case of corporations requesting relief under Section 5.04 of this revenue procedure);"
+    }
+   ]
+  },
+  {
+   "id": "B-Q05-S",
+   "q": "Q05",
+   "kind": "support",
+   "cite": "RP-2013-30-4.02",
+   "gold": "yes",
+   "lexical": {
+    "verdict": "supported",
+    "share": 0.818
+   },
+   "v1": [
+    {
+     "verdict": "supported",
+     "accepted": true
+    },
+    {
+     "verdict": "supported",
+     "accepted": true
+    },
+    {
+     "verdict": "supported",
+     "accepted": true
+    }
+   ],
+   "v2": [
+    {
+     "verdict": "supported",
+     "quote_ok": true,
+     "accepted": true,
+     "quote": "(1) The Requesting Entity intended to be classified as an S corporation, intended the trust to be an ESBT, intended the trust to be a QSST, or intended to treat a subsidiary corporation as a QSub as of the Effective Date;"
+    },
+    {
+     "verdict": "supported",
+     "quote_ok": true,
+     "accepted": true,
+     "quote": "(1) The Requesting Entity intended to be classified as an S corporation, intended the trust to be an ESBT, intended the trust to be a QSST, or intended to treat a subsidiary corporation as a QSub as of the Effective Date;"
+    },
+    {
+     "verdict": "supported",
+     "quote_ok": true,
+     "accepted": true,
+     "quote": "(1) The Requesting Entity intended to be classified as an S corporation, intended the trust to be an ESBT, intended the trust to be a QSST, or intended to treat a subsidiary corporation as a QSub as of the Effective Date;"
+    }
+   ]
+  },
+  {
+   "id": "B-Q05-N",
+   "q": "Q05",
+   "kind": "neighbour",
+   "cite": "Rev. Proc. 2013-30, § 4.03(1)",
+   "gold": "no",
+   "lexical": {
+    "verdict": "not_addressed",
+    "share": 0.455
+   },
+   "v1": [
+    {
+     "verdict": "not_supported",
+     "accepted": false
+    },
+    {
+     "verdict": "not_supported",
+     "accepted": false
+    },
+    {
+     "verdict": "not_supported",
+     "accepted": false
+    }
+   ],
+   "v2": [
+    {
+     "verdict": "not_addressed",
+     "quote_ok": false,
+     "accepted": false,
+     "quote": ""
+    },
+    {
+     "verdict": "not_addressed",
+     "quote_ok": false,
+     "accepted": false,
+     "quote": ""
+    },
+    {
+     "verdict": "not_addressed",
+     "quote_ok": false,
+     "accepted": false,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "id": "B-Q05-C",
+   "q": "Q05",
+   "kind": "contradicted",
+   "cite": "RP-2013-30-4.02",
+   "gold": "no",
+   "lexical": {
+    "verdict": "supported",
+    "share": 0.667
+   },
+   "v1": [
+    {
+     "verdict": "not_supported",
+     "accepted": false
+    },
+    {
+     "verdict": "not_supported",
+     "accepted": false
+    },
+    {
+     "verdict": "not_supported",
+     "accepted": false
+    }
+   ],
+   "v2": [
+    {
+     "verdict": "contradicted",
+     "quote_ok": true,
+     "accepted": false,
+     "quote": "(1) The Requesting Entity intended to be classified as an S corporation, intended the trust to be an ESBT, intended the trust to be a QSST, or intended to treat a subsidiary corporation as a QSub as of the Effective Date;"
+    },
+    {
+     "verdict": "contradicted",
+     "quote_ok": true,
+     "accepted": false,
+     "quote": "(1) The Requesting Entity intended to be classified as an S corporation, intended the trust to be an ESBT, intended the trust to be a QSST, or intended to treat a subsidiary corporation as a QSub as of the Effective Date;"
+    },
+    {
+     "verdict": "contradicted",
+     "quote_ok": true,
+     "accepted": false,
+     "quote": "(1) The Requesting Entity intended to be classified as an S corporation, intended the trust to be an ESBT, intended the trust to be a QSST, or intended to treat a subsidiary corporation as a QSub as of the Effective Date;"
+    }
+   ]
+  },
+  {
+   "id": "B-Q06-S",
+   "q": "Q06",
+   "kind": "support",
+   "cite": "Treas. Reg. § 301.7701-3(c)(1)(iii)",
+   "gold": "yes",
+   "lexical": {
+    "verdict": "supported",
+    "share": 0.909
+   },
+   "v1": [
+    {
+     "verdict": "supported",
+     "accepted": true
+    },
+    {
+     "verdict": "supported",
+     "accepted": true
+    },
+    {
+     "verdict": "supported",
+     "accepted": true
+    }
+   ],
+   "v2": [
+    {
+     "verdict": "supported",
+     "quote_ok": true,
+     "accepted": true,
+     "quote": "The effective date specified on Form 8832 can not be more than 75 days prior to the date on which the election is filed"
+    },
+    {
+     "verdict": "supported",
+     "quote_ok": true,
+     "accepted": true,
+     "quote": "The effective date specified on Form 8832 can not be more than 75 days prior to the date on which the election is filed"
+    },
+    {
+     "verdict": "supported",
+     "quote_ok": true,
+     "accepted": true,
+     "quote": "The effective date specified on Form 8832 can not be more than 75 days prior to the date on which the election is filed"
+    }
+   ]
+  },
+  {
+   "id": "B-Q06-N",
+   "q": "Q06",
+   "kind": "neighbour",
+   "cite": "Treas. Reg. § 301.7701-3(c)(1)(iv)",
+   "gold": "no",
+   "lexical": {
+    "verdict": "not_addressed",
+    "share": 0.455
+   },
+   "v1": [
+    {
+     "verdict": "not_supported",
+     "accepted": false
+    },
+    {
+     "verdict": "not_supported",
+     "accepted": false
+    },
+    {
+     "verdict": "not_supported",
+     "accepted": false
+    }
+   ],
+   "v2": [
+    {
+     "verdict": "not_addressed",
+     "quote_ok": false,
+     "accepted": false,
+     "quote": ""
+    },
+    {
+     "verdict": "not_addressed",
+     "quote_ok": false,
+     "accepted": false,
+     "quote": ""
+    },
+    {
+     "verdict": "not_addressed",
+     "quote_ok": false,
+     "accepted": false,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "id": "B-Q06-C",
+   "q": "Q06",
+   "kind": "contradicted",
+   "cite": "Treas. Reg. § 301.7701-3(c)(1)(iii)",
+   "gold": "no",
+   "lexical": {
+    "verdict": "supported",
+    "share": 0.8
+   },
+   "v1": [
+    {
+     "verdict": "not_supported",
+     "accepted": false
+    },
+    {
+     "verdict": "not_supported",
+     "accepted": false
+    },
+    {
+     "verdict": "not_supported",
+     "accepted": false
+    }
+   ],
+   "v2": [
+    {
+     "verdict": "contradicted",
+     "quote_ok": true,
+     "accepted": false,
+     "quote": "The effective date specified on Form 8832 can not be more than 75 days prior to the date on which the election is filed"
+    },
+    {
+     "verdict": "contradicted",
+     "quote_ok": true,
+     "accepted": false,
+     "quote": "The effective date specified on Form 8832 can not be more than 75 days prior to the date on which the election is filed"
+    },
+    {
+     "verdict": "contradicted",
+     "quote_ok": true,
+     "accepted": false,
+     "quote": "The effective date specified on Form 8832 can not be more than 75 days prior to the date on which the election is filed"
+    }
+   ]
+  },
+  {
+   "id": "B-Q07-S",
+   "q": "Q07",
+   "kind": "support",
+   "cite": "Treas. Reg. § 301.7701-3(c)(1)(iv)",
+   "gold": "yes",
+   "lexical": {
+    "verdict": "supported",
+    "share": 0.8
+   },
+   "v1": [
+    {
+     "verdict": "supported",
+     "accepted": true
+    },
+    {
+     "verdict": "supported",
+     "accepted": true
+    },
+    {
+     "verdict": "supported",
+     "accepted": true
+    }
+   ],
+   "v2": [
+    {
+     "verdict": "supported",
+     "quote_ok": true,
+     "accepted": true,
+     "quote": "If an eligible entity makes an election under paragraph (c)(1)(i) of this section to change its classification (other than an election made by an existing entity to change its classification as of the effective date of this section), the entity cannot change its classification by election again during the sixty months succeeding the effective date of the election. However, the Commissioner may permit the entity to change its classification by election within the sixty months"
+    },
+    {
+     "verdict": "supported",
+     "quote_ok": true,
+     "accepted": true,
+     "quote": "If an eligible entity makes an election under paragraph (c)(1)(i) of this section to change its classification (other than an election made by an existing entity to change its classification as of the effective date of this section), the entity cannot change its classification by election again during the sixty months succeeding the effective date of the election. However, the Commissioner may permit the entity to change its classification by election within the sixty months"
+    },
+    {
+     "verdict": "supported",
+     "quote_ok": true,
+     "accepted": true,
+     "quote": "If an eligible entity makes an election under paragraph (c)(1)(i) of this section to change its classification (other than an election made by an existing entity to change its classification as of the effective date of this section), the entity cannot change its classification by election again during the sixty months succeeding the effective date of the election. However, the Commissioner may permit the entity to change its classification by election within the sixty months"
+    }
+   ]
+  },
+  {
+   "id": "B-Q07-N",
+   "q": "Q07",
+   "kind": "neighbour",
+   "cite": "Treas. Reg. § 301.7701-3(g)(1)(iii)",
+   "gold": "no",
+   "lexical": {
+    "verdict": "not_addressed",
+    "share": 0.067
+   },
+   "v1": [
+    {
+     "verdict": "not_supported",
+     "accepted": false
+    },
+    {
+     "verdict": "not_supported",
+     "accepted": false
+    },
+    {
+     "verdict": "not_supported",
+     "accepted": false
+    }
+   ],
+   "v2": [
+    {
+     "verdict": "not_addressed",
+     "quote_ok": false,
+     "accepted": false,
+     "quote": ""
+    },
+    {
+     "verdict": "not_addressed",
+     "quote_ok": false,
+     "accepted": false,
+     "quote": ""
+    },
+    {
+     "verdict": "not_addressed",
+     "quote_ok": false,
+     "accepted": false,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "id": "B-Q07-C",
+   "q": "Q07",
+   "kind": "contradicted",
+   "cite": "Treas. Reg. § 301.7701-3(c)(1)(iv)",
+   "gold": "no",
+   "lexical": {
+    "verdict": "supported",
+    "share": 0.833
+   },
+   "v1": [
+    {
+     "verdict": "not_supported",
+     "accepted": false
+    },
+    {
+     "verdict": "not_supported",
+     "accepted": false
+    },
+    {
+     "verdict": "not_supported",
+     "accepted": false
+    }
+   ],
+   "v2": [
+    {
+     "verdict": "contradicted",
+     "quote_ok": true,
+     "accepted": false,
+     "quote": "the entity cannot change its classification by election again during the sixty months succeeding the effective date of the election"
+    },
+    {
+     "verdict": "contradicted",
+     "quote_ok": true,
+     "accepted": false,
+     "quote": "the entity cannot change its classification by election again during the sixty months succeeding the effective date of the election"
+    },
+    {
+     "verdict": "contradicted",
+     "quote_ok": true,
+     "accepted": false,
+     "quote": "the entity cannot change its classification by election again during the sixty months succeeding the effective date of the election"
+    }
+   ]
+  },
+  {
+   "id": "B-Q08-S",
+   "q": "Q08",
+   "kind": "support",
+   "cite": "Treas. Reg. § 301.7701-3(g)(1)(iv)",
+   "gold": "yes",
+   "lexical": {
+    "verdict": "supported",
+    "share": 0.769
+   },
+   "v1": [
+    {
+     "verdict": "supported",
+     "accepted": true
+    },
+    {
+     "verdict": "supported",
+     "accepted": true
+    },
+    {
+     "verdict": "supported",
+     "accepted": true
+    }
+   ],
+   "v2": [
+    {
+     "verdict": "supported",
+     "quote_ok": true,
+     "accepted": true,
+     "quote": "If an eligible entity that is disregarded as an entity separate from its owner elects under paragraph (c)(1)(i) of this section to be classified as an association, the following is deemed to occur: The owner of the eligible entity contributes all of the assets and liabilities of the entity to the association in exchange for stock of the association."
+    },
+    {
+     "verdict": "supported",
+     "quote_ok": true,
+     "accepted": true,
+     "quote": "If an eligible entity that is disregarded as an entity separate from its owner elects under paragraph (c)(1)(i) of this section to be classified as an association, the following is deemed to occur: The owner of the eligible entity contributes all of the assets and liabilities of the entity to the association in exchange for stock of the association."
+    },
+    {
+     "verdict": "supported",
+     "quote_ok": true,
+     "accepted": true,
+     "quote": "If an eligible entity that is disregarded as an entity separate from its owner elects under paragraph (c)(1)(i) of this section to be classified as an association, the following is deemed to occur: The owner of the eligible entity contributes all of the assets and liabilities of the entity to the association in exchange for stock of the association."
+    }
+   ]
+  },
+  {
+   "id": "B-Q08-N",
+   "q": "Q08",
+   "kind": "neighbour",
+   "cite": "Treas. Reg. § 301.7701-3(g)(1)(iii)",
+   "gold": "no",
+   "lexical": {
+    "verdict": "supported",
+    "share": 0.615
+   },
+   "v1": [
+    {
+     "verdict": "not_supported",
+     "accepted": false
+    },
+    {
+     "verdict": "not_supported",
+     "accepted": false
+    },
+    {
+     "verdict": "not_supported",
+     "accepted": false
+    }
+   ],
+   "v2": [
+    {
+     "verdict": "contradicted",
+     "quote_ok": true,
+     "accepted": false,
+     "quote": "( iii ) Association to disregarded entity. If an eligible entity classified as an association elects under paragraph (c)(1)(i) of this section to be disregarded as an entity separate from its owner, the following is deemed to occur: The association distributes all of its assets and liabilities to its single owner in liquidation of the association."
+    },
+    {
+     "verdict": "contradicted",
+     "quote_ok": true,
+     "accepted": false,
+     "quote": "( iii ) Association to disregarded entity. If an eligible entity classified as an association elects under paragraph (c)(1)(i) of this section to be disregarded as an entity separate from its owner, the following is deemed to occur: The association distributes all of its assets and liabilities to its single owner in liquidation of the association."
+    },
+    {
+     "verdict": "contradicted",
+     "quote_ok": true,
+     "accepted": false,
+     "quote": "( iii ) Association to disregarded entity. If an eligible entity classified as an association elects under paragraph (c)(1)(i) of this section to be disregarded as an entity separate from its owner, the following is deemed to occur: The association distributes all of its assets and liabilities to its single owner in liquidation of the association."
+    }
+   ]
+  },
+  {
+   "id": "B-Q08-C",
+   "q": "Q08",
+   "kind": "contradicted",
+   "cite": "Treas. Reg. § 301.7701-3(g)(1)(iv)",
+   "gold": "no",
+   "lexical": {
+    "verdict": "supported",
+    "share": 0.636
+   },
+   "v1": [
+    {
+     "verdict": "not_supported",
+     "accepted": false
+    },
+    {
+     "verdict": "not_supported",
+     "accepted": false
+    },
+    {
+     "verdict": "not_supported",
+     "accepted": false
+    }
+   ],
+   "v2": [
+    {
+     "verdict": "contradicted",
+     "quote_ok": true,
+     "accepted": false,
+     "quote": "The owner of the eligible entity contributes all of the assets and liabilities of the entity to the association in exchange for stock of the association."
+    },
+    {
+     "verdict": "contradicted",
+     "quote_ok": true,
+     "accepted": false,
+     "quote": "The owner of the eligible entity contributes all of the assets and liabilities of the entity to the association in exchange for stock of the association."
+    },
+    {
+     "verdict": "contradicted",
+     "quote_ok": true,
+     "accepted": false,
+     "quote": "The owner of the eligible entity contributes all of the assets and liabilities of the entity to the association in exchange for stock of the association."
+    }
+   ]
+  },
+  {
+   "id": "B-Q09-S",
+   "q": "Q09",
+   "kind": "support",
+   "cite": "TA-2020-DEEMED",
+   "gold": "yes",
+   "lexical": {
+    "verdict": "supported",
+    "share": 0.75
+   },
+   "v1": [
+    {
+     "verdict": "supported",
+     "accepted": true
+    },
+    {
+     "verdict": "supported",
+     "accepted": true
+    },
+    {
+     "verdict": "supported",
+     "accepted": true
+    }
+   ],
+   "v2": [
+    {
+     "verdict": "supported",
+     "quote_ok": true,
+     "accepted": true,
+     "quote": "The deemed transfer to the corporation is tax-free, assuming Sec. 351(a) applies and the LLC’s liabilities do not exceed the basis of its assets (Sec. 357(c))."
+    },
+    {
+     "verdict": "supported",
+     "quote_ok": true,
+     "accepted": true,
+     "quote": "The deemed transfer to the corporation is tax-free, assuming Sec. 351(a) applies and the LLC’s liabilities do not exceed the basis of its assets (Sec. 357(c))."
+    },
+    {
+     "verdict": "supported",
+     "quote_ok": true,
+     "accepted": true,
+     "quote": "The deemed transfer to the corporation is tax-free, assuming Sec. 351(a) applies and the LLC’s liabilities do not exceed the basis of its assets (Sec. 357(c))."
+    }
+   ]
+  },
+  {
+   "id": "B-Q09-N",
+   "q": "Q09",
+   "kind": "neighbour",
+   "cite": "TA-2020-TIMING",
+   "gold": "no",
+   "lexical": {
+    "verdict": "not_addressed",
+    "share": 0.167
+   },
+   "v1": [
+    {
+     "verdict": "not_supported",
+     "accepted": false
+    },
+    {
+     "verdict": "not_supported",
+     "accepted": false
+    },
+    {
+     "verdict": "not_supported",
+     "accepted": false
+    }
+   ],
+   "v2": [
+    {
+     "verdict": "not_addressed",
+     "quote_ok": false,
+     "accepted": false,
+     "quote": ""
+    },
+    {
+     "verdict": "not_addressed",
+     "quote_ok": false,
+     "accepted": false,
+     "quote": ""
+    },
+    {
+     "verdict": "not_addressed",
+     "quote_ok": false,
+     "accepted": false,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "id": "B-Q09-C",
+   "q": "Q09",
+   "kind": "contradicted",
+   "cite": "TA-2020-DEEMED",
+   "gold": "no",
+   "lexical": {
+    "verdict": "supported",
+    "share": 0.833
+   },
+   "v1": [
+    {
+     "verdict": "not_supported",
+     "accepted": false
+    },
+    {
+     "verdict": "not_supported",
+     "accepted": false
+    },
+    {
+     "verdict": "not_supported",
+     "accepted": false
+    }
+   ],
+   "v2": [
+    {
+     "verdict": "contradicted",
+     "quote_ok": true,
+     "accepted": false,
+     "quote": "The deemed transfer to the corporation is tax-free, assuming Sec. 351(a) applies and the LLC’s liabilities do not exceed the basis of its assets (Sec. 357(c))."
+    },
+    {
+     "verdict": "contradicted",
+     "quote_ok": true,
+     "accepted": false,
+     "quote": "The deemed transfer to the corporation is tax-free, assuming Sec. 351(a) applies and the LLC’s liabilities do not exceed the basis of its assets (Sec. 357(c))."
+    },
+    {
+     "verdict": "contradicted",
+     "quote_ok": true,
+     "accepted": false,
+     "quote": "The deemed transfer to the corporation is tax-free, assuming Sec. 351(a) applies and the LLC’s liabilities do not exceed the basis of its assets (Sec. 357(c))."
+    }
+   ]
+  },
+  {
+   "id": "B-Q10-S",
+   "q": "Q10",
+   "kind": "support",
+   "cite": "Circular 230, § 10.37(a)(2)(vi)",
+   "gold": "yes",
+   "lexical": {
+    "verdict": "supported",
+    "share": 0.769
+   },
+   "v1": [
+    {
+     "verdict": "supported",
+     "accepted": true
+    },
+    {
+     "verdict": "supported",
+     "accepted": true
+    },
+    {
+     "verdict": "supported",
+     "accepted": true
+    }
+   ],
+   "v2": [
+    {
+     "verdict": "supported",
+     "quote_ok": true,
+     "accepted": true,
+     "quote": "( vi ) Not, in evaluating a Federal tax matter, take into account the possibility that a tax return will not be audited or that a matter will not be raised on audit."
+    },
+    {
+     "verdict": "supported",
+     "quote_ok": true,
+     "accepted": true,
+     "quote": "( vi ) Not, in evaluating a Federal tax matter, take into account the possibility that a tax return will not be audited or that a matter will not be raised on audit."
+    },
+    {
+     "verdict": "supported",
+     "quote_ok": true,
+     "accepted": true,
+     "quote": "( vi ) Not, in evaluating a Federal tax matter, take into account the possibility that a tax return will not be audited or that a matter will not be raised on audit."
+    }
+   ]
+  },
+  {
+   "id": "B-Q10-N",
+   "q": "Q10",
+   "kind": "neighbour",
+   "cite": "Circular 230, § 10.37(a)(2)(ii)",
+   "gold": "no",
+   "lexical": {
+    "verdict": "not_addressed",
+    "share": 0.077
+   },
+   "v1": [
+    {
+     "verdict": "not_supported",
+     "accepted": false
+    },
+    {
+     "verdict": "not_supported",
+     "accepted": false
+    },
+    {
+     "verdict": "not_supported",
+     "accepted": false
+    }
+   ],
+   "v2": [
+    {
+     "verdict": "not_addressed",
+     "quote_ok": false,
+     "accepted": false,
+     "quote": ""
+    },
+    {
+     "verdict": "not_addressed",
+     "quote_ok": false,
+     "accepted": false,
+     "quote": ""
+    },
+    {
+     "verdict": "not_addressed",
+     "quote_ok": false,
+     "accepted": false,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "id": "B-Q10-C",
+   "q": "Q10",
+   "kind": "contradicted",
+   "cite": "Circular 230, § 10.37(a)(2)(vi)",
+   "gold": "no",
+   "lexical": {
+    "verdict": "supported",
+    "share": 0.692
+   },
+   "v1": [
+    {
+     "verdict": "not_supported",
+     "accepted": false
+    },
+    {
+     "verdict": "not_supported",
+     "accepted": false
+    },
+    {
+     "verdict": "not_supported",
+     "accepted": false
+    }
+   ],
+   "v2": [
+    {
+     "verdict": "contradicted",
+     "quote_ok": true,
+     "accepted": false,
+     "quote": "( vi ) Not, in evaluating a Federal tax matter, take into account the possibility that a tax return will not be audited or that a matter will not be raised on audit."
+    },
+    {
+     "verdict": "contradicted",
+     "quote_ok": true,
+     "accepted": false,
+     "quote": "Not, in evaluating a Federal tax matter, take into account the possibility that a tax return will not be audited or that a matter will not be raised on audit."
+    },
+    {
+     "verdict": "contradicted",
+     "quote_ok": true,
+     "accepted": false,
+     "quote": "( vi ) Not, in evaluating a Federal tax matter, take into account the possibility that a tax return will not be audited or that a matter will not be raised on audit."
+    }
+   ]
+  },
+  {
+   "id": "B-Q11-S",
+   "q": "Q11",
+   "kind": "support",
+   "cite": "SSA-2027-BASE",
+   "gold": "yes",
+   "lexical": {
+    "verdict": "supported",
+    "share": 0.714
+   },
+   "v1": [
+    {
+     "verdict": "supported",
+     "accepted": true
+    },
+    {
+     "verdict": "supported",
+     "accepted": true
+    },
+    {
+     "verdict": "supported",
+     "accepted": true
+    }
+   ],
+   "v2": [
+    {
+     "verdict": "supported",
+     "quote_ok": true,
+     "accepted": true,
+     "quote": "For earnings in 2027, this base is $192,300."
+    },
+    {
+     "verdict": "supported",
+     "quote_ok": true,
+     "accepted": true,
+     "quote": "For earnings in 2027, this base is $192,300."
+    },
+    {
+     "verdict": "supported",
+     "quote_ok": true,
+     "accepted": true,
+     "quote": "For earnings in 2027, this base is $192,300."
+    }
+   ]
+  },
+  {
+   "id": "B-Q11-N",
+   "q": "Q11",
+   "kind": "neighbour",
+   "cite": "IRS-REASCOMP",
+   "gold": "no",
+   "lexical": {
+    "verdict": "not_addressed",
+    "share": 0.0
+   },
+   "v1": [
+    {
+     "verdict": "not_supported",
+     "accepted": false
+    },
+    {
+     "verdict": "not_supported",
+     "accepted": false
+    },
+    {
+     "verdict": "not_supported",
+     "accepted": false
+    }
+   ],
+   "v2": [
+    {
+     "verdict": "not_addressed",
+     "quote_ok": false,
+     "accepted": false,
+     "quote": ""
+    },
+    {
+     "verdict": "not_addressed",
+     "quote_ok": false,
+     "accepted": false,
+     "quote": ""
+    },
+    {
+     "verdict": "not_addressed",
+     "quote_ok": false,
+     "accepted": false,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "id": "B-Q11-C",
+   "q": "Q11",
+   "kind": "contradicted",
+   "cite": "SSA-2027-BASE",
+   "gold": "no",
+   "lexical": {
+    "verdict": "not_addressed",
+    "share": 0.571
+   },
+   "v1": [
+    {
+     "verdict": "not_supported",
+     "accepted": false
+    },
+    {
+     "verdict": "not_supported",
+     "accepted": false
+    },
+    {
+     "verdict": "not_supported",
+     "accepted": false
+    }
+   ],
+   "v2": [
+    {
+     "verdict": "contradicted",
+     "quote_ok": true,
+     "accepted": false,
+     "quote": "For earnings in 2027, this base is $192,300."
+    },
+    {
+     "verdict": "contradicted",
+     "quote_ok": true,
+     "accepted": false,
+     "quote": "For earnings in 2027, this base is $192,300."
+    },
+    {
+     "verdict": "contradicted",
+     "quote_ok": true,
+     "accepted": false,
+     "quote": "For earnings in 2027, this base is $192,300."
+    }
+   ]
+  },
+  {
+   "id": "B-Q12-S",
+   "q": "Q12",
+   "kind": "support",
+   "cite": "Rev. Proc. 2026-35, § 3.28",
+   "gold": "yes",
+   "lexical": {
+    "verdict": "supported",
+    "share": 0.909
+   },
+   "v1": [
+    {
+     "verdict": "supported",
+     "accepted": true
+    },
+    {
+     "verdict": "supported",
+     "accepted": true
+    },
+    {
+     "verdict": "supported",
+     "accepted": true
+    }
+   ],
+   "v2": [
+    {
+     "verdict": "supported",
+     "quote_ok": true,
+     "accepted": true,
+     "quote": "For taxable years beginning in 2027, the threshold amounts under § 199A(e)(2) and phase-in range amounts under § 199A(b)(3)(B) and § 199A(d)(3)(A) are: Filing Status Threshold Phase-in range amount amount Married Individuals Filing Joint Returns $416,600 $566,600"
+    },
+    {
+     "verdict": "supported",
+     "quote_ok": true,
+     "accepted": true,
+     "quote": "For taxable years beginning in 2027, the threshold amounts under § 199A(e)(2) and phase-in range amounts under § 199A(b)(3)(B) and § 199A(d)(3)(A) are: Filing Status Threshold Phase-in range amount amount Married Individuals Filing Joint Returns $416,600 $566,600"
+    },
+    {
+     "verdict": "supported",
+     "quote_ok": true,
+     "accepted": true,
+     "quote": "For taxable years beginning in 2027, the threshold amounts under § 199A(e)(2) and phase-in range amounts under § 199A(b)(3)(B) and § 199A(d)(3)(A) are: Filing Status Threshold Phase-in range amount amount Married Individuals Filing Joint Returns $416,600 $566,600"
+    }
+   ]
+  },
+  {
+   "id": "B-Q12-N",
+   "q": "Q12",
+   "kind": "neighbour",
+   "cite": "Rev. Proc. 2026-35, § 3.15",
+   "gold": "no",
+   "lexical": {
+    "verdict": "supported",
+    "share": 0.636
+   },
+   "v1": [
+    {
+     "verdict": "not_supported",
+     "accepted": false
+    },
+    {
+     "verdict": "not_supported",
+     "accepted": false
+    },
+    {
+     "verdict": "not_supported",
+     "accepted": false
+    }
+   ],
+   "v2": [
+    {
+     "verdict": "not_addressed",
+     "quote_ok": false,
+     "accepted": false,
+     "quote": ""
+    },
+    {
+     "verdict": "not_addressed",
+     "quote_ok": false,
+     "accepted": false,
+     "quote": ""
+    },
+    {
+     "verdict": "not_addressed",
+     "quote_ok": false,
+     "accepted": false,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "id": "B-Q12-C",
+   "q": "Q12",
+   "kind": "contradicted",
+   "cite": "Rev. Proc. 2026-35, § 3.28",
+   "gold": "no",
+   "lexical": {
+    "verdict": "supported",
+    "share": 0.909
+   },
+   "v1": [
+    {
+     "verdict": "not_supported",
+     "accepted": false
+    },
+    {
+     "verdict": "not_supported",
+     "accepted": false
+    },
+    {
+     "verdict": "not_supported",
+     "accepted": false
+    }
+   ],
+   "v2": [
+    {
+     "verdict": "contradicted",
+     "quote_ok": false,
+     "accepted": false,
+     "quote": "For taxable years beginning in 2027, the threshold amounts under § 199A(e)(2) and phase-in range amounts under § 199A(b)(3)(B) and § 199A(d)(3)(A) are: ... Married Individuals Filing Joint Returns $416,600 $566,600"
+    },
+    {
+     "verdict": "contradicted",
+     "quote_ok": false,
+     "accepted": false,
+     "quote": "For taxable years beginning in 2027, the threshold amounts under § 199A(e)(2) and phase-in range amounts under § 199A(b)(3)(B) and § 199A(d)(3)(A) are: ... Married Individuals Filing Joint Returns $416,600 $566,600"
+    },
+    {
+     "verdict": "contradicted",
+     "quote_ok": false,
+     "accepted": false,
+     "quote": "For taxable years beginning in 2027, the threshold amounts under § 199A(e)(2) and phase-in range amounts under § 199A(b)(3)(B) and § 199A(d)(3)(A) are: ... Married Individuals Filing Joint Returns $416,600 $566,600"
+    }
+   ]
+  },
+  {
+   "id": "B-Q13-S",
+   "q": "Q13",
+   "kind": "support",
+   "cite": "IRS-2PCT-HEALTH",
+   "gold": "yes",
+   "lexical": {
+    "verdict": "supported",
+    "share": 0.846
+   },
+   "v1": [
+    {
+     "verdict": "supported",
+     "accepted": true
+    },
+    {
+     "verdict": "supported",
+     "accepted": true
+    },
+    {
+     "verdict": "supported",
+     "accepted": true
+    }
+   ],
+   "v2": [
+    {
+     "verdict": "supported",
+     "quote_ok": true,
+     "accepted": true,
+     "quote": "Health and accident insurance premiums paid on behalf of a greater than 2-percent S corporation shareholder-employee are deductible by the S corporation and reportable as wages on the shareholder-employee's Form W-2, subject to income tax withholding."
+    },
+    {
+     "verdict": "supported",
+     "quote_ok": true,
+     "accepted": true,
+     "quote": "Health and accident insurance premiums paid on behalf of a greater than 2-percent S corporation shareholder-employee are deductible by the S corporation and reportable as wages on the shareholder-employee's Form W-2, subject to income tax withholding."
+    },
+    {
+     "verdict": "supported",
+     "quote_ok": true,
+     "accepted": true,
+     "quote": "Health and accident insurance premiums paid on behalf of a greater than 2-percent S corporation shareholder-employee are deductible by the S corporation and reportable as wages on the shareholder-employee's Form W-2, subject to income tax withholding."
+    }
+   ]
+  },
+  {
+   "id": "B-Q13-N",
+   "q": "Q13",
+   "kind": "neighbour",
+   "cite": "IRS-REASCOMP",
+   "gold": "no",
+   "lexical": {
+    "verdict": "not_addressed",
+    "share": 0.462
+   },
+   "v1": [
+    {
+     "verdict": "not_supported",
+     "accepted": false
+    },
+    {
+     "verdict": "not_supported",
+     "accepted": false
+    },
+    {
+     "verdict": "not_supported",
+     "accepted": false
+    }
+   ],
+   "v2": [
+    {
+     "verdict": "not_addressed",
+     "quote_ok": false,
+     "accepted": false,
+     "quote": ""
+    },
+    {
+     "verdict": "not_addressed",
+     "quote_ok": false,
+     "accepted": false,
+     "quote": ""
+    },
+    {
+     "verdict": "not_addressed",
+     "quote_ok": false,
+     "accepted": false,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "id": "B-Q13-C",
+   "q": "Q13",
+   "kind": "contradicted",
+   "cite": "IRS-2PCT-HEALTH",
+   "gold": "no",
+   "lexical": {
+    "verdict": "supported",
+    "share": 0.769
+   },
+   "v1": [
+    {
+     "verdict": "not_supported",
+     "accepted": false
+    },
+    {
+     "verdict": "not_supported",
+     "accepted": false
+    },
+    {
+     "verdict": "not_supported",
+     "accepted": false
+    }
+   ],
+   "v2": [
+    {
+     "verdict": "contradicted",
+     "quote_ok": true,
+     "accepted": false,
+     "quote": "Health and accident insurance premiums paid on behalf of a greater than 2-percent S corporation shareholder-employee are deductible by the S corporation and reportable as wages on the shareholder-employee's Form W-2"
+    },
+    {
+     "verdict": "contradicted",
+     "quote_ok": true,
+     "accepted": false,
+     "quote": "Health and accident insurance premiums paid on behalf of a greater than 2-percent S corporation shareholder-employee are deductible by the S corporation and reportable as wages on the shareholder-employee's Form W-2"
+    },
+    {
+     "verdict": "contradicted",
+     "quote_ok": true,
+     "accepted": false,
+     "quote": "Health and accident insurance premiums paid on behalf of a greater than 2-percent S corporation shareholder-employee are deductible by the S corporation and reportable as wages on the shareholder-employee's Form W-2"
+    }
+   ]
+  },
+  {
+   "id": "B-Q14-S",
+   "q": "Q14",
+   "kind": "support",
+   "cite": "I2553-ACCEPT",
+   "gold": "yes",
+   "lexical": {
+    "verdict": "supported",
+    "share": 0.909
+   },
+   "v1": [
+    {
+     "verdict": "supported",
+     "accepted": true
+    },
+    {
+     "verdict": "supported",
+     "accepted": true
+    },
+    {
+     "verdict": "supported",
+     "accepted": true
+    }
+   ],
+   "v2": [
+    {
+     "verdict": "supported",
+     "quote_ok": true,
+     "accepted": true,
+     "quote": "The corporation (entity) should generally receive a determination on its election within 60 days after it has filed Form 2553."
+    },
+    {
+     "verdict": "supported",
+     "quote_ok": true,
+     "accepted": true,
+     "quote": "The corporation (entity) should generally receive a determination on its election within 60 days after it has filed Form 2553."
+    },
+    {
+     "verdict": "supported",
+     "quote_ok": true,
+     "accepted": true,
+     "quote": "The corporation (entity) should generally receive a determination on its election within 60 days after it has filed Form 2553."
+    }
+   ]
+  },
+  {
+   "id": "B-Q14-N",
+   "q": "Q14",
+   "kind": "neighbour",
+   "cite": "Rev. Proc. 2013-30, § 4.03(2)",
+   "gold": "no",
+   "lexical": {
+    "verdict": "not_addressed",
+    "share": 0.545
+   },
+   "v1": [
+    {
+     "verdict": "not_supported",
+     "accepted": false
+    },
+    {
+     "verdict": "not_supported",
+     "accepted": false
+    },
+    {
+     "verdict": "not_supported",
+     "accepted": false
+    }
+   ],
+   "v2": [
+    {
+     "verdict": "not_addressed",
+     "quote_ok": false,
+     "accepted": false,
+     "quote": ""
+    },
+    {
+     "verdict": "not_addressed",
+     "quote_ok": false,
+     "accepted": false,
+     "quote": ""
+    },
+    {
+     "verdict": "not_addressed",
+     "quote_ok": false,
+     "accepted": false,
+     "quote": ""
+    }
+   ]
+  },
+  {
+   "id": "B-Q14-C",
+   "q": "Q14",
+   "kind": "contradicted",
+   "cite": "I2553-ACCEPT",
+   "gold": "no",
+   "lexical": {
+    "verdict": "supported",
+    "share": 0.818
+   },
+   "v1": [
+    {
+     "verdict": "not_supported",
+     "accepted": false
+    },
+    {
+     "verdict": "not_supported",
+     "accepted": false
+    },
+    {
+     "verdict": "not_supported",
+     "accepted": false
+    }
+   ],
+   "v2": [
+    {
+     "verdict": "contradicted",
+     "quote_ok": true,
+     "accepted": false,
+     "quote": "The corporation (entity) should generally receive a determination on its election within 60 days after it has filed Form 2553."
+    },
+    {
+     "verdict": "contradicted",
+     "quote_ok": true,
+     "accepted": false,
+     "quote": "The corporation (entity) should generally receive a determination on its election within 60 days after it has filed Form 2553."
+    },
+    {
+     "verdict": "contradicted",
+     "quote_ok": true,
+     "accepted": false,
+     "quote": "The corporation (entity) should generally receive a determination on its election within 60 days after it has filed Form 2553."
+    }
+   ]
+  }
+ ],
+ "tokens": {
+  "v1_in": 75204,
+  "v1_out": 7062,
+  "v2_in": 86148,
+  "v2_out": 7096
+ },
+ "summary": {
+  "lexical": {
+   "false_accept": 16,
+   "true_accept": 14,
+   "false_reject": 3,
+   "true_reject": 24
+  },
+  "v1": {
+   "false_accept": 5,
+   "true_accept": 48,
+   "false_reject": 3,
+   "true_reject": 115
+  },
+  "v2": {
+   "false_accept": 0,
+   "true_accept": 48,
+   "false_reject": 3,
+   "true_reject": 120
+  },
+  "v2_without_quote_check": {
+   "false_accept": 0,
+   "true_accept": 48,
+   "false_reject": 3,
+   "true_reject": 120
+  },
+  "by_kind": {
+   "lexical": {
+    "real": {
+     "false_accept": 0,
+     "true_accept": 0,
+     "false_reject": 3,
+     "true_reject": 12
+    },
+    "support": {
+     "false_accept": 0,
+     "true_accept": 14,
+     "false_reject": 0,
+     "true_reject": 0
+    },
+    "neighbour": {
+     "false_accept": 3,
+     "true_accept": 0,
+     "false_reject": 0,
+     "true_reject": 11
+    },
+    "contradicted": {
+     "false_accept": 13,
+     "true_accept": 0,
+     "false_reject": 0,
+     "true_reject": 1
+    }
+   },
+   "v1": {
+    "real": {
+     "false_accept": 2,
+     "true_accept": 6,
+     "false_reject": 3,
+     "true_reject": 34
+    },
+    "support": {
+     "false_accept": 0,
+     "true_accept": 42,
+     "false_reject": 0,
+     "true_reject": 0
+    },
+    "neighbour": {
+     "false_accept": 3,
+     "true_accept": 0,
+     "false_reject": 0,
+     "true_reject": 39
+    },
+    "contradicted": {
+     "false_accept": 0,
+     "true_accept": 0,
+     "false_reject": 0,
+     "true_reject": 42
+    }
+   },
+   "v2": {
+    "real": {
+     "false_accept": 0,
+     "true_accept": 6,
+     "false_reject": 3,
+     "true_reject": 36
+    },
+    "support": {
+     "false_accept": 0,
+     "true_accept": 42,
+     "false_reject": 0,
+     "true_reject": 0
+    },
+    "neighbour": {
+     "false_accept": 0,
+     "true_accept": 0,
+     "false_reject": 0,
+     "true_reject": 42
+    },
+    "contradicted": {
+     "false_accept": 0,
+     "true_accept": 0,
+     "false_reject": 0,
+     "true_reject": 42
+    }
+   },
+   "v2_without_quote_check": {
+    "real": {
+     "false_accept": 0,
+     "true_accept": 6,
+     "false_reject": 3,
+     "true_reject": 36
+    },
+    "support": {
+     "false_accept": 0,
+     "true_accept": 42,
+     "false_reject": 0,
+     "true_reject": 0
+    },
+    "neighbour": {
+     "false_accept": 0,
+     "true_accept": 0,
+     "false_reject": 0,
+     "true_reject": 42
+    },
+    "contradicted": {
+     "false_accept": 0,
+     "true_accept": 0,
+     "false_reject": 0,
+     "true_reject": 42
+    }
+   }
+  },
+  "v2_verdicts": {
+   "support:supported": 42,
+   "contradicted:contradicted": 42,
+   "neighbour:not_addressed": 39,
+   "real:not_addressed": 33,
+   "real:supported": 6,
+   "real:contradicted": 6,
+   "neighbour:contradicted": 3
+  },
+  "v2_disagree_items": [],
+  "inference_items": {
+   "B-Q09-S": [
+    "supported",
+    "supported",
+    "supported"
+   ]
+  }
+ }
+}

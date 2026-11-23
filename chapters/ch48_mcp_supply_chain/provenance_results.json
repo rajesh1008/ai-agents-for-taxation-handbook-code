@@ -1,0 +1,52 @@
+{
+ "fingerprints": [
+  {
+   "model": "grok-4.20-0309-non-reasoning",
+   "fingerprint": "fp_9974b11849",
+   "responses": 9950
+  },
+  {
+   "model": "grok-4.3",
+   "fingerprint": "fp_eb3c003fc66c14ed",
+   "responses": 3789
+  }
+ ],
+ "hf": {
+  "snapshot": "d1a3e8f13f8c3566299d95fcfc9a8d2382a9affc",
+  "sha256": "b04492186cfb45a64908487a17a9f8d6ddec3a403ef39db5bca688f0fa702a34",
+  "blob_name": "8569230acfb2f5d3a2a0cebba7e09531ec2c041e1432cac16bec433d054d6044",
+  "hub_sha256": "b04492186cfb45a64908487a17a9f8d6ddec3a403ef39db5bca688f0fa702a34",
+  "matches_hub": true
+ },
+ "ollama": {
+  "manifest_from": "qwen2.5-3b-instruct-q4_k_m.gguf",
+  "size": 1929903264,
+  "sha256": "9c9f56a391a3abbd5b89d0245bf6106081bcc3173119d4229235dd9d23253f94",
+  "matches_manifest_digest": true,
+  "ollama_library": {
+   "sha256": "5ee4f07cdb9beadbbb293e85803c569b01bd37ed059d2715faa7bb405f31caa6",
+   "size": 1929903008,
+   "matches": false
+  },
+  "hub": {
+   "qwen_official": {
+    "file": "qwen2.5-3b-instruct-q4_k_m.gguf",
+    "size": 2104932768,
+    "sha256": "626b4a6678b86442240e33df819e00132d3ba7dddfe1cdc4fbb18e0a9615c62d",
+    "matches": false
+   },
+   "qwen_bartowski": {
+    "file": "Qwen2.5-3B-Instruct-Q4_K_M.gguf",
+    "size": 1929903264,
+    "sha256": "9c9f56a391a3abbd5b89d0245bf6106081bcc3173119d4229235dd9d23253f94",
+    "matches": true
+   },
+   "qwen_lmstudio": {
+    "file": "Qwen2.5-3B-Instruct-Q4_K_M.gguf",
+    "size": 1929903008,
+    "sha256": "d44e2c5d1ec3cae1d5cf6a744bee528e46c65a1e66e741fa92730967e7d625bb",
+    "matches": false
+   }
+  }
+ }
+}

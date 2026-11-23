@@ -1,0 +1,1 @@
+{"text": "{\"kind\":\"transposition\",\"entry\":[\"6145 Bank charges\",\"9.00\",\"0.00\"],\"why\":\"9 diff is transposition (bank 1245, books 1254); add bank charge for the fee\"}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 598, "output_tokens": 45, "latency_s": 1.39, "cached": false}

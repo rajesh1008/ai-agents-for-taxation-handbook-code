@@ -1,0 +1,53 @@
+{
+ "note": "same test without x-grok-conv-id header",
+ "rows": [
+  {
+   "prompt_tokens": 3587,
+   "cached_tokens": 128,
+   "cost_usd": 0.004352,
+   "latency_s": 0.76,
+   "order": "static first",
+   "call": 1
+  },
+  {
+   "prompt_tokens": 3587,
+   "cached_tokens": 128,
+   "cost_usd": 0.004352,
+   "latency_s": 0.61,
+   "order": "static first",
+   "call": 2
+  },
+  {
+   "prompt_tokens": 3587,
+   "cached_tokens": 128,
+   "cost_usd": 0.004352,
+   "latency_s": 0.35,
+   "order": "static first",
+   "call": 3
+  },
+  {
+   "prompt_tokens": 3590,
+   "cached_tokens": 128,
+   "cost_usd": 0.004356,
+   "latency_s": 0.43,
+   "order": "client first",
+   "call": 1
+  },
+  {
+   "prompt_tokens": 3590,
+   "cached_tokens": 128,
+   "cost_usd": 0.004356,
+   "latency_s": 0.71,
+   "order": "client first",
+   "call": 2
+  },
+  {
+   "prompt_tokens": 3590,
+   "cached_tokens": 128,
+   "cost_usd": 0.004356,
+   "latency_s": 0.43,
+   "order": "client first",
+   "call": 3
+  }
+ ]
+}

@@ -1,0 +1,116 @@
+{
+ "before": [
+  {
+   "control": "liability_roll",
+   "code": "LIAB-2100",
+   "message": "2100 is 10240.00; sales tax: December ST-103 says 4365",
+   "amount": "5875.00"
+  },
+  {
+   "control": "shareholder_benefits",
+   "code": "2PCT",
+   "message": "Maya Torres: box 1 69840.00 should be 77184.00 with 7344 of premiums",
+   "amount": "7344.00"
+  },
+  {
+   "control": "analytic",
+   "code": "REV-4020",
+   "message": "4020 moved 22% on 2025",
+   "amount": "26104.00"
+  }
+ ],
+ "after": [
+  {
+   "control": "analytic",
+   "code": "REV-4020",
+   "message": "4020 moved 22% on 2025",
+   "amount": "26104.00"
+  }
+ ],
+ "k": {
+  "1 ordinary": "94122",
+  "4 interest": "334",
+  "11 sec 179": "26665",
+  "12a charity": "250",
+  "16c nondeductible": "970",
+  "16d distributions": "44369.65"
+ },
+ "lines": {
+  "1a": "1129624",
+  "1b": "5915",
+  "1c": "1123709",
+  "2": "367779",
+  "3": "755930",
+  "6": "755930",
+  "7": "79344",
+  "8": "306528",
+  "9": "5300",
+  "11": "91200",
+  "12": "30271",
+  "13": "1017",
+  "14": "9610",
+  "16": "8400",
+  "17": "11355",
+  "18": "46200",
+  "20": "72583",
+  "21": "661808",
+  "22": "94122",
+  "K4": "334",
+  "K11": "26665",
+  "K12a": "250",
+  "K16c": "970"
+ },
+ "basis_closing": "68475.35",
+ "basis_steps": [
+  [
+   "opening",
+   "46274.00"
+  ],
+  [
+   "+ income items",
+   "94456"
+  ],
+  [
+   "- distributions",
+   "44369.65"
+  ],
+  [
+   "- nondeductible expenses",
+   "970"
+  ],
+  [
+   "- losses and deductions",
+   "26915"
+  ]
+ ],
+ "net_income": "79708.19",
+ "maya_as_drafted": {
+  "wages": "69840.00",
+  "Sch E nonpassive": "67457",
+  "QBI": "67457",
+  "SE health deduction": "0",
+  "AGI": "137631.00",
+  "standard deduction": "16100",
+  "QBI deduction": "13491",
+  "taxable income": "108040.00",
+  "tax": "18528"
+ },
+ "maya_corrected": {
+  "wages": "77184.00",
+  "Sch E nonpassive": "67457",
+  "QBI": "60113",
+  "SE health deduction": "7344",
+  "AGI": "137631.00",
+  "standard deduction": "16100",
+  "QBI deduction": "12023",
+  "taxable income": "109508.00",
+  "tax": "18880"
+ },
+ "balances": {
+  "1000": "60669.07",
+  "2100": "4365.00",
+  "2200": "4210.00",
+  "2500": "15300.00",
+  "3200": "-44369.65"
+ }
+}

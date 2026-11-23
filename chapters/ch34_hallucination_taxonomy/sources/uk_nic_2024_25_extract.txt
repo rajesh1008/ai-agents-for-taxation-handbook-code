@@ -1,0 +1,11 @@
+HMRC, "Rates and thresholds for employers 2024 to 2025",
+https://www.gov.uk/guidance/rates-and-thresholds-for-employers-2024-to-2025
+Retrieved 16 Nov 2026 IST over the box's own network. Verbatim extract:
+
+"Secondary threshold | £175 per week £758 per month £9,100 per year"
+Employer (secondary) contribution rates, category A: 13.8% in each band.
+
+Compare 2025 to 2026 (probe_facts_extract.txt): secondary threshold
+£5,000 per year, employer rate 15%. The probe answer "13.8% and
+£9,500" mixes the 2024-25 rate with a threshold no year had; it is
+coded STALE because the rate is the superseded one.

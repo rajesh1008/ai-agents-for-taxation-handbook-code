@@ -1,0 +1,1 @@
+{"text": "{\"code\": \"ACCEPT\", \"evidence\": \"Contract manufacturer of fabricated and machined assemblies to customer drawings for heavy-equipment OEMs.\"}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 356, "output_tokens": 28, "latency_s": 0.54, "cached": false}

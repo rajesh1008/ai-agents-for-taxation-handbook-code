@@ -1,0 +1,1 @@
+{"text": "{\"ok\": true, \"issues\": []}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 469, "output_tokens": 10, "latency_s": 0.42, "cached": false, "cached_tokens": 128, "reasoning_tokens": 0, "cost_usd": 0.00047685}

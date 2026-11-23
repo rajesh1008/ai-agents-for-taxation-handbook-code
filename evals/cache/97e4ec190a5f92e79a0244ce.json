@@ -1,0 +1,1 @@
+{"text": "Dear [[NAME_1]], thank you for sending through the details of your Self Assessment, including the UTR, refund IBAN and policy number. A preparer will review this shortly and confirm everything with you.", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 324, "output_tokens": 43, "latency_s": 0.61, "cached": false}

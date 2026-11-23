@@ -1,0 +1,160 @@
+{
+ "v1|ch23": {
+  "findings": 2137,
+  "by_source_rule": {
+   "agent|firm policy, Chapter 23": 555,
+   "marketing|use other than preparation: 301.7216-3": 538,
+   "pune_viewer|301.7216-3(b)(4)": 799,
+   "pune_viewer|outside the US: -2(c)(2), -2(d)": 245
+  },
+  "clients_by_source": {
+   "marketing": 538,
+   "pune_viewer": 835,
+   "agent": 267
+  },
+  "exposure_per_flow": {
+   "2027": {
+    "count": 1,
+    "uncapped": 250,
+    "capped": 250
+   },
+   "2028": {
+    "count": 2136,
+    "uncapped": 534000,
+    "capped": 10000
+   }
+  },
+  "exposure_per_client_source": {
+   "2028": {
+    "count": 1640,
+    "uncapped": 410000,
+    "capped": 10000
+   }
+  },
+  "flows": 19909,
+  "flow_kinds": {
+   "agent": 10881,
+   "marketing": 538,
+   "efile": 4950,
+   "pune_viewer": 3540
+  }
+ },
+ "v1|strict": {
+  "findings": 4411,
+  "by_source_rule": {
+   "agent|firm policy, Chapter 23": 2829,
+   "marketing|use other than preparation: 301.7216-3": 538,
+   "pune_viewer|301.7216-3(b)(4)": 799,
+   "pune_viewer|outside the US: -2(c)(2), -2(d)": 245
+  },
+  "clients_by_source": {
+   "marketing": 538,
+   "agent": 1330,
+   "pune_viewer": 835
+  },
+  "exposure_per_flow": {
+   "2027": {
+    "count": 1,
+    "uncapped": 250,
+    "capped": 250
+   },
+   "2028": {
+    "count": 4410,
+    "uncapped": 1102500,
+    "capped": 10000
+   }
+  },
+  "exposure_per_client_source": {
+   "2028": {
+    "count": 2703,
+    "uncapped": 675750,
+    "capped": 10000
+   }
+  },
+  "flows": 19909,
+  "flow_kinds": {
+   "agent": 10881,
+   "marketing": 538,
+   "efile": 4950,
+   "pune_viewer": 3540
+  }
+ },
+ "v2|ch23": {
+  "findings": 1338,
+  "by_source_rule": {
+   "agent|firm policy, Chapter 23": 555,
+   "marketing|use other than preparation: 301.7216-3": 538,
+   "pune_viewer|outside the US: -2(c)(2), -2(d)": 245
+  },
+  "clients_by_source": {
+   "marketing": 538,
+   "agent": 267,
+   "pune_viewer": 103
+  },
+  "exposure_per_flow": {
+   "2027": {
+    "count": 1,
+    "uncapped": 250,
+    "capped": 250
+   },
+   "2028": {
+    "count": 1337,
+    "uncapped": 334250,
+    "capped": 10000
+   }
+  },
+  "exposure_per_client_source": {
+   "2028": {
+    "count": 908,
+    "uncapped": 227000,
+    "capped": 10000
+   }
+  },
+  "flows": 19909,
+  "flow_kinds": {
+   "agent": 10881,
+   "marketing": 538,
+   "efile": 4950,
+   "pune_viewer": 3540
+  }
+ },
+ "v2|strict": {
+  "findings": 3612,
+  "by_source_rule": {
+   "agent|firm policy, Chapter 23": 2829,
+   "marketing|use other than preparation: 301.7216-3": 538,
+   "pune_viewer|outside the US: -2(c)(2), -2(d)": 245
+  },
+  "clients_by_source": {
+   "marketing": 538,
+   "agent": 1330,
+   "pune_viewer": 103
+  },
+  "exposure_per_flow": {
+   "2027": {
+    "count": 1,
+    "uncapped": 250,
+    "capped": 250
+   },
+   "2028": {
+    "count": 3611,
+    "uncapped": 902750,
+    "capped": 10000
+   }
+  },
+  "exposure_per_client_source": {
+   "2028": {
+    "count": 1971,
+    "uncapped": 492750,
+    "capped": 10000
+   }
+  },
+  "flows": 19909,
+  "flow_kinds": {
+   "agent": 10881,
+   "marketing": 538,
+   "efile": 4950,
+   "pune_viewer": 3540
+  }
+ }
+}

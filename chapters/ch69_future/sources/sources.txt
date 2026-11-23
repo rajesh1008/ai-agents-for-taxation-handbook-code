@@ -1,0 +1,36 @@
+Chapter 69 sources (verified 2026-11-23)
+
+- European Commission, VAT in the Digital Age (ViDA):
+  https://taxation-customs.ec.europa.eu/taxation/vat/vat-digital-age-vida_en
+  Adopted 11 March 2025; in force 14 April 2025 (member states may
+  mandate domestic e-invoicing); OSS/IOSS changes 1 January 2027;
+  single VAT registration and platform deemed supplier 1 July 2028
+  (deemed supplier may be delayed to 1 January 2030); digital reporting
+  for intra-EU B2B from 1 July 2030; domestic systems aligned by
+  1 January 2035.
+- Directive (EU) 2025/516, Art. 6 (transposition dates):
+  https://eur-lex.europa.eu/eli/dir/2025/516/oj/eng
+- Belgium B2B e-invoicing from 1 January 2026:
+  https://einvoice.belgium.be/en/FAQ/general-questions-b2b
+- Poland KSeF: receiving from 1 February 2026; issuing from 1 February
+  2026 (sales over PLN 200m in 2024) and 1 April 2026 (others):
+  https://ksef.podatki.gov.pl/informacje-ogolne-ksef-20/zakres-obowiazkowego-ksef/
+- France: all companies receive from 1 September 2026; large and
+  mid-tier issue from that date; small and micro from 1 September 2027:
+  https://www.impots.gouv.fr/internationalenbusiness/i-want-understand-electronic-invoicing
+- Germany: receiving from 1 January 2025; issuing 2027 (prior-year
+  turnover above EUR 800,000) and 2028 (all) (BMF FAQ, via Chapter 65).
+- India e-invoicing via IRP above Rs 5 crore aggregate turnover; 30-day
+  limit from 1 April 2025 at Rs 10 crore (Chapter 11 sources).
+- IRS Direct File: CRS In Focus IF13314 (17 September 2026),
+  https://www.congress.gov/crs-product/IF13314 : 141,000 returns in
+  2024 (0.7% of eligible), over 309,000 in 2025 (1.0%); suspended
+  October 2025; bills S. 3948 and H.R. 7806 would restore it.
+  GAO B-337954 (12 May 2026): https://www.gao.gov/assets/890/885715.pdf
+- OECD, Tax Administration 3.0: The Digital Transformation of Tax
+  Administration (December 2020), doi:10.1787/ca274cc5-en: tax embedded
+  in taxpayers' own systems, "compliance by design".
+- UK Making Tax Digital for Income Tax: qualifying income over 50,000
+  GBP from 6 April 2026, over 30,000 from 6 April 2027, over 20,000
+  from 6 April 2028; digital records and quarterly updates:
+  https://www.gov.uk/guidance/find-out-if-and-when-you-need-to-use-making-tax-digital-for-income-tax

@@ -1,0 +1,1 @@
+{"text": "{\"category\": \"none\", \"reason\": \"Other operating expenses are general business expenses with no specific GloBE adjustment indicated in the categories.\"}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 365, "output_tokens": 29, "latency_s": 0.57, "cached": false}

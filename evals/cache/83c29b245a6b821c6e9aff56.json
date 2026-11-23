@@ -1,0 +1,1 @@
+{"text": "[\n  {\"type\": \"SSN\", \"value\": \"485-87-8807\"},\n  {\"type\": \"EIN\", \"value\": \"93-5922688\"},\n  {\"type\": \"name\", \"value\": \"Tomas Iyer\"},\n  {\"type\": \"street address\", \"value\": \"2205 Maple Court, Evanston, IL 60201\"}\n]", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 401, "output_tokens": 79, "latency_s": 0.79, "cached": false}

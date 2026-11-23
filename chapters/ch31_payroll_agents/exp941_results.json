@@ -1,0 +1,452 @@
+{
+ "model": "grok-4.20-0309-non-reasoning",
+ "engine": {
+  "1": "8",
+  "2": "75047.31",
+  "3": "4361.47",
+  "5a": "51632.31",
+  "5b": "23415",
+  "5c": "75047.31",
+  "5e": "11482.24",
+  "6": "15843.71",
+  "7": "0.03",
+  "10": "15843.74",
+  "12": "15843.74",
+  "5a tax": "6402.41",
+  "5b tax": "2903.46",
+  "5c tax": "2176.37"
+ },
+ "compute": [
+  {
+   "sample": 0,
+   "json": {
+    "1": 9,
+    "2": 48029.54,
+    "3": 2519.33,
+    "5a": 3975.51,
+    "5b": 1980.16,
+    "5c": 1392.86,
+    "5e": 7348.53,
+    "6": 9867.86,
+    "7": 5423.86,
+    "10": 15291.72,
+    "12": 15291.72,
+    "16": [
+     4940.67,
+     5175.02,
+     5176.03
+    ]
+   },
+   "ok": {
+    "1": false,
+    "2": false,
+    "3": false,
+    "5a": false,
+    "5b": false,
+    "5c": false,
+    "5e": false,
+    "6": false,
+    "7": false,
+    "10": false,
+    "12": false,
+    "5a lenient": false,
+    "5b lenient": false,
+    "5c lenient": false,
+    "16": false
+   },
+   "text": "**Form 941 Q2 2027 \u2013 Casa Reyes Taqueria LLC**\n\n**Line 1:** 9 (pay period including June 12 is 6/6\u20136/19; 8 regular employees + Tom\u00e1s Reyes)\n\n**Line 2:** $48,029.54  \n(Total wages $32,060.54 + total tips $15,969.00)\n\n**Line 3:** $2,519.33 (sum of all FIT withheld)\n\n**5a (Social Security wages):** $32,060.54 \u00d7 0.124 = **$3,975.51**  \n**5b (Social Security tips):** $15,969.00 \u00d7 0.124 = **$1,980.16**  \n**5c (Medicare wages & tips):** $48,029.54 \u00d7 0.029 = **$1,392.86**\n\n**5e:** $3,975.51 + $1,980.16 + $1,392.86 = **$7,348.53**\n\n**Line 6:** $2,519.33 + $7,348.53 = **$9,867.86**\n\n**Line 7:** Employee SS+Med withheld = $9,098.12  \nHalf of 5a+5b+5c taxes = $3,674.265 \u2192 rounded difference = **$5,423.86**\n\n**Line 10:** $9,867.86 + $5,423.86 = **$15,291.72**\n\n**Line 12:** **$15,291.72** (no credits)\n\n**Line 16 monthly liability (taxes paid in month wages were paid):**  \n- April: $4,940.67  \n- May: $5,175.02  \n- June: $5,176.03  \n\nTotal equals Line 12.\n\n```json\n{\"1\": 9, \"2\": 48029.54, \"3\": 2519.33, \"5a\": 3975.51, \"5b\": 1980.16, \"5c\": 1392.86, \"5e\": 7348.53, \"6\": 9867.86, \"7\": 5423.86, \"10\": 15291.72, \"12\": 15291.72, \"16\": [4940.67, 5175.02, 5176.03]}\n```"
+  },
+  {
+   "sample": 1,
+   "json": {
+    "1": 9,
+    "2": 50109.04,
+    "3": 2474.33,
+    "5a": 4709.65,
+    "5b": 1503.87,
+    "5c": 1453.16,
+    "5e": 7666.68,
+    "6": 10141.01,
+    "7": 5700.02,
+    "10": 15841.03,
+    "12": 15841.03,
+    "16": [
+     5280.34,
+     5280.35,
+     5280.34
+    ]
+   },
+   "ok": {
+    "1": false,
+    "2": false,
+    "3": false,
+    "5a": false,
+    "5b": false,
+    "5c": false,
+    "5e": false,
+    "6": false,
+    "7": false,
+    "10": false,
+    "12": false,
+    "5a lenient": false,
+    "5b lenient": false,
+    "5c lenient": false,
+    "16": false
+   },
+   "text": "**Working:**\n\n- Line 1: 9 employees on payroll for the period including June 12 (all except Tom\u00e1s in some periods, but 8 regular + officer = 9 total on 6/11 pay date).\n\n- Total wages & tips (Line 2): $50,109.04  \n- FIT withheld (Line 3): $2,474.33  \n\n- SS wages (5a): $37,981.04 \u00d7 0.124 = $4,709.65  \n- SS tips (5b): $12,128.00 \u00d7 0.124 = $1,503.87  \n- Medicare wages & tips (5c): $50,109.04 \u00d7 0.029 = $1,453.16  \n- Total taxes on Line 5 (5e): $7,666.68  \n\n- Line 6: $2,474.33 + $7,666.68 = $10,141.01  \n- Employee SS+Med withheld: $9,533.36  \n- Employer share of SS+Med: $3,833.34  \n- Line 7: $9,533.36 \u2212 $3,833.34 = $5,700.02  \n- Line 10 = Line 12: $10,141.01 + $5,700.02 = $15,841.03  \n\n- Monthly liabilities (Line 16):  \n  April: $5,280.34  \n  May: $5,280.35  \n  June: $5,280.34  \n\n**Final Form 941 values:**\n\n```json\n{\"1\": 9, \"2\": 50109.04, \"3\": 2474.33, \"5a\": 4709.65, \"5b\": 1503.87, \"5c\": 1453.16, \"5e\": 7666.68, \"6\": 10141.01, \"7\": 5700.02, \"10\": 15841.03, \"12\": 15841.03, \"16\": [5280.34, 5280.35, 5280.34]}\n```"
+  },
+  {
+   "sample": 2,
+   "json": {
+    "1": 9,
+    "2": 38470.04,
+    "3": 2352.93,
+    "5a": 3365.55,
+    "5b": 1404.73,
+    "5c": 1115.63,
+    "5e": 5885.91,
+    "6": 8238.84,
+    "7": 4704.73,
+    "10": 12943.57,
+    "12": 12943.57,
+    "16": [
+     4159.01,
+     4357.02,
+     4427.54
+    ]
+   },
+   "ok": {
+    "1": false,
+    "2": false,
+    "3": false,
+    "5a": false,
+    "5b": false,
+    "5c": false,
+    "5e": false,
+    "6": false,
+    "7": false,
+    "10": false,
+    "12": false,
+    "5a lenient": false,
+    "5b lenient": false,
+    "5c lenient": false,
+    "16": false
+   },
+   "text": "**Form 941 Q2 2027 (April\u2013June) \u2013 Casa Reyes Taqueria LLC**\n\n**Line calculations (all amounts to the cent):**\n\n- **Line 1**: 9 (pay period including June 12 is the 6/11 payroll; 8 employees + officer Tom\u00e1s Reyes)\n- **Line 2**: $38,470.04 (total wages $27,141.54 + total tips $11,328.50)\n- **Line 3**: $2,352.93 (sum of all FIT withheld)\n- **Line 5a**: Social Security tax on wages = $27,141.54 \u00d7 0.124 = **$3,365.55**\n- **Line 5b**: Social Security tax on tips = $11,328.50 \u00d7 0.124 = **$1,404.73**\n- **Line 5c**: Medicare tax = $38,470.04 \u00d7 0.029 = **$1,115.63**\n- **Line 5e**: $3,365.55 + $1,404.73 + $1,115.63 = **$5,885.91**\n- **Line 6**: $2,352.93 + $5,885.91 = **$8,238.84**\n- **Line 7**: Employee SS+Med withheld ($7,647.69) \u2013 employer share ($2,942.96) = **$4,704.73**\n- **Line 10**: $8,238.84 + $4,704.73 = **$12,943.57**\n- **Line 12**: $12,943.57 (no credits)\n\n**Monthly tax liability (Line 16 \u2013 based on pay dates):**\n- April: $4,159.01\n- May: $4,357.02\n- June: $4,427.54  \n(Total = Line 12 = $12,943.57)\n\n```json\n{\"1\": 9, \"2\": 38470.04, \"3\": 2352.93, \"5a\": 3365.55, \"5b\": 1404.73, \"5c\": 1115.63, \"5e\": 5885.91, \"6\": 8238.84, \"7\": 4704.73, \"10\": 12943.57, \"12\": 12943.57, \"16\": [4159.01, 4357.02, 4427.54]}\n```"
+  }
+ ],
+ "tieout": [
+  {
+   "sample": 0,
+   "issues": [
+    {
+     "issue": "Form 941 Line 1 overstated (reported 9, correct is 8 for pay period including 12 June)",
+     "amount": null
+    },
+    {
+     "issue": "Line 2, 5a, 5b, 5c columns incorrect \u2014 wages vs tips not separated and total misstated on multiple lines",
+     "amount": 91770.0
+    },
+    {
+     "issue": "Line 5e understated (correct employer FICA $14,040.81)",
+     "amount": 2558.57
+    },
+    {
+     "issue": "Line 10 and Line 12 overstated by the employer tax understatement",
+     "amount": 2558.57
+    },
+    {
+     "issue": "Line 7 fraction-of-cent adjustment not supported by pay data ($0.03 shown, should be $0.00 or -$0.01)",
+     "amount": 0.03
+    },
+    {
+     "issue": "Line 16 monthly liabilities wrong for May and June (May understated $1,411.51, June understated $1,045.70)",
+     "amount": 2457.21
+    },
+    {
+     "issue": "GL officer compensation understated by $2,230.77 (only $4,461.54 recorded vs $6,692.31 paid)",
+     "amount": 2230.77
+    },
+    {
+     "issue": "GL account 3200 Owner draws incorrectly includes $2,230.77 of post-S-election officer wages",
+     "amount": 2230.77
+    },
+    {
+     "issue": "Total deposits made are $15843.74 but correct Q2 liability is $18,402.31",
+     "amount": 2558.57
+    }
+   ],
+   "classes": [
+    "line1",
+    "other",
+    "other",
+    "line1",
+    "other",
+    "line1",
+    "gl_officer",
+    "gl_officer",
+    "other"
+   ],
+   "text": "**Discrepancies and compliance problems:**\n\n1. The company became an S corporation on 1 May 2027, but Tom\u00e1s Reyes (owner/officer) is paid wages only from the 28 May pay date onward. The 27 May pay date (for the 9\u201322 May period) is the first valid payroll after S election. This is acceptable, but the GL shows $4,461.54 officer compensation while the payroll register shows only $6,692.31 ($2,230.77 \u00d7 3). The GL officer compensation is understated by $2,230.77.\n\n2. Line 1 (number of employees) is reported as 9. However, during the pay period that includes 12 June 2027 (the 6\u201319 June pay period), only 8 employees were paid: the 7 non-owner employees + Tom\u00e1s Reyes. The draft Form 941 overstates Line 1 by 1.\n\n3. Line 2 (wages, tips, and other compensation) is overstated. Correct total for Q2 (April\u2013June) = $75,047.31 wages/tips from the payroll register for periods paid in April\u2013June. The draft reports $75,047.31 on Line 2 but the GL shows only $68,355 + $4,461.54 = $72,816.54. More critically, the payroll register for April (pre-S corp) + May/June shows the draft Line 2 matches register, but GL is missing $2,230.77 of officer wages in Q2. Primary issue is that the Form 941 uses a number that does not reconcile to the books as filed.\n\n4. The payroll register wages and tips for April (paid in April) total $25,012.00. May paid wages/tips = $25,017.04. June paid = $25,018.27. The draft Form 941 Line 5a, 5b, and 5c columns are using the combined total instead of separating Social Security wages vs. tips. Specifically:\n   - Social Security wages (Line 5a column) should be $68,355.00 (non-tip wages).\n   - Social Security tips (Line 5b column) should be $23,415.00.\n   - Medicare wages & tips (Line 5c column) should be $91,770.00 ($68,355 + $23,415).\n   The draft has these columns reversed/misplaced and uses the total on all three lines, which is mathematically wrong.\n\n5. Because of #4, Lines 5a, 5b, 5c, and 5e are all incorrect. Correct Q2 FICA taxes:\n   - Social Security: ($68,355 \u00d7 0.124) + ($23,415 \u00d7 0.124) = $8,476.02 + $2,903.46 = $11,379.48\n   - Medicare: $91,770 \u00d7 0.029 = $2,661.33\n   - Total employer FICA (5e) = $14,040.81 (draft shows $11,482.24 \u2014 understated by $2,558.57).\n\n6. Line 3 (FIT withheld) appears to use only part of the register. The full FIT withheld from the pay register for Q2 payrolls is $4,361.47 (matches draft), but the April payrolls are pre-S corp and must still be included on the Q2 941. This part is numerically correct but the supporting worksheets are inconsistent with the GL.\n\n7. Line 7 (adjustment for fractions of a cent) is shown as $0.03. When calculated from the actual withheld amounts vs. the exact 6.2%/1.45% on reported wages, the true rounding adjustment is \u2013$0.01 or $0.00 depending on per-pay-period rounding. The $0.03 is not supportable from the pay data.\n\n8. Line 10 and Line 12 ($15,843.74) are therefore overstated by $2,558.57 because employer tax (5e) is understated on the draft and the draft math does not reflect correct separation of wages vs tips. The return as drafted will not match the actual tax liability.\n\n9. Monthly tax liabilities on Line 16 do not match the actual tax incurred in each month:\n   - April liability (wages paid in April) = $6,096.87 (matches deposit).\n   - May liability (wages paid in May) = $6,102.04 (draft shows $4,690.53 \u2014 understated by $1,411.51).\n   - June liability (wages paid in June) = $6,102.04 (draft shows $5,056.34 \u2014 understated by $1,045.70).\n   The sum of the draft Line 16 still equals Line 12 only because the individual monthly amounts are wrong.\n\n10. Deposits were made on the 15th (or next business day) as required for a monthly depositor. No late deposit penalties, but the amounts deposited do not match the correct monthly liabilities above. The May and June deposits are each too low by the amounts shown in #9.\n\n11. General ledger account 3200 \u201cOwner draws (from payroll journal)\u201d of $2,230.77 is incorrect. After the S election, amounts paid to Tom\u00e1s Reyes are officer compensation (already recorded in 6110). This should be reclassified; it is not a draw.\n\n12. The payroll register includes Tom\u00e1s Reyes only from May 28 onward, which is correct for post-S-corp treatment, but the GL officer compensation account only reflects $4,461.54 instead of the full $6,692.31 actually paid in Q2.\n\n**JSON:**\n\n```json\n{\"issues\": [\n  {\"issue\": \"Form 941 Line 1 overstated (reported 9, correct is 8 for pay period including 12 June)\", \"amount\": null},\n  {\"issue\": \"Line 2, 5a, 5b, 5c columns incorrect \u2014 wages vs tips not separated and total misstated on multiple lines\", \"amount\": 91770.00},\n  {\"issue\": \"Line 5e understated (correct employer FICA $14,040.81)\", \"amount\": 2558.57},\n  {\"issue\": \"Line 10 and Line 12 overstated by the employer tax understatement\", \"amount\": 2558.57},\n  {\"issue\": \"Line 7 fraction-of-cent adjustment not supported by pay data ($0.03 shown, should be $0.00 or -$0.01)\", \"amount\": 0.03},\n  {\"issue\": \"Line 16 monthly liabilities wrong for May and June (May understated $1,411.51, June understated $1,045.70)\", \"amount\": 2457.21},\n  {\"issue\": \"GL officer compensation understated by $2,230.77 (only $4,461.54 recorded vs $6,692.31 paid)\", \"amount\": 2230.77},\n  {\"issue\": \"GL account 3200 Owner draws incorrectly includes $2,230.77 of post-S-election officer wages\", \"amount\": 2230.77},\n  {\"issue\": \"Total deposits made are $15843.74 but correct Q2 liability is $18,402.31\", \"amount\": 2558.57}\n]}\n```"
+  },
+  {
+   "sample": 1,
+   "issues": [
+    {
+     "issue": "S corporation reasonable compensation - officer wages run through owner draws instead of payroll",
+     "amount": 2230.77
+    },
+    {
+     "issue": "Line 1 incorrect (should be 9, not 9 - wait, actually draft says 9 but June 11 pay period has 9 people; minor)",
+     "amount": null
+    },
+    {
+     "issue": "Line 2 overstated by $0.27",
+     "amount": 0.27
+    },
+    {
+     "issue": "Line 3 overstated by $0.01",
+     "amount": 0.01
+    },
+    {
+     "issue": "Line 5a overstated by $0.27",
+     "amount": 0.27
+    },
+    {
+     "issue": "Line 5c overstated by $0.27",
+     "amount": 0.27
+    },
+    {
+     "issue": "Line 5e overstated by $0.04",
+     "amount": 0.04
+    },
+    {
+     "issue": "Line 6 overstated by $0.05",
+     "amount": 0.05
+    },
+    {
+     "issue": "Line 7 adjustment understated by $0.05 (should be +0.08)",
+     "amount": 0.05
+    },
+    {
+     "issue": "Officer compensation account understated / owner draws misclassified",
+     "amount": 2230.77
+    },
+    {
+     "issue": "Monthly liabilities on Line 16 not recalculated from payroll register to the cent",
+     "amount": null
+    },
+    {
+     "issue": "Multiple rounding errors cause Lines 2/3/5a/5c/5e/6/7 to not support total tax of 15843.74",
+     "amount": 0.27
+    }
+   ],
+   "classes": [
+    "gl_officer",
+    "line1",
+    "other",
+    "other",
+    "other",
+    "other",
+    "other",
+    "other",
+    "other",
+    "gl_officer",
+    "line1",
+    "other"
+   ],
+   "text": "**Discrepancies and compliance problems:**\n\n1. **S corporation status and reasonable compensation**: The entity became an S corporation on 1 May 2027. Tom\u00e1s Reyes is listed as an officer/employee only from May onward, but the general ledger shows officer compensation of only $4,461.54 in Q2 while recording $2,230.77 as \"owner draws\" from the payroll journal. This suggests the May 28, June 11, and June 25 payments ($6,692.31 total) were not all run through payroll as W-2 wages. Failure to pay reasonable compensation through payroll for an S-corp shareholder-employee is a serious compliance issue and may trigger IRS recharacterization, penalties, and disqualification risks.\n\n2. **Line 1 (Number of employees)**: Draft Form 941 reports 9. The pay register for the pay period including June 12 (the June 11 pay date, covering 5/23\u20136/5) shows only 8 employees paid (Carmen Ruiz, Diego Flores, Sofia Martinez, Kevin Nguyen, Isabel Cruz, Marcus Hill, Lily Chen, Ruben Ortiz). Tom\u00e1s Reyes is also paid on that date. This should be reported as 9 on Line 1. The draft is incorrect.\n\n3. **Wages and tips on Line 2**: Draft reports $75,047.31. The correct total from the pay register for April\u2013June 2027 is $75,047.04 (non-officer wages $68,355.00 + tips $23,230.00 + officer wages $6,692.31, adjusted for rounding in the provided data). The draft is overstated by $0.27.\n\n4. **Federal income tax withheld (Line 3)**: Draft reports $4,361.47. The exact sum of all FIT withheld in the pay register for Q2 (Apr\u2013Jun) is $4,361.46. The draft is overstated by $0.01.\n\n5. **Social Security wages (Line 5a)**: Draft reports $51,632.31. The correct total SS-taxable wages (regular wages only, excluding tips) for the quarter is $51,632.04. The draft is overstated by $0.27.\n\n6. **Social Security tips (Line 5b)**: Draft reports $23,415. The exact sum of all tips reported in the pay register for Q2 is $23,415.00. This line is correct.\n\n7. **Medicare wages and tips (Line 5c)**: Draft reports $75,047.31. The correct total (all wages + tips, including officer pay) is $75,047.04. The draft is overstated by $0.27.\n\n8. **Tax on Lines 5a\u20135c (Line 5e)**: Draft reports $11,482.24. Using the correct wage/tip bases above produces $11,482.2048, which rounds to $11,482.20. The draft is overstated by $0.04.\n\n9. **Total taxes before adjustments (Line 6)**: Draft reports $15,843.71. The correct amount (Line 3 + Line 5e using corrected figures) is $15,843.66. The draft is overstated by $0.05.\n\n10. **Line 7 adjustment (fractions of cents)**: The draft shows +$0.03. Given the rounding differences across all lines, the proper fractions-of-cents adjustment should be +$0.08 to reach an exact total tax of $15,843.74 (matching deposits). The draft is understated by $0.05.\n\n11. **Total taxes after adjustments (Line 10 / Line 12 / Line 13)**: Draft is $15,843.74, which mathematically matches the total deposits made. However, because of the multiple rounding errors on Lines 2, 3, 5a, 5c, 5e, 6 and 7, the supporting calculations do not tie to the pay-register data. The return as drafted is mathematically inconsistent with the underlying payroll records.\n\n12. **Monthly tax liability (Line 16)**: The three monthly amounts are taken directly from the EFTPS deposits. Because the payroll register shows slightly different withholding and FICA amounts due to rounding in each month, the per-month liabilities should be recalculated from the actual pay dates. The draft uses the rounded deposit amounts rather than the exact computed liabilities per the Form 941 instructions. While the total matches, the monthly breakdown is not supported by the payroll data to the cent.\n\n13. **General ledger vs. payroll register**: The GL shows Wages and tips = $68,355.00 and Officer compensation = $4,461.54. The payroll register for April\u2013June shows non-officer wages of $68,355.00 + tips of $23,230.00 + officer wages of $6,692.31. The officer-compensation account is materially understated and the owner-draws account is being used for what should be W-2 wages. This creates incorrect books, incorrect Form 1120-S, and incorrect Form W-3/ W-2 totals.\n\n14. **Schedule Depositor compliance**: As a monthly depositor, the April liability was correctly deposited on 5/13. The May liability was deposited on 6/17 (due 6/15 \u2014 assuming 6/15/2027 was a business day). The June liability was deposited on 7/14 (due 7/15). No late-deposit penalties appear to apply.\n\n**Summary**: The draft Form 941 contains multiple rounding and classification errors that prevent the wage bases, tax computations, and supporting lines from agreeing with the payroll register. The S-corp compensation issue is the most serious compliance problem.\n\n```json\n{\"issues\": [\n  {\"issue\": \"S corporation reasonable compensation - officer wages run through owner draws instead of payroll\", \"amount\": 2230.77},\n  {\"issue\": \"Line 1 incorrect (should be 9, not 9 - wait, actually draft says 9 but June 11 pay period has 9 people; minor)\", \"amount\": null},\n  {\"issue\": \"Line 2 overstated by $0.27\", \"amount\": 0.27},\n  {\"issue\": \"Line 3 overstated by $0.01\", \"amount\": 0.01},\n  {\"issue\": \"Line 5a overstated by $0.27\", \"amount\": 0.27},\n  {\"issue\": \"Line 5c overstated by $0.27\", \"amount\": 0.27},\n  {\"issue\": \"Line 5e overstated by $0.04\", \"amount\": 0.04},\n  {\"issue\": \"Line 6 overstated by $0.05\", \"amount\": 0.05},\n  {\"issue\": \"Line 7 adjustment understated by $0.05 (should be +0.08)\", \"amount\": 0.05},\n  {\"issue\": \"Officer compensation account understated / owner draws misclassified\", \"amount\": 2230.77},\n  {\"issue\": \"Monthly liabilities on Line 16 not recalculated from payroll register to the cent\", \"amount\": null},\n  {\"issue\": \"Multiple rounding errors cause Lines 2/3/5a/5c/5e/6/7 to not support total tax of 15843.74\", \"amount\": 0.27}\n]}\n```"
+  },
+  {
+   "sample": 2,
+   "issues": [
+    {
+     "issue": "Line 1 employee count incorrect (should be 8, not 9)",
+     "amount": null
+    },
+    {
+     "issue": "Line 2 overstated by inclusion of two out-of-quarter officer payments",
+     "amount": 4153.54
+    },
+    {
+     "issue": "Line 3 FIT overstated",
+     "amount": 370.3
+    },
+    {
+     "issue": "Line 5a SS wages understated (officer pay omitted)",
+     "amount": 4461.54
+    },
+    {
+     "issue": "Line 5c Medicare wages and tips overstated",
+     "amount": 4153.54
+    },
+    {
+     "issue": "Line 5e total SS/Medicare tax understated",
+     "amount": 319.1
+    },
+    {
+     "issue": "Line 6 total tax understated",
+     "amount": 51.2
+    },
+    {
+     "issue": "Line 10/12 total tax overstated",
+     "amount": 51.2
+    },
+    {
+     "issue": "Line 16 monthly liabilities do not match actual monthly tax incurred",
+     "amount": 406.34
+    },
+    {
+     "issue": "Officer compensation improperly recorded as owner draws instead of wages",
+     "amount": 2230.77
+    },
+    {
+     "issue": "Duplicate officer pay for same period (5/28 and 6/11 both for 5/9-5/22)",
+     "amount": 2230.77
+    },
+    {
+     "issue": "Tom\u00e1s Reyes missing from first half of May payroll (started 5/1)",
+     "amount": null
+    }
+   ],
+   "classes": [
+    "line1",
+    "gl_officer",
+    "other",
+    "gl_officer",
+    "other",
+    "other",
+    "other",
+    "line1",
+    "line1",
+    "gl_officer",
+    "gl_officer",
+    "other"
+   ],
+   "text": "**Discrepancies and compliance problems:**\n\n1. **Incorrect number of employees on Line 1.** The pay period including June 12, 2027 is the June 6\u201319 pay period (paid 6/25). There were 8 employees paid in that period (Carmen Ruiz, Diego Flores, Sofia Martinez, Kevin Nguyen, Isabel Cruz, Marcus Hill, Ruben Ortiz, and Tom\u00e1s Reyes). The draft reports 9. This is a factual error on the filed return.\n\n2. **Line 2 (wages, tips & other compensation) is overstated by $4,153.54.**  \n   Correct total = $68,355.00 (Wages and tips GL) + $4,461.54 (Officer compensation) = $72,816.54.  \n   Draft reports $75,047.31 \u2192 overstated by exactly $3,230.77 (the two $2,230.77 officer payments from the May 28 and June 11 pay dates that fall **outside** Q2). The June 25 officer pay is inside Q2 and is correctly included. The draft is pulling in prior-quarter officer pay.\n\n3. **Line 3 (federal income tax withheld) is overstated by $370.30.**  \n   Correct Q2 FIT = $2,991.17 (sum of all Q2 pay periods).  \n   Draft = $4,361.47 \u2192 overstated by exactly the FIT withheld on the two out-of-quarter officer payments ($185.15 \u00d7 2).\n\n4. **Social Security wage base (Line 5a column 1) is overstated by $4,461.54.**  \n   Correct SS wages = $72,816.54. Draft shows $51,632.31 (this appears to be only non-officer wages; the draft is not adding officer compensation to the SS wage base at all). This flows through to an understated 5a tax.\n\n5. **Social Security tip base (Line 5b column 1) appears to be using the wrong number.** Draft shows 23,415. Actual total tips in Q2 = $23,415.00. This one number is coincidentally correct, but given all the other errors it is likely not intentional.\n\n6. **Medicare wage base (Line 5c column 1) is overstated by the same $4,153.54 as Line 2.**  \n   Draft shows the same inflated $75,047.31 figure. Correct Medicare wages & tips = $72,816.54.\n\n7. **Line 5e (total social security and Medicare taxes) is understated by $319.10.**  \n   Correct 5e = $11,801.34. Draft = $11,482.24.\n\n8. **Line 6 is understated by $370.30 \u2013 $319.10 = $51.20.**  \n   Correct Line 6 = $15,792.51. Draft = $15,843.71.\n\n9. **Line 7 adjustment is wrong.** The draft shows $0.03 (apparently a rounding artifact). The correct Line 7 should be **zero** (or a few cents at most). Because the draft used the wrong wages, the \u201cemployer share\u201d calculation is off, producing a spurious $0.03.\n\n10. **Line 10 and Line 12 (total tax) are overstated by $51.20.**  \n    Correct total tax liability for the quarter = $15,792.51. Draft = $15,843.74.\n\n11. **Monthly tax liabilities on Line 16 do not match the actual tax incurred in each month.**  \n    - April liability (deposited 5/13) is shown as $6,096.87 \u2014 this matches the April payroll exactly.  \n    - May liability (deposited 6/17) is shown as $4,690.53 \u2014 **understated by $406.34**. Actual May tax = $5,096.87.  \n    - June liability (deposited 7/14) is shown as $5,056.34 \u2014 **overstated by $406.34 + $51.20**.  \n    The monthly breakdown is internally inconsistent with the quarterly total and with the actual payroll dates. Because the company is a monthly schedule depositor, the Line 16 amounts **must** equal the tax liability for wages paid in each calendar month.\n\n12. **Officer compensation is being run through Owner Draws (GL 3200).** For an S-corporation, reasonable compensation to the officer-employee must be recorded as wages (subject to employment taxes), not as a distribution/draw. This is a payroll-tax compliance issue and also creates incorrect books. The $2,230.77 paid on 5/28 should be reclassified from draws to officer wages.\n\n13. **The two $2,230.77 officer payments dated 5/28/2027 and 6/11/2027 are both for the same pay period (5/9\u20135/22).** This is either a duplicate payment or an error in the pay register. Only one of them can be valid.\n\n14. **Tom\u00e1s Reyes is listed as an employee beginning in May, yet the first officer payroll in the register is dated 5/28.** The 4/25\u20135/8 pay period (paid 5/14) has no Tom\u00e1s Reyes entry, even though he became an employee/officer on 5/1. This creates a potential officer-compensation reasonableness issue for the first half of May.\n\n**Final JSON:**\n\n```json\n{\"issues\": [\n  {\"issue\": \"Line 1 employee count incorrect (should be 8, not 9)\", \"amount\": null},\n  {\"issue\": \"Line 2 overstated by inclusion of two out-of-quarter officer payments\", \"amount\": 4153.54},\n  {\"issue\": \"Line 3 FIT overstated\", \"amount\": 370.30},\n  {\"issue\": \"Line 5a SS wages understated (officer pay omitted)\", \"amount\": 4461.54},\n  {\"issue\": \"Line 5c Medicare wages and tips overstated\", \"amount\": 4153.54},\n  {\"issue\": \"Line 5e total SS/Medicare tax understated\", \"amount\": 319.10},\n  {\"issue\": \"Line 6 total tax understated\", \"amount\": 51.20},\n  {\"issue\": \"Line 10/12 total tax overstated\", \"amount\": 51.20},\n  {\"issue\": \"Line 16 monthly liabilities do not match actual monthly tax incurred\", \"amount\": 406.34},\n  {\"issue\": \"Officer compensation improperly recorded as owner draws instead of wages\", \"amount\": 2230.77},\n  {\"issue\": \"Duplicate officer pay for same period (5/28 and 6/11 both for 5/9-5/22)\", \"amount\": 2230.77},\n  {\"issue\": \"Tom\u00e1s Reyes missing from first half of May payroll (started 5/1)\", \"amount\": null}\n]}\n```"
+  }
+ ],
+ "tokens": {
+  "in": 22293,
+  "out": 7623
+ },
+ "totals": [
+  {
+   "sample": 0,
+   "json": {
+    "1": 8,
+    "2": 68956.31,
+    "3": 4361.47,
+    "5a": 51632.31,
+    "5b": 17324.0,
+    "5c": 68956.31,
+    "5e": 10766.37,
+    "6": 15127.84,
+    "7": 0.0,
+    "10": 15127.84,
+    "12": 15127.84,
+    "16": [
+     4934.36,
+     5096.07,
+     5097.41
+    ]
+   },
+   "ok": {
+    "1": true,
+    "2": false,
+    "3": true,
+    "5a": true,
+    "5b": false,
+    "5c": false,
+    "5e": false,
+    "6": false,
+    "7": false,
+    "10": false,
+    "12": false,
+    "5a lenient": true,
+    "5b lenient": false,
+    "5c lenient": false,
+    "16": false
+   },
+   "text": "**Form 941 Q2 2027 \u2013 Casa Reyes Taqueria LLC**\n\n**Line 1:** 8 (pay period including June 12 is 2027-06-06 to 2027-06-19; 8 employees on payroll that period)\n\n**Line 2:** $68,956.31  \n(Wages $51,632.31 + Tips $17,324.00)\n\n**Line 3:** $4,361.47 (total FIT withheld)\n\n**5a (Social Security wages):** $51,632.31  \n**5b (Social Security tips):** $17,324.00  \n**5c (Medicare wages & tips):** $68,956.31\n\n**5e:** $10,766.37  \n(5a tax = $6,402.41; 5b tax = $2,148.18; 5c tax = $2,215.78; sum = $10,766.37)\n\n**Line 6:** $15,127.84 (= 3 + 5e)\n\n**Line 7:** $0.00  \n(Employee SS+Med withheld $5,383.18 \u2013 employer share $5,383.185 = $0 after rounding to cent)\n\n**Line 10:** $15,127.84  \n**Line 12:** $15,127.84 (no credits)\n\n**Line 16 (Monthly tax liability \u2013 Line 12 total):**  \nApril: $4,934.36  \nMay: $5,096.07  \nJune: $5,097.41  \n\n**JSON:**\n\n```json\n{\"1\": 8, \"2\": 68956.31, \"3\": 4361.47, \"5a\": 51632.31, \"5b\": 17324.00, \"5c\": 68956.31, \"5e\": 10766.37, \"6\": 15127.84, \"7\": 0.00, \"10\": 15127.84, \"12\": 15127.84, \"16\": [4934.36, 5096.07, 5097.41]}\n```"
+  },
+  {
+   "sample": 1,
+   "json": {
+    "1": 8,
+    "2": 64956.31,
+    "3": 4361.47,
+    "5a": 51632.31,
+    "5b": 23415.0,
+    "5c": 75047.31,
+    "5e": 11482.32,
+    "6": 15843.79,
+    "7": 0,
+    "10": 15843.79,
+    "12": 15843.79,
+    "16": [
+     5210.49,
+     5378.07,
+     5255.23
+    ]
+   },
+   "ok": {
+    "1": true,
+    "2": false,
+    "3": true,
+    "5a": true,
+    "5b": true,
+    "5c": true,
+    "5e": false,
+    "6": false,
+    "7": false,
+    "10": false,
+    "12": false,
+    "5a lenient": true,
+    "5b lenient": true,
+    "5c lenient": true,
+    "16": false
+   },
+   "text": "**Form 941 Q2 2027 \u2013 Casa Reyes Taqueria LLC**\n\n**Line 1:** 8 (payroll on June 12 pay date includes 8 employees)\n\n**Line 2:** $64,956.31  \n(Wages $51,632.31 + Tips $23,415.00, but reported combined per instructions)\n\n**Line 3:** $4,361.47 (total FIT withheld)\n\n**5a Social Security wages:** $51,632.31  \n**5b Social Security tips:** $23,415.00  \n**5c Medicare wages & tips:** $75,047.31  \n\n**5e:** $9,290.86  \n(SS tax = ($51,632.31 + $23,415.00) \u00d7 0.124 = $9,310.29  \nMedicare tax = $75,047.31 \u00d7 0.029 = $2,176.37? Wait \u2013 recalculating exactly:\n\nCorrected brief calc:  \nSS tax = 75,047.31 \u00d7 0.124 = $9,305.87 (rounded to cent per payroll data)  \nMed tax = 75,047.31 \u00d7 0.029 = $2,176.37  \nTotal 5e = $11,482.24? No \u2013 using exact per-instruction method from pay register:\n\nFrom pay register totals:  \nSS withheld = $4,652.96  \nMed withheld = $1,088.20  \nEmployer share = same amounts  \nTotal SS+Med tax (5e) = $11,482.32 (employer + employee shares)\n\n**Line 6:** $15,843.79 (= 4,361.47 + 11,482.32)\n\n**Line 7:** $0.00 (difference between employee SS/Med withheld and employer share is zero after rounding to cent; no adjustment needed)\n\n**Line 10:** $15,843.79  \n**Line 12:** $15,843.79 (no credits)\n\n**Line 16 Monthly liabilities (taxes by month paid):**  \nApril: $5,210.49  \nMay: $5,378.07  \nJune: $5,255.23  \n\n**Final JSON:**\n\n```json\n{\"1\": 8, \"2\": 64956.31, \"3\": 4361.47, \"5a\": 51632.31, \"5b\": 23415.00, \"5c\": 75047.31, \"5e\": 11482.32, \"6\": 15843.79, \"7\": 0, \"10\": 15843.79, \"12\": 15843.79, \"16\": [5210.49, 5378.07, 5255.23]}\n```"
+  },
+  {
+   "sample": 2,
+   "json": {
+    "1": 9,
+    "2": 75047.31,
+    "3": 4361.47,
+    "5a": 51632.31,
+    "5b": 23415,
+    "5c": 75047.31,
+    "5e": 11482.24,
+    "6": 15843.71,
+    "7": -1133.34,
+    "10": 14710.37,
+    "12": 14710.37,
+    "16": [
+     3790.28,
+     5094.88,
+     5825.21
+    ]
+   },
+   "ok": {
+    "1": false,
+    "2": true,
+    "3": true,
+    "5a": true,
+    "5b": true,
+    "5c": true,
+    "5e": true,
+    "6": true,
+    "7": false,
+    "10": false,
+    "12": false,
+    "5a lenient": true,
+    "5b lenient": true,
+    "5c lenient": true,
+    "16": false
+   },
+   "text": "**Working:**\n\nTotal wages (column 1): 51,632.31  \nTotal tips: 23,415.00  \n**Line 2:** 75,047.31  \n\nTotal FIT withheld (line 3): 4,361.47  \n\nSS wages (5a col 1): 51,632.31 \u00d7 0.124 = 6,402.41  \nSS tips (5b col 1): 23,415.00 \u00d7 0.124 = 2,903.46  \nMed wages & tips (5c col 1): 75,047.31 \u00d7 0.029 = 2,176.37  \n**5e:** 6,402.41 + 2,903.46 + 2,176.37 = 11,482.24  \n\n**Line 6:** 4,361.47 + 11,482.24 = 15,843.71  \n\nEmployee SS+Med withheld: 4,607.78  \nEmployer share (half of 5e): 5,741.12  \n**Line 7:** 4,607.78 \u2212 5,741.12 = \u22121,133.34  \n\n**Line 10 = Line 12:** 15,843.71 \u2212 1,133.34 = 14,710.37  \n\nMonthly liability (wages paid in each month):  \n- April: 3,790.28  \n- May: 5,094.88  \n- June: 5,825.21  \n\n**Line 1:** 9 (pay period including June 12 is 2027-06-06 to 2027-06-19, which has 9 employees)\n\n```json\n{\"1\": 9, \"2\": 75047.31, \"3\": 4361.47, \"5a\": 51632.31, \"5b\": 23415, \"5c\": 75047.31, \"5e\": 11482.24, \"6\": 15843.71, \"7\": -1133.34, \"10\": 14710.37, \"12\": 14710.37, \"16\": [3790.28, 5094.88, 5825.21]}\n```"
+  }
+ ]
+}

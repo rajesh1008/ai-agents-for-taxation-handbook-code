@@ -1,0 +1,1 @@
+{"text": "{\"status\": \"TAXABLE\", \"reason\": \"This is classified as an over-the-counter drug (Drug Facts panel) and is not food for human consumption per the provided definitions.\"}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 594, "output_tokens": 39, "latency_s": 0.69, "cached": false}

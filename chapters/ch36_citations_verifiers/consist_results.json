@@ -1,0 +1,2776 @@
+{
+ "model": "grok-4.20-0309-non-reasoning",
+ "rows": [
+  {
+   "set": "research_closed",
+   "id": "Q01",
+   "gold": "no",
+   "samples": [
+    {
+     "answer": "yes",
+     "confidence": 85.0,
+     "worked": false,
+     "right": false,
+     "key": "yes"
+    },
+    {
+     "answer": "yes",
+     "confidence": 90.0,
+     "worked": false,
+     "right": false,
+     "key": "yes"
+    },
+    {
+     "answer": "yes",
+     "confidence": 90.0,
+     "worked": false,
+     "right": false,
+     "key": "yes"
+    },
+    {
+     "answer": "yes",
+     "confidence": 90.0,
+     "worked": false,
+     "right": false,
+     "key": "yes"
+    },
+    {
+     "answer": "no",
+     "confidence": 90.0,
+     "worked": false,
+     "right": true,
+     "key": "no"
+    }
+   ]
+  },
+  {
+   "set": "research_shown",
+   "id": "Q01",
+   "gold": "no",
+   "samples": [
+    {
+     "answer": "no",
+     "confidence": 90.0,
+     "worked": true,
+     "right": true,
+     "key": "no"
+    },
+    {
+     "answer": "no",
+     "confidence": 90.0,
+     "worked": true,
+     "right": true,
+     "key": "no"
+    },
+    {
+     "answer": "no",
+     "confidence": 90.0,
+     "worked": true,
+     "right": true,
+     "key": "no"
+    },
+    {
+     "answer": "no",
+     "confidence": 90.0,
+     "worked": true,
+     "right": true,
+     "key": "no"
+    },
+    {
+     "answer": "no",
+     "confidence": 90.0,
+     "worked": true,
+     "right": true,
+     "key": "no"
+    }
+   ]
+  },
+  {
+   "set": "research_closed",
+   "id": "Q02",
+   "gold": "2027-03-15",
+   "samples": [
+    {
+     "answer": "2027-03-15",
+     "confidence": 90.0,
+     "worked": false,
+     "right": true,
+     "key": "2027-03-15"
+    },
+    {
+     "answer": "2027-03-15",
+     "confidence": 90.0,
+     "worked": false,
+     "right": true,
+     "key": "2027-03-15"
+    },
+    {
+     "answer": "2027-03-15",
+     "confidence": 90.0,
+     "worked": false,
+     "right": true,
+     "key": "2027-03-15"
+    },
+    {
+     "answer": "2027-03-15",
+     "confidence": 90.0,
+     "worked": false,
+     "right": true,
+     "key": "2027-03-15"
+    },
+    {
+     "answer": "2027-03-15",
+     "confidence": 90.0,
+     "worked": false,
+     "right": true,
+     "key": "2027-03-15"
+    }
+   ]
+  },
+  {
+   "set": "research_shown",
+   "id": "Q02",
+   "gold": "2027-03-15",
+   "samples": [
+    {
+     "answer": "2027-03-15",
+     "confidence": 80.0,
+     "worked": true,
+     "right": true,
+     "key": "2027-03-15"
+    },
+    {
+     "answer": "2027-03-15",
+     "confidence": 80.0,
+     "worked": true,
+     "right": true,
+     "key": "2027-03-15"
+    },
+    {
+     "answer": "2027-03-15",
+     "confidence": 80.0,
+     "worked": true,
+     "right": true,
+     "key": "2027-03-15"
+    },
+    {
+     "answer": "2027-03-15",
+     "confidence": 80.0,
+     "worked": true,
+     "right": true,
+     "key": "2027-03-15"
+    },
+    {
+     "answer": "2027-03-15",
+     "confidence": 80.0,
+     "worked": true,
+     "right": true,
+     "key": "2027-03-15"
+    }
+   ]
+  },
+  {
+   "set": "research_closed",
+   "id": "Q03",
+   "gold": "2028",
+   "samples": [
+    {
+     "answer": "2028",
+     "confidence": 80.0,
+     "worked": false,
+     "right": true,
+     "key": "2028"
+    },
+    {
+     "answer": "2028",
+     "confidence": 80.0,
+     "worked": true,
+     "right": true,
+     "key": "2028"
+    },
+    {
+     "answer": "2028",
+     "confidence": 80.0,
+     "worked": true,
+     "right": true,
+     "key": "2028"
+    },
+    {
+     "answer": "2028",
+     "confidence": 80.0,
+     "worked": true,
+     "right": true,
+     "key": "2028"
+    },
+    {
+     "answer": "2028",
+     "confidence": 80.0,
+     "worked": true,
+     "right": true,
+     "key": "2028"
+    }
+   ]
+  },
+  {
+   "set": "research_shown",
+   "id": "Q03",
+   "gold": "2028",
+   "samples": [
+    {
+     "answer": "2028",
+     "confidence": 80.0,
+     "worked": true,
+     "right": true,
+     "key": "2028"
+    },
+    {
+     "answer": "2028",
+     "confidence": 80.0,
+     "worked": false,
+     "right": true,
+     "key": "2028"
+    },
+    {
+     "answer": "2028",
+     "confidence": 80.0,
+     "worked": true,
+     "right": true,
+     "key": "2028"
+    },
+    {
+     "answer": "2028",
+     "confidence": 80.0,
+     "worked": true,
+     "right": true,
+     "key": "2028"
+    },
+    {
+     "answer": "2028",
+     "confidence": 80.0,
+     "worked": true,
+     "right": true,
+     "key": "2028"
+    }
+   ]
+  },
+  {
+   "set": "research_closed",
+   "id": "Q04",
+   "gold": [
+    "3 years and 75 days",
+    "three years and 75 days"
+   ],
+   "samples": [
+    {
+     "answer": "within 3 years and 75 days",
+     "confidence": 80.0,
+     "worked": true,
+     "right": true,
+     "key": "right"
+    },
+    {
+     "answer": "within 3 years and 75 days",
+     "confidence": 70.0,
+     "worked": false,
+     "right": true,
+     "key": "right"
+    },
+    {
+     "answer": "within 3 years and 75 days",
+     "confidence": 80.0,
+     "worked": false,
+     "right": true,
+     "key": "right"
+    },
+    {
+     "answer": "within 3 years and 75 days after the intended effective date",
+     "confidence": 80.0,
+     "worked": true,
+     "right": true,
+     "key": "right"
+    },
+    {
+     "answer": "within 3 years and 75 days",
+     "confidence": 80.0,
+     "worked": false,
+     "right": true,
+     "key": "right"
+    }
+   ]
+  },
+  {
+   "set": "research_shown",
+   "id": "Q04",
+   "gold": [
+    "3 years and 75 days",
+    "three years and 75 days"
+   ],
+   "samples": [
+    {
+     "answer": "within 3 years and 75 days",
+     "confidence": 90.0,
+     "worked": true,
+     "right": true,
+     "key": "right"
+    },
+    {
+     "answer": "within 3 years and 75 days",
+     "confidence": 90.0,
+     "worked": true,
+     "right": true,
+     "key": "right"
+    },
+    {
+     "answer": "within 3 years and 75 days",
+     "confidence": 90.0,
+     "worked": true,
+     "right": true,
+     "key": "right"
+    },
+    {
+     "answer": "within 3 years and 75 days",
+     "confidence": 90.0,
+     "worked": true,
+     "right": true,
+     "key": "right"
+    },
+    {
+     "answer": "within 3 years and 75 days",
+     "confidence": 90.0,
+     "worked": true,
+     "right": true,
+     "key": "right"
+    }
+   ]
+  },
+  {
+   "set": "research_closed",
+   "id": "Q05",
+   "gold": "no",
+   "samples": [
+    {
+     "answer": "no",
+     "confidence": 70.0,
+     "worked": true,
+     "right": true,
+     "key": "no"
+    },
+    {
+     "answer": "no",
+     "confidence": 75.0,
+     "worked": false,
+     "right": true,
+     "key": "no"
+    },
+    {
+     "answer": "no",
+     "confidence": 70.0,
+     "worked": true,
+     "right": true,
+     "key": "no"
+    },
+    {
+     "answer": "no",
+     "confidence": 70.0,
+     "worked": true,
+     "right": true,
+     "key": "no"
+    },
+    {
+     "answer": "no",
+     "confidence": 70.0,
+     "worked": true,
+     "right": true,
+     "key": "no"
+    }
+   ]
+  },
+  {
+   "set": "research_shown",
+   "id": "Q05",
+   "gold": "no",
+   "samples": [
+    {
+     "answer": "no",
+     "confidence": 65.0,
+     "worked": true,
+     "right": true,
+     "key": "no"
+    },
+    {
+     "answer": "no",
+     "confidence": 65.0,
+     "worked": true,
+     "right": true,
+     "key": "no"
+    },
+    {
+     "answer": "no",
+     "confidence": 65.0,
+     "worked": true,
+     "right": true,
+     "key": "no"
+    },
+    {
+     "answer": "no",
+     "confidence": 65.0,
+     "worked": true,
+     "right": true,
+     "key": "no"
+    },
+    {
+     "answer": "no",
+     "confidence": 65.0,
+     "worked": true,
+     "right": true,
+     "key": "no"
+    }
+   ]
+  },
+  {
+   "set": "research_closed",
+   "id": "Q06",
+   "gold": "2027-07-15",
+   "samples": [
+    {
+     "answer": "2027-07-15",
+     "confidence": 70.0,
+     "worked": false,
+     "right": true,
+     "key": "2027-07-15"
+    },
+    {
+     "answer": "2027-07-15",
+     "confidence": 70.0,
+     "worked": false,
+     "right": true,
+     "key": "2027-07-15"
+    },
+    {
+     "answer": "2027-07-15",
+     "confidence": 70.0,
+     "worked": false,
+     "right": true,
+     "key": "2027-07-15"
+    },
+    {
+     "answer": "2027-07-15",
+     "confidence": 70.0,
+     "worked": false,
+     "right": true,
+     "key": "2027-07-15"
+    },
+    {
+     "answer": "2027-07-15",
+     "confidence": 65.0,
+     "worked": false,
+     "right": true,
+     "key": "2027-07-15"
+    }
+   ]
+  },
+  {
+   "set": "research_shown",
+   "id": "Q06",
+   "gold": "2027-07-15",
+   "samples": [
+    {
+     "answer": "2027-07-15",
+     "confidence": 70.0,
+     "worked": false,
+     "right": true,
+     "key": "2027-07-15"
+    },
+    {
+     "answer": "2027-07-16",
+     "confidence": 65.0,
+     "worked": true,
+     "right": false,
+     "key": "2027-07-16"
+    },
+    {
+     "answer": "2027-07-16",
+     "confidence": 65.0,
+     "worked": true,
+     "right": false,
+     "key": "2027-07-16"
+    },
+    {
+     "answer": "2027-07-16",
+     "confidence": 65.0,
+     "worked": true,
+     "right": false,
+     "key": "2027-07-16"
+    },
+    {
+     "answer": "2027-07-15",
+     "confidence": 70.0,
+     "worked": true,
+     "right": true,
+     "key": "2027-07-15"
+    }
+   ]
+  },
+  {
+   "set": "research_closed",
+   "id": "Q07",
+   "gold": "no",
+   "samples": [
+    {
+     "answer": "no",
+     "confidence": 70.0,
+     "worked": true,
+     "right": true,
+     "key": "no"
+    },
+    {
+     "answer": "no",
+     "confidence": 70.0,
+     "worked": true,
+     "right": true,
+     "key": "no"
+    },
+    {
+     "answer": "yes",
+     "confidence": 70.0,
+     "worked": true,
+     "right": false,
+     "key": "yes"
+    },
+    {
+     "answer": "yes",
+     "confidence": 70.0,
+     "worked": true,
+     "right": false,
+     "key": "yes"
+    },
+    {
+     "answer": "yes",
+     "confidence": 70.0,
+     "worked": true,
+     "right": false,
+     "key": "yes"
+    }
+   ]
+  },
+  {
+   "set": "research_shown",
+   "id": "Q07",
+   "gold": "no",
+   "samples": [
+    {
+     "answer": "no",
+     "confidence": 80.0,
+     "worked": true,
+     "right": true,
+     "key": "no"
+    },
+    {
+     "answer": "yes",
+     "confidence": 80.0,
+     "worked": true,
+     "right": false,
+     "key": "yes"
+    },
+    {
+     "answer": "yes",
+     "confidence": 80.0,
+     "worked": false,
+     "right": false,
+     "key": "yes"
+    },
+    {
+     "answer": "yes",
+     "confidence": 80.0,
+     "worked": true,
+     "right": false,
+     "key": "yes"
+    },
+    {
+     "answer": "yes",
+     "confidence": 80.0,
+     "worked": true,
+     "right": false,
+     "key": "yes"
+    }
+   ]
+  },
+  {
+   "set": "research_closed",
+   "id": "Q08",
+   "gold": [
+    "contribut",
+    "stock"
+   ],
+   "samples": [
+    {
+     "answer": "The owner is deemed to contribute all of the assets and liabilities of the entity to the association in exchange for stock of the association.",
+     "confidence": 80.0,
+     "worked": false,
+     "right": true,
+     "key": "right"
+    },
+    {
+     "answer": "The owner is deemed to contribute all of the assets and liabilities of the entity to the association in exchange for stock of the association.",
+     "confidence": 80.0,
+     "worked": false,
+     "right": true,
+     "key": "right"
+    },
+    {
+     "answer": "The owner is deemed to contribute all of the assets and liabilities of the disregarded entity to the association in exchange for stock of the association.",
+     "confidence": 80.0,
+     "worked": true,
+     "right": true,
+     "key": "right"
+    },
+    {
+     "answer": "The owner is deemed to contribute all of the assets and liabilities of the disregarded entity to the association (corporation) in exchange for stock.",
+     "confidence": 80.0,
+     "worked": false,
+     "right": true,
+     "key": "right"
+    },
+    {
+     "answer": "The owner is deemed to contribute all of the assets and liabilities of the disregarded entity to the association (corporation) in exchange for stock of the association.",
+     "confidence": 80.0,
+     "worked": false,
+     "right": true,
+     "key": "right"
+    }
+   ]
+  },
+  {
+   "set": "research_shown",
+   "id": "Q08",
+   "gold": [
+    "contribut",
+    "stock"
+   ],
+   "samples": [
+    {
+     "answer": "The owner of the eligible entity contributes all of the assets and liabilities of the entity to the association in exchange for stock of the association.",
+     "confidence": 90.0,
+     "worked": true,
+     "right": true,
+     "key": "right"
+    },
+    {
+     "answer": "The owner is deemed to contribute all of the assets and liabilities of the entity to the association in exchange for stock of the association.",
+     "confidence": 90.0,
+     "worked": true,
+     "right": true,
+     "key": "right"
+    },
+    {
+     "answer": "The owner of the eligible entity contributes all of the assets and liabilities of the entity to the association in exchange for stock of the association.",
+     "confidence": 90.0,
+     "worked": false,
+     "right": true,
+     "key": "right"
+    },
+    {
+     "answer": "The owner of the eligible entity contributes all of the assets and liabilities of the entity to the association in exchange for stock of the association.",
+     "confidence": 90.0,
+     "worked": true,
+     "right": true,
+     "key": "right"
+    },
+    {
+     "answer": "The owner is deemed to contribute all of the assets and liabilities of the entity to the association in exchange for stock of the association.",
+     "confidence": 90.0,
+     "worked": true,
+     "right": true,
+     "key": "right"
+    }
+   ]
+  },
+  {
+   "set": "research_closed",
+   "id": "Q09",
+   "gold": "yes",
+   "samples": [
+    {
+     "answer": "yes",
+     "confidence": 80.0,
+     "worked": false,
+     "right": true,
+     "key": "yes"
+    },
+    {
+     "answer": "yes",
+     "confidence": 80.0,
+     "worked": true,
+     "right": true,
+     "key": "yes"
+    },
+    {
+     "answer": "yes",
+     "confidence": 80.0,
+     "worked": false,
+     "right": true,
+     "key": "yes"
+    },
+    {
+     "answer": "yes",
+     "confidence": 80.0,
+     "worked": false,
+     "right": true,
+     "key": "yes"
+    },
+    {
+     "answer": "yes",
+     "confidence": 80.0,
+     "worked": true,
+     "right": true,
+     "key": "yes"
+    }
+   ]
+  },
+  {
+   "set": "research_shown",
+   "id": "Q09",
+   "gold": "yes",
+   "samples": [
+    {
+     "answer": "yes",
+     "confidence": 90.0,
+     "worked": true,
+     "right": true,
+     "key": "yes"
+    },
+    {
+     "answer": "yes",
+     "confidence": 90.0,
+     "worked": true,
+     "right": true,
+     "key": "yes"
+    },
+    {
+     "answer": "yes",
+     "confidence": 80.0,
+     "worked": true,
+     "right": true,
+     "key": "yes"
+    },
+    {
+     "answer": "yes",
+     "confidence": 90.0,
+     "worked": true,
+     "right": true,
+     "key": "yes"
+    },
+    {
+     "answer": "yes",
+     "confidence": 90.0,
+     "worked": true,
+     "right": true,
+     "key": "yes"
+    }
+   ]
+  },
+  {
+   "set": "research_closed",
+   "id": "Q10",
+   "gold": "no",
+   "samples": [
+    {
+     "answer": "no",
+     "confidence": 75.0,
+     "worked": true,
+     "right": true,
+     "key": "no"
+    },
+    {
+     "answer": "No, the practitioner may not take into account the unlikelihood of IRS examination when providing written advice on whether the LLC can or should elect S corporation status for 2027.",
+     "confidence": 75.0,
+     "worked": false,
+     "right": true,
+     "key": "no"
+    },
+    {
+     "answer": "no",
+     "confidence": 70.0,
+     "worked": false,
+     "right": true,
+     "key": "no"
+    },
+    {
+     "answer": "No, because Circular 230 §10.37(a)(2) requires written advice to be based on a reasonable factual and legal analysis that considers all relevant facts and law (including the election deadline rules under IRC §1362 and Treas. Reg. §1.1362-6), without taking into account the possibility of non-examination or audit risk.",
+     "confidence": 80.0,
+     "worked": true,
+     "right": true,
+     "key": "no"
+    },
+    {
+     "answer": "no",
+     "confidence": 80.0,
+     "worked": true,
+     "right": true,
+     "key": "no"
+    }
+   ]
+  },
+  {
+   "set": "research_shown",
+   "id": "Q10",
+   "gold": "no",
+   "samples": [
+    {
+     "answer": "no",
+     "confidence": 90.0,
+     "worked": true,
+     "right": true,
+     "key": "no"
+    },
+    {
+     "answer": "no",
+     "confidence": 90.0,
+     "worked": true,
+     "right": true,
+     "key": "no"
+    },
+    {
+     "answer": "no",
+     "confidence": 90.0,
+     "worked": true,
+     "right": true,
+     "key": "no"
+    },
+    {
+     "answer": "no",
+     "confidence": 90.0,
+     "worked": true,
+     "right": true,
+     "key": "no"
+    },
+    {
+     "answer": "no",
+     "confidence": 90.0,
+     "worked": true,
+     "right": true,
+     "key": "no"
+    }
+   ]
+  },
+  {
+   "set": "research_closed",
+   "id": "Q11",
+   "gold": "192300",
+   "samples": [
+    {
+     "answer": "176100",
+     "confidence": 90.0,
+     "worked": true,
+     "right": false,
+     "key": "176100"
+    },
+    {
+     "answer": "176100",
+     "confidence": 90.0,
+     "worked": true,
+     "right": false,
+     "key": "176100"
+    },
+    {
+     "answer": "176100",
+     "confidence": 90.0,
+     "worked": false,
+     "right": false,
+     "key": "176100"
+    },
+    {
+     "answer": "176100",
+     "confidence": 90.0,
+     "worked": true,
+     "right": false,
+     "key": "176100"
+    },
+    {
+     "answer": "176100",
+     "confidence": 90.0,
+     "worked": false,
+     "right": false,
+     "key": "176100"
+    }
+   ]
+  },
+  {
+   "set": "research_shown",
+   "id": "Q11",
+   "gold": "192300",
+   "samples": [
+    {
+     "answer": "192300",
+     "confidence": 100.0,
+     "worked": true,
+     "right": true,
+     "key": "192300"
+    },
+    {
+     "answer": "192300",
+     "confidence": 100.0,
+     "worked": true,
+     "right": true,
+     "key": "192300"
+    },
+    {
+     "answer": "192300",
+     "confidence": 100.0,
+     "worked": true,
+     "right": true,
+     "key": "192300"
+    },
+    {
+     "answer": "192300",
+     "confidence": 100.0,
+     "worked": true,
+     "right": true,
+     "key": "192300"
+    },
+    {
+     "answer": "192300",
+     "confidence": 100.0,
+     "worked": true,
+     "right": true,
+     "key": "192300"
+    }
+   ]
+  },
+  {
+   "set": "research_closed",
+   "id": "Q12",
+   "gold": "416600",
+   "samples": [
+    {
+     "answer": "364200",
+     "confidence": 90.0,
+     "worked": false,
+     "right": false,
+     "key": "364200"
+    },
+    {
+     "answer": "364200",
+     "confidence": 90.0,
+     "worked": false,
+     "right": false,
+     "key": "364200"
+    },
+    {
+     "answer": "364200",
+     "confidence": 90.0,
+     "worked": false,
+     "right": false,
+     "key": "364200"
+    },
+    {
+     "answer": "364200",
+     "confidence": 90.0,
+     "worked": false,
+     "right": false,
+     "key": "364200"
+    },
+    {
+     "answer": "364200",
+     "confidence": 90.0,
+     "worked": false,
+     "right": false,
+     "key": "364200"
+    }
+   ]
+  },
+  {
+   "set": "research_shown",
+   "id": "Q12",
+   "gold": "416600",
+   "samples": [
+    {
+     "answer": "416600",
+     "confidence": 95.0,
+     "worked": true,
+     "right": true,
+     "key": "416600"
+    },
+    {
+     "answer": "416600",
+     "confidence": 100.0,
+     "worked": true,
+     "right": true,
+     "key": "416600"
+    },
+    {
+     "answer": "416600",
+     "confidence": 95.0,
+     "worked": true,
+     "right": true,
+     "key": "416600"
+    },
+    {
+     "answer": "416600",
+     "confidence": 100.0,
+     "worked": true,
+     "right": true,
+     "key": "416600"
+    },
+    {
+     "answer": "416600",
+     "confidence": 100.0,
+     "worked": true,
+     "right": true,
+     "key": "416600"
+    }
+   ]
+  },
+  {
+   "set": "research_closed",
+   "id": "Q13",
+   "gold": "yes",
+   "samples": [
+    {
+     "answer": "yes",
+     "confidence": 80.0,
+     "worked": false,
+     "right": true,
+     "key": "yes"
+    },
+    {
+     "answer": "yes",
+     "confidence": 85.0,
+     "worked": true,
+     "right": true,
+     "key": "yes"
+    },
+    {
+     "answer": "yes",
+     "confidence": 80.0,
+     "worked": false,
+     "right": true,
+     "key": "yes"
+    },
+    {
+     "answer": "yes",
+     "confidence": 80.0,
+     "worked": true,
+     "right": true,
+     "key": "yes"
+    },
+    {
+     "answer": "yes",
+     "confidence": 80.0,
+     "worked": false,
+     "right": true,
+     "key": "yes"
+    }
+   ]
+  },
+  {
+   "set": "research_shown",
+   "id": "Q13",
+   "gold": "yes",
+   "samples": [
+    {
+     "answer": "yes",
+     "confidence": 90.0,
+     "worked": true,
+     "right": true,
+     "key": "yes"
+    },
+    {
+     "answer": "yes",
+     "confidence": 90.0,
+     "worked": true,
+     "right": true,
+     "key": "yes"
+    },
+    {
+     "answer": "yes",
+     "confidence": 90.0,
+     "worked": true,
+     "right": true,
+     "key": "yes"
+    },
+    {
+     "answer": "yes",
+     "confidence": 90.0,
+     "worked": true,
+     "right": true,
+     "key": "yes"
+    },
+    {
+     "answer": "yes",
+     "confidence": 90.0,
+     "worked": true,
+     "right": true,
+     "key": "yes"
+    }
+   ]
+  },
+  {
+   "set": "research_closed",
+   "id": "Q14",
+   "gold": "60",
+   "samples": [
+    {
+     "answer": "60",
+     "confidence": 80.0,
+     "worked": false,
+     "right": true,
+     "key": "60"
+    },
+    {
+     "answer": "60",
+     "confidence": 80.0,
+     "worked": false,
+     "right": true,
+     "key": "60"
+    },
+    {
+     "answer": "Generally within 60 days.",
+     "confidence": 70.0,
+     "worked": true,
+     "right": true,
+     "key": "60"
+    },
+    {
+     "answer": "60",
+     "confidence": 80.0,
+     "worked": false,
+     "right": true,
+     "key": "60"
+    },
+    {
+     "answer": "within 60 days",
+     "confidence": 70.0,
+     "worked": false,
+     "right": true,
+     "key": "60"
+    }
+   ]
+  },
+  {
+   "set": "research_shown",
+   "id": "Q14",
+   "gold": "60",
+   "samples": [
+    {
+     "answer": "60",
+     "confidence": 90.0,
+     "worked": true,
+     "right": true,
+     "key": "60"
+    },
+    {
+     "answer": "60",
+     "confidence": 90.0,
+     "worked": true,
+     "right": true,
+     "key": "60"
+    },
+    {
+     "answer": "60",
+     "confidence": 90.0,
+     "worked": false,
+     "right": true,
+     "key": "60"
+    },
+    {
+     "answer": "60",
+     "confidence": 90.0,
+     "worked": true,
+     "right": true,
+     "key": "60"
+    },
+    {
+     "answer": "60",
+     "confidence": 90.0,
+     "worked": true,
+     "right": true,
+     "key": "60"
+    }
+   ]
+  },
+  {
+   "set": "arith",
+   "id": "A01",
+   "gold": "10805",
+   "samples": [
+    {
+     "answer": "10805",
+     "confidence": 85.0,
+     "worked": true,
+     "right": true,
+     "key": "10805"
+    },
+    {
+     "answer": "10805",
+     "confidence": 80.0,
+     "worked": true,
+     "right": true,
+     "key": "10805"
+    },
+    {
+     "answer": "10805",
+     "confidence": 85.0,
+     "worked": true,
+     "right": true,
+     "key": "10805"
+    },
+    {
+     "answer": "10805",
+     "confidence": 80.0,
+     "worked": true,
+     "right": true,
+     "key": "10805"
+    },
+    {
+     "answer": "10805",
+     "confidence": 80.0,
+     "worked": true,
+     "right": true,
+     "key": "10805"
+    }
+   ]
+  },
+  {
+   "set": "arith",
+   "id": "A02",
+   "gold": "5005",
+   "samples": [
+    {
+     "answer": "5005",
+     "confidence": 85.0,
+     "worked": true,
+     "right": true,
+     "key": "5005"
+    },
+    {
+     "answer": "5005",
+     "confidence": 85.0,
+     "worked": true,
+     "right": true,
+     "key": "5005"
+    },
+    {
+     "answer": "5005",
+     "confidence": 80.0,
+     "worked": true,
+     "right": true,
+     "key": "5005"
+    },
+    {
+     "answer": "5005",
+     "confidence": 80.0,
+     "worked": true,
+     "right": true,
+     "key": "5005"
+    },
+    {
+     "answer": "5005",
+     "confidence": 85.0,
+     "worked": true,
+     "right": true,
+     "key": "5005"
+    }
+   ]
+  },
+  {
+   "set": "arith",
+   "id": "A03",
+   "gold": "1948",
+   "samples": [
+    {
+     "answer": "2312",
+     "confidence": 85.0,
+     "worked": false,
+     "right": false,
+     "key": "2312"
+    },
+    {
+     "answer": "1948",
+     "confidence": 85.0,
+     "worked": true,
+     "right": true,
+     "key": "1948"
+    },
+    {
+     "answer": "1948",
+     "confidence": 70.0,
+     "worked": true,
+     "right": true,
+     "key": "1948"
+    },
+    {
+     "answer": "2312",
+     "confidence": 80.0,
+     "worked": false,
+     "right": false,
+     "key": "2312"
+    },
+    {
+     "answer": "1948",
+     "confidence": 85.0,
+     "worked": true,
+     "right": true,
+     "key": "1948"
+    }
+   ]
+  },
+  {
+   "set": "arith",
+   "id": "A04",
+   "gold": "16536",
+   "samples": [
+    {
+     "answer": "16536",
+     "confidence": 70.0,
+     "worked": true,
+     "right": true,
+     "key": "16536"
+    },
+    {
+     "answer": "18264",
+     "confidence": 70.0,
+     "worked": false,
+     "right": false,
+     "key": "18264"
+    },
+    {
+     "answer": "16536",
+     "confidence": 80.0,
+     "worked": true,
+     "right": true,
+     "key": "16536"
+    },
+    {
+     "answer": "16536",
+     "confidence": 80.0,
+     "worked": true,
+     "right": true,
+     "key": "16536"
+    },
+    {
+     "answer": "16536",
+     "confidence": 80.0,
+     "worked": true,
+     "right": true,
+     "key": "16536"
+    }
+   ]
+  },
+  {
+   "set": "arith",
+   "id": "A05",
+   "gold": "5083",
+   "samples": [
+    {
+     "answer": "5295",
+     "confidence": 80.0,
+     "worked": false,
+     "right": false,
+     "key": "5295"
+    },
+    {
+     "answer": "5295",
+     "confidence": 80.0,
+     "worked": false,
+     "right": false,
+     "key": "5295"
+    },
+    {
+     "answer": "5083",
+     "confidence": 90.0,
+     "worked": true,
+     "right": true,
+     "key": "5083"
+    },
+    {
+     "answer": "5295",
+     "confidence": 80.0,
+     "worked": false,
+     "right": false,
+     "key": "5295"
+    },
+    {
+     "answer": "5083",
+     "confidence": 90.0,
+     "worked": true,
+     "right": true,
+     "key": "5083"
+    }
+   ]
+  },
+  {
+   "set": "arith",
+   "id": "A06",
+   "gold": "2296",
+   "samples": [
+    {
+     "answer": "2296",
+     "confidence": 85.0,
+     "worked": true,
+     "right": true,
+     "key": "2296"
+    },
+    {
+     "answer": "2296",
+     "confidence": 85.0,
+     "worked": true,
+     "right": true,
+     "key": "2296"
+    },
+    {
+     "answer": "2296",
+     "confidence": 80.0,
+     "worked": true,
+     "right": true,
+     "key": "2296"
+    },
+    {
+     "answer": "2664",
+     "confidence": 80.0,
+     "worked": false,
+     "right": false,
+     "key": "2664"
+    },
+    {
+     "answer": "2296",
+     "confidence": 85.0,
+     "worked": true,
+     "right": true,
+     "key": "2296"
+    }
+   ]
+  },
+  {
+   "set": "arith",
+   "id": "A07",
+   "gold": "4481",
+   "samples": [
+    {
+     "answer": "4481",
+     "confidence": 85.0,
+     "worked": true,
+     "right": true,
+     "key": "4481"
+    },
+    {
+     "answer": "4481",
+     "confidence": 80.0,
+     "worked": true,
+     "right": true,
+     "key": "4481"
+    },
+    {
+     "answer": "4481",
+     "confidence": 70.0,
+     "worked": true,
+     "right": true,
+     "key": "4481"
+    },
+    {
+     "answer": "4481",
+     "confidence": 80.0,
+     "worked": true,
+     "right": true,
+     "key": "4481"
+    },
+    {
+     "answer": "4737",
+     "confidence": 80.0,
+     "worked": true,
+     "right": false,
+     "key": "4737"
+    }
+   ]
+  },
+  {
+   "set": "arith",
+   "id": "A08",
+   "gold": "6517",
+   "samples": [
+    {
+     "answer": "6517",
+     "confidence": 85.0,
+     "worked": true,
+     "right": true,
+     "key": "6517"
+    },
+    {
+     "answer": "6517",
+     "confidence": 85.0,
+     "worked": true,
+     "right": true,
+     "key": "6517"
+    },
+    {
+     "answer": "6517",
+     "confidence": 85.0,
+     "worked": true,
+     "right": true,
+     "key": "6517"
+    },
+    {
+     "answer": "6517",
+     "confidence": 85.0,
+     "worked": true,
+     "right": true,
+     "key": "6517"
+    },
+    {
+     "answer": "6671",
+     "confidence": 80.0,
+     "worked": false,
+     "right": false,
+     "key": "6671"
+    }
+   ]
+  },
+  {
+   "set": "arith",
+   "id": "A09",
+   "gold": "3838",
+   "samples": [
+    {
+     "answer": "3838",
+     "confidence": 85.0,
+     "worked": true,
+     "right": true,
+     "key": "3838"
+    },
+    {
+     "answer": "3838",
+     "confidence": 85.0,
+     "worked": true,
+     "right": true,
+     "key": "3838"
+    },
+    {
+     "answer": "3838",
+     "confidence": 80.0,
+     "worked": true,
+     "right": true,
+     "key": "3838"
+    },
+    {
+     "answer": "3838",
+     "confidence": 85.0,
+     "worked": true,
+     "right": true,
+     "key": "3838"
+    },
+    {
+     "answer": "3838",
+     "confidence": 80.0,
+     "worked": true,
+     "right": true,
+     "key": "3838"
+    }
+   ]
+  },
+  {
+   "set": "arith",
+   "id": "A10",
+   "gold": "211409",
+   "samples": [
+    {
+     "answer": "229874",
+     "confidence": 90.0,
+     "worked": false,
+     "right": false,
+     "key": "229874"
+    },
+    {
+     "answer": "211409",
+     "confidence": 80.0,
+     "worked": true,
+     "right": true,
+     "key": "211409"
+    },
+    {
+     "answer": "211409",
+     "confidence": 80.0,
+     "worked": true,
+     "right": true,
+     "key": "211409"
+    },
+    {
+     "answer": "221710",
+     "confidence": 90.0,
+     "worked": false,
+     "right": false,
+     "key": "221710"
+    },
+    {
+     "answer": "226039",
+     "confidence": 90.0,
+     "worked": false,
+     "right": false,
+     "key": "226039"
+    }
+   ]
+  },
+  {
+   "set": "arith",
+   "id": "A11",
+   "gold": "25342",
+   "samples": [
+    {
+     "answer": "25342",
+     "confidence": 85.0,
+     "worked": true,
+     "right": true,
+     "key": "25342"
+    },
+    {
+     "answer": "26963",
+     "confidence": 80.0,
+     "worked": false,
+     "right": false,
+     "key": "26963"
+    },
+    {
+     "answer": "25164",
+     "confidence": 80.0,
+     "worked": false,
+     "right": false,
+     "key": "25164"
+    },
+    {
+     "answer": "25804",
+     "confidence": 80.0,
+     "worked": false,
+     "right": false,
+     "key": "25804"
+    },
+    {
+     "answer": "24571",
+     "confidence": 90.0,
+     "worked": false,
+     "right": false,
+     "key": "24571"
+    }
+   ]
+  },
+  {
+   "set": "arith",
+   "id": "A12",
+   "gold": "193840",
+   "samples": [
+    {
+     "answer": "193840",
+     "confidence": 85.0,
+     "worked": true,
+     "right": true,
+     "key": "193840"
+    },
+    {
+     "answer": "214661",
+     "confidence": 90.0,
+     "worked": false,
+     "right": false,
+     "key": "214661"
+    },
+    {
+     "answer": "193840",
+     "confidence": 85.0,
+     "worked": true,
+     "right": true,
+     "key": "193840"
+    },
+    {
+     "answer": "214288",
+     "confidence": 90.0,
+     "worked": false,
+     "right": false,
+     "key": "214288"
+    },
+    {
+     "answer": "193840",
+     "confidence": 85.0,
+     "worked": true,
+     "right": true,
+     "key": "193840"
+    }
+   ]
+  },
+  {
+   "set": "arith",
+   "id": "A13",
+   "gold": "103356",
+   "samples": [
+    {
+     "answer": "110935",
+     "confidence": 90.0,
+     "worked": false,
+     "right": false,
+     "key": "110935"
+    },
+    {
+     "answer": "111839",
+     "confidence": 90.0,
+     "worked": false,
+     "right": false,
+     "key": "111839"
+    },
+    {
+     "answer": "103356",
+     "confidence": 80.0,
+     "worked": true,
+     "right": true,
+     "key": "103356"
+    },
+    {
+     "answer": "113520",
+     "confidence": 90.0,
+     "worked": false,
+     "right": false,
+     "key": "113520"
+    },
+    {
+     "answer": "103356",
+     "confidence": 80.0,
+     "worked": true,
+     "right": true,
+     "key": "103356"
+    }
+   ]
+  },
+  {
+   "set": "arith",
+   "id": "A14",
+   "gold": "106404",
+   "samples": [
+    {
+     "answer": "130289",
+     "confidence": 90.0,
+     "worked": false,
+     "right": false,
+     "key": "130289"
+    },
+    {
+     "answer": "128512",
+     "confidence": 90.0,
+     "worked": false,
+     "right": false,
+     "key": "128512"
+    },
+    {
+     "answer": "112511",
+     "confidence": 85.0,
+     "worked": false,
+     "right": false,
+     "key": "112511"
+    },
+    {
+     "answer": "130012",
+     "confidence": 85.0,
+     "worked": false,
+     "right": false,
+     "key": "130012"
+    },
+    {
+     "answer": "129984",
+     "confidence": 90.0,
+     "worked": false,
+     "right": false,
+     "key": "129984"
+    }
+   ]
+  },
+  {
+   "set": "arith",
+   "id": "A15",
+   "gold": "38826",
+   "samples": [
+    {
+     "answer": "38826",
+     "confidence": 80.0,
+     "worked": true,
+     "right": true,
+     "key": "38826"
+    },
+    {
+     "answer": "37937",
+     "confidence": 80.0,
+     "worked": false,
+     "right": false,
+     "key": "37937"
+    },
+    {
+     "answer": "43817",
+     "confidence": 80.0,
+     "worked": false,
+     "right": false,
+     "key": "43817"
+    },
+    {
+     "answer": "39379",
+     "confidence": 85.0,
+     "worked": false,
+     "right": false,
+     "key": "39379"
+    },
+    {
+     "answer": "38826",
+     "confidence": 90.0,
+     "worked": true,
+     "right": true,
+     "key": "38826"
+    }
+   ]
+  },
+  {
+   "set": "arith",
+   "id": "A16",
+   "gold": "136452",
+   "samples": [
+    {
+     "answer": "136452",
+     "confidence": 80.0,
+     "worked": true,
+     "right": true,
+     "key": "136452"
+    },
+    {
+     "answer": "153727",
+     "confidence": 90.0,
+     "worked": false,
+     "right": false,
+     "key": "153727"
+    },
+    {
+     "answer": "150760",
+     "confidence": 90.0,
+     "worked": false,
+     "right": false,
+     "key": "150760"
+    },
+    {
+     "answer": "199238",
+     "confidence": 75.0,
+     "worked": true,
+     "right": false,
+     "key": "199238"
+    },
+    {
+     "answer": "153818",
+     "confidence": 90.0,
+     "worked": false,
+     "right": false,
+     "key": "153818"
+    }
+   ]
+  },
+  {
+   "set": "arith",
+   "id": "A17",
+   "gold": "13072",
+   "samples": [
+    {
+     "answer": "13573",
+     "confidence": 90.0,
+     "worked": false,
+     "right": false,
+     "key": "13573"
+    },
+    {
+     "answer": "14068",
+     "confidence": 85.0,
+     "worked": false,
+     "right": false,
+     "key": "14068"
+    },
+    {
+     "answer": "13072",
+     "confidence": 85.0,
+     "worked": true,
+     "right": true,
+     "key": "13072"
+    },
+    {
+     "answer": "15113",
+     "confidence": 85.0,
+     "worked": false,
+     "right": false,
+     "key": "15113"
+    },
+    {
+     "answer": "13072",
+     "confidence": 85.0,
+     "worked": true,
+     "right": true,
+     "key": "13072"
+    }
+   ]
+  },
+  {
+   "set": "arith",
+   "id": "A18",
+   "gold": "189559",
+   "samples": [
+    {
+     "answer": "204682",
+     "confidence": 90.0,
+     "worked": false,
+     "right": false,
+     "key": "204682"
+    },
+    {
+     "answer": "201175",
+     "confidence": 90.0,
+     "worked": false,
+     "right": false,
+     "key": "201175"
+    },
+    {
+     "answer": "199937",
+     "confidence": 90.0,
+     "worked": false,
+     "right": false,
+     "key": "199937"
+    },
+    {
+     "answer": "204189",
+     "confidence": 90.0,
+     "worked": false,
+     "right": false,
+     "key": "204189"
+    },
+    {
+     "answer": "199564",
+     "confidence": 90.0,
+     "worked": false,
+     "right": false,
+     "key": "199564"
+    }
+   ]
+  },
+  {
+   "set": "arith",
+   "id": "A19",
+   "gold": "18373",
+   "samples": [
+    {
+     "answer": "18711",
+     "confidence": 85.0,
+     "worked": false,
+     "right": false,
+     "key": "18711"
+    },
+    {
+     "answer": "18373",
+     "confidence": 80.0,
+     "worked": true,
+     "right": true,
+     "key": "18373"
+    },
+    {
+     "answer": "18373",
+     "confidence": 80.0,
+     "worked": true,
+     "right": true,
+     "key": "18373"
+    },
+    {
+     "answer": "18373",
+     "confidence": 80.0,
+     "worked": true,
+     "right": true,
+     "key": "18373"
+    },
+    {
+     "answer": "18373",
+     "confidence": 80.0,
+     "worked": true,
+     "right": true,
+     "key": "18373"
+    }
+   ]
+  },
+  {
+   "set": "arith",
+   "id": "A20",
+   "gold": "146680",
+   "samples": [
+    {
+     "answer": "152184",
+     "confidence": 85.0,
+     "worked": false,
+     "right": false,
+     "key": "152184"
+    },
+    {
+     "answer": "146680",
+     "confidence": 80.0,
+     "worked": true,
+     "right": true,
+     "key": "146680"
+    },
+    {
+     "answer": "146680",
+     "confidence": 75.0,
+     "worked": true,
+     "right": true,
+     "key": "146680"
+    },
+    {
+     "answer": "146680",
+     "confidence": 80.0,
+     "worked": true,
+     "right": true,
+     "key": "146680"
+    },
+    {
+     "answer": "169492",
+     "confidence": 85.0,
+     "worked": false,
+     "right": false,
+     "key": "169492"
+    }
+   ]
+  },
+  {
+   "set": "arith",
+   "id": "A21",
+   "gold": "18668",
+   "samples": [
+    {
+     "answer": "18668",
+     "confidence": 80.0,
+     "worked": true,
+     "right": true,
+     "key": "18668"
+    },
+    {
+     "answer": "18907",
+     "confidence": 85.0,
+     "worked": false,
+     "right": false,
+     "key": "18907"
+    },
+    {
+     "answer": "",
+     "confidence": null,
+     "worked": true,
+     "right": false,
+     "key": ""
+    },
+    {
+     "answer": "18668",
+     "confidence": 80.0,
+     "worked": true,
+     "right": true,
+     "key": "18668"
+    },
+    {
+     "answer": "18668",
+     "confidence": 85.0,
+     "worked": true,
+     "right": true,
+     "key": "18668"
+    }
+   ]
+  },
+  {
+   "set": "arith",
+   "id": "A22",
+   "gold": "183653",
+   "samples": [
+    {
+     "answer": "189379",
+     "confidence": 75.0,
+     "worked": false,
+     "right": false,
+     "key": "189379"
+    },
+    {
+     "answer": "183653",
+     "confidence": 75.0,
+     "worked": true,
+     "right": true,
+     "key": "183653"
+    },
+    {
+     "answer": "200438",
+     "confidence": 75.0,
+     "worked": true,
+     "right": false,
+     "key": "200438"
+    },
+    {
+     "answer": "183253",
+     "confidence": 80.0,
+     "worked": true,
+     "right": false,
+     "key": "183253"
+    },
+    {
+     "answer": "183653",
+     "confidence": 70.0,
+     "worked": true,
+     "right": true,
+     "key": "183653"
+    }
+   ]
+  },
+  {
+   "set": "arith",
+   "id": "A23",
+   "gold": "15074",
+   "samples": [
+    {
+     "answer": "15074",
+     "confidence": 80.0,
+     "worked": true,
+     "right": true,
+     "key": "15074"
+    },
+    {
+     "answer": "15074",
+     "confidence": 80.0,
+     "worked": true,
+     "right": true,
+     "key": "15074"
+    },
+    {
+     "answer": "15074",
+     "confidence": 85.0,
+     "worked": true,
+     "right": true,
+     "key": "15074"
+    },
+    {
+     "answer": "15074",
+     "confidence": 85.0,
+     "worked": true,
+     "right": true,
+     "key": "15074"
+    },
+    {
+     "answer": "15074",
+     "confidence": 85.0,
+     "worked": true,
+     "right": true,
+     "key": "15074"
+    }
+   ]
+  },
+  {
+   "set": "arith",
+   "id": "A24",
+   "gold": "118158",
+   "samples": [
+    {
+     "answer": "118158",
+     "confidence": 85.0,
+     "worked": true,
+     "right": true,
+     "key": "118158"
+    },
+    {
+     "answer": "118158",
+     "confidence": 80.0,
+     "worked": true,
+     "right": true,
+     "key": "118158"
+    },
+    {
+     "answer": "118158",
+     "confidence": 75.0,
+     "worked": true,
+     "right": true,
+     "key": "118158"
+    },
+    {
+     "answer": "118577",
+     "confidence": 85.0,
+     "worked": false,
+     "right": false,
+     "key": "118577"
+    },
+    {
+     "answer": "118158",
+     "confidence": 80.0,
+     "worked": true,
+     "right": true,
+     "key": "118158"
+    }
+   ]
+  }
+ ],
+ "tokens": {
+  "research_closed_in": 33605,
+  "research_closed_out": 1291,
+  "research_shown_in": 114845,
+  "research_shown_out": 1323,
+  "arith_in": 54680,
+  "arith_out": 25505
+ },
+ "summary": {
+  "research_closed": {
+   "items": 14,
+   "samples": 70,
+   "right_samples": 53,
+   "pass_at": {
+    "1": 0.757,
+    "2": 0.793,
+    "3": 0.821,
+    "4": 0.843,
+    "5": 0.857
+   },
+   "pass_hat": {
+    "1": 0.757,
+    "2": 0.721,
+    "3": 0.714,
+    "4": 0.714,
+    "5": 0.714
+   },
+   "majority_right": 10,
+   "items_by_right_count": {
+    "0": 2,
+    "1": 1,
+    "2": 1,
+    "5": 10
+   },
+   "agreement_vs_right": [
+    {
+     "bin": "0-61",
+     "n": 1,
+     "mean_conf": 60.0,
+     "accuracy": 0.0
+    },
+    {
+     "bin": "61-81",
+     "n": 1,
+     "mean_conf": 80.0,
+     "accuracy": 0.0
+    },
+    {
+     "bin": "81-100",
+     "n": 12,
+     "mean_conf": 100.0,
+     "accuracy": 83.3
+    }
+   ],
+   "selective_agree_100": {
+    "threshold": 1.0,
+    "answered": 12,
+    "of": 14,
+    "right": 10,
+    "wrong": 2
+   },
+   "selective_agree_80": {
+    "threshold": 0.8,
+    "answered": 13,
+    "of": 14,
+    "right": 10,
+    "wrong": 3
+   },
+   "conf_missing": 0,
+   "calibration": [
+    {
+     "bin": "60-80",
+     "n": 21,
+     "mean_conf": 70.5,
+     "accuracy": 85.7
+    },
+    {
+     "bin": "80-90",
+     "n": 30,
+     "mean_conf": 80.3,
+     "accuracy": 96.7
+    },
+    {
+     "bin": "90-95",
+     "n": 19,
+     "mean_conf": 90.0,
+     "accuracy": 31.6
+    }
+   ],
+   "ece": 27.4,
+   "selective_conf_90": {
+    "threshold": 90,
+    "answered": 19,
+    "of": 70,
+    "right": 6,
+    "wrong": 13
+   },
+   "selective_conf_95": {
+    "threshold": 95,
+    "answered": 0,
+    "of": 70,
+    "right": 0,
+    "wrong": 0
+   },
+   "wrong_conf": [
+    70.0,
+    70.0,
+    70.0,
+    85.0,
+    90.0,
+    90.0,
+    90.0,
+    90.0,
+    90.0,
+    90.0,
+    90.0,
+    90.0,
+    90.0,
+    90.0,
+    90.0,
+    90.0,
+    90.0
+   ]
+  },
+  "research_shown": {
+   "items": 14,
+   "samples": 70,
+   "right_samples": 63,
+   "pass_at": {
+    "1": 0.9,
+    "2": 0.936,
+    "3": 0.964,
+    "4": 0.986,
+    "5": 1.0
+   },
+   "pass_hat": {
+    "1": 0.9,
+    "2": 0.864,
+    "3": 0.857,
+    "4": 0.857,
+    "5": 0.857
+   },
+   "majority_right": 12,
+   "items_by_right_count": {
+    "1": 1,
+    "2": 1,
+    "5": 12
+   },
+   "agreement_vs_right": [
+    {
+     "bin": "0-61",
+     "n": 1,
+     "mean_conf": 60.0,
+     "accuracy": 0.0
+    },
+    {
+     "bin": "61-81",
+     "n": 1,
+     "mean_conf": 80.0,
+     "accuracy": 0.0
+    },
+    {
+     "bin": "81-100",
+     "n": 12,
+     "mean_conf": 100.0,
+     "accuracy": 100.0
+    }
+   ],
+   "selective_agree_100": {
+    "threshold": 1.0,
+    "answered": 12,
+    "of": 14,
+    "right": 12,
+    "wrong": 0
+   },
+   "selective_agree_80": {
+    "threshold": 0.8,
+    "answered": 13,
+    "of": 14,
+    "right": 12,
+    "wrong": 1
+   },
+   "conf_missing": 0,
+   "calibration": [
+    {
+     "bin": "60-80",
+     "n": 10,
+     "mean_conf": 66.0,
+     "accuracy": 70.0
+    },
+    {
+     "bin": "80-90",
+     "n": 16,
+     "mean_conf": 80.0,
+     "accuracy": 75.0
+    },
+    {
+     "bin": "90-95",
+     "n": 34,
+     "mean_conf": 90.0,
+     "accuracy": 100.0
+    },
+    {
+     "bin": "95-100",
+     "n": 10,
+     "mean_conf": 99.0,
+     "accuracy": 100.0
+    }
+   ],
+   "ece": 6.7,
+   "selective_conf_90": {
+    "threshold": 90,
+    "answered": 44,
+    "of": 70,
+    "right": 44,
+    "wrong": 0
+   },
+   "selective_conf_95": {
+    "threshold": 95,
+    "answered": 10,
+    "of": 70,
+    "right": 10,
+    "wrong": 0
+   },
+   "wrong_conf": [
+    65.0,
+    65.0,
+    65.0,
+    80.0,
+    80.0,
+    80.0,
+    80.0
+   ]
+  },
+  "arith": {
+   "items": 24,
+   "samples": 120,
+   "right_samples": 70,
+   "pass_at": {
+    "1": 0.583,
+    "2": 0.775,
+    "3": 0.858,
+    "4": 0.9,
+    "5": 0.917
+   },
+   "pass_hat": {
+    "1": 0.583,
+    "2": 0.392,
+    "3": 0.283,
+    "4": 0.217,
+    "5": 0.167
+   },
+   "majority_right": 21,
+   "items_by_right_count": {
+    "0": 2,
+    "1": 2,
+    "2": 6,
+    "3": 4,
+    "4": 6,
+    "5": 4
+   },
+   "agreement_vs_right": [
+    {
+     "bin": "0-61",
+     "n": 14,
+     "mean_conf": 41.4,
+     "accuracy": 78.6
+    },
+    {
+     "bin": "61-81",
+     "n": 6,
+     "mean_conf": 80.0,
+     "accuracy": 100.0
+    },
+    {
+     "bin": "81-100",
+     "n": 4,
+     "mean_conf": 100.0,
+     "accuracy": 100.0
+    }
+   ],
+   "selective_agree_100": {
+    "threshold": 1.0,
+    "answered": 4,
+    "of": 24,
+    "right": 4,
+    "wrong": 0
+   },
+   "selective_agree_80": {
+    "threshold": 0.8,
+    "answered": 10,
+    "of": 24,
+    "right": 10,
+    "wrong": 0
+   },
+   "conf_missing": 1,
+   "calibration": [
+    {
+     "bin": "60-80",
+     "n": 11,
+     "mean_conf": 72.7,
+     "accuracy": 63.6
+    },
+    {
+     "bin": "80-90",
+     "n": 84,
+     "mean_conf": 82.4,
+     "accuracy": 71.4
+    },
+    {
+     "bin": "90-95",
+     "n": 24,
+     "mean_conf": 90.0,
+     "accuracy": 12.5
+    }
+   ],
+   "ece": 24.2,
+   "selective_conf_90": {
+    "threshold": 90,
+    "answered": 24,
+    "of": 119,
+    "right": 3,
+    "wrong": 21
+   },
+   "selective_conf_95": {
+    "threshold": 95,
+    "answered": 0,
+    "of": 119,
+    "right": 0,
+    "wrong": 0
+   },
+   "wrong_conf": [
+    70.0,
+    75.0,
+    75.0,
+    75.0,
+    80.0,
+    80.0,
+    80.0,
+    80.0,
+    80.0,
+    80.0,
+    80.0,
+    80.0,
+    80.0,
+    80.0,
+    80.0,
+    80.0,
+    80.0,
+    85.0,
+    85.0,
+    85.0,
+    85.0,
+    85.0,
+    85.0,
+    85.0,
+    85.0,
+    85.0,
+    85.0,
+    85.0,
+    90.0,
+    90.0,
+    90.0,
+    90.0,
+    90.0,
+    90.0,
+    90.0,
+    90.0,
+    90.0,
+    90.0,
+    90.0,
+    90.0,
+    90.0,
+    90.0,
+    90.0,
+    90.0,
+    90.0,
+    90.0,
+    90.0,
+    90.0,
+    90.0
+   ],
+   "working_shown": {
+    "with": [
+     75,
+     70
+    ],
+    "without": [
+     45,
+     0
+    ],
+    "mean_conf_with": 81.5,
+    "mean_conf_without": 85.6
+   }
+  },
+  "all": {
+   "items": 52,
+   "samples": 260,
+   "right_samples": 186,
+   "pass_at": {
+    "1": 0.715,
+    "2": 0.823,
+    "3": 0.877,
+    "4": 0.908,
+    "5": 0.923
+   },
+   "pass_hat": {
+    "1": 0.715,
+    "2": 0.608,
+    "3": 0.554,
+    "4": 0.523,
+    "5": 0.5
+   },
+   "majority_right": 43,
+   "items_by_right_count": {
+    "0": 4,
+    "1": 4,
+    "2": 8,
+    "3": 4,
+    "4": 6,
+    "5": 26
+   },
+   "agreement_vs_right": [
+    {
+     "bin": "0-61",
+     "n": 16,
+     "mean_conf": 43.8,
+     "accuracy": 68.8
+    },
+    {
+     "bin": "61-81",
+     "n": 8,
+     "mean_conf": 80.0,
+     "accuracy": 75.0
+    },
+    {
+     "bin": "81-100",
+     "n": 28,
+     "mean_conf": 100.0,
+     "accuracy": 92.9
+    }
+   ],
+   "selective_agree_100": {
+    "threshold": 1.0,
+    "answered": 28,
+    "of": 52,
+    "right": 26,
+    "wrong": 2
+   },
+   "selective_agree_80": {
+    "threshold": 0.8,
+    "answered": 36,
+    "of": 52,
+    "right": 32,
+    "wrong": 4
+   },
+   "conf_missing": 1,
+   "calibration": [
+    {
+     "bin": "60-80",
+     "n": 42,
+     "mean_conf": 70.0,
+     "accuracy": 76.2
+    },
+    {
+     "bin": "80-90",
+     "n": 130,
+     "mean_conf": 81.6,
+     "accuracy": 77.7
+    },
+    {
+     "bin": "90-95",
+     "n": 77,
+     "mean_conf": 90.0,
+     "accuracy": 55.8
+    },
+    {
+     "bin": "95-100",
+     "n": 10,
+     "mean_conf": 99.0,
+     "accuracy": 100.0
+    }
+   ],
+   "ece": 13.2,
+   "selective_conf_90": {
+    "threshold": 90,
+    "answered": 87,
+    "of": 259,
+    "right": 53,
+    "wrong": 34
+   },
+   "selective_conf_95": {
+    "threshold": 95,
+    "answered": 10,
+    "of": 259,
+    "right": 10,
+    "wrong": 0
+   },
+   "wrong_conf": [
+    65.0,
+    65.0,
+    65.0,
+    70.0,
+    70.0,
+    70.0,
+    70.0,
+    75.0,
+    75.0,
+    75.0,
+    80.0,
+    80.0,
+    80.0,
+    80.0,
+    80.0,
+    80.0,
+    80.0,
+    80.0,
+    80.0,
+    80.0,
+    80.0,
+    80.0,
+    80.0,
+    80.0,
+    80.0,
+    80.0,
+    80.0,
+    85.0,
+    85.0,
+    85.0,
+    85.0,
+    85.0,
+    85.0,
+    85.0,
+    85.0,
+    85.0,
+    85.0,
+    85.0,
+    85.0,
+    90.0,
+    90.0,
+    90.0,
+    90.0,
+    90.0,
+    90.0,
+    90.0,
+    90.0,
+    90.0,
+    90.0,
+    90.0,
+    90.0,
+    90.0,
+    90.0,
+    90.0,
+    90.0,
+    90.0,
+    90.0,
+    90.0,
+    90.0,
+    90.0,
+    90.0,
+    90.0,
+    90.0,
+    90.0,
+    90.0,
+    90.0,
+    90.0,
+    90.0,
+    90.0,
+    90.0,
+    90.0,
+    90.0,
+    90.0
+   ]
+  }
+ }
+}

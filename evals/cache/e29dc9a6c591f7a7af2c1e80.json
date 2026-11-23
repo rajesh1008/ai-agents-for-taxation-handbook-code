@@ -1,0 +1,1 @@
+{"text": "```json\n{\n  \"decision\": \"REJECT\",\n  \"defects\": [\n    \"Reason L requires an explanation in the Name/explanation field (field is blank)\",\n    \"Date is in the future (2027-02-09)\"\n  ]\n}\n```", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 505, "output_tokens": 55, "latency_s": 0.78, "cached": false}

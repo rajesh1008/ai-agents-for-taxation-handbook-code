@@ -1,0 +1,1 @@
+{"text": "{\"status\": \"TAXABLE\", \"reason\": \"Pet food is not food for human consumption per the definitions provided.\"}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 586, "output_tokens": 26, "latency_s": 0.51, "cached": false}

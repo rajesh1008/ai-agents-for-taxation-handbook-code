@@ -1,0 +1,130 @@
+{
+ "draft": {
+  "gaps": [
+   {
+    "kind": "no control",
+    "ref": "C27a",
+    "note": "31 CFR 10.27(a); OPR 2026-19"
+   },
+   {
+    "kind": "no control",
+    "ref": "C27d",
+    "note": "OPR 2026-19 on 10.27"
+   },
+   {
+    "kind": "no control",
+    "ref": "C36f",
+    "note": "31 CFR 10.36(b)(2)-(3)"
+   },
+   {
+    "kind": "no control",
+    "ref": "C37a",
+    "note": "31 CFR 10.37(a)(2)(i)-(v)"
+   },
+   {
+    "kind": "no control",
+    "ref": "C37l",
+    "note": "31 CFR 10.37(a)(2)(vi)"
+   },
+   {
+    "kind": "no control",
+    "ref": "C37r",
+    "note": "31 CFR 10.37(b)"
+   },
+   {
+    "kind": "no control",
+    "ref": "T16o",
+    "note": "26 CFR 301.7216-2(c)(2), -2(d)"
+   },
+   {
+    "kind": "no control",
+    "ref": "ICAIt",
+    "note": "ICAI Code of Ethics 2026 (technology)"
+   },
+   {
+    "kind": "no control",
+    "ref": "ICAId",
+    "note": "ICAI Code of Ethics 2026 (confidentiality)"
+   },
+   {
+    "kind": "never produced",
+    "ref": "K-redact",
+    "note": "Pune view audit"
+   },
+   {
+    "kind": "stale",
+    "ref": "K-train",
+    "note": "training attendance (427 days)"
+   }
+  ],
+  "coverage": {
+   "C22a": "evidenced",
+   "C22f": "evidenced",
+   "C22c": "evidenced",
+   "C22n": "evidenced",
+   "C22b": "evidenced",
+   "C27a": "none",
+   "C27d": "none",
+   "C34a": "evidenced",
+   "C34c": "evidenced",
+   "C35": "evidenced",
+   "C36p": "evidenced",
+   "C36t": "control only",
+   "C36v": "evidenced",
+   "C36m": "evidenced",
+   "C36f": "none",
+   "C37a": "none",
+   "C37l": "none",
+   "C37r": "none",
+   "T16c": "evidenced",
+   "T16o": "none",
+   "T16s": "control only",
+   "T16e": "evidenced",
+   "ICAIt": "none",
+   "ICAId": "none"
+  },
+  "tally": {
+   "evidenced": 13,
+   "control only": 2,
+   "none": 9
+  },
+  "duties": 24,
+  "controls": 12
+ },
+ "final": {
+  "gaps": [],
+  "coverage": {
+   "C22a": "evidenced",
+   "C22f": "evidenced",
+   "C22c": "evidenced",
+   "C22n": "evidenced",
+   "C22b": "evidenced",
+   "C27a": "evidenced",
+   "C27d": "evidenced",
+   "C34a": "evidenced",
+   "C34c": "evidenced",
+   "C35": "evidenced",
+   "C36p": "evidenced",
+   "C36t": "evidenced",
+   "C36v": "evidenced",
+   "C36m": "evidenced",
+   "C36f": "evidenced",
+   "C37a": "evidenced",
+   "C37l": "evidenced",
+   "C37r": "evidenced",
+   "T16c": "evidenced",
+   "T16o": "evidenced",
+   "T16s": "evidenced",
+   "T16e": "evidenced",
+   "ICAIt": "evidenced",
+   "ICAId": "evidenced"
+  },
+  "tally": {
+   "evidenced": 24,
+   "control only": 0,
+   "none": 0
+  },
+  "duties": 24,
+  "controls": 18
+ }
+}

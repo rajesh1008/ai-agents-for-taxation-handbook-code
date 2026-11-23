@@ -1,0 +1,41 @@
+{
+ "train_lines": 290,
+ "teacher_usable": 282,
+ "teacher_train_right": 259,
+ "test_lines": 289,
+ "teacher_test": {
+  "n": 289,
+  "auto": 276,
+  "right": 254,
+  "wrong": 22,
+  "asked": 13,
+  "accuracy_auto": 0.9202898550724637
+ },
+ "S1 teacher labels": {
+  "n": 289,
+  "auto": 269,
+  "right": 249,
+  "wrong": 20,
+  "asked": 20,
+  "accuracy_auto": 0.9256505576208178,
+  "same_wrong_as_teacher": 15
+ },
+ "S2 2025 gold": {
+  "n": 289,
+  "auto": 229,
+  "right": 226,
+  "wrong": 3,
+  "asked": 60,
+  "accuracy_auto": 0.9868995633187773,
+  "same_wrong_as_teacher": 2
+ },
+ "S3 both": {
+  "n": 289,
+  "auto": 271,
+  "right": 265,
+  "wrong": 6,
+  "asked": 18,
+  "accuracy_auto": 0.977859778597786,
+  "same_wrong_as_teacher": 5
+ }
+}

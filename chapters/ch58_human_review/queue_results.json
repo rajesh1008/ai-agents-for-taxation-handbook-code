@@ -1,0 +1,266 @@
+{
+ "returns": 4212,
+ "arrive_after_deadline": 79,
+ "plan": {
+  "returns": 4300,
+  "weeks": 12,
+  "days_per_week": 6,
+  "hours_per_day": 7.5,
+  "week_share": [
+   0.02,
+   0.04,
+   0.07,
+   0.1,
+   0.12,
+   0.12,
+   0.11,
+   0.1,
+   0.1,
+   0.09,
+   0.08,
+   0.05
+  ],
+  "mean_min": 24.0,
+  "sd_min": 10.0,
+  "tiers": {
+   "low": [
+    0.7,
+    5
+   ],
+   "medium": [
+    0.25,
+    3
+   ],
+   "high": [
+    0.05,
+    2
+   ]
+  }
+ },
+ "review_hours_by_week": [
+  35.1,
+  75.2,
+  120.7,
+  176.4,
+  204.0,
+  186.7,
+  196.1,
+  160.9,
+  182.9,
+  166.5,
+  146.3,
+  47.7
+ ],
+ "reviewer_hours_per_week": 45.0,
+ "staffing": {
+  "3": {
+   "fifo": {
+    "items": 4212,
+    "p95_wait_days": 14.95,
+    "late": 2821,
+    "late_high": 158,
+    "after_15_april": 775
+   },
+   "due_first": {
+    "items": 4212,
+    "p95_wait_days": 15.4,
+    "late": 2838,
+    "late_high": 119,
+    "after_15_april": 771
+   },
+   "risk_first": {
+    "items": 4212,
+    "p95_wait_days": 18.15,
+    "late": 2179,
+    "late_high": 0,
+    "after_15_april": 769
+   },
+   "pressure": {
+    "worst_gap_min": 7413,
+    "share_of_need": 0.0727
+   }
+  },
+  "4": {
+   "fifo": {
+    "items": 4212,
+    "p95_wait_days": 1.76,
+    "late": 3,
+    "late_high": 0,
+    "after_15_april": 3
+   },
+   "due_first": {
+    "items": 4212,
+    "p95_wait_days": 2.27,
+    "late": 3,
+    "late_high": 0,
+    "after_15_april": 3
+   },
+   "risk_first": {
+    "items": 4212,
+    "p95_wait_days": 2.35,
+    "late": 3,
+    "late_high": 0,
+    "after_15_april": 3
+   },
+   "pressure": {
+    "worst_gap_min": 0,
+    "share_of_need": 0.0
+   }
+  },
+  "5": {
+   "fifo": {
+    "items": 4212,
+    "p95_wait_days": 0.09,
+    "late": 3,
+    "late_high": 0,
+    "after_15_april": 3
+   },
+   "due_first": {
+    "items": 4212,
+    "p95_wait_days": 0.1,
+    "late": 3,
+    "late_high": 0,
+    "after_15_april": 3
+   },
+   "risk_first": {
+    "items": 4212,
+    "p95_wait_days": 0.1,
+    "late": 3,
+    "late_high": 0,
+    "after_15_april": 3
+   },
+   "pressure": {
+    "worst_gap_min": 0,
+    "share_of_need": 0.0
+   }
+  },
+  "6": {
+   "fifo": {
+    "items": 4212,
+    "p95_wait_days": 0.03,
+    "late": 3,
+    "late_high": 0,
+    "after_15_april": 3
+   },
+   "due_first": {
+    "items": 4212,
+    "p95_wait_days": 0.03,
+    "late": 3,
+    "late_high": 0,
+    "after_15_april": 3
+   },
+   "risk_first": {
+    "items": 4212,
+    "p95_wait_days": 0.03,
+    "late": 3,
+    "late_high": 0,
+    "after_15_april": 3
+   },
+   "pressure": {
+    "worst_gap_min": 0,
+    "share_of_need": 0.0
+   }
+  },
+  "8": {
+   "fifo": {
+    "items": 4212,
+    "p95_wait_days": 0.0,
+    "late": 3,
+    "late_high": 0,
+    "after_15_april": 3
+   },
+   "due_first": {
+    "items": 4212,
+    "p95_wait_days": 0.0,
+    "late": 3,
+    "late_high": 0,
+    "after_15_april": 3
+   },
+   "risk_first": {
+    "items": 4212,
+    "p95_wait_days": 0.0,
+    "late": 3,
+    "late_high": 0,
+    "after_15_april": 3
+   },
+   "pressure": {
+    "worst_gap_min": 0,
+    "share_of_need": 0.0
+   }
+  }
+ },
+ "minutes_sensitivity": {
+  "18": {
+   "4": {
+    "pressure": {
+     "worst_gap_min": 0,
+     "share_of_need": 0.0
+    },
+    "late": 2,
+    "p95_wait_days": 0.07
+   },
+   "5": {
+    "pressure": {
+     "worst_gap_min": 0,
+     "share_of_need": 0.0
+    },
+    "late": 2,
+    "p95_wait_days": 0.02
+   }
+  },
+  "24": {
+   "4": {
+    "pressure": {
+     "worst_gap_min": 0,
+     "share_of_need": 0.0
+    },
+    "late": 3,
+    "p95_wait_days": 2.35
+   },
+   "5": {
+    "pressure": {
+     "worst_gap_min": 0,
+     "share_of_need": 0.0
+    },
+    "late": 3,
+    "p95_wait_days": 0.1
+   }
+  },
+  "30": {
+   "4": {
+    "pressure": {
+     "worst_gap_min": 1188,
+     "share_of_need": 0.0093
+    },
+    "late": 2087,
+    "p95_wait_days": 14.24
+   },
+   "5": {
+    "pressure": {
+     "worst_gap_min": 0,
+     "share_of_need": 0.0
+    },
+    "late": 3,
+    "p95_wait_days": 2.26
+   }
+  },
+  "36": {
+   "4": {
+    "pressure": {
+     "worst_gap_min": 26460,
+     "share_of_need": 0.1736
+    },
+    "late": 2305,
+    "p95_wait_days": 24.82
+   },
+   "5": {
+    "pressure": {
+     "worst_gap_min": 0,
+     "share_of_need": 0.0
+    },
+    "late": 1965,
+    "p95_wait_days": 11.81
+   }
+  }
+ }
+}

@@ -1,0 +1,1 @@
+{"text": "{\"status\": \"answered\", \"value\": \"0\", \"quote\": \"Just me. My son helps me, not the other way round.\"}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 308, "output_tokens": 31, "latency_s": 0.66, "cached": false}

@@ -1,0 +1,44 @@
+[
+ {
+  "unit": "plan, full catalogue",
+  "n": 20,
+  "mean_input": 441,
+  "mean_output": 70,
+  "cost_per_unit": 0.000727
+ },
+ {
+  "unit": "plan, permitted tools",
+  "n": 20,
+  "mean_input": 399,
+  "mean_output": 73,
+  "cost_per_unit": 0.000682
+ },
+ {
+  "unit": "client draft (generator)",
+  "n": 12,
+  "mean_input": 318,
+  "mean_output": 68,
+  "cost_per_unit": 0.000569
+ },
+ {
+  "unit": "reviewer, version 2",
+  "n": 12,
+  "mean_input": 384,
+  "mean_output": 24,
+  "cost_per_unit": 0.000541
+ },
+ {
+  "unit": "research answer, pipeline",
+  "n": 48,
+  "mean_input": 1027,
+  "mean_output": 71,
+  "cost_per_unit": 0.001463
+ },
+ {
+  "unit": "research answer, loop",
+  "n": 48,
+  "mean_input": 3264,
+  "mean_output": 155,
+  "cost_per_unit": 0.003267
+ }
+]

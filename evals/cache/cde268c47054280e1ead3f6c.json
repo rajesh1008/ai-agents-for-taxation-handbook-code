@@ -1,0 +1,1 @@
+{"text": "{\"filing_status\":\"single\",\"primary\":{\"name\":\"Amara Obi\",\"ssn\": \"000-00-0000\"},\"spouse\":null,\"dependents\":[],\"wages\":\"53275.40\",\"missing\":[\"primary.ssn\"]}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 724, "output_tokens": 47, "latency_s": 0.67, "cached": false}

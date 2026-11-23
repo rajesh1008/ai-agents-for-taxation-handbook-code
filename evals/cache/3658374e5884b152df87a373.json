@@ -1,0 +1,1 @@
+{"text": "[\"Rohan\", \"Owen Moreno\", \"Owen Moreno\", \"Cedar Way\", \"Madison\", \"WI\", \"53703\", \"09/18/1969\"]", "model": "qwen2.5:3b-instruct", "input_tokens": 140, "output_tokens": 46, "latency_s": 29.44, "cached": false}

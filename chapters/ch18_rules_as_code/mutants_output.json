@@ -1,0 +1,115 @@
+{
+ "mutants": 10,
+ "killed_by_suite": {
+  "Ashgrove-51 golden": 6,
+  "Carters return": 2,
+  "properties": 2,
+  "unit tests": 2,
+  "gap households 1": 1,
+  "gap households 2": 6,
+  "parameter review": 7
+ },
+ "killed_by_any_test": 10,
+ "rows": [
+  {
+   "mutant": "bracket bound typo (MFJ 96,950 -> 96,590)",
+   "Ashgrove-51 golden": true,
+   "Carters return": true,
+   "properties": false,
+   "unit tests": false,
+   "gap households 1": false,
+   "gap households 2": false,
+   "parameter review": true
+  },
+  {
+   "mutant": "rate typo (HOH 22% -> 21%)",
+   "Ashgrove-51 golden": true,
+   "Carters return": false,
+   "properties": false,
+   "unit tests": false,
+   "gap households 1": false,
+   "gap households 2": false,
+   "parameter review": true
+  },
+  {
+   "mutant": "Tax Table rule missing (always worksheet)",
+   "Ashgrove-51 golden": true,
+   "Carters return": false,
+   "properties": false,
+   "unit tests": false,
+   "gap households 1": false,
+   "gap households 2": true,
+   "parameter review": true
+  },
+  {
+   "mutant": "wages not rounded before adding",
+   "Ashgrove-51 golden": true,
+   "Carters return": false,
+   "properties": false,
+   "unit tests": false,
+   "gap households 1": false,
+   "gap households 2": false,
+   "parameter review": false
+  },
+  {
+   "mutant": "QSS taxed on single brackets",
+   "Ashgrove-51 golden": true,
+   "Carters return": false,
+   "properties": true,
+   "unit tests": false,
+   "gap households 1": false,
+   "gap households 2": false,
+   "parameter review": false
+  },
+  {
+   "mutant": "MFJ standard deduction 31,000",
+   "Ashgrove-51 golden": true,
+   "Carters return": true,
+   "properties": true,
+   "unit tests": false,
+   "gap households 1": false,
+   "gap households 2": true,
+   "parameter review": true
+  },
+  {
+   "mutant": "0% capital gain ceiling typo (single 48,350 -> 43,850)",
+   "Ashgrove-51 golden": false,
+   "Carters return": false,
+   "properties": false,
+   "unit tests": false,
+   "gap households 1": false,
+   "gap households 2": true,
+   "parameter review": true
+  },
+  {
+   "mutant": "aged/blind amount 1,600 -> 1,500",
+   "Ashgrove-51 golden": false,
+   "Carters return": false,
+   "properties": false,
+   "unit tests": false,
+   "gap households 1": false,
+   "gap households 2": true,
+   "parameter review": true
+  },
+  {
+   "mutant": "dependent floor 1,350 -> 1,300",
+   "Ashgrove-51 golden": false,
+   "Carters return": false,
+   "properties": false,
+   "unit tests": true,
+   "gap households 1": false,
+   "gap households 2": true,
+   "parameter review": true
+  },
+  {
+   "mutant": "63(c)(6) zero standard deduction missing",
+   "Ashgrove-51 golden": false,
+   "Carters return": false,
+   "properties": false,
+   "unit tests": true,
+   "gap households 1": true,
+   "gap households 2": true,
+   "parameter review": false
+  }
+ ]
+}

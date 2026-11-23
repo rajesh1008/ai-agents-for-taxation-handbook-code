@@ -1,0 +1,1 @@
+{"text": "[\n  {\"type\": \"name\", \"value\": \"Bethan Llewellyn\"},\n  {\"type\": \"street address\", \"value\": \"3998 Orchard Drive\"},\n  {\"type\": \"SSN\", \"value\": \"605-16-8384\"}\n]", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 365, "output_tokens": 56, "latency_s": 0.9, "cached": false}

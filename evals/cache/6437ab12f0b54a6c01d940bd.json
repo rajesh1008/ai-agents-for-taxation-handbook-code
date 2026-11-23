@@ -1,0 +1,1 @@
+{"text": "{\"kind\": \"duplicate_book\", \"entry\": \"reverse K106\", \"why\": \"K106 duplicates K104 (same amount/date); reverse to match bank and close year\"}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 591, "output_tokens": 37, "latency_s": 1.03, "cached": false}

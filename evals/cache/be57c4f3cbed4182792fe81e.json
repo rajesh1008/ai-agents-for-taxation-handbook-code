@@ -1,0 +1,1 @@
+{"text": "{\"status\": \"EXEMPT\", \"reason\": \"100% orange juice is considered a food product and is exempt from Indiana sales tax when sold for home consumption.\"}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 242, "output_tokens": 34, "latency_s": 1.25, "cached": false}

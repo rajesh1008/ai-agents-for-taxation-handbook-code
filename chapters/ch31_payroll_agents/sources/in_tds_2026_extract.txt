@@ -1,0 +1,26 @@
+India TDS under the Income-tax Act, 2025 and Income-tax Rules, 2026. Retrieved 16 Nov 2026 IST via WebFetch.
+
+1. Income Tax Department, "Form No. 138 (Earlier Form No. 24Q) - Frequently Asked Questions", https://www.incometaxindia.gov.in/documents/d/guest/form-138-faqs. Verbatim:
+Form No. 138 is a quarterly statement filed by employers responsible for deduction of tax at source from salaries paid to employees under section 392 ...
+Due dates: Q1 Apr - Jun 31st July of the Financial Year; Q2 Jul - Sep 31st October; Q3 Oct - Dec 31st January; Q4 Jan - Mar 31st May of the Financial Year immediately following the Tax Year in which deduction is made.
+Form No. 138 once submitted, cannot be edited. However, in order to correct or update the details in an already submitted Form No. 138, the deductor is allowed to file a correction statement once the previously submitted statement has been processed by CPC-TDS.
+Within two years from the end of the tax year in which the statement was required to be delivered.
+The deductor would be able to avoid legal challenges associated with non compliance including late filing fee u/s 427 and penal proceedings u/s 461 and 465(2)(g).
+
+2. Income Tax Department, "Comprehensive Note on Form 26Q_140 - 08.03.2026", https://www.incometaxindia.gov.in/documents/d/guest/fn-140. Verbatim:
+Form No. 140 - Quarterly statement of deduction of tax under section 397(3)(b) of the Act in respect of payments made other than salary to resident deductee
+Annexure: Deductee wise break up of TDS: PAN, Name, Section Code, Amount paid or credited, Date of payment or credit, Tax Deducted, Tax Deposited, Date of Deduction, Rate, Reason for non/lower/higher Deduction ...
+Payment of deducted tax to the credit of the Central Government within the time limits prescribed under Rule 218 of Income-tax Rules, 2026.
+In case of statements processed with default, the deductors are require to file correction statements after making payment of default (if required).
+Form 131 is issued by the deductors to each of the deductees quarterly within 15 days from the due date of filing Form No. 140 (i.e., by 15th August, 15th November, 15th February and 15th June).
+
+3. Income-tax Rules, 2026, rule 218(2), via https://easyacts.in/acts/income-tax-rules-2026/rule-218. Verbatim:
+(a) on or before 30th April, where the income or amount is credited or paid, or debited or received in the month of March; and (b) in any other case, on or before seven days from the end of the month in which - (i) the deduction or collection is made ...
+
+4. Income-tax Act, 2025, section 397(2)(b)(i), via https://easyacts.in/acts/income-tax-act-2025/section-397. Verbatim:
+tax shall be deducted at the higher of the following rates:- (A) at the rate specified in the relevant provision of this Act; or (B) at the rate or rates in force; or (C) at the rate of 5% where tax is required to be deducted under section 393(1) [Table: Sl. No. 8(ii) or 8(v)]; or 20% in any other case;
+
+5. Income-tax Act, 2025, section 393(1) Table, via https://easyacts.in/acts/income-tax-act-2025/section-393. Verbatim rows:
+2(ii) Any income by way of rent. Specified person. Rate: (a) 2%, for the use of any machinery or plant or equipment; and (b) 10%, for the use of any land, or building ... Threshold limit [for (a) and (b)]: Rs. 50,000 for a month or part of a month.
+6(i) Any sum for carrying out any work (including supply of labour for carrying out any work) in pursuance of a contract between the contractor and a designated person. Rate: (a) 1%, if contractor is individual or Hindu undivided family; (b) 2%, if contractor is a person other than the person mentioned in (a). Threshold limit: (a) Rs. 30,000; for any such sum; and (b) Rs. 1,00,000 in case of aggregate of such sums.
+6(iii) Any sum by way of (a) fees for professional services; or (b) fees for technical services ... Specified person. Rate: (a) 2% of such sum in case of (i) fees for technical services (not being a professional services) ... (b) 10% of such sum in cases other than (a). Threshold limit: (i) for (a), (b), (d) and (e) of Col. B: Rs. 50,000.

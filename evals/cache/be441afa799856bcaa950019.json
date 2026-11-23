@@ -1,0 +1,1 @@
+{"text": "{\n  \"verdict\": \"contradicted\",\n  \"quote\": \"( vi ) Not, in evaluating a Federal tax matter, take into account the possibility that a tax return will not be audited or that a matter will not be raised on audit.\"\n}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 359, "output_tokens": 52, "latency_s": 0.64, "cached": false}

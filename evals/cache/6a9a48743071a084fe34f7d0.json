@@ -1,0 +1,1 @@
+{"text": "{\"kind\":\"duplicate_book\",\"entry\":[\"reverse K106\"],\"why\":\"Duplicate of K104; reverse to match bank\"}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 618, "output_tokens": 24, "latency_s": 0.65, "cached": false}

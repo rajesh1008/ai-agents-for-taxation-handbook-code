@@ -1,0 +1,1 @@
+{"text": "[\"Elena MacLeod\", \"Callum\", \"Elena MacLeod\", \"1150 Linden Place\", \"Ann Arbor\", \"MI 48104\", \"Callum\", \"12/24/1991\"]", "model": "qwen2.5:3b-instruct", "input_tokens": 142, "output_tokens": 54, "latency_s": 38.33, "cached": false}

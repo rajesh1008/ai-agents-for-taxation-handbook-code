@@ -1,0 +1,1 @@
+{"text": "Yes. The source text supports the claim.", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 300, "output_tokens": 9, "latency_s": 0.48, "cached": false}

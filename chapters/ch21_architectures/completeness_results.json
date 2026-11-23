@@ -1,0 +1,26 @@
+{
+ "A: full catalogue + rule": {
+  "valid": 17,
+  "valid_but_incomplete": [
+   2,
+   3,
+   4,
+   11,
+   14
+  ]
+ },
+ "B: permitted tools only": {
+  "valid": 20,
+  "valid_but_incomplete": [
+   2,
+   3,
+   4,
+   6,
+   9,
+   11,
+   13,
+   16,
+   17
+  ]
+ }
+}

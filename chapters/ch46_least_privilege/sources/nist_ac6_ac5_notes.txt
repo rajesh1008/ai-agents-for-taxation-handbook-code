@@ -1,0 +1,17 @@
+NIST SP 800-53 Rev. 5, AC-6 Least Privilege, control statement:
+"Employ the principle of least privilege, allowing only authorized
+accesses for users (or processes acting on behalf of users) that are
+necessary to accomplish assigned organizational tasks."
+AC-6(9): "Log the execution of privileged functions."
+Source: csf.tools reference copy of SP 800-53 r5, fetched 22 Nov 2026.
+
+R. Parasuraman and D. H. Manzey, "Complacency and Bias in Human Use of
+Automation: An Attentional Integration", Human Factors 52(3), June
+2010, 381-410, doi:10.1177/0018720810376055. Abstract: automation bias
+"results in making both omission and commission errors when decision
+aids are imperfect", occurs in naive and expert participants, "cannot
+be prevented by training or instructions", and can affect teams.
+
+J. H. Saltzer and M. D. Schroeder, "The Protection of Information in
+Computer Systems", Proc. IEEE 63(9), 1975: principle of least
+privilege; separation of privilege.

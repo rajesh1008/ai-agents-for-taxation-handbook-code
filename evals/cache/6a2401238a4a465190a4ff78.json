@@ -1,0 +1,1 @@
+{"text": "Hello [[NAME_1]], thank you for providing the details about your ex-spouse Oliver Ferreira, including his SSN, new address, your date of birth, and the batch number. A preparer will review this information and confirm everything with you shortly.", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 341, "output_tokens": 51, "latency_s": 0.84, "cached": false}

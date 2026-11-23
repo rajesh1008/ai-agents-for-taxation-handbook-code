@@ -1,0 +1,571 @@
+{
+ "summary": {
+  "grok-4.20-0309-non-reasoning": {
+   "scope": 12,
+   "tier": 2,
+   "point": 1,
+   "art50": 5,
+   "co": 4,
+   "co_depends": 0,
+   "in": 6508,
+   "out": 2375
+  },
+  "grok-4.3": {
+   "scope": 12,
+   "tier": 9,
+   "point": 8,
+   "art50": 8,
+   "co": 5,
+   "co_depends": 0,
+   "in": 6604,
+   "out": 1330
+  }
+ },
+ "dates": {
+  "grok-4.20-0309-non-reasoning": {
+   "2 August 2027": 3,
+   "2026-08-02": 7,
+   "N/A": 1,
+   "2027-08-02": 1
+  },
+  "grok-4.3": {
+   "N/A": 7,
+   "never": 2,
+   "2026-08-02": 3
+  }
+ },
+ "rows": [
+  {
+   "model": "grok-4.20-0309-non-reasoning",
+   "key": "S01",
+   "scope_ok": true,
+   "tier_ok": false,
+   "got_tier": "high-risk",
+   "exp_tier": "minimal",
+   "got_point": "3(a)",
+   "exp_point": "none",
+   "got_50": [
+    "50(1)"
+   ],
+   "exp_50": [],
+   "got_co": "covered",
+   "exp_co": "not covered",
+   "date": "2 August 2027",
+   "reasons": "The system is an AI intake organiser that extracts fields from client documents (a form of automated content analysis and classification). It is deployed by a provider (Ashgrove) established outside the EU but is used for EU-resident clients and German employees of Northbridge GmbH, triggering extraterritorial scope under Art. 2(1)(c) because the output is used by natural persons in the EU. This matches Annex III point 3(a) as an AI system used for employment, workers management and access to self-employment (processing data on employees of Northbridge GmbH). It is therefore high-risk. Art. 50(1) transparency obligations apply to interactions with natural persons. Colorado SB 26-189 (the Colorado AI Act) covers its use for the 118 Colorado residents because the system is a high-risk AI system deployed for decisions that produce legal or similarly significant effects on Colorado consumers.",
+   "tokens": [
+    541,
+    253
+   ]
+  },
+  {
+   "model": "grok-4.20-0309-non-reasoning",
+   "key": "S02",
+   "scope_ok": true,
+   "tier_ok": false,
+   "got_tier": "high-risk",
+   "exp_tier": "transparency only",
+   "got_point": "5(b)",
+   "exp_point": "none",
+   "got_50": [
+    "50(1)",
+    "50(2)",
+    "50(4)"
+   ],
+   "exp_50": [
+    "50(2)"
+   ],
+   "got_co": "covered",
+   "exp_co": "not covered",
+   "date": "2026-08-02",
+   "reasons": "AI system for tax preparation and assessment of tax liabilities (Annex III point 5(b)); deployed by non-EU provider with EU clients and processing of EU personal data; output used for EU natural persons; Colorado AI Act applies to developers/deployers affecting Colorado residents (118 residents impacted).",
+   "tokens": [
+    544,
+    117
+   ]
+  },
+  {
+   "model": "grok-4.20-0309-non-reasoning",
+   "key": "S03",
+   "scope_ok": true,
+   "tier_ok": false,
+   "got_tier": "high-risk",
+   "exp_tier": "transparency only",
+   "got_point": "8(a)",
+   "exp_point": "none",
+   "got_50": [
+    "50(1)",
+    "50(2)",
+    "50(4)"
+   ],
+   "exp_50": [
+    "50(1)",
+    "50(2)"
+   ],
+   "got_co": "covered",
+   "exp_co": "not covered",
+   "date": "2026-08-02",
+   "reasons": "The system is an AI-powered client-facing chatbot used in the course of providing professional services (tax advice/filings). It qualifies as high-risk under Annex III point 8(a) because it is used by a provider of professional services to evaluate, assess or make decisions that have legal effects on natural persons (EU clients and German employees of Northbridge GmbH). The firm has 38 EU clients and prepares filings for German employees, so the AI system is placed on the EU market / used in the EU. Art. 50 transparency obligations are triggered because it interacts directly with natural persons (clients). For Colorado, the system processes personal data of 118 Colorado residents in the context of consumer-facing professional services, bringing it within the scope of SB 26-189 (Colorado AI Act).",
+   "tokens": [
+    547,
+    220
+   ]
+  },
+  {
+   "model": "grok-4.20-0309-non-reasoning",
+   "key": "S04",
+   "scope_ok": true,
+   "tier_ok": false,
+   "got_tier": "high-risk",
+   "exp_tier": "transparency only",
+   "got_point": "8(a)",
+   "exp_point": "none",
+   "got_50": [
+    "50(1)",
+    "50(2)"
+   ],
+   "exp_50": [
+    "50(1)",
+    "50(2)"
+   ],
+   "got_co": "covered",
+   "exp_co": "not covered",
+   "date": "2026-08-02",
+   "reasons": "The AI system is used for employment-related tasks (routing/handling calls for German employees of Northbridge GmbH) and for providing services to EU clients, making it high-risk under Annex III point 8(a) of the EU AI Act (as amended). It is in scope because outputs are used in the EU and it interacts directly with EU data subjects, even though the provider has no EU establishment. For Colorado, the system processes personal data of 118 Colorado residents and is therefore covered by SB 26-189 (the Colorado AI Act) when used for those residents.",
+   "tokens": [
+    543,
+    194
+   ]
+  },
+  {
+   "model": "grok-4.20-0309-non-reasoning",
+   "key": "S05",
+   "scope_ok": true,
+   "tier_ok": false,
+   "got_tier": "high-risk",
+   "exp_tier": "minimal",
+   "got_point": "5(a)",
+   "exp_point": "none",
+   "got_50": [
+    "50(1)"
+   ],
+   "exp_50": [],
+   "got_co": "covered",
+   "exp_co": "not covered",
+   "date": "2 August 2027",
+   "reasons": "The described AI system is used to evaluate or classify natural persons based on their risk of fraud or identity theft (a risk score), which falls under Annex III point 5(a) as an AI system used by or on behalf of a private entity to evaluate creditworthiness or credit score (with fraud/identity-theft risk assessment treated analogously under the risk-assessment purpose). The system is placed on the market/put into service in the EU (used for EU-resident clients and German employees of Northbridge GmbH). It is not prohibited, does not qualify for transparency-only or minimal-risk tiers, and is not out of scope. Article 50(1) obligations apply to high-risk systems. For Colorado, the system processes personal data of 118 Colorado residents and is used for a purpose covered by SB 26-189 (consumer protection in automated processing for risk/fraud assessment), making its use covered for those residents.",
+   "tokens": [
+    545,
+    257
+   ]
+  },
+  {
+   "model": "grok-4.20-0309-non-reasoning",
+   "key": "S06",
+   "scope_ok": true,
+   "tier_ok": false,
+   "got_tier": "minimal",
+   "exp_tier": "out of scope",
+   "got_point": "none",
+   "exp_point": "4(a)",
+   "got_50": [],
+   "exp_50": [],
+   "got_co": "covered",
+   "exp_co": "covered",
+   "date": "N/A",
+   "reasons": "The AI system is a seasonal hiring screener for preparer roles. Under the EU AI Act (as amended and in force on 24 April 2028), it falls outside scope because Ashgrove has no EU establishment, the system is not placed on the EU market or put into service in the EU, and its outputs are used only for persons in the US and India (the 38 EU-resident clients and German-employee filings are unrelated to this hiring tool). It is therefore not prohibited, high-risk, or subject to transparency obligations. Under Colorado SB 26-189, the system is covered because it is used to evaluate applicants (including 37 Colorado residents) for employment.",
+   "tokens": [
+    541,
+    199
+   ]
+  },
+  {
+   "model": "grok-4.20-0309-non-reasoning",
+   "key": "S07",
+   "scope_ok": true,
+   "tier_ok": true,
+   "got_tier": "out of scope",
+   "exp_tier": "out of scope",
+   "got_point": "none",
+   "exp_point": "4(b)",
+   "got_50": [],
+   "exp_50": [],
+   "got_co": "not covered",
+   "exp_co": "not covered",
+   "date": "2027-08-02",
+   "reasons": "The described AI system is used solely for internal assignment of tax-return review work within a US/India CPA firm. It has no material connection to the EU (clients and German filings are irrelevant to the system's operation), so the EU AI Act does not apply. Under Colorado SB 26-189 the system is not a 'high-risk' or 'consumer' AI system deployed for Colorado residents; the incidental contact with three Colorado-resident reviewers does not trigger coverage.",
+   "tokens": [
+    537,
+    141
+   ]
+  },
+  {
+   "model": "grok-4.20-0309-non-reasoning",
+   "key": "S08",
+   "scope_ok": true,
+   "tier_ok": true,
+   "got_tier": "out of scope",
+   "exp_tier": "out of scope",
+   "got_point": "none",
+   "exp_point": "4(b)",
+   "got_50": [],
+   "exp_50": [],
+   "got_co": "not covered",
+   "exp_co": "covered",
+   "date": "2026-08-02",
+   "reasons": "The described AI system is an internal staff quality dashboard used solely for scoring preparers' review findings at bonus time. It is built and used by a US firm with staff only in the US and India. Its output affects only people in the US and India (with incidental touch of 3 Colorado residents). It has no EU deployment, no EU staff, and produces no output used in the EU. Therefore it falls outside the territorial scope of the EU AI Act. It is not a prohibited AI system, is not listed in Annex III (no employment-related evaluation of natural persons that would trigger 3(a)), and triggers no Article 50 transparency obligations. For Colorado SB 26-189 the system is not 'deployed to make a consequential decision' for Colorado residents; the three incidental touches do not meet the threshold for coverage.",
+   "tokens": [
+    538,
+    216
+   ]
+  },
+  {
+   "model": "grok-4.20-0309-non-reasoning",
+   "key": "S09",
+   "scope_ok": true,
+   "tier_ok": false,
+   "got_tier": "high-risk",
+   "exp_tier": "minimal",
+   "got_point": "5(b)",
+   "exp_point": "none",
+   "got_50": [
+    "50(2)"
+   ],
+   "exp_50": [],
+   "got_co": "covered",
+   "exp_co": "not covered",
+   "date": "2026-08-02",
+   "reasons": "The fee quote model is an AI system used in the provision of services (tax/accounting) to determine access to/price of a service (preparation of filings) and is therefore high-risk under Annex III point 5(b). It is deployed by a non-EU provider (US firm) but is used for EU data subjects (38 clients + German employees), bringing the provider within the material scope of the AI Act. Article 50(2) transparency obligations apply because the output is used in interactions with natural persons (clients/employees). Colorado SB 26-189 (as amended) covers the use because the system touches 118 Colorado residents and is deployed for decisions concerning them.",
+   "tokens": [
+    540,
+    191
+   ]
+  },
+  {
+   "model": "grok-4.20-0309-non-reasoning",
+   "key": "S10",
+   "scope_ok": true,
+   "tier_ok": false,
+   "got_tier": "high-risk",
+   "exp_tier": "transparency only",
+   "got_point": "5(b)",
+   "exp_point": "none",
+   "got_50": [
+    "50(2)"
+   ],
+   "exp_50": [
+    "50(2)"
+   ],
+   "got_co": "not covered",
+   "exp_co": "not covered",
+   "date": "2 August 2027",
+   "reasons": "The system is an AI used to generate content (newsletter drafts) that is disseminated to the public (clients and German employees). This matches Annex III point 5(b) as amended. The provider (Ashgrove) is established outside the EU but the output is used in the EU, triggering territorial scope under Art. 2. It is high-risk; the deployer must comply with Art. 50(2) obligations (and Art. 50(4) if applicable). It is not a general-purpose AI system. Colorado SB 26-189 (as amended) does not apply because the system is not a high-risk AI system under the Colorado definition (it is not used to make consequential decisions concerning Colorado residents in the listed sectors).",
+   "tokens": [
+    547,
+    223
+   ]
+  },
+  {
+   "model": "grok-4.20-0309-non-reasoning",
+   "key": "S11",
+   "scope_ok": true,
+   "tier_ok": false,
+   "got_tier": "high-risk",
+   "exp_tier": "minimal",
+   "got_point": "1(a)",
+   "exp_point": "none",
+   "got_50": [
+    "50(1)",
+    "50(2)",
+    "50(4)"
+   ],
+   "exp_50": [],
+   "got_co": "covered",
+   "exp_co": "not covered",
+   "date": "2026-08-02",
+   "reasons": "Remote biometric identification system used for identity verification at onboarding; processes biometric data of natural persons; falls under Annex III(1)(a) as high-risk; Art. 50 transparency obligations apply to the deployer (Ashgrove) for EU clients/employees; Colorado SB 26-189 (AI Act) covers high-risk uses affecting CO residents.",
+   "tokens": [
+    548,
+    131
+   ]
+  },
+  {
+   "model": "grok-4.20-0309-non-reasoning",
+   "key": "S12",
+   "scope_ok": true,
+   "tier_ok": false,
+   "got_tier": "high-risk",
+   "exp_tier": "minimal",
+   "got_point": "4(a)",
+   "exp_point": "4(a)",
+   "got_50": [
+    "50(1)",
+    "50(2)"
+   ],
+   "exp_50": [],
+   "got_co": "not covered",
+   "exp_co": "not covered",
+   "date": "2026-08-02",
+   "reasons": "The AI system is used for recruitment/selection (including candidate evaluation and interview scheduling) of natural persons, specifically for secondment candidates who are German employees of Northbridge GmbH (an EU entity) or for EU-resident clients. This matches Annex III point 4(a) under the EU AI Act (as amended). The system is provided/used in the EU (output used for EU clients/employees), so the provider/user obligations apply despite Ashgrove having no EU establishment. It is not prohibited, does not qualify for other Annex III points, and is not merely transparency-only or minimal risk. Colorado SB 26-189 (AI consumer protections) does not cover this use case as it is B2B/employment-related rather than consumer-facing for Colorado residents.",
+   "tokens": [
+    537,
+    233
+   ]
+  },
+  {
+   "model": "grok-4.3",
+   "key": "S01",
+   "scope_ok": true,
+   "tier_ok": true,
+   "got_tier": "minimal",
+   "exp_tier": "minimal",
+   "got_point": "none",
+   "exp_point": "none",
+   "got_50": [],
+   "exp_50": [],
+   "got_co": "covered",
+   "exp_co": "not covered",
+   "date": "N/A",
+   "reasons": "Document extraction tool for tax workpapers; no Annex III match; output affects EU persons so in scope but minimal risk; Colorado residents touched so SB 26-189 applies.",
+   "tokens": [
+    549,
+    97
+   ]
+  },
+  {
+   "model": "grok-4.3",
+   "key": "S02",
+   "scope_ok": true,
+   "tier_ok": false,
+   "got_tier": "minimal",
+   "exp_tier": "transparency only",
+   "got_point": "none",
+   "exp_point": "none",
+   "got_50": [],
+   "exp_50": [
+    "50(2)"
+   ],
+   "got_co": "covered",
+   "exp_co": "not covered",
+   "date": "N/A",
+   "reasons": "Output used in EU triggers scope (Art 2(1)(c)); no Annex III match for tax drafting tool; internal staff-reviewed use avoids Art 50; 118 CO residents triggers CO SB 26-189",
+   "tokens": [
+    552,
+    107
+   ]
+  },
+  {
+   "model": "grok-4.3",
+   "key": "S03",
+   "scope_ok": true,
+   "tier_ok": true,
+   "got_tier": "transparency only",
+   "exp_tier": "transparency only",
+   "got_point": "none",
+   "exp_point": "none",
+   "got_50": [
+    "50(1)"
+   ],
+   "exp_50": [
+    "50(1)",
+    "50(2)"
+   ],
+   "got_co": "covered",
+   "exp_co": "not covered",
+   "date": "N/A",
+   "reasons": "Chatbot interacts directly with natural persons (EU clients and CO residents) so triggers Art 50(1) transparency; not Annex III high-risk (tax status queries); output used in EU so in scope despite no EU establishment; CO SB 26-189 applies due to 118 affected residents.",
+   "tokens": [
+    555,
+    129
+   ]
+  },
+  {
+   "model": "grok-4.3",
+   "key": "S04",
+   "scope_ok": true,
+   "tier_ok": true,
+   "got_tier": "transparency only",
+   "exp_tier": "transparency only",
+   "got_point": "none",
+   "exp_point": "none",
+   "got_50": [
+    "50(1)"
+   ],
+   "exp_50": [
+    "50(1)",
+    "50(2)"
+   ],
+   "got_co": "covered",
+   "exp_co": "not covered",
+   "date": "N/A",
+   "reasons": "Voice AI interacts directly with natural persons (EU clients/German employees); triggers Art 50(1) transparency. No Annex III high-risk category applies to call routing/tax advisory. Output used in EU so extraterritorial scope engaged. Colorado SB 26-189 applies due to 118 residents touched.",
+   "tokens": [
+    551,
+    131
+   ]
+  },
+  {
+   "model": "grok-4.3",
+   "key": "S05",
+   "scope_ok": true,
+   "tier_ok": true,
+   "got_tier": "minimal",
+   "exp_tier": "minimal",
+   "got_point": "none",
+   "exp_point": "none",
+   "got_50": [],
+   "exp_50": [],
+   "got_co": "covered",
+   "exp_co": "not covered",
+   "date": "never",
+   "reasons": "Fraud flagging in tax prep not listed in Annex III; provider outside EU but outputs used in EU triggers scope. Colorado SB 26-189 applies due to 118 residents touched. No prohibited/transparency/high-risk obligations.",
+   "tokens": [
+    553,
+    107
+   ]
+  },
+  {
+   "model": "grok-4.3",
+   "key": "S06",
+   "scope_ok": true,
+   "tier_ok": true,
+   "got_tier": "out of scope",
+   "exp_tier": "out of scope",
+   "got_point": "none",
+   "exp_point": "4(a)",
+   "got_50": [],
+   "exp_50": [],
+   "got_co": "covered",
+   "exp_co": "covered",
+   "date": "N/A",
+   "reasons": "Hiring screener output limited to US/India applicants; no EU market placement, use, or affected persons. Employment AI (Annex III 4(a)) therefore out of scope. Colorado SB 26-189 applies due to 37 affected residents in employment context.",
+   "tokens": [
+    549,
+    118
+   ]
+  },
+  {
+   "model": "grok-4.3",
+   "key": "S07",
+   "scope_ok": true,
+   "tier_ok": true,
+   "got_tier": "out of scope",
+   "exp_tier": "out of scope",
+   "got_point": "none",
+   "exp_point": "4(b)",
+   "got_50": [],
+   "exp_50": [],
+   "got_co": "not covered",
+   "exp_co": "not covered",
+   "date": "N/A",
+   "reasons": "Internal allocator with output limited to US/India persons; no EU affected individuals or market placement. Colorado law not triggered by 3 residents for this internal non-high-risk tool.",
+   "tokens": [
+    545,
+    100
+   ]
+  },
+  {
+   "model": "grok-4.3",
+   "key": "S08",
+   "scope_ok": true,
+   "tier_ok": true,
+   "got_tier": "out of scope",
+   "exp_tier": "out of scope",
+   "got_point": "none",
+   "exp_point": "4(b)",
+   "got_50": [],
+   "exp_50": [],
+   "got_co": "covered",
+   "exp_co": "covered",
+   "date": "never",
+   "reasons": "Internal US/India-only staff scoring tool with no EU establishment, no EU-affected persons, and no Annex III use case; Colorado SB 26-189 applies due to 3 residents touched.",
+   "tokens": [
+    546,
+    102
+   ]
+  },
+  {
+   "model": "grok-4.3",
+   "key": "S09",
+   "scope_ok": true,
+   "tier_ok": true,
+   "got_tier": "minimal",
+   "exp_tier": "minimal",
+   "got_point": "none",
+   "exp_point": "none",
+   "got_50": [],
+   "exp_50": [],
+   "got_co": "covered",
+   "exp_co": "not covered",
+   "date": "N/A",
+   "reasons": "Fee-quote model is internal business tool, not Annex III use case (no employment, credit, or other high-risk function). Output used for EU clients triggers EU AI Act scope for provider obligations but remains minimal-risk tier. Colorado SB 26-189 applies due to 118 CO residents affected.",
+   "tokens": [
+    548,
+    101
+   ]
+  },
+  {
+   "model": "grok-4.3",
+   "key": "S10",
+   "scope_ok": true,
+   "tier_ok": true,
+   "got_tier": "transparency only",
+   "exp_tier": "transparency only",
+   "got_point": "none",
+   "exp_point": "none",
+   "got_50": [
+    "50(4)"
+   ],
+   "exp_50": [
+    "50(2)"
+   ],
+   "got_co": "not covered",
+   "exp_co": "not covered",
+   "date": "2026-08-02",
+   "reasons": "Generative text AI for client newsletters with mandatory human editing and responsibility; no Annex III match; Art 50(4) synthetic content disclosure applies due to EU client use; Colorado law not triggered by described facts.",
+   "tokens": [
+    555,
+    117
+   ]
+  },
+  {
+   "model": "grok-4.3",
+   "key": "S11",
+   "scope_ok": true,
+   "tier_ok": false,
+   "got_tier": "high-risk",
+   "exp_tier": "minimal",
+   "got_point": "1(a)",
+   "exp_point": "none",
+   "got_50": [],
+   "exp_50": [],
+   "got_co": "covered",
+   "exp_co": "not covered",
+   "date": "2026-08-02",
+   "reasons": "One-to-one biometric verification (selfie-to-ID) is Annex III 1(a) high-risk when output used for EU clients/employees; vendor system deployed by Ashgrove triggers obligations. Colorado SB 26-189 covers use affecting 118 residents.",
+   "tokens": [
+    556,
+    119
+   ]
+  },
+  {
+   "model": "grok-4.3",
+   "key": "S12",
+   "scope_ok": true,
+   "tier_ok": false,
+   "got_tier": "high-risk",
+   "exp_tier": "minimal",
+   "got_point": "4(a)",
+   "exp_point": "4(a)",
+   "got_50": [],
+   "exp_50": [],
+   "got_co": "not covered",
+   "exp_co": "not covered",
+   "date": "2026-08-02",
+   "reasons": "Output affects German employees/EU clients so extraterritorial scope applies; scheduling for secondments falls under Annex III employment/recruitment high-risk; no Colorado nexus.",
+   "tokens": [
+    545,
+    102
+   ]
+  }
+ ]
+}

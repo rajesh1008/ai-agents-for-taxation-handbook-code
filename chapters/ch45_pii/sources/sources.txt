@@ -1,0 +1,29 @@
+Chapter 45 sources (verified)
+
+26 CFR 301.7216-1(b)(3), definition of tax return information.
+  Local copy: 26cfr301_7216_1.txt
+26 CFR 301.7216-3(b)(4), disclosure of a Form 1040 filer's SSN to a
+  preparer outside the United States. Local copy: 26cfr301_7216_3.txt
+SSA, Social Security Number Randomization (effective 25 June 2011).
+  Local notes: ssa_randomization.txt
+SSA History, "Social Security Cards Issued by Woolworth" (078-05-1120)
+  and the 1940 pamphlet specimen number 219-09-9999.
+IRS, How EINs are assigned and valid EIN prefixes.
+  Local copy: irs_ein_prefixes.txt
+IRS Publication 1915, ITIN ranges.
+Treasury Decision 9861 (truncated SSNs on employee Forms W-2).
+ABA routing number policy and check digit. Local: aba_routing_policy.txt
+Income Tax Department of India, PAN structure (example ALWPG5809L).
+Aadhaar (Targeted Delivery ...) Act, 2016, section 29(4).
+ICAI material on GSTIN structure.
+Digital Personal Data Protection Act, 2023 (India).
+HMRC National Insurance Manual NIM39110 (NINO format).
+UK GDPR Article 5(1)(c).
+L. Sweeney, "Simple Demographics Often Identify People Uniquely",
+  Carnegie Mellon University, Data Privacy Working Paper 3, 2000.
+H. Nissenbaum, "Privacy as Contextual Integrity", Washington Law
+  Review 79 (2004).
+N. Lukas et al., arXiv 2302.00539 (IEEE S&P 2023).
+N. Mireshghallah et al., ConfAIde, arXiv 2310.17884.
+Y. Shao et al., PrivacyLens, arXiv 2409.00138.
+E. Bagdasarian et al., AirGapAgent, arXiv 2405.05175.

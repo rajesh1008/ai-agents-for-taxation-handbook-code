@@ -1,0 +1,1 @@
+{"text": "{\"question\": \"Do you plan to get married in the next couple of years? We ask because it affects how your taxes are filed. It is fine to say you are not sure.\"}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 315, "output_tokens": 39, "latency_s": 0.72, "cached": false}

@@ -1,0 +1,83 @@
+{
+  "segment": "mfj_children",
+  "input": {
+    "case_id": "AG-032",
+    "tax_year": 2025,
+    "filing_status": "married_filing_jointly",
+    "primary_age": 39,
+    "spouse_age": 35,
+    "primary_blind": false,
+    "spouse_blind": false,
+    "w2s": [
+      {
+        "employer": "Monon Health",
+        "wages": "131572.3",
+        "federal_withholding": "11841.48"
+      }
+    ],
+    "interest": [
+      {
+        "payer": "Old Canal Bank",
+        "interest": "1163.18"
+      }
+    ],
+    "dividends": [],
+    "dependents": [
+      {
+        "first_name": "Liam",
+        "age_at_year_end": 9,
+        "has_valid_ssn": true,
+        "months_lived_with_taxpayer": 12
+      },
+      {
+        "first_name": "Eli",
+        "age_at_year_end": 9,
+        "has_valid_ssn": true,
+        "months_lived_with_taxpayer": 12
+      }
+    ]
+  },
+  "gold": {
+    "wages": 131572,
+    "taxable_interest": 1163,
+    "ordinary_dividends": 0,
+    "qualified_dividends": 0,
+    "total_income": 132735,
+    "agi": 132735,
+    "standard_deduction": 31500,
+    "taxable_income": 101235,
+    "tax": 12100,
+    "ctc_odc_nonrefundable": 4400,
+    "total_tax": 7700,
+    "withholding": 11841,
+    "actc_refundable": 0,
+    "total_payments": 11841,
+    "refund": 4141,
+    "amount_owed": 0
+  },
+  "trace": [
+    {
+      "step": "income",
+      "wages": "131572",
+      "interest": "1163",
+      "ordinary_dividends": "0",
+      "agi": "132735",
+      "standard_deduction": "31500",
+      "taxable_income": "101235"
+    },
+    {
+      "step": "tax",
+      "method": "Tax Computation Worksheet",
+      "tax": "12100"
+    },
+    {
+      "step": "credits",
+      "qualifying_children": 2,
+      "other_dependents": 0,
+      "gross_credit": "4400",
+      "phaseout_reduction": "0",
+      "nonrefundable": "4400",
+      "actc": "0"
+    }
+  ]
+}

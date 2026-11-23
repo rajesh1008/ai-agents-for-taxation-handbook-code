@@ -1,0 +1,1 @@
+{"text": "[\n  {\"type\": \"name\", \"value\": \"Marcus Okonkwo\"},\n  {\"type\": \"Aadhaar\", \"value\": \"704 218 520 193\"},\n  {\"type\": \"PAN\", \"value\": \"XJV PO9 876 P\"},\n  {\"type\": \"phone number\", \"value\": \"(596) 555-0103\"}\n]", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 357, "output_tokens": 78, "latency_s": 0.64, "cached": false}

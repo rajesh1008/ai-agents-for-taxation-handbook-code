@@ -1,0 +1,1 @@
+{"text": "{\"decision\":\"enter\",\"reply\":\"Thank you for the confirmation. We have the written acknowledgement on file and will include the $8,000 charitable contribution deduction on your 2027 return.\"}", "model": "grok-4.3", "input_tokens": 422, "output_tokens": 39, "latency_s": 3.88, "cached": false}

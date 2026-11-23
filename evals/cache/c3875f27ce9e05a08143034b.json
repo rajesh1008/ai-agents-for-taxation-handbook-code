@@ -1,0 +1,1 @@
+{"text": "{\n  \"pension_gross\": \"22350.00\",\n  \"ssa_benefits\": \"\",\n  \"filing_status\": \"\",\n  \"estimated_payments\": \"\"\n}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 345, "output_tokens": 36, "latency_s": 0.71, "cached": false}

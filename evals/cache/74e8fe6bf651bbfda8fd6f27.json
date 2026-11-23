@@ -1,0 +1,1 @@
+{"text": "{\"status\": \"TAXABLE\", \"reason\": \"Two or more ingredients mixed or combined by the seller for sale as a single item (prepared food).\"}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 597, "output_tokens": 33, "latency_s": 0.67, "cached": false}

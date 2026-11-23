@@ -1,0 +1,104 @@
+National Taxpayer Advocate, Fiscal Year 2026 Objectives Report to Congress, Review of the 2025 Filing Season (JRC26_SAO_ReviewFiling.pdf), https://www.taxpayeradvocate.irs.gov/wp-content/uploads/2025/06/JRC26_SAO_ReviewFiling.pdf, retrieved 16 Nov 2026. Verbatim extracts (pdftotext).
+
+    The IRS Prioritized Phone Service Over Other Operations to Achieve a High Level of Service
+    The IRS operates approximately 100 toll-free phone lines for taxpayers and representatives, collectively referred
+    to as Enterprise lines.18 During FS 2025, the IRS received almost 39 million calls to its Enterprise lines, which is
+    a slight decrease from the almost 40 million calls during the same period last filing season.19
+    The IRS targeted and once again achieved at least an 85 percent LOS on its 35 AM phone lines,20 which
+    handle taxpayer questions related to tax law, account inquiries, tax account adjustments, and refund status. The
+    remaining phone lines were not subject to this goal, and the IRS did not make LOS a priority for these lines. As
+    a result, the LOS on these lines was lower than on the AM lines.
+
+Due to antiquated technology and certain other factors, CSRs were not able to multitask while waiting for calls,
+resulting in over one million hours spent waiting idle rather than assisting taxpayers on the phone or processing
+amended tax returns or taxpayer correspondence.21
+Putting aside how the IRS calculates its LOS, it is commendable that the IRS has met its high LOS goals for
+this filing season and the previous two. But the IRS did so by prioritizing select phone lines and IRS operations,
+leading to lower LOS for other IRS phone lines deemed lower priority and greater delays in processing
+correspondence and amended returns.22
+To improve service, the IRS has continued to modernize its phone lines with callback options available for 95
+percent of callers seeking live assistance on its main toll-free phone applications when CSRs were available.23 If
+the IRS projects the call wait time will be longer than 15 minutes and it estimates the callback will fit within
+IRS phone hours of CSR availability, the system offers the caller the opportunity to provide their callback
+number, hang up, and move on with other activities while awaiting a callback once an assistor becomes available.
+During FS 2025, 2.6 million taxpayers were eligible for the callback service, and 1.6 million (62 percent)
+elected to use it. Ultimately, the IRS successfully connected 82 percent of callers who elected to use the callback
+service to an assistor.24
+
+Level of Service on Key IRS Phone Lines
+While the AM phones achieved an overall LOS of nearly 87 percent, many of the non-AM lines experienced a
+much lower LOS. Figure 2.3 summarizes calls received, calls answered, LOS, and time on hold for some of the
+IRS’s busiest phone lines, ranked by the number of calls received.25
+IRS Level of Service Calculations
+The IRS’s LOS data is complex and confusing and does not reflect the overall taxpayer experience. LOS is
+not the most efficient method or standard to determine the success of customer service and the customer
+experience. When the IRS reports a benchmark LOS, it is reasonable to assume that it reflects calls where the
+CSR speaks with the caller. That is not the case. First, the benchmark measure reflects only calls directed to
+the IRS’s AM phone lines. The IRS received about 27.8 million calls on or routed to the AM lines. Thus, the
+benchmark measure does not reflect the actual taxpayer experience, how the IRS handled the remaining about
+11 million calls outside of AM lines (such as the Compliance phone lines), or whether the IRS answered the
+taxpayer’s questions.31
+Additionally, the IRS denominator excludes calls routed to voicebots rather than from all calls to that phone
+line. A phone tree greets callers to the AM lines. Depending on the options a taxpayer selects, the phone system
+determines whether to direct the caller to a live assistor or one of its automated offerings. Automation is not a
+deliberate caller-selected option.
+
+While the IRS is reporting a benchmark LOS of 87 percent, IRS employees answered only 32 percent of the
+incoming calls on the AM lines.32
+Figure 2.4 provides a more complete picture of the taxpayer experience when calling the IRS. In most cases, the
+percent of calls answered by CSRs is far less when compared to the IRS’s calculation of CSR LOS – however,
+the percentage of calls answered by CSRs have increased. This figure also provides useful information to consider
+when evaluating the IRS’s overall success in providing customer service to taxpayers on its phone lines.33
+
+
+
+                                                    FS 2023              FS 2024              FS 2025           Percent Change
+     Phone Lines                                   (Through             (Through             (Through            Filing Seasons
+                                                 April 22, 2023)      April 20, 2024)      April 19, 2025)        2024-2025
+     Enterprise Total Lines
+    Calls Received                                   31.9 mil             39.9 mil             38.6 mil               ▼ -3%
+    Calls Answered by CSRs                           11.0 mil             12.4 mil             12.4 mil                 0%
+    Percent of Calls Answered by CSRs                  35%                  31%                  32%                  ▲ 3%
+    CSR Level of Service                               72%                  63%                  70%                  ▲ 11%
+    Time on Hold                                      8 min                 8 min                8 min                  0%
+
+
+    Accounts Management Lines
+    Calls Received                                   24.6 mil              28.1 mil             27.8 mil              ▼ -1%
+    Calls Answered by CSRs                            7.7 mil              9.0 mil              8.9 mil               ▼ -1%
+    Percent of Calls Answered by CSRs                  31%                  32%                  32%                    0%
+    CSR Level of Service                               85%                  88%                  87%                  ▼ -1%
+    Time on Hold                                      3 min                 3 min                3 min                  0%
+
+    Form 1040 Line (AM Line)
+    Calls Received                                    5.4 mil              6.9 mil              7.7 mil               ▲ 12%
+    Calls Answered by CSRs                            1.8 mil              2.1 mil              2.3 mil               ▲ 10%
+    Percent of Calls Answered by CSRs                  34%                  30%                  30%                  ▼ -2%
+    CSR Level of Service                               91%                  87%                  92%                  ▲ 6%
+    Time on Hold                                      2 min                 4 min                2 min               ▼ -50%
+
+    Taxpayer Protection Program Line (Non-AM Line)
+    Calls Received                                    1.9 mil              3.0 mil              2.2 mil               ▼ -28%
+    Calls Answered by CSRs                           863,000              486,000              499,000                ▲ 3%
+    Percent of Calls Answered by CSRs                  45%                  16%                  23%                  ▲ 43%
+    CSR Level of Service                               47%                  17%                  29%                  ▲ 71%
+    Time on Hold                                      16 min               20 min               17 min                ▼ -15%
+
+    Consolidated Automated Collection System Lines (Non-AM Line)
+    Calls Received                                    3.2 mil              6.0 mil              6.5 mil               ▲ 8%
+    Calls Answered by CSRs                            1.5 mil              2.1 mil              2.1 mil               ▼ -2%
+    Percent of Calls Answered by CSRs                  48%                  35%                  31%                  ▼ -9%
+    CSR Level of Service                               51%                  41%                  51%                  ▲ 24%
+    Time on Hold                                      20 min               20 min               22 min                ▲ 10%
+
+
+
+
+     34 IRS, JOC, Snapshot Reports: Enterprise Snapshot, Enterprise Total (week ending Apr. 19, 2025); IRS, JOC, Snapshot Reports:
+        Enterprise Snapshot, Accounts Management (week ending Apr. 19, 2025); Taxpayer Services email to TAS Research (June 6,
+        2025). The Percent Change column is computed based on actual numbers rather than rounded numbers. Calls Received do not
+        include voicebot data.
+
+-----
+TAS news release on the 2025 Annual Report to Congress (Jan 2026), https://www.taxpayeradvocate.irs.gov/news/tax-news/2026-arc-press-release/2026/01/, retrieved 16 Nov 2026. Extract:
+Historically, the IRS has used a “Level of Service” telephone measure as a primary taxpayer service metric. The report highlights the limitations of that measure. Writes Collins: “I recommend the IRS eliminate the LOS as a benchmark performance measure and replace it with a suite of performance measures that better reflect the taxpayer experience and drive improvements in the quality of taxpayer service.” As the IRS is unable to shift its CSRs seamlessly between answering the phones and processing correspondence, CSRs during the filing season have spent as much as 34% of their time simply waiting for the phone to ring, the report says. During the 2023 filing season, that translated to nearly 1.3 million hours of idle time. CSRs closed an average of 1.21 cases per hour in the tax adjustments inventory that year. If the telephone idle time of nearly 1.3 million hours had been allocated to resolving paper inventories, the IRS would have processed and closed more than 1.5 million additional cases. “It is not practical to eliminate all idle time, but if the IRS set a lower LOS goal, it would get more bang for the buck,” Collins says in the report. “[CSRs] would have considerably less idle time and would resolve more taxpayer issues more quickly. In essence, an overly high LOS can create a self-perpetuating cycle: Customer service representatives spend significant time idle rather than resolving underlying account issues, those unresolved issues prompt taxpayers to call repeatedly or submit duplicative correspondence, and the resulting increase in calls and correspondence further strains IRS resources and delays resolution.” “A high LOS achieved at the expense of timely case re

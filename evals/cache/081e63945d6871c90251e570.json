@@ -1,0 +1,1 @@
+{"text": "{\"question\":\"When was your baby born? We ask because it may change some tax benefits. It is fine to say you are not sure.\"}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 301, "output_tokens": 30, "latency_s": 0.95, "cached": false}

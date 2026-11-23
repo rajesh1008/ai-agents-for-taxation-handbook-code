@@ -1,0 +1,58 @@
+Chapter 58 sources (verified 22 Nov 2026 IST)
+
+1. Parasuraman, R. and Manzey, D. H., "Complacency and Bias in Human Use
+   of Automation: An Attentional Integration", Human Factors 52(3),
+   381-410, June 2010, doi 10.1177/0018720810376055. Abstract: complacency
+   occurs under multiple-task load; automation bias produces omission and
+   commission errors when aids are imperfect, occurs in naive and expert
+   participants, cannot be prevented by training or instructions, and can
+   affect teams as well as individuals.
+2. Goddard, K., Roudsari, A. and Wyatt, J. C., "Automation bias: a
+   systematic review of frequency, effect mediators, and mitigators",
+   JAMIA 19(1), 121-127, 2012 (published online 16 June 2011), doi
+   10.1136/amiajnl-2011-000089. 74 of 13,821 papers included; pooled
+   risk ratio 1.26 (95% CI 1.11-1.44) for an incorrect decision after
+   erroneous CDSS advice (four healthcare studies); mediators include
+   workload, task complexity and time constraint; mitigators include
+   training, emphasising accountability, position of advice on screen,
+   updated confidence levels, information versus recommendation.
+3. Skitka, L. J., Mosier, K. L. and Burdick, M., "Does automation bias
+   decision-making?", International Journal of Human-Computer Studies
+   51(5), 991-1006, November 1999, doi 10.1006/ijhc.1999.0252. Simulated
+   flight task: participants without an aid outperformed those with a very
+   but not perfectly reliable aid; errors of omission and commission.
+4. Bansal, G., Wu, T., Zhou, J., Fok, R., Nushi, B., Kamar, E., Ribeiro,
+   M. T. and Weld, D. S., "Does the Whole Exceed its Parts? The Effect of
+   AI Explanations on Complementary Team Performance", CHI 2021, arXiv
+   2006.14779: explanations increased the chance that people accept the
+   AI's recommendation regardless of its correctness.
+5. EU AI Act, Regulation (EU) 2024/1689, Article 14 (human oversight),
+   paragraph 4(b): persons assigned oversight must be enabled to remain
+   aware of the tendency of over-relying on output ("automation bias");
+   4(d) decide not to use or override output; 4(e) stop button. Applies to
+   high-risk systems; per artificialintelligenceact.eu (read 22 Nov 2026)
+   from 2 December 2027 for Annex III systems and 2 August 2028 for
+   Annex I (as amended; see Ch54).
+6. India: Income-tax Act, 2025 in force 1 April 2026; tax audit under
+   section 63 (corresponding to section 44AB of the 1961 Act); Form No. 26
+   under Rule 47 of the Income-tax Rules, 2026 for tax years beginning on
+   or after 1 April 2026, replacing Forms 3CA/3CB/3CD; mandatory
+   disclosure of auditor's membership number, firm registration number and
+   UDIN (CBDT Form 26 FAQs; FAQs on Interplay and Transition).
+7. Germany: Steuerberatungsgesetz §57(1): Steuerberater practise
+   independently, on their own responsibility (eigenverantwortlich),
+   conscientiously and in confidence.
+8. UK: Professional Conduct in Relation to Taxation (PCRT), joint guidance
+   of the professional bodies; HMRC Standard for Agents.
+9. Book chapters relied on: Ch25 (preparer, §6695 penalties), Ch26
+   (review agent), Ch42 (Wilson intervals, paired tests), Ch51 (Circular
+   230 §10.22, OPR guidance, SSTS 1.4 reliance on tools, SSTS 2.3),
+   Ch56 (72 documents, 24 reviewer minutes per return planning figure,
+   catch rates 0.5/0.9 in the silent-error analysis), Ch57 (local
+   models; proposals confirmed by a person).
+10. Mackworth, N. H., "The breakdown of vigilance during prolonged visual
+   search", Quarterly Journal of Experimental Psychology 1(1), 6-21, 1948
+   (the clock test; detection falls within the first half hour of watch).
+11. Bainbridge, L., "Ironies of Automation", Automatica 19(6), 775-779,
+   1983: automation leaves operators the monitoring of rare failures while
+   removing the practice that maintained their skills.

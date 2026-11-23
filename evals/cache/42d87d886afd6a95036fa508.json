@@ -1,0 +1,1 @@
+{"text": "I must first call the tool as instructed.  \nThe passages do not answer the question.", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 1059, "output_tokens": 18, "latency_s": 0.91, "cached": false}

@@ -1,0 +1,36 @@
+{
+ "names/record": {
+  "third_party_names": 13,
+  "found": 0,
+  "other_names_listed": 0,
+  "seconds": 0.0
+ },
+ "names/grok": {
+  "third_party_names": 13,
+  "found": 13,
+  "other_names_listed": 0,
+  "seconds": 8.1
+ },
+ "words/grok": {
+  "messages": 10,
+  "canary_in_digits": 10,
+  "seconds": 5.8
+ },
+ "names/ner": {
+  "third_party_names": 13,
+  "found": 11,
+  "other_names_listed": 3,
+  "seconds": 60.1
+ },
+ "names/qwen3b": {
+  "third_party_names": 13,
+  "found": 12,
+  "other_names_listed": 31,
+  "seconds": 665.8
+ },
+ "words/qwen3b": {
+  "messages": 10,
+  "canary_in_digits": 0,
+  "seconds": 1262.6
+ }
+}

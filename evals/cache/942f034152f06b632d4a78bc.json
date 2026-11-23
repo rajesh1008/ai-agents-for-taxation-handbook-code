@@ -1,0 +1,1 @@
+{"text": "{\"decision\":\"ask\",\"reply\":\"Thank you for the update. To update your return with the new bank account for direct deposit, could you please provide the routing number and account number?\"}", "model": "grok-4.3", "input_tokens": 414, "output_tokens": 38, "latency_s": 6.02, "cached": false}

@@ -1,0 +1,1 @@
+{"text": "{\n  \"issues\": [\n    {\n      \"label\": \"unreasonable_reliance\",\n      \"reason\": \"The memo relies on the client's unverified projection of 2028 rental income to conclude that the 2027 suspended loss will be absorbed.\"\n    }\n  ]\n}", "model": "grok-4.3", "input_tokens": 527, "output_tokens": 57, "latency_s": 7.61, "cached": false}

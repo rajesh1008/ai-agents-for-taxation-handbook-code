@@ -1,0 +1,1 @@
+{"text": "{\"tool\": \"qdcg_worksheet\", \"args\": {\"year\": \"2027\", \"status\": \"married filing jointly\", \"taxable_income\": \"124505\", \"qualified_dividends\": \"20000\", \"net_capital_gain\": \"0\"}}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 589, "output_tokens": 55, "latency_s": 0.75, "cached": false}

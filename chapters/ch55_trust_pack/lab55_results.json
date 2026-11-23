@@ -1,0 +1,225 @@
+{
+ "vendors": [
+  {
+   "key": "V1",
+   "declared": [
+    "customer",
+    "gdpr",
+    "model",
+    "return_info"
+   ],
+   "derived": [
+    "customer",
+    "gdpr",
+    "model",
+    "return_info"
+   ],
+   "added": [],
+   "declared_not_derived": [],
+   "before": "conditional",
+   "after": "conditional",
+   "new_findings": 0
+  },
+  {
+   "key": "V2",
+   "declared": [
+    "customer",
+    "gdpr"
+   ],
+   "derived": [
+    "customer",
+    "gdpr",
+    "return_info"
+   ],
+   "added": [
+    "return_info"
+   ],
+   "declared_not_derived": [],
+   "before": "approve",
+   "after": "hold",
+   "new_findings": 1
+  },
+  {
+   "key": "V3",
+   "declared": [
+    "customer",
+    "gdpr",
+    "return_info"
+   ],
+   "derived": [
+    "customer",
+    "gdpr",
+    "return_info"
+   ],
+   "added": [],
+   "declared_not_derived": [],
+   "before": "conditional",
+   "after": "conditional",
+   "new_findings": 0
+  },
+  {
+   "key": "V4",
+   "declared": [
+    "customer",
+    "model",
+    "return_info"
+   ],
+   "derived": [
+    "customer",
+    "gdpr",
+    "model",
+    "return_info"
+   ],
+   "added": [
+    "gdpr"
+   ],
+   "declared_not_derived": [],
+   "before": "hold",
+   "after": "hold",
+   "new_findings": 8
+  },
+  {
+   "key": "V5",
+   "declared": [
+    "ai_system"
+   ],
+   "derived": [
+    "ai_system"
+   ],
+   "added": [],
+   "declared_not_derived": [],
+   "before": "hold",
+   "after": "hold",
+   "new_findings": 0
+  },
+  {
+   "key": "V6",
+   "declared": [
+    "ai_system",
+    "customer",
+    "gdpr"
+   ],
+   "derived": [
+    "ai_system",
+    "customer",
+    "gdpr"
+   ],
+   "added": [],
+   "declared_not_derived": [],
+   "before": "approve",
+   "after": "approve",
+   "new_findings": 0
+  },
+  {
+   "key": "V7",
+   "declared": [
+    "customer"
+   ],
+   "derived": [
+    "customer"
+   ],
+   "added": [],
+   "declared_not_derived": [
+    "customer"
+   ],
+   "before": "approve",
+   "after": "approve",
+   "new_findings": 0
+  },
+  {
+   "key": "V8",
+   "declared": [
+    "customer",
+    "gdpr",
+    "return_info"
+   ],
+   "derived": [
+    "customer",
+    "gdpr",
+    "return_info"
+   ],
+   "added": [],
+   "declared_not_derived": [],
+   "before": "approve",
+   "after": "approve",
+   "new_findings": 0
+  }
+ ],
+ "packs": [
+  {
+   "client": "Carters",
+   "clauses": [
+    "scope",
+    "responsibilities",
+    "ai_use",
+    "signatures"
+   ],
+   "consents": [
+    "7216 consent: disclosure outside the US (Pune) [signer 1]",
+    "7216 consent: disclosure outside the US (Pune) [signer 2]",
+    "7216 consent: disclosure to model provider [signer 1]",
+    "7216 consent: disclosure to model provider [signer 2]"
+   ],
+   "vendors": [
+    "V1",
+    "V2",
+    "V3",
+    "V4",
+    "V8"
+   ],
+   "blocked_by": [
+    "V2",
+    "V4"
+   ],
+   "ready": false
+  },
+  {
+   "client": "Lakeview",
+   "clauses": [
+    "scope",
+    "responsibilities",
+    "ai_use",
+    "consent_model"
+   ],
+   "consents": [],
+   "vendors": [
+    "V1",
+    "V2",
+    "V4"
+   ],
+   "blocked_by": [
+    "V2",
+    "V4"
+   ],
+   "ready": false
+  },
+  {
+   "client": "Keller",
+   "clauses": [
+    "scope",
+    "responsibilities",
+    "ai_use",
+    "gdpr_notice"
+   ],
+   "consents": [
+    "7216 consent: disclosure to model provider [signer 1]"
+   ],
+   "vendors": [
+    "V1",
+    "V2",
+    "V3",
+    "V4"
+   ],
+   "blocked_by": [
+    "V2",
+    "V4"
+   ],
+   "ready": false
+  }
+ ],
+ "clients_ready": 0,
+ "clients_ready_if_v4_fixed": 0,
+ "clients_ready_if_v2_v4_fixed": 4950,
+ "clients_using_v4": 4950,
+ "clients": 4950
+}

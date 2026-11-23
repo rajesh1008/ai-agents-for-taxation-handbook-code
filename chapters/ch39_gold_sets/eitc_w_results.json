@@ -1,0 +1,82 @@
+[
+ {
+  "question": "W01",
+  "case": "AG-021",
+  "engine_gold": 500,
+  "eitc_before": 3340,
+  "eitc_after": 2541,
+  "eitc_change": -799
+ },
+ {
+  "question": "W02",
+  "case": "AG-022",
+  "engine_gold": -690,
+  "eitc_before": 3140,
+  "eitc_after": 4328,
+  "eitc_change": 1188
+ },
+ {
+  "question": "W03",
+  "case": "AG-023",
+  "engine_gold": 500,
+  "eitc_before": 3069,
+  "eitc_after": 2270,
+  "eitc_change": -799
+ },
+ {
+  "question": "W04",
+  "case": "AG-024",
+  "engine_gold": 363,
+  "eitc_before": 3706,
+  "eitc_after": 2907,
+  "eitc_change": -799
+ },
+ {
+  "question": "W05",
+  "case": "AG-025",
+  "engine_gold": 0,
+  "eitc_before": 4328,
+  "eitc_after": 4328,
+  "eitc_change": 0
+ },
+ {
+  "question": "W06",
+  "case": "AG-026",
+  "engine_gold": 1100,
+  "eitc_before": 0,
+  "eitc_after": 0,
+  "eitc_change": 0
+ },
+ {
+  "question": "W07",
+  "case": "AG-027",
+  "engine_gold": 600,
+  "eitc_before": 1241,
+  "eitc_after": 188,
+  "eitc_change": -1053
+ },
+ {
+  "question": "W08",
+  "case": "AG-028",
+  "engine_gold": 1100,
+  "eitc_before": 0,
+  "eitc_after": 0,
+  "eitc_change": 0
+ },
+ {
+  "question": "W09",
+  "case": "AG-029",
+  "engine_gold": 600,
+  "eitc_before": 1834,
+  "eitc_after": 781,
+  "eitc_change": -1053
+ },
+ {
+  "question": "W10",
+  "case": "AG-030",
+  "engine_gold": 600,
+  "eitc_before": 0,
+  "eitc_after": 0,
+  "eitc_change": 0
+ }
+]

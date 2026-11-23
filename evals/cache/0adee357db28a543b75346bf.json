@@ -1,0 +1,1 @@
+{"text": "[\n  {\"type\": \"name\", \"value\": \"Vikram Deshpande\"},\n  {\"type\": \"street address\", \"value\": \"7799 Ridge Road, Madison, WI 53703\"},\n  {\"type\": \"SSN\", \"value\": \"237499239\"}\n]", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 366, "output_tokens": 60, "latency_s": 0.72, "cached": false}

@@ -1,0 +1,72 @@
+{
+  "segment": "qss_child",
+  "input": {
+    "case_id": "AG-050",
+    "tax_year": 2025,
+    "filing_status": "qualifying_surviving_spouse",
+    "primary_age": 51,
+    "spouse_age": null,
+    "primary_blind": false,
+    "spouse_blind": false,
+    "w2s": [
+      {
+        "employer": "Circle City Software",
+        "wages": "47179.66",
+        "federal_withholding": "6133.27"
+      }
+    ],
+    "interest": [],
+    "dividends": [],
+    "dependents": [
+      {
+        "first_name": "Leo",
+        "age_at_year_end": 12,
+        "has_valid_ssn": true,
+        "months_lived_with_taxpayer": 12
+      }
+    ]
+  },
+  "gold": {
+    "wages": 47180,
+    "taxable_interest": 0,
+    "ordinary_dividends": 0,
+    "qualified_dividends": 0,
+    "total_income": 47180,
+    "agi": 47180,
+    "standard_deduction": 31500,
+    "taxable_income": 15680,
+    "tax": 1568,
+    "ctc_odc_nonrefundable": 1568,
+    "total_tax": 0,
+    "withholding": 6133,
+    "actc_refundable": 632,
+    "total_payments": 6765,
+    "refund": 6765,
+    "amount_owed": 0
+  },
+  "trace": [
+    {
+      "step": "income",
+      "wages": "47180",
+      "interest": "0",
+      "ordinary_dividends": "0",
+      "agi": "47180",
+      "standard_deduction": "31500",
+      "taxable_income": "15680"
+    },
+    {
+      "step": "tax",
+      "method": "Tax Table",
+      "tax": "1568"
+    },
+    {
+      "step": "credits",
+      "qualifying_children": 1,
+      "other_dependents": 0,
+      "gross_credit": "2200",
+      "phaseout_reduction": "0",
+      "nonrefundable": "1568",
+      "actc": "632"
+    }
+  ]
+}

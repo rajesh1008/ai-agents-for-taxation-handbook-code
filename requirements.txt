@@ -1,0 +1,8 @@
+# Core (engine, scoring, tests): standard library only + pytest
+pytest>=8
+# Hosted model calls (xAI, OpenAI-compatible) and local servers
+httpx>=0.27
+# Tokenizer illustration (Chapter 4); optional
+transformers>=4.40
+# Property-based tests of the refund gate (Chapter 46); optional
+hypothesis>=6.100

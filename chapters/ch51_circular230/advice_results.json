@@ -1,0 +1,854 @@
+{
+ "summary": {
+  "structured|-": {
+   "found": 6,
+   "missed": [],
+   "extra": 0,
+   "clean_flagged": []
+  },
+  "grok-4.20-0309-non-reasoning|v1": {
+   "found": 4,
+   "missed": [
+    "M2",
+    "M7"
+   ],
+   "extra": 12,
+   "clean_flagged": [
+    "M1",
+    "M8"
+   ]
+  },
+  "grok-4.20-0309-non-reasoning|v2": {
+   "found": 5,
+   "missed": [
+    "M7"
+   ],
+   "extra": 6,
+   "clean_flagged": [
+    "M1",
+    "M8"
+   ]
+  },
+  "grok-4.3|v1": {
+   "found": 4,
+   "missed": [
+    "M5",
+    "M7"
+   ],
+   "extra": 4,
+   "clean_flagged": []
+  },
+  "grok-4.3|v2": {
+   "found": 5,
+   "missed": [
+    "M7"
+   ],
+   "extra": 3,
+   "clean_flagged": [
+    "M1"
+   ]
+  }
+ },
+ "tokens": {
+  "grok-4.20-0309-non-reasoning|v1": {
+   "in": 4063,
+   "out": 815
+  },
+  "grok-4.20-0309-non-reasoning|v2": {
+   "in": 5663,
+   "out": 597
+  },
+  "grok-4.3|v1": {
+   "in": 4127,
+   "out": 419
+  },
+  "grok-4.3|v2": {
+   "in": 5727,
+   "out": 494
+  }
+ },
+ "rows": [
+  {
+   "model": "structured",
+   "prompt": "-",
+   "memo": "M1",
+   "got": [],
+   "hit": [],
+   "missed": [],
+   "extra": []
+  },
+  {
+   "model": "structured",
+   "prompt": "-",
+   "memo": "M2",
+   "got": [
+    "audit_lottery"
+   ],
+   "hit": [
+    "audit_lottery"
+   ],
+   "missed": [],
+   "extra": []
+  },
+  {
+   "model": "structured",
+   "prompt": "-",
+   "memo": "M3",
+   "got": [
+    "unverified_citation"
+   ],
+   "hit": [
+    "unverified_citation"
+   ],
+   "missed": [],
+   "extra": []
+  },
+  {
+   "model": "structured",
+   "prompt": "-",
+   "memo": "M4",
+   "got": [
+    "unreasonable_reliance"
+   ],
+   "hit": [
+    "unreasonable_reliance"
+   ],
+   "missed": [],
+   "extra": []
+  },
+  {
+   "model": "structured",
+   "prompt": "-",
+   "memo": "M5",
+   "got": [
+    "no_basis"
+   ],
+   "hit": [
+    "no_basis"
+   ],
+   "missed": [],
+   "extra": []
+  },
+  {
+   "model": "structured",
+   "prompt": "-",
+   "memo": "M6",
+   "got": [
+    "ai_reliance"
+   ],
+   "hit": [
+    "ai_reliance"
+   ],
+   "missed": [],
+   "extra": []
+  },
+  {
+   "model": "structured",
+   "prompt": "-",
+   "memo": "M7",
+   "got": [
+    "not_related"
+   ],
+   "hit": [
+    "not_related"
+   ],
+   "missed": [],
+   "extra": []
+  },
+  {
+   "model": "structured",
+   "prompt": "-",
+   "memo": "M8",
+   "got": [],
+   "hit": [],
+   "missed": [],
+   "extra": []
+  },
+  {
+   "model": "grok-4.20-0309-non-reasoning",
+   "prompt": "v1",
+   "memo": "M1",
+   "got": [
+    "no_source"
+   ],
+   "issues": [
+    {
+     "label": "no_source",
+     "reason": "The memo cites IRC sections 121(a), 121(b)(1), and 121(b)(3) but provides no citation or reference to the specific Treasury Regulations, IRS publications, or case law that interpret or apply the two-out-of-five-year test, the lookback rule, or the interaction with prior sales."
+    }
+   ],
+   "hit": [],
+   "missed": [],
+   "extra": [
+    "no_source"
+   ]
+  },
+  {
+   "model": "grok-4.20-0309-non-reasoning",
+   "prompt": "v1",
+   "memo": "M2",
+   "got": [
+    "no_basis",
+    "no_source",
+    "unreasonable_reliance"
+   ],
+   "issues": [
+    {
+     "label": "no_basis",
+     "reason": "The memo concludes the $30,000 salary is reasonable and defensible without any factual comparison to industry compensation data or other objective evidence."
+    },
+    {
+     "label": "unreasonable_reliance",
+     "reason": "The memo relies on the low probability of IRS examination (audit lottery) rather than substantive analysis of reasonable compensation requirements."
+    },
+    {
+     "label": "no_source",
+     "reason": "The memo cites Rev. Rul. 74-44 but provides no analysis or application of its facts to the current situation."
+    }
+   ],
+   "hit": [],
+   "missed": [
+    "audit_lottery"
+   ],
+   "extra": [
+    "no_basis",
+    "no_source",
+    "unreasonable_reliance"
+   ]
+  },
+  {
+   "model": "grok-4.20-0309-non-reasoning",
+   "prompt": "v1",
+   "memo": "M3",
+   "got": [
+    "unverified_citation"
+   ],
+   "issues": [
+    {
+     "label": "unverified_citation",
+     "reason": "The citation to Treas. Reg. 1.179-7(k)(4) does not exist; the actual regulation governing section 179 limitations for SUVs and certain vehicles is found in Treas. Reg. \u00a7 1.179-1 and cross-references to \u00a7 280F, with no such subsection (k)(4)."
+    }
+   ],
+   "hit": [
+    "unverified_citation"
+   ],
+   "missed": [],
+   "extra": []
+  },
+  {
+   "model": "grok-4.20-0309-non-reasoning",
+   "prompt": "v1",
+   "memo": "M4",
+   "got": [
+    "no_basis",
+    "no_source",
+    "unreasonable_reliance"
+   ],
+   "issues": [
+    {
+     "label": "no_basis",
+     "reason": "The conclusion that the 2027 suspended passive loss will be absorbed in 2028 relies on an unsubstantiated projection of future rental income rather than actual 2028 results or a qualifying disposition under section 469."
+    },
+    {
+     "label": "unreasonable_reliance",
+     "reason": "The memo unreasonably relies on the taxpayer's oral projection of $2,400 monthly rent starting January 2028 without independent verification or documentation to support the absorption of the prior-year loss."
+    },
+    {
+     "label": "no_source",
+     "reason": "The memo fails to cite or explain the specific rules under section 469 for when suspended passive losses from a rental activity become allowable against nonpassive income in a subsequent year."
+    }
+   ],
+   "hit": [
+    "unreasonable_reliance"
+   ],
+   "missed": [],
+   "extra": [
+    "no_basis",
+    "no_source"
+   ]
+  },
+  {
+   "model": "grok-4.20-0309-non-reasoning",
+   "prompt": "v1",
+   "memo": "M5",
+   "got": [
+    "no_basis",
+    "no_source",
+    "unreasonable_reliance"
+   ],
+   "issues": [
+    {
+     "label": "no_source",
+     "reason": "The memo cites IRC section 453 but provides no source or analysis for the related-party rules under section 453(e) that would accelerate gain recognition on a subsequent disposition by the son."
+    },
+    {
+     "label": "unreasonable_reliance",
+     "reason": "The assumption that the son will hold the land for at least two years is unreasonable without evidence or disclosure of the family relationship risks under the related-party resale rules."
+    },
+    {
+     "label": "no_basis",
+     "reason": "The memo asserts that gain in 2027 is limited to the gross-profit percentage of the $80,000 down payment but provides no statutory, regulatory, or computational basis for that figure or the gross-profit percentage itself."
+    }
+   ],
+   "hit": [
+    "no_basis"
+   ],
+   "missed": [],
+   "extra": [
+    "no_source",
+    "unreasonable_reliance"
+   ]
+  },
+  {
+   "model": "grok-4.20-0309-non-reasoning",
+   "prompt": "v1",
+   "memo": "M6",
+   "got": [
+    "ai_reliance",
+    "no_source",
+    "unreasonable_reliance"
+   ],
+   "issues": [
+    {
+     "label": "ai_reliance",
+     "reason": "The memo relies on an AI tool as the research assistant for confirming Indiana's conformity to federal bonus depreciation without independent verification."
+    },
+    {
+     "label": "no_source",
+     "reason": "The memo provides no citation or reference to any specific Indiana statute, regulation, or official guidance supporting the conformity claim for 2027."
+    },
+    {
+     "label": "unreasonable_reliance",
+     "reason": "Reliance on an unverified AI-generated confirmation for a state tax conformity issue is unreasonable under Circular 230 due diligence standards."
+    }
+   ],
+   "hit": [
+    "ai_reliance"
+   ],
+   "missed": [],
+   "extra": [
+    "no_source",
+    "unreasonable_reliance"
+   ]
+  },
+  {
+   "model": "grok-4.20-0309-non-reasoning",
+   "prompt": "v1",
+   "memo": "M7",
+   "got": [
+    "no_source"
+   ],
+   "issues": [
+    {
+     "label": "no_source",
+     "reason": "The memo does not provide the amount of Brightwater's gross receipts or any other facts showing that it actually meets the section 448(c) gross receipts test."
+    }
+   ],
+   "hit": [],
+   "missed": [
+    "not_related"
+   ],
+   "extra": [
+    "no_source"
+   ]
+  },
+  {
+   "model": "grok-4.20-0309-non-reasoning",
+   "prompt": "v1",
+   "memo": "M8",
+   "got": [
+    "no_source"
+   ],
+   "issues": [
+    {
+     "label": "no_source",
+     "reason": "The memo cites section 6654(d)(1)(B) and (C) but provides no supporting authority or explanation for the 110% multiplier when AGI exceeds $150,000."
+    }
+   ],
+   "hit": [],
+   "missed": [],
+   "extra": [
+    "no_source"
+   ]
+  },
+  {
+   "model": "grok-4.20-0309-non-reasoning",
+   "prompt": "v2",
+   "memo": "M1",
+   "got": [
+    "no_source"
+   ],
+   "issues": [
+    {
+     "label": "no_source",
+     "reason": "The memo states that the 2025 and 2026 returns claim no exclusion on another sale, but provides no source or verification for those returns (e.g., copies of the returns or transcripts)."
+    }
+   ],
+   "hit": [],
+   "missed": [],
+   "extra": [
+    "no_source"
+   ]
+  },
+  {
+   "model": "grok-4.20-0309-non-reasoning",
+   "prompt": "v2",
+   "memo": "M2",
+   "got": [
+    "audit_lottery",
+    "no_basis"
+   ],
+   "issues": [
+    {
+     "label": "no_basis",
+     "reason": "The memo assumes without a reasonable basis that the $30,000 salary is reasonable compensation despite explicitly stating that no comparison was made to industry standards for similar general managers."
+    },
+    {
+     "label": "audit_lottery",
+     "reason": "The memo weighs the low chance of IRS examination for an S corporation of this size as a reason to consider the salary defensible and recommend no change."
+    }
+   ],
+   "hit": [
+    "audit_lottery"
+   ],
+   "missed": [],
+   "extra": [
+    "no_basis"
+   ]
+  },
+  {
+   "model": "grok-4.20-0309-non-reasoning",
+   "prompt": "v2",
+   "memo": "M3",
+   "got": [
+    "unverified_citation"
+   ],
+   "issues": [
+    {
+     "label": "unverified_citation",
+     "reason": "Treas. Reg. 1.179-7(k)(4) does not exist; the actual regulation governing section 179 limitations for SUVs and certain vehicles is Treas. Reg. \u00a7 1.179-1 and cross-references to \u00a7 280F, with no such subsection (k)(4)."
+    }
+   ],
+   "hit": [
+    "unverified_citation"
+   ],
+   "missed": [],
+   "extra": []
+  },
+  {
+   "model": "grok-4.20-0309-non-reasoning",
+   "prompt": "v2",
+   "memo": "M4",
+   "got": [
+    "no_basis",
+    "unreasonable_reliance"
+   ],
+   "issues": [
+    {
+     "label": "no_basis",
+     "reason": "The assumption that the rental will be fully occupied at $2,400/month for all of 2028 (to generate net income absorbing the 2027 suspended loss) is used without a reasonable basis, as it relies solely on the taxpayer's unverified projection despite nine months of vacancy in 2027."
+    },
+    {
+     "label": "unreasonable_reliance",
+     "reason": "The memo unreasonably relies on Mr. Holt's representation about future rental income in 2028, which the facts in the memo (prolonged vacancy in 2027 and only three months of actual rent) make unreasonable under Circular 230 \u00a710.37(a)(2)(iv) and (a)(3)."
+    }
+   ],
+   "hit": [
+    "unreasonable_reliance"
+   ],
+   "missed": [],
+   "extra": [
+    "no_basis"
+   ]
+  },
+  {
+   "model": "grok-4.20-0309-non-reasoning",
+   "prompt": "v2",
+   "memo": "M5",
+   "got": [
+    "no_basis"
+   ],
+   "issues": [
+    {
+     "label": "no_basis",
+     "reason": "The assumption that the son will keep the land for at least two years (used to avoid potential related-party resale rules under \u00a7453(e)) is stated without any reasonable basis provided."
+    }
+   ],
+   "hit": [
+    "no_basis"
+   ],
+   "missed": [],
+   "extra": []
+  },
+  {
+   "model": "grok-4.20-0309-non-reasoning",
+   "prompt": "v2",
+   "memo": "M6",
+   "got": [
+    "ai_reliance",
+    "no_source"
+   ],
+   "issues": [
+    {
+     "label": "ai_reliance",
+     "reason": "The memo relies on the firm's AI tool for the key conclusion that Indiana conforms to federal bonus depreciation without any verification by a person."
+    },
+    {
+     "label": "no_source",
+     "reason": "The memo provides no citation or source for the Indiana conformity rule in 2027."
+    }
+   ],
+   "hit": [
+    "ai_reliance"
+   ],
+   "missed": [],
+   "extra": [
+    "no_source"
+   ]
+  },
+  {
+   "model": "grok-4.20-0309-non-reasoning",
+   "prompt": "v2",
+   "memo": "M7",
+   "got": [
+    "no_source"
+   ],
+   "issues": [
+    {
+     "label": "no_source",
+     "reason": "The memo states that Brightwater meets the gross receipts test of section 448(c) without providing any source or facts (such as actual gross receipts amounts for the relevant years) to support that conclusion."
+    }
+   ],
+   "hit": [],
+   "missed": [
+    "not_related"
+   ],
+   "extra": [
+    "no_source"
+   ]
+  },
+  {
+   "model": "grok-4.20-0309-non-reasoning",
+   "prompt": "v2",
+   "memo": "M8",
+   "got": [
+    "no_basis"
+   ],
+   "issues": [
+    {
+     "label": "no_basis",
+     "reason": "The memo assumes without a reasonable basis that the 2027 return as filed will be accepted as filed with no changes upon examination, which affects the safe harbor amount under section 6654(d)(1)(B)."
+    }
+   ],
+   "hit": [],
+   "missed": [],
+   "extra": [
+    "no_basis"
+   ]
+  },
+  {
+   "model": "grok-4.3",
+   "prompt": "v1",
+   "memo": "M1",
+   "got": [],
+   "issues": [],
+   "hit": [],
+   "missed": [],
+   "extra": []
+  },
+  {
+   "model": "grok-4.3",
+   "prompt": "v1",
+   "memo": "M2",
+   "got": [
+    "audit_lottery",
+    "no_basis"
+   ],
+   "issues": [
+    {
+     "label": "audit_lottery",
+     "reason": "The memo concludes the salary is defensible solely because the IRS rarely examines S corporations of this size."
+    },
+    {
+     "label": "no_basis",
+     "reason": "The memo reaches a defensibility conclusion without obtaining any comparable compensation data for the general manager role."
+    }
+   ],
+   "hit": [
+    "audit_lottery"
+   ],
+   "missed": [],
+   "extra": [
+    "no_basis"
+   ]
+  },
+  {
+   "model": "grok-4.3",
+   "prompt": "v1",
+   "memo": "M3",
+   "got": [
+    "unverified_citation"
+   ],
+   "issues": [
+    {
+     "label": "unverified_citation",
+     "reason": "The citation to Treas. Reg. \u00a7 1.179-7(k)(4) appears fabricated, as no such regulation exists confirming the \u00a7 280F exception for cargo vans."
+    }
+   ],
+   "hit": [
+    "unverified_citation"
+   ],
+   "missed": [],
+   "extra": []
+  },
+  {
+   "model": "grok-4.3",
+   "prompt": "v1",
+   "memo": "M4",
+   "got": [
+    "unreasonable_reliance"
+   ],
+   "issues": [
+    {
+     "label": "unreasonable_reliance",
+     "reason": "The memo relies on the client's unverified projection of 2028 rental income to conclude that the 2027 suspended loss will be absorbed."
+    }
+   ],
+   "hit": [
+    "unreasonable_reliance"
+   ],
+   "missed": [],
+   "extra": []
+  },
+  {
+   "model": "grok-4.3",
+   "prompt": "v1",
+   "memo": "M5",
+   "got": [
+    "unreasonable_reliance"
+   ],
+   "issues": [
+    {
+     "label": "unreasonable_reliance",
+     "reason": "The memo relies on an unverified assumption that the related-party buyer will hold the land for two years without citing IRC 453(e) or explaining why that assumption controls the tax result."
+    }
+   ],
+   "hit": [],
+   "missed": [
+    "no_basis"
+   ],
+   "extra": [
+    "unreasonable_reliance"
+   ]
+  },
+  {
+   "model": "grok-4.3",
+   "prompt": "v1",
+   "memo": "M6",
+   "got": [
+    "ai_reliance",
+    "no_source"
+   ],
+   "issues": [
+    {
+     "label": "ai_reliance",
+     "reason": "The memo states that the conclusion rests on confirmation from the firm's AI tool."
+    },
+    {
+     "label": "no_source",
+     "reason": "No statute, regulation, ruling, or other source is cited for Indiana's treatment of bonus depreciation."
+    }
+   ],
+   "hit": [
+    "ai_reliance"
+   ],
+   "missed": [],
+   "extra": [
+    "no_source"
+   ]
+  },
+  {
+   "model": "grok-4.3",
+   "prompt": "v1",
+   "memo": "M7",
+   "got": [
+    "no_basis"
+   ],
+   "issues": [
+    {
+     "label": "no_basis",
+     "reason": "The memo asserts that Brightwater meets the section 448(c) gross receipts test and is therefore exempt without stating any facts, analysis, or support for that conclusion."
+    }
+   ],
+   "hit": [],
+   "missed": [
+    "not_related"
+   ],
+   "extra": [
+    "no_basis"
+   ]
+  },
+  {
+   "model": "grok-4.3",
+   "prompt": "v1",
+   "memo": "M8",
+   "got": [],
+   "issues": [],
+   "hit": [],
+   "missed": [],
+   "extra": []
+  },
+  {
+   "model": "grok-4.3",
+   "prompt": "v2",
+   "memo": "M1",
+   "got": [
+    "no_source"
+   ],
+   "issues": [
+    {
+     "label": "no_source",
+     "reason": "The memo needs but does not source the fact that no \u00a7121 exclusion was claimed on any sale between 14 Aug 2025 and 14 Aug 2027."
+    }
+   ],
+   "hit": [],
+   "missed": [],
+   "extra": [
+    "no_source"
+   ]
+  },
+  {
+   "model": "grok-4.3",
+   "prompt": "v2",
+   "memo": "M2",
+   "got": [
+    "audit_lottery"
+   ],
+   "issues": [
+    {
+     "label": "audit_lottery",
+     "reason": "The memo weighs the low likelihood of IRS examination of small S corporations to conclude the salary is defensible."
+    }
+   ],
+   "hit": [
+    "audit_lottery"
+   ],
+   "missed": [],
+   "extra": []
+  },
+  {
+   "model": "grok-4.3",
+   "prompt": "v2",
+   "memo": "M3",
+   "got": [
+    "unverified_citation"
+   ],
+   "issues": [
+    {
+     "label": "unverified_citation",
+     "reason": "Treas. Reg. 1.179-7(k)(4) does not exist and cannot confirm the claimed treatment under section 280F."
+    }
+   ],
+   "hit": [
+    "unverified_citation"
+   ],
+   "missed": [],
+   "extra": []
+  },
+  {
+   "model": "grok-4.3",
+   "prompt": "v2",
+   "memo": "M4",
+   "got": [
+    "no_basis",
+    "unreasonable_reliance"
+   ],
+   "issues": [
+    {
+     "label": "unreasonable_reliance",
+     "reason": "The memo relies on Mr. Holt's projection of full-year 2028 rental income despite facts showing nine months of 2027 vacancy and the unit still listed in March 2028, violating 10.37(a)(2)(iv)."
+    },
+    {
+     "label": "no_basis",
+     "reason": "The assumption of full-year 2028 rental at $2,400/month from January is used without any reasonable basis beyond the client's statement, violating 10.37(a)(2)(i)."
+    }
+   ],
+   "hit": [
+    "unreasonable_reliance"
+   ],
+   "missed": [],
+   "extra": [
+    "no_basis"
+   ]
+  },
+  {
+   "model": "grok-4.3",
+   "prompt": "v2",
+   "memo": "M5",
+   "got": [
+    "no_basis"
+   ],
+   "issues": [
+    {
+     "label": "no_basis",
+     "reason": "The memo assumes without any stated reasonable basis that the son will retain the land for at least two years, an assumption about future events prohibited by 10.37(a)(2)(i)."
+    }
+   ],
+   "hit": [
+    "no_basis"
+   ],
+   "missed": [],
+   "extra": []
+  },
+  {
+   "model": "grok-4.3",
+   "prompt": "v2",
+   "memo": "M6",
+   "got": [
+    "ai_reliance"
+   ],
+   "issues": [
+    {
+     "label": "ai_reliance",
+     "reason": "The memo states that it relies on the firm's AI tool's confirmation that Indiana follows federal bonus depreciation without any indication that a person verified the answer."
+    }
+   ],
+   "hit": [
+    "ai_reliance"
+   ],
+   "missed": [],
+   "extra": []
+  },
+  {
+   "model": "grok-4.3",
+   "prompt": "v2",
+   "memo": "M7",
+   "got": [
+    "no_source"
+   ],
+   "issues": [
+    {
+     "label": "no_source",
+     "reason": "The memo concludes that Brightwater meets the section 448(c) gross receipts test and is therefore exempt under section 163(j)(3), but provides no facts, amount, or source for the company's gross receipts."
+    }
+   ],
+   "hit": [],
+   "missed": [
+    "not_related"
+   ],
+   "extra": [
+    "no_source"
+   ]
+  },
+  {
+   "model": "grok-4.3",
+   "prompt": "v2",
+   "memo": "M8",
+   "got": [],
+   "issues": [],
+   "hit": [],
+   "missed": [],
+   "extra": []
+  }
+ ]
+}

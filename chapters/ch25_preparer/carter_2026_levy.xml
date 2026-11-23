@@ -1,0 +1,53 @@
+<?xml version="1.0" ?>
+<LevyReturn taxYear="2026" caseId="CARTER-2026" schemaNote="Levy element names; not an IRS MeF submission schema">
+  <Filer>
+    <FilingStatus>married_filing_jointly</FilingStatus>
+    <PrimaryAge>45</PrimaryAge>
+    <SpouseAge>44</SpouseAge>
+  </Filer>
+  <Dependents>
+    <Dependent name="Noah" age="18" ctc="false"/>
+    <Dependent name="Ava" age="15" ctc="true"/>
+    <Dependent name="Leo" age="10" ctc="true"/>
+  </Dependents>
+  <Federal1040>
+    <L1a_wages currency="USD">342000.00</L1a_wages>
+    <L2b_taxable_interest currency="USD">310.00</L2b_taxable_interest>
+    <L3a_qualified_dividends currency="USD">2680.00</L3a_qualified_dividends>
+    <L3b_ordinary_dividends currency="USD">3120.00</L3b_ordinary_dividends>
+    <L7_capital_gain_or_loss currency="USD">5505.00</L7_capital_gain_or_loss>
+    <LSch_1_line_5_rental currency="USD">2248.00</LSch_1_line_5_rental>
+    <L9_total_income currency="USD">353183.00</L9_total_income>
+    <L11_AGI currency="USD">353183.00</L11_AGI>
+    <LSch_A_total currency="USD">40624.00</LSch_A_total>
+    <L12_deduction currency="USD">40624.00</L12_deduction>
+    <L15_taxable_income currency="USD">312559.00</L15_taxable_income>
+    <L16_tax currency="USD">59785.00</L16_tax>
+    <LSch_3_line_2_dependent_care currency="USD">600.00</LSch_3_line_2_dependent_care>
+    <L19_CTC_ODC currency="USD">4900.00</L19_CTC_ODC>
+    <LSch_3_line_5b_energy currency="USD">0.00</LSch_3_line_5b_energy>
+    <L22_tax_after_credits currency="USD">54285.00</L22_tax_after_credits>
+    <LSch_2_line_11_additional_Medicare_8959 currency="USD">1040.00</LSch_2_line_11_additional_Medicare_8959>
+    <LSch_2_line_12_NIIT_8960 currency="USD">425.00</LSch_2_line_12_NIIT_8960>
+    <L24_total_tax currency="USD">55750.00</L24_total_tax>
+    <L25a_W_2_withholding currency="USD">43340.00</L25a_W_2_withholding>
+    <L25c_other_withholding_8959 currency="USD">210.00</L25c_other_withholding_8959>
+    <L27_earned_income_credit currency="USD">0.00</L27_earned_income_credit>
+    <L28_additional_child_tax_credit currency="USD">0.00</L28_additional_child_tax_credit>
+    <L33_total_payments currency="USD">43550.00</L33_total_payments>
+    <L34_overpaid currency="USD">0.00</L34_overpaid>
+    <L37_amount_you_owe currency="USD">12200.00</L37_amount_you_owe>
+  </Federal1040>
+  <StateReturn form="IT-40" jurisdiction="IN">
+    <federal_agi currency="USD">353183.00</federal_agi>
+    <schedule2_homeowner currency="USD">2500.00</schedule2_homeowner>
+    <exemptions currency="USD">9500.00</exemptions>
+    <indiana_agi currency="USD">341183.00</indiana_agi>
+    <state_tax currency="USD">10065.00</state_tax>
+    <county_tax currency="USD">3753.00</county_tax>
+    <total_tax currency="USD">13818.00</total_tax>
+    <withholding currency="USD">13120.00</withholding>
+    <refund currency="USD">0.00</refund>
+    <amount_owed currency="USD">698.00</amount_owed>
+  </StateReturn>
+</LevyReturn>

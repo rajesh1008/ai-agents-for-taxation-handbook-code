@@ -1,0 +1,68 @@
+{
+ "notice": "TAXCALCBENCH: EVALUATION ONLY. DO NOT USE FOR MODEL TRAINING.",
+ "commit": "fdfe0db992ae9033f5b8b942633181a3596da64c",
+ "cases": 50,
+ "doc_type_cases": {
+  "w2": 47,
+  "1099int": 21,
+  "1099div": 18,
+  "1099g": 10,
+  "1099b": 10,
+  "1098t": 9,
+  "1099nec": 9,
+  "1098": 7,
+  "1099r": 7,
+  "1098e": 6,
+  "1099misc": 6,
+  "w2g": 5,
+  "1099k": 4,
+  "1099sa": 2
+ },
+ "section_cases": {
+  "irs1040_schedulec": 25,
+  "ssa_1099": 14,
+  "irs2441": 10,
+  "irs8949": 10,
+  "irs8863": 9,
+  "f1099r": 7,
+  "irs8962": 4,
+  "irs1040_schedule_d": 3
+ },
+ "docs_in_scope": [
+  "ty25-ca-003",
+  "ty25-ca-006",
+  "ty25-ca-010",
+  "ty25-il-002",
+  "ty25-il-004",
+  "ty25-il-006",
+  "ty25-il-007",
+  "ty25-ny-001",
+  "ty25-ny-005",
+  "ty25-ny-006",
+  "ty25-ny-009",
+  "ty25-ny-010",
+  "ty25-us-005",
+  "ty25-us-009",
+  "ty25-va-003",
+  "ty25-va-004",
+  "ty25-va-009"
+ ],
+ "docs_and_sections": [
+  "ty25-ca-006",
+  "ty25-ca-010",
+  "ty25-il-004",
+  "ty25-ny-005",
+  "ty25-ny-009",
+  "ty25-us-009",
+  "ty25-va-003",
+  "ty25-va-004",
+  "ty25-va-009"
+ ],
+ "by_state": {
+  "ca": 2,
+  "il": 1,
+  "ny": 2,
+  "us": 1,
+  "va": 3
+ }
+}

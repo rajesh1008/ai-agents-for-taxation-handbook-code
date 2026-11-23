@@ -1,0 +1,1 @@
+{"text": "{\"recipient_name\": \"Nadia Iyer\", \"recipient_tin\": \"118-0S-5387\", \"payer_ein\": \"52-3933774\", \"account\": \"800882729120\"}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 330, "output_tokens": 45, "latency_s": 0.56, "cached": false}

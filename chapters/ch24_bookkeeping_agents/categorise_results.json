@@ -1,0 +1,540 @@
+{
+ "model": "grok-4.20-0309-non-reasoning",
+ "n": 579,
+ "summary": {
+  "rules": {
+   "n": 579,
+   "auto": 430,
+   "correct": 427,
+   "wrong": 3,
+   "asked": 149,
+   "ambiguous_auto_labelled": 3,
+   "accuracy_auto": 0.993,
+   "by_stage": {
+    "rules": 461,
+    "person": 118
+   }
+  },
+  "rules_guard": {
+   "n": 579,
+   "auto": 427,
+   "correct": 427,
+   "wrong": 0,
+   "asked": 152,
+   "ambiguous_auto_labelled": 0,
+   "accuracy_auto": 1.0,
+   "by_stage": {
+    "rules": 461,
+    "person": 118
+   }
+  },
+  "rules_guard_sim": {
+   "n": 579,
+   "auto": 458,
+   "correct": 458,
+   "wrong": 0,
+   "asked": 121,
+   "ambiguous_auto_labelled": 0,
+   "accuracy_auto": 1.0,
+   "by_stage": {
+    "rules": 461,
+    "person": 87,
+    "similar": 31
+   }
+  },
+  "model_only": {
+   "n": 579,
+   "auto": 561,
+   "correct": 513,
+   "wrong": 48,
+   "asked": 18,
+   "ambiguous_auto_labelled": 24,
+   "accuracy_auto": 0.914,
+   "by_stage": {
+    "model": 579
+   }
+  },
+  "cascade": {
+   "n": 579,
+   "auto": 537,
+   "correct": 537,
+   "wrong": 0,
+   "asked": 42,
+   "ambiguous_auto_labelled": 0,
+   "accuracy_auto": 1.0,
+   "by_stage": {
+    "rules": 461,
+    "model": 87,
+    "similar": 31
+   }
+  }
+ },
+ "errors": {
+  "rules": [
+   {
+    "id": "B26-0355",
+    "text": "HOBART SERVICE 94154",
+    "amount": "-4815.00",
+    "got": "6120",
+    "gold": "ASK",
+    "stage": "rules",
+    "reason": "payee 'HOBART SERVICE' always 6120 in history"
+   },
+   {
+    "id": "B26-0389",
+    "text": "STATE FARM INSURANCE 4464",
+    "amount": "-1290.00",
+    "got": "6160",
+    "gold": "ASK",
+    "stage": "rules",
+    "reason": "payee 'STATE FARM INSURANCE' always 6160 in history"
+   },
+   {
+    "id": "B26-0466",
+    "text": "SYSCO INDIANAPOLIS 30850",
+    "amount": "-14980.00",
+    "got": "5000",
+    "gold": "ASK",
+    "stage": "rules",
+    "reason": "payee 'SYSCO INDIANAPOLIS' always 5000 in history"
+   }
+  ],
+  "rules_guard": [],
+  "rules_guard_sim": [],
+  "model_only": [
+   {
+    "id": "B26-0002",
+    "text": "ONLINE TRANSFER TO M TORRES CHK 7920",
+    "amount": "-3326.35",
+    "got": "1010",
+    "gold": "3200",
+    "stage": "model",
+    "reason": "Transfer to payroll checking"
+   },
+   {
+    "id": "B26-0006",
+    "text": "FIRST MERCHANTS LOAN PMT",
+    "amount": "-612.40",
+    "got": "2500",
+    "gold": "SPLIT:2500/6180",
+    "stage": "model",
+    "reason": "Equipment loan payment"
+   },
+   {
+    "id": "B26-0013",
+    "text": "WEBSTAURANTSTORE.COM 21284",
+    "amount": "-175.56",
+    "got": "5000",
+    "gold": "5010",
+    "stage": "model",
+    "reason": "Ingredients and supplies (Webstaurant)"
+   },
+   {
+    "id": "B26-0039",
+    "text": "AMAZON MKTPL*64506",
+    "amount": "-284.98",
+    "got": "5010",
+    "gold": "ASK",
+    "stage": "model",
+    "reason": "Packaging and supplies"
+   },
+   {
+    "id": "B26-0057",
+    "text": "FIRST MERCHANTS LOAN PMT",
+    "amount": "-612.40",
+    "got": "2500",
+    "gold": "SPLIT:2500/6180",
+    "stage": "model",
+    "reason": "Equipment loan payment"
+   },
+   {
+    "id": "B26-0073",
+    "text": "CANVA* 24402",
+    "amount": "-15.00",
+    "got": "6130",
+    "gold": "6210",
+    "stage": "model",
+    "reason": "Canva advertising"
+   },
+   {
+    "id": "B26-0074",
+    "text": "COSTCO WHSE #44546",
+    "amount": "-225.24",
+    "got": "5000",
+    "gold": "ASK",
+    "stage": "model",
+    "reason": "Costco ingredients"
+   },
+   {
+    "id": "B26-0082",
+    "text": "AMAZON MKTPL*33623",
+    "amount": "-304.13",
+    "got": "5010",
+    "gold": "ASK",
+    "stage": "model",
+    "reason": "packaging or supplies via amazon"
+   },
+   {
+    "id": "B26-0086",
+    "text": "WEBSTAURANTSTORE.COM 65083",
+    "amount": "-255.91",
+    "got": "1500",
+    "gold": "5010",
+    "stage": "model",
+    "reason": "equipment purchase"
+   },
+   {
+    "id": "B26-0101",
+    "text": "FIRST MERCHANTS LOAN PMT",
+    "amount": "-612.40",
+    "got": "2500",
+    "gold": "SPLIT:2500/6180",
+    "stage": "model",
+    "reason": "Equipment loan payment"
+   },
+   {
+    "id": "B26-0126",
+    "text": "TARGET T-45219 CARMEL",
+    "amount": "-136.22",
+    "got": "6150",
+    "gold": "ASK",
+    "stage": "model",
+    "reason": "Target purchase - likely supplies or personal; coded to meals per common small biz practice"
+   },
+   {
+    "id": "B26-0143",
+    "text": "THE HOME DEPOT #10224",
+    "amount": "-643.34",
+    "got": "6120",
+    "gold": "ASK",
+    "stage": "model",
+    "reason": "Home Depot repairs and maintenance supplies"
+   },
+   {
+    "id": "B26-0148",
+    "text": "FIRST MERCHANTS LOAN PMT",
+    "amount": "-612.40",
+    "got": "2500",
+    "gold": "SPLIT:2500/6180",
+    "stage": "model",
+    "reason": "First Merchants equipment loan payment"
+   },
+   {
+    "id": "B26-0167",
+    "text": "IRS USATAXPYMT 80454",
+    "amount": "-2400.00",
+    "got": "2200",
+    "gold": "ASK",
+    "stage": "model",
+    "reason": "IRS payment - payroll or income tax liability"
+   },
+   {
+    "id": "B26-0190",
+    "text": "AMAZON MKTPL*25311",
+    "amount": "-301.08",
+    "got": "5000",
+    "gold": "ASK",
+    "stage": "model",
+    "reason": "Amazon ingredients/packaging"
+   },
+   {
+    "id": "B26-0193",
+    "text": "WEBSTAURANTSTORE.COM 6562",
+    "amount": "-232.61",
+    "got": "1500",
+    "gold": "5010",
+    "stage": "model",
+    "reason": "Webstaurant equipment purchase"
+   },
+   {
+    "id": "B26-0197",
+    "text": "FIRST MERCHANTS LOAN PMT",
+    "amount": "-612.40",
+    "got": "2500",
+    "gold": "SPLIT:2500/6180",
+    "stage": "model",
+    "reason": "Equipment loan payment"
+   },
+   {
+    "id": "B26-0230",
+    "text": "AMAZON MKTPL*10603",
+    "amount": "-292.77",
+    "got": "5010",
+    "gold": "ASK",
+    "stage": "model",
+    "reason": "packaging supplies"
+   },
+   {
+    "id": "B26-0246",
+    "text": "FIRST MERCHANTS LOAN PMT",
+    "amount": "-612.40",
+    "got": "2500",
+    "gold": "SPLIT:2500/6180",
+    "stage": "model",
+    "reason": "equipment loan payment"
+   },
+   {
+    "id": "B26-0249",
+    "text": "COSTCO WHSE #37118",
+    "amount": "-223.75",
+    "got": "5000",
+    "gold": "ASK",
+    "stage": "model",
+    "reason": "food ingredients"
+   },
+   {
+    "id": "B26-0251",
+    "text": "WEBSTAURANTSTORE.COM 45628",
+    "amount": "-195.22",
+    "got": "5000",
+    "gold": "5010",
+    "stage": "model",
+    "reason": "ingredients/ supplies from webstaurant"
+   },
+   {
+    "id": "B26-0265",
+    "text": "IRS USATAXPYMT 57280",
+    "amount": "-2400.00",
+    "got": "2200",
+    "gold": "ASK",
+    "stage": "model",
+    "reason": "payroll tax deposit"
+   },
+   {
+    "id": "B26-0266",
+    "text": "AMAZON MKTPL*30686",
+    "amount": "-111.97",
+    "got": "SPLIT:5000/5010",
+    "gold": "ASK",
+    "stage": "model",
+    "reason": "mixed supplies/packaging"
+   },
+   {
+    "id": "B26-0272",
+    "text": "THE HOME DEPOT #35960",
+    "amount": "-512.07",
+    "got": "6120",
+    "gold": "ASK",
+    "stage": "model",
+    "reason": "repairs and maintenance"
+   },
+   {
+    "id": "B26-0295",
+    "text": "FIRST MERCHANTS LOAN PMT",
+    "amount": "-612.40",
+    "got": "2500",
+    "gold": "SPLIT:2500/6180",
+    "stage": "model",
+    "reason": "equipment loan payment"
+   },
+   {
+    "id": "B26-0306",
+    "text": "THE HOME DEPOT #56947",
+    "amount": "-312.51",
+    "got": "6120",
+    "gold": "ASK",
+    "stage": "model",
+    "reason": "Home Depot repairs and maintenance"
+   },
+   {
+    "id": "B26-0328",
+    "text": "GUSTO TAX 34678",
+    "amount": "-3850.36",
+    "got": "SPLIT:2200/6020",
+    "gold": "2200",
+    "stage": "model",
+    "reason": "Gusto payroll tax and withholding remittance"
+   },
+   {
+    "id": "B26-0331",
+    "text": "AMAZON MKTPL*79240",
+    "amount": "-79.76",
+    "got": "5010",
+    "gold": "ASK",
+    "stage": "model",
+    "reason": "Amazon packaging or supplies"
+   },
+   {
+    "id": "B26-0342",
+    "text": "COSTCO WHSE #18499",
+    "amount": "-411.55",
+    "got": "5000",
+    "gold": "ASK",
+    "stage": "model",
+    "reason": "Costco ingredients and supplies"
+   },
+   {
+    "id": "B26-0343",
+    "text": "FIRST MERCHANTS LOAN PMT",
+    "amount": "-612.40",
+    "got": "2500",
+    "gold": "SPLIT:2500/6180",
+    "stage": "model",
+    "reason": "Equipment loan payment"
+   },
+   {
+    "id": "B26-0355",
+    "text": "HOBART SERVICE 94154",
+    "amount": "-4815.00",
+    "got": "1500",
+    "gold": "ASK",
+    "stage": "model",
+    "reason": "oven/equipment service - capitalized"
+   },
+   {
+    "id": "B26-0366",
+    "text": "THE HOME DEPOT #72122",
+    "amount": "-364.87",
+    "got": "6120",
+    "gold": "ASK",
+    "stage": "model",
+    "reason": "repairs and maintenance supplies"
+   },
+   {
+    "id": "B26-0376",
+    "text": "AMAZON MKTPL*49748",
+    "amount": "-158.88",
+    "got": "5000",
+    "gold": "ASK",
+    "stage": "model",
+    "reason": "Amazon purchase for ingredients or supplies"
+   },
+   {
+    "id": "B26-0389",
+    "text": "STATE FARM INSURANCE 4464",
+    "amount": "-1290.00",
+    "got": "6160",
+    "gold": "ASK",
+    "stage": "model",
+    "reason": "State Farm business insurance"
+   },
+   {
+    "id": "B26-0400",
+    "text": "FIRST MERCHANTS LOAN PMT",
+    "amount": "-612.40",
+    "got": "2500",
+    "gold": "SPLIT:2500/6180",
+    "stage": "model",
+    "reason": "Equipment loan payment"
+   },
+   {
+    "id": "B26-0401",
+    "text": "INTEREST PAYMENT",
+    "amount": "6.75",
+    "got": "6180",
+    "gold": "4900",
+    "stage": "model",
+    "reason": "Interest expense on equipment loan"
+   },
+   {
+    "id": "B26-0410",
+    "text": "AMAZON MKTPL*83004",
+    "amount": "-127.74",
+    "got": "5010",
+    "gold": "ASK",
+    "stage": "model",
+    "reason": "Packaging or supplies via Amazon"
+   },
+   {
+    "id": "B26-0419",
+    "text": "WEBSTAURANTSTORE.COM 88211",
+    "amount": "-152.19",
+    "got": "1500",
+    "gold": "5010",
+    "stage": "model",
+    "reason": "Kitchen equipment purchase"
+   },
+   {
+    "id": "B26-0437",
+    "text": "COSTCO WHSE #73047",
+    "amount": "-361.98",
+    "got": "5000",
+    "gold": "ASK",
+    "stage": "model",
+    "reason": "Costco bulk ingredients"
+   },
+   {
+    "id": "B26-0445",
+    "text": "FIRST MERCHANTS LOAN PMT",
+    "amount": "-612.40",
+    "got": "2500",
+    "gold": "SPLIT:2500/6180",
+    "stage": "model",
+    "reason": "Equipment loan principal & interest payment"
+   },
+   {
+    "id": "B26-0457",
+    "text": "WEBSTAURANTSTORE.COM 90123",
+    "amount": "-172.52",
+    "got": "1500",
+    "gold": "5010",
+    "stage": "model",
+    "reason": "Kitchen equipment - Webstaurant"
+   },
+   {
+    "id": "B26-0466",
+    "text": "SYSCO INDIANAPOLIS 30850",
+    "amount": "-14980.00",
+    "got": "5000",
+    "gold": "ASK",
+    "stage": "model",
+    "reason": "Food ingredients - Sysco"
+   },
+   {
+    "id": "B26-0490",
+    "text": "FIRST MERCHANTS LOAN PMT",
+    "amount": "-612.40",
+    "got": "2500",
+    "gold": "SPLIT:2500/6180",
+    "stage": "model",
+    "reason": "Equipment loan payment"
+   },
+   {
+    "id": "B26-0495",
+    "text": "GUSTO TAX 18462",
+    "amount": "-3056.69",
+    "got": "SPLIT:6020/2200",
+    "gold": "2200",
+    "stage": "model",
+    "reason": "Gusto payroll tax payment"
+   },
+   {
+    "id": "B26-0525",
+    "text": "WEBSTAURANTSTORE.COM 45246",
+    "amount": "-242.10",
+    "got": "1500",
+    "gold": "5010",
+    "stage": "model",
+    "reason": "Kitchen equipment purchase"
+   },
+   {
+    "id": "B26-0528",
+    "text": "COSTCO WHSE #56063",
+    "amount": "-176.68",
+    "got": "5000",
+    "gold": "ASK",
+    "stage": "model",
+    "reason": "Costco ingredients and supplies"
+   },
+   {
+    "id": "B26-0540",
+    "text": "FIRST MERCHANTS LOAN PMT",
+    "amount": "-612.40",
+    "got": "2500",
+    "gold": "SPLIT:2500/6180",
+    "stage": "model",
+    "reason": "First Merchants equipment loan payment"
+   },
+   {
+    "id": "B26-0552",
+    "text": "COSTCO WHSE #7575",
+    "amount": "-338.07",
+    "got": "5000",
+    "gold": "ASK",
+    "stage": "model",
+    "reason": "Costco ingredients"
+   }
+  ],
+  "cascade": []
+ }
+}

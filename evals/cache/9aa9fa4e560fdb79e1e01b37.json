@@ -1,0 +1,1 @@
+{"text": "[\n  {\"type\": \"name\", \"value\": \"Marcus MacLeod\"},\n  {\"type\": \"Aadhaar\", \"value\": \"4123 2283 2692\"},\n  {\"type\": \"PAN\", \"value\": \"KRUPM 6614N\"},\n  {\"type\": \"phone number\", \"value\": \"(488) 555-0158\"}\n]", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 362, "output_tokens": 78, "latency_s": 1.16, "cached": false}

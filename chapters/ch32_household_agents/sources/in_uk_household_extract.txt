@@ -1,0 +1,13 @@
+Retrieved 16 Nov 2026 IST. Verbatim extracts.
+
+1. Income Tax Department, "Annual Information Statement (AIS) Online", https://www.incometaxindia.gov.in/annual-information-statement (via search result text)
+"TIS displays the information available in AIS category-wise. It shows the original value as well as the revised value (i.e., the value processed after the taxpayer's feedback). The revised values in TIS are used for prefilling of return."
+
+2. AIS Portal User Guide v5.0.0 (May 2024), https://static.insight.gov.in/resources/pdf/AIS%20Portal%20User%20Guide_v5.0.0.pdf
+"Taxpayers will be able to view their information details for a given financial year and submit feedback against each information."
+"Inclusion of new information (interest, dividend, securities transactions, mutual fund transactions, foreign remittance information etc.)"
+
+3. GOV.UK, "Download the HMRC app" (last updated 7 September 2026), https://www.gov.uk/guidance/download-the-hmrc-app
+"You'll then be able to sign in to the app using either: a 6-digit PIN; your fingerprint; facial recognition"
+"You can use the app to check: your tax code ... your Self Assessment Unique Taxpayer Reference (UTR) and find out how much tax you owe; your Annual Tax Summary and employment history"
+"claim a refund if you have paid too much tax"

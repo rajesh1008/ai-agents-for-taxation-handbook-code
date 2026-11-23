@@ -1,0 +1,270 @@
+{
+ "extraction": {
+  "grok-4.20 (incumbent)": {
+   "right": 71,
+   "n": 72,
+   "silent": 1,
+   "usd": 0.02244665,
+   "reasoning": 0,
+   "output": 1612,
+   "models_reported": [
+    "grok-4.20-0309-non-reasoning"
+   ],
+   "p50_s": 0.68,
+   "p95_s": 1.43,
+   "gate": {
+    "diff": {
+     "diff": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "mcnemar": {
+     "only_a": 0,
+     "only_b": 0,
+     "p": 1.0
+    },
+    "gates": {
+     "non_inferior": true,
+     "no_new_silent": true,
+     "cost": true,
+     "latency": true
+    },
+    "approve": true
+   }
+  },
+  "grok-4.7 high": {
+   "right": 71,
+   "n": 72,
+   "silent": 1,
+   "usd": 0.1396,
+   "reasoning": 9531,
+   "output": 1732,
+   "models_reported": [
+    "grok-4.7"
+   ],
+   "p50_s": 1.82,
+   "p95_s": 3.11,
+   "gate": {
+    "diff": {
+     "diff": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "mcnemar": {
+     "only_a": 0,
+     "only_b": 0,
+     "p": 1.0
+    },
+    "gates": {
+     "non_inferior": true,
+     "no_new_silent": true,
+     "cost": false,
+     "latency": true
+    },
+    "approve": false
+   }
+  },
+  "grok-4.7 low": {
+   "right": 71,
+   "n": 72,
+   "silent": 1,
+   "usd": 0.132934,
+   "reasoning": 8066,
+   "output": 1734,
+   "models_reported": [
+    "grok-4.7"
+   ],
+   "p50_s": 1.63,
+   "p95_s": 2.25,
+   "gate": {
+    "diff": {
+     "diff": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "mcnemar": {
+     "only_a": 0,
+     "only_b": 0,
+     "p": 1.0
+    },
+    "gates": {
+     "non_inferior": true,
+     "no_new_silent": true,
+     "cost": false,
+     "latency": true
+    },
+    "approve": false
+   }
+  },
+  "grok-4.3 none": {
+   "right": 71,
+   "n": 72,
+   "silent": 1,
+   "usd": 0.02364185,
+   "reasoning": 0,
+   "output": 1660,
+   "models_reported": [
+    "grok-4.3"
+   ],
+   "p50_s": 0.96,
+   "p95_s": 1.58,
+   "gate": {
+    "diff": {
+     "diff": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "mcnemar": {
+     "only_a": 0,
+     "only_b": 0,
+     "p": 1.0
+    },
+    "gates": {
+     "non_inferior": true,
+     "no_new_silent": true,
+     "cost": true,
+     "latency": true
+    },
+    "approve": true
+   }
+  },
+  "grok-4.3 low": {
+   "right": 71,
+   "n": 72,
+   "silent": 1,
+   "usd": 0.07841135,
+   "reasoning": 21025,
+   "output": 1986,
+   "models_reported": [
+    "grok-4.3"
+   ],
+   "p50_s": 3.74,
+   "p95_s": 4.94,
+   "gate": {
+    "diff": {
+     "diff": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "mcnemar": {
+     "only_a": 0,
+     "only_b": 0,
+     "p": 1.0
+    },
+    "gates": {
+     "non_inferior": true,
+     "no_new_silent": true,
+     "cost": false,
+     "latency": false
+    },
+    "approve": false
+   }
+  },
+  "grok-4.7 low, US endpoint": {
+   "right": 71,
+   "n": 72,
+   "silent": 1,
+   "usd": 0.1321628,
+   "reasoning": 7349,
+   "output": 1728,
+   "models_reported": [
+    "grok-4.7"
+   ],
+   "p50_s": 1.91,
+   "p95_s": 5.05,
+   "gate": {
+    "diff": {
+     "diff": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "mcnemar": {
+     "only_a": 0,
+     "only_b": 0,
+     "p": 1.0
+    },
+    "gates": {
+     "non_inferior": true,
+     "no_new_silent": true,
+     "cost": false,
+     "latency": false
+    },
+    "approve": false
+   }
+  }
+ },
+ "letters": {
+  "grok-4.20 (incumbent)": {
+   "right": 24,
+   "n": 24,
+   "silent": 0,
+   "usd": 0.0167344,
+   "reasoning": 0,
+   "output": 3859,
+   "models_reported": [
+    "grok-4.20-0309-non-reasoning"
+   ],
+   "p50_s": 1.35,
+   "p95_s": 1.57,
+   "gate": {
+    "diff": {
+     "diff": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "mcnemar": {
+     "only_a": 0,
+     "only_b": 0,
+     "p": 1.0
+    },
+    "gates": {
+     "non_inferior": true,
+     "no_new_silent": true,
+     "cost": true,
+     "latency": true
+    },
+    "approve": true
+   },
+   "years": [
+    "2025"
+   ],
+   "mean_words": 102.375
+  },
+  "grok-4.7 low": {
+   "right": 24,
+   "n": 24,
+   "silent": 0,
+   "usd": 0.1296,
+   "reasoning": 13039,
+   "output": 4603,
+   "models_reported": [
+    "grok-4.7"
+   ],
+   "p50_s": 8.87,
+   "p95_s": 13.64,
+   "gate": {
+    "diff": {
+     "diff": 0.0,
+     "lo": 0.0,
+     "hi": 0.0
+    },
+    "mcnemar": {
+     "only_a": 0,
+     "only_b": 0,
+     "p": 1.0
+    },
+    "gates": {
+     "non_inferior": true,
+     "no_new_silent": true,
+     "cost": false,
+     "latency": false
+    },
+    "approve": false
+   },
+   "years": [
+    "2025"
+   ],
+   "mean_words": 109.29166666666667
+  }
+ }
+}

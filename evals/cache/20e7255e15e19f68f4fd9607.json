@@ -1,0 +1,1 @@
+{"text": "{\"status\": \"EXEMPT\", \"reason\": \"Indiana considers most deli salads sold by weight, unheated, and without utensils as exempt grocery food items.\"}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 244, "output_tokens": 33, "latency_s": 0.62, "cached": false}

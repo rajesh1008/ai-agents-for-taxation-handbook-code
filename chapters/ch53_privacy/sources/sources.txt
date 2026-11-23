@@ -1,0 +1,62 @@
+Chapter 53 sources (verified 22 Nov 2026 IST; web pages read that day)
+
+India
+- DPDP Act 2023, s.17(1): Chapter II except s.8(1) and 8(5), Chapter III and
+  s.16 do not apply where (d) personal data of Data Principals not within
+  the territory of India is processed pursuant to any contract with any
+  person outside India by any person based in India (indiankanoon.org
+  doc 39355046; legislations.in). s.8(1) fiduciary responsible incl. for
+  processor; s.8(5) reasonable security safeguards to prevent breach.
+- DPDP Rules 2025, G.S.R. 846(E), Gazette dated 13 Nov 2025 (PIB says
+  14 Nov); Rule 1: Rules 1, 2, 17-21 on publication; Rule 4 after one
+  year; Rules 3, 5-16, 22, 23 after eighteen months (about 13 May 2027).
+  Corrigendum G.S.R. 892(E) 10 Dec 2025. Act commencement G.S.R. 843(E).
+- Rule 6 text saved (dpdp_rule6.htm): safeguards (a) encryption,
+  obfuscation, masking, virtual tokens; (b) access control; (c) logs,
+  monitoring, review; (d) backups; (e) retain such logs and personal data
+  for one year unless other law requires otherwise; (f) processor
+  contract; (g) technical and organisational measures.
+- Rule 7: intimation to each affected Data Principal and to the Board
+  without delay; detailed report to the Board within 72 hours.
+- CERT-In Directions under IT Act s.70B(6), 28 Apr 2022: report incidents
+  within 6 hours of noticing; logs kept 180 days in India.
+EU / UK
+- GDPR Art. 3 (gdpr-info.eu, read): 3(1) establishment; 3(2)(a) offering
+  goods or services to data subjects in the Union; 3(2)(b) monitoring.
+- GDPR Art. 17(3)(b): erasure does not apply where processing necessary
+  for compliance with a legal obligation under Union or Member State law;
+  17(3)(e) establishment, exercise or defence of legal claims (read).
+- GDPR Art. 6(3) legal-obligation basis must be laid down by Union or
+  Member State law; Art. 27 representative (exception for occasional,
+  low-risk processing); Art. 28 processor contracts; Art. 33(1) 72 hours
+  to supervisory authority where feasible, 33(2) processor notifies the
+  controller without undue delay; Art. 44-46 transfers (SCCs, Commission
+  Implementing Decision (EU) 2021/914).
+- EU-US Data Privacy Framework: Implementing Decision (EU) 2023/1795 of
+  10 Jul 2023; General Court dismissed annulment, T-553/23 Latombe v
+  Commission, 3 Sep 2025 (curia press release cp250106en); appeal
+  C-703/25 P lodged 31 Oct 2025 (OJ C/2025/6610), pending (no judgment
+  reported as of Nov 2026).
+- UK Extension to the DPF ("UK-US data bridge") effective 12 Oct 2023
+  (GOV.UK explainer; ICO). Data (Use and Access) Act 2025, Royal Assent
+  19 Jun 2025 ("not materially lower" test for adequacy).
+US states
+- Indiana Consumer Data Protection Act, IC 24-15, effective 1 Jan 2026;
+  IC 24-15-1-1(a) thresholds 100,000 Indiana consumers (or 25,000 and
+  >50% revenue from sale); (b)(2) does not apply to "Any financial
+  institutions and affiliates, or data subject to Title V of the federal
+  Gramm-Leach-Bliley Act" (Justia 2025 code; iga.in.gov IC 2026).
+- Indiana Disclosure of Security Breach Act, IC 24-4.9-3-3: without
+  unreasonable delay, not more than 45 days after discovery (P.L.171-2022)
+  (Justia).
+- CCPA Civ. Code 1798.145(e): title does not apply to personal
+  information collected, processed, sold or disclosed subject to GLBA;
+  does not apply to 1798.150 (breach private right of action).
+  1798.140(d)(1)(A) revenue threshold $26,625,000 from 1 Jan 2025; 1798.150
+  damages $107-$799 per consumer per incident (CPPA, privacy.ca.gov).
+- EDPB Guidelines 05/2021 on the interplay between Art. 3 and Chapter V
+  (version 2.0 adopted 14 Feb 2023): a data subject disclosing data
+  directly to a controller abroad is not a transfer; a transfer needs an
+  exporter subject to the GDPR for the processing and an importer in a
+  third country, which can include onward disclosure by a non-EU
+  controller subject to Art. 3(2).

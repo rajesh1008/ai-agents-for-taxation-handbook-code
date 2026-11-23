@@ -1,0 +1,1 @@
+{"text": "```json\n{\"treatment\": \"US exempt food\", \"rate_percent\": 0}\n```", "model": "claude-haiku-4-5-20251001", "input_tokens": 173, "output_tokens": 24, "latency_s": 1.53, "cached": false}

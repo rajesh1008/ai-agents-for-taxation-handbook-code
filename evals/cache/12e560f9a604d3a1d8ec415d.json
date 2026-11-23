@@ -1,0 +1,1 @@
+{"text": "{\"code\": \"ACCEPT\", \"evidence\": \"Offers outsourced CAD modelling, detailing and documentation services for capital equipment manufacturers.\"}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 354, "output_tokens": 25, "latency_s": 0.72, "cached": false}

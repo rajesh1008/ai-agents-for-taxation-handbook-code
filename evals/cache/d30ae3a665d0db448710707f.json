@@ -1,0 +1,1 @@
+{"text": "{\"kind\": \"bank_only\", \"entry\": [{\"account\": \"6180\", \"debit\": \"6.41\", \"credit\": \"0.00\"}, {\"account\": \"1000\", \"debit\": \"0.00\", \"credit\": \"6.41\"}], \"why\": \"Bank interest payment not yet recorded in books\"}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 606, "output_tokens": 69, "latency_s": 0.81, "cached": false}

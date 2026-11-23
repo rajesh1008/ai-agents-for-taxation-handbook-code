@@ -1,0 +1,222 @@
+{
+ "rows": [
+  {
+   "id": "C01",
+   "gold": "ACCEPT",
+   "model": "ACCEPT",
+   "ok": true,
+   "evidence": "Provides mechanical design, drafting and CAD/CAE engineering services to automotive and industrial OEMs in Europe and the US. It does not sell products of its own.",
+   "quote_ok": true
+  },
+  {
+   "id": "C02",
+   "gold": "ACCEPT",
+   "model": "ACCEPT",
+   "ok": true,
+   "evidence": "Contract manufacturer of machined castings to customer drawings for pump and gearbox makers.",
+   "quote_ok": true
+  },
+  {
+   "id": "C03",
+   "gold": "R_PROD",
+   "model": "R_PROD",
+   "ok": true,
+   "evidence": "Manufactures and sells its own brand of agricultural and domestic pumps through a network of 1,400 dealers.",
+   "quote_ok": true
+  },
+  {
+   "id": "C04",
+   "gold": "ACCEPT",
+   "model": "ACCEPT",
+   "ok": true,
+   "evidence": "Engineering services company offering product design, value engineering and testing support to industrial clients.",
+   "quote_ok": true
+  },
+  {
+   "id": "C05",
+   "gold": "R_SW",
+   "model": "R_SW",
+   "ok": true,
+   "evidence": "licenses its proprietary simulation software, which contributed 34% of revenue in FY 2025-26.",
+   "quote_ok": true
+  },
+  {
+   "id": "C06",
+   "gold": "R_DIV",
+   "model": "R_DIV",
+   "ok": true,
+   "evidence": "Diversified across unrelated activities without usable segment data",
+   "quote_ok": false
+  },
+  {
+   "id": "C07",
+   "gold": "ACCEPT",
+   "model": "ACCEPT",
+   "ok": true,
+   "evidence": "Designs and manufactures press tools and dies to customer specifications for automotive suppliers.",
+   "quote_ok": true
+  },
+  {
+   "id": "C08",
+   "gold": "R_IP",
+   "model": "R_IP",
+   "ok": true,
+   "evidence": "Develops gear technology in-house, spends 9% of revenue on its own R&D and holds 40 patents that it licenses to gearbox makers.",
+   "quote_ok": true
+  },
+  {
+   "id": "C09",
+   "gold": "R_EXT",
+   "model": "ACCEPT",
+   "ok": false,
+   "evidence": "Contract machining of precision shafts and housings for OEMs.",
+   "quote_ok": true
+  },
+  {
+   "id": "C10",
+   "gold": "ACCEPT",
+   "model": "ACCEPT",
+   "ok": true,
+   "evidence": "Offers outsourced CAD modelling, detailing and documentation services for capital equipment manufacturers.",
+   "quote_ok": true
+  },
+  {
+   "id": "C11",
+   "gold": "R_PROD",
+   "model": "R_PROD",
+   "ok": true,
+   "evidence": "Manufactures industrial drives and motors sold under the Shivalik brand to distributors and end users.",
+   "quote_ok": true
+  },
+  {
+   "id": "C12",
+   "gold": "ACCEPT",
+   "model": "ACCEPT",
+   "ok": true,
+   "evidence": "Provides engineering design and build-to-print contract manufacturing for industrial customers; it has no proprietary products.",
+   "quote_ok": true
+  },
+  {
+   "id": "C13",
+   "gold": "R_EXT",
+   "model": "R_EXT",
+   "ok": true,
+   "evidence": "A fire at its Nashik office in August 2025 destroyed records and halted work for four months.",
+   "quote_ok": true
+  },
+  {
+   "id": "C14",
+   "gold": "ACCEPT",
+   "model": "ACCEPT",
+   "ok": true,
+   "evidence": "Contract manufacturer of fabricated and machined assemblies to customer drawings for heavy-equipment OEMs.",
+   "quote_ok": true
+  },
+  {
+   "id": "C15",
+   "gold": "R_SW",
+   "model": "R_SW",
+   "ok": true,
+   "evidence": "Develops and sells a subscription software product for maintenance planning in factories, with implementation services.",
+   "quote_ok": true
+  },
+  {
+   "id": "C16",
+   "gold": "ACCEPT",
+   "model": "ACCEPT",
+   "ok": true,
+   "evidence": "Engineering services company providing mechanical and electrical design to OEMs.",
+   "quote_ok": true
+  },
+  {
+   "id": "C17",
+   "gold": "ACCEPT",
+   "model": "ACCEPT",
+   "ok": true,
+   "evidence": "Contract fabrication and machining services for industrial customers.",
+   "quote_ok": true
+  },
+  {
+   "id": "C18",
+   "gold": "ACCEPT",
+   "model": "ACCEPT",
+   "ok": true,
+   "evidence": "Provides engineering documentation, technical publications and design support to aerospace and industrial clients.",
+   "quote_ok": true
+  },
+  {
+   "id": "C19",
+   "gold": "ACCEPT",
+   "model": "ACCEPT",
+   "ok": true,
+   "evidence": "Engineering design and analysis services for industrial machinery makers; reports a single engineering services segment.",
+   "quote_ok": true
+  },
+  {
+   "id": "C20",
+   "gold": "R_DIV",
+   "model": "R_DIV",
+   "ok": true,
+   "evidence": "Group with businesses in textiles, real estate development and engineering services; segment information is not disclosed.",
+   "quote_ok": true
+  },
+  {
+   "id": "C21",
+   "gold": "ACCEPT",
+   "model": "ACCEPT",
+   "ok": true,
+   "evidence": "Contract manufacturer of precision turned parts to customer drawings for automotive and industrial clients.",
+   "quote_ok": true
+  },
+  {
+   "id": "C22",
+   "gold": "R_PROD",
+   "model": "R_PROD",
+   "ok": true,
+   "evidence": "Designs, manufactures and sells its own range of linear motion products under the Indravati name",
+   "quote_ok": true
+  },
+  {
+   "id": "C23",
+   "gold": "ACCEPT",
+   "model": "ACCEPT",
+   "ok": true,
+   "evidence": "Provides product engineering, testing and validation services to industrial OEMs.",
+   "quote_ok": true
+  },
+  {
+   "id": "C24",
+   "gold": "ACCEPT",
+   "model": "ACCEPT",
+   "ok": true,
+   "evidence": "Contract manufacturer of gears and gearbox housings to customer specifications for industrial clients.",
+   "quote_ok": true
+  }
+ ],
+ "right": 23,
+ "wrong": [
+  "C09"
+ ],
+ "quotes_ok": 23,
+ "range_gold": [
+  10,
+  {
+   "low": "8.69",
+   "median": "8.83",
+   "high": "10.34"
+  }
+ ],
+ "range_model": [
+  11,
+  {
+   "low": "8.18",
+   "median": "8.73",
+   "high": "10.34"
+  }
+ ],
+ "tokens": {
+  "in": 8625,
+  "out": 690
+ },
+ "model": "grok-4.20-0309-non-reasoning"
+}

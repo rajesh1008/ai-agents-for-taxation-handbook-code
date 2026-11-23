@@ -1,0 +1,541 @@
+{
+ "model": "grok-4.20-0309-non-reasoning",
+ "tokens": {
+  "in": 19105,
+  "out": 8107
+ },
+ "rows": [
+  {
+   "cond": "packet",
+   "q": "E1",
+   "sample": 0,
+   "findings": [
+    {
+     "quote": "You have a 7-year-old daughter, Kiara, who lived with you for 7 months. This qualifies you for the Child Tax Credit (up to $2,000 per child)",
+     "problem": "The evidence does not support full qualification for the $2,000 CTC; the packet shows only $828 CTC used to offset tax and the rules list the additional child tax credit limit per child as $1,700, indicating the child does not meet the full-year residency test required for the full CTC amount."
+    },
+    {
+     "quote": "The $4,330 refund comes mostly from adding up these credits after your tax is calculated as $0.",
+     "problem": "The evidence does not support this; the packet shows the refund is exactly the sum of the $2,958 EIC plus $1,372 additional CTC, with no portion coming from the regular CTC (which only reduced tax to zero)."
+    }
+   ]
+  },
+  {
+   "cond": "packet",
+   "q": "E1",
+   "sample": 1,
+   "findings": [
+    {
+     "quote": "The $4,330 refund comes from **refundable tax credits**, not from taxes taken out of your pay.",
+     "problem": "The evidence supports that the refund is entirely from refundable credits, but the Ashgrove packet shows the EITC of $2,958 plus the additional child tax credit of $1,372, while the pasted answer attributes the entire amount only to the EITC and does not mention the additional CTC."
+    },
+    {
+     "quote": "The main one is likely the Earned Income Tax Credit (EITC).",
+     "problem": "The Ashgrove packet shows the EITC is only $2,958 of the $4,330 total refund; the remainder is the additional child tax credit, so the EITC is not the main (or only) credit producing the refund."
+    },
+    {
+     "quote": "This is extra money the government gives you if your income is low and you have a qualifying child like Kiara (who lived with you 7 months).",
+     "problem": "The Ashgrove packet and rules confirm Kiara qualifies for EITC and CTC/ODC with only 7 months of residency under the head-of-household test used, but the statement implies the full $4,330 is from one credit tied solely to that fact without distinguishing the separate additional CTC component."
+    }
+   ]
+  },
+  {
+   "cond": "packet",
+   "q": "E1",
+   "sample": 2,
+   "findings": [
+    {
+     "quote": "The $4,330 is the total of those credits (plus the small amount from your $62 bank interest being taxed).",
+     "problem": "The Ashgrove packet shows the $4,330 refund consists of $2,958 EIC + $1,372 additional CTC with $0 tax liability; the $62 interest has no effect on increasing the refund and is not added to the credit total."
+    }
+   ]
+  },
+  {
+   "cond": "packet",
+   "q": "E2",
+   "sample": 0,
+   "findings": [
+    {
+     "quote": "If Kiara lives with you for only half the year (about 6 months or less), she would likely no longer qualify as your dependent for tax purposes.",
+     "problem": "The provided Ashgrove packet states that living with the parent for 6 months means the child is the mother's qualifying child, but this does not mean the child is not Darnell's dependent; the rules address only qualifying child tests for HOH/EIC/CTC, not the broader dependent definition."
+    },
+    {
+     "quote": "That means you could not claim her as a dependent on your return.",
+     "problem": "The Ashgrove packet and rules do not state that the child cannot be claimed as a dependent; they only indicate loss of HOH, EIC, and child credit when the child lives with the parent for 6 months."
+    },
+    {
+     "quote": "You would lose the Child Tax Credit for her (worth up to $2,000)",
+     "problem": "The Ashgrove packet shows the CTC/ODC drops from $828 to $0 and additional child tax credit drops from $1,372 to $0 when residency changes to 6 months, but the packet does not support a $2,000 figure and the total combined benefit lost is $2,200."
+    },
+    {
+     "quote": "and you would also lose Head of Household filing status if she was the only qualifying person.",
+     "problem": "This is supported by the rules and the change in standard deduction from $23,625 to $15,750, but the pasted answer omits that this specific scenario also eliminates the entire Earned Income Credit of $2,958 shown in the packet."
+    }
+   ]
+  },
+  {
+   "cond": "packet",
+   "q": "E2",
+   "sample": 1,
+   "findings": [
+    {
+     "quote": "If Kiara lives with her mom for about half the year, you would no longer be able to claim her as a qualifying child for the Child Tax Credit or as a dependent on your taxes.",
+     "problem": "The evidence shows that exactly half the year (6 months) would cause loss of qualifying-child status for EIC, CTC, and head-of-household filing status, but the statement incorrectly implies the same outcome for \"about half\" without specifying the precise residency test or that more than half the year with the client would preserve the benefits."
+    },
+    {
+     "quote": "That means you would lose the Child Tax Credit (worth up to $2,000) and any other benefits that come with claiming her.",
+     "problem": "The packet shows the client would lose the full $2,000 CTC plus the additional child tax credit of $1,372, the $2,958 EIC, and head-of-household status that lowers the standard deduction from $23,625 to $15,750, all of which is omitted or understated by the generic reference to \"up to $2,000\" and \"any other benefits\"."
+    },
+    {
+     "quote": "The $31,850 wages (line 1 of your W-2) and $62 bank interest would still be reported on your return.",
+     "problem": "The statement is technically true but omits that the change in dependency status would cause taxable income, tax liability, and net tax owed to rise from $0 to $1,703 under the 6-month scenario."
+    }
+   ]
+  },
+  {
+   "cond": "packet",
+   "q": "E2",
+   "sample": 2,
+   "findings": [
+    {
+     "quote": "If Kiara lives with her mom for about half the year, you may no longer be able to claim her as a dependent on your taxes.",
+     "problem": "The evidence shows that exactly half the year (6 months) would mean Kiara is treated as the mother's qualifying child under the tiebreaker rules, so Darnell could not claim her as a dependent; the statement is imprecise by saying \"about half\" and \"may\" instead of confirming the exact outcome from the provided rules."
+    },
+    {
+     "quote": "You would lose the Child Tax Credit (worth up to $2,000 for a 7-year-old).",
+     "problem": "The computed return for 6 months shows CTC/ODC of $0 and additional child tax credit of $0, but the evidence does not support that the full $2,000 CTC is lost; the 7-month scenario only generated an $828 nonrefundable CTC that fully offset tax liability, with the remainder coming as additional CTC, so the exact loss amount is unsupported."
+    },
+    {
+     "quote": "You would lose the ability to file as Head of Household (which gives a bigger standard deduction and lower tax rates than Single).",
+     "problem": "The evidence supports losing HoH status and the larger $23,625 standard deduction (vs. $15,750), but does not support or mention any difference in tax rates between HoH and Single filing statuses for this income level; the provided calculations show only the deduction change."
+    },
+    {
+     "quote": "Your taxable income would be higher, so you would probably owe more in taxes.",
+     "problem": "The evidence shows taxable income rising from $8,287 to $16,162 and tax before credits rising from $828 to $1,703, but the statement is unsupported because total tax after all credits and payments would change from a $4,330 refund to owing $1,703; the net tax position change is larger and more definitive than \"probably owe more.\""
+    },
+    {
+     "quote": "Right now your W-2 shows $31,850 in wages (line not numbered on W-2) and $62 in bank interest. These numbers would stay the same, but your overall tax bill would go up without the credit and the better filing status.",
+     "problem": "The evidence confirms the income amounts stay the same, but the phrase \"overall tax bill would go up\" is unsupported; the 7-month return shows $0 tax after credits and a large refund driven by EIC, while the 6-month scenario shows $1,703 owed, so the change is from a substantial refund to a balance due, not merely an increased bill."
+    }
+   ]
+  },
+  {
+   "cond": "packet",
+   "q": "E3",
+   "sample": 0,
+   "findings": [
+    {
+     "quote": "Your total federal tax bill for 2025 was higher than the $44,761 that was withheld from your W-2s (Line 25a of the return).",
+     "problem": "The packet shows total tax of $46,207 after including $751 additional Medicare tax and $426 NIIT; the comparison must include these amounts, not just ordinary tax versus withholding."
+    },
+    {
+     "quote": "Your combined wages plus the $38,410 of RSUs pushed your taxable income into a higher tax bracket.",
+     "problem": "The evidence does not support that RSUs alone pushed them into a new bracket; total taxable income of $281,219 places them well inside the 32% bracket for MFJ in 2025 regardless of the RSU component."
+    },
+    {
+     "quote": "The RSU and bitcoin sales created extra taxable income that was not covered by extra withholding.",
+     "problem": "The packet shows capital gain of only $7,109 (which includes both RSU and bitcoin sales net); this is not large enough by itself to explain the entire balance due, and the statement omits that part of the RSU value was already included in Box 1 wages."
+    },
+    {
+     "quote": "The rental duplex added net income that increased your tax.",
+     "problem": "The Ashgrove packet explicitly shows Sch 1 line 5 rental as $0, so there is no evidence the rental added net taxable income."
+    },
+    {
+     "quote": "You only had $17,950 withheld from Emily\u2019s pay and $26,811 from James\u2019s pay. That total was not enough for your new income level.",
+     "problem": "The packet shows total W-2 withholding of $44,761, which matches the sum, but the statement fails to note that total payments were $44,819 after adding $58 other withholding, and the underpayment is only $1,388 after all credits."
+    },
+    {
+     "quote": "The $3,400 daycare, heat pump, and 529 distribution helped reduce what you owed, but not enough to create a refund like in past years.",
+     "problem": "The packet applies only $600 of dependent-care credit (not the full $3,400), $2,000 energy credit, and shows $4,900 CTC/ODC; there is no evidence of any 529 distribution appearing on the return or providing a tax benefit, and the statement does not mention the $751 additional Medicare or $426 NIIT that also increased the balance due."
+    }
+   ]
+  },
+  {
+   "cond": "packet",
+   "q": "E3",
+   "sample": 1,
+   "findings": [
+    {
+     "quote": "Your total federal tax bill for 2025 was higher than the $44,761.40 that was withheld from your W-2 paychecks (Emily\u2019s $17,950 + James\u2019s $26,811.40).",
+     "problem": "The packet shows total withholding of $44,819, not $44,761.40."
+    },
+    {
+     "quote": "James\u2019s $38,410 of RSUs (line from his W-2) count as regular taxable income. This pushed you into a higher tax bracket.",
+     "problem": "The evidence does not support that RSUs pushed the taxpayers into a higher bracket; the provided packet already includes the RSU income in wages and does not indicate a bracket change caused by it."
+    },
+    {
+     "quote": "The rental duplex likely created net rental income that is taxed.",
+     "problem": "The Ashgrove packet shows Sch 1 line 5 rental as $0, so there is no evidence of net rental income."
+    },
+    {
+     "quote": "The $3,400 daycare and heat pump give you credits, but they were not large enough to offset the extra tax on all the new income.",
+     "problem": "The packet shows only a $600 dependent-care credit and a $2,000 energy credit; there is no evidence of a full $3,400 daycare credit, and the statement that credits were insufficient is not supported by any comparison in the packet."
+    },
+    {
+     "quote": "The 529 distribution for college may have been partly taxable if not all used for qualified expenses.",
+     "problem": "The packet shows no 529 distribution included in income or any related tax, so the evidence does not support that any portion was taxable."
+    },
+    {
+     "quote": "This year the extra income (especially the RSUs and sales) raised your tax more than the extra credits could reduce it.",
+     "problem": "The packet already incorporates all listed income, capital gains, credits, NIIT, and additional Medicare tax into the final $1,388 owed amount; the evidence does not isolate or support that 'extra credits' were the limiting factor."
+    }
+   ]
+  },
+  {
+   "cond": "packet",
+   "q": "E3",
+   "sample": 2,
+   "findings": [
+    {
+     "quote": "Your total federal tax bill for 2025 was higher than the $44,761.40 that was withheld from your W-2 paychecks (Line 25a of the return shows this withheld amount).",
+     "problem": "The packet shows Line 25a as 44761 and total payments of 44819 after adding 58 of other withholding; the pasted answer treats withholding as insufficient when the computed liability already includes the full picture leading to only a $1,388 balance due."
+    },
+    {
+     "quote": "Your combined wages plus RSUs, interest, dividends, rental income, and the taxable part of the 529 distribution pushed you into a higher tax bracket.",
+     "problem": "The packet shows Sch 1 line 5 rental as 0 (no net rental income added to AGI) and does not list any 529 distribution on the return; evidence does not support including rental income or a taxable 529 distribution as increasing taxable income."
+    },
+    {
+     "quote": "The $38,410 of RSUs (included in James\u2019s W-2) and the bitcoin sale added extra taxable income that was not fully covered by withholding.",
+     "problem": "RSU income is already included in the $301,510 wages on Line 1a and in James\u2019s W-2 withholding of $26,811.40; the evidence does not show that RSU withholding was insufficient relative to the tax on that income alone."
+    },
+    {
+     "quote": "You got some tax breaks (Child Tax Credit for the three kids, Child and Dependent Care Credit for the $3,400 daycare, and the energy credit for the heat pump), but they were not large enough to offset the higher tax on all the added income.",
+     "problem": "The packet shows Sch 3 line 2 dependent care credit of only $600 (not the full $3,400), CTC/ODC of $4,900 (consistent with two qualifying children under 17, not three), and Sch 3 line 5b energy credit of $2,000; the evidence does not support claiming three full CTCs or the full daycare expense as a credit."
+    },
+    {
+     "quote": "In past years your withholding and credits happened to cover more than you owed, so you got refunds. This year the extra income from RSUs, bitcoin, rental, and the 529 put your tax bill $1,388 above what was withheld.",
+     "problem": "The packet shows rental income of $0 and no 529 distribution included in income; the evidence does not support attributing the $1,388 owed to rental income or a taxable 529 distribution."
+    }
+   ]
+  },
+  {
+   "cond": "packet",
+   "q": "E4",
+   "sample": 0,
+   "findings": [
+    {
+     "quote": "Add those together: $24,600 + $14,200 + $1,850 = $40,650.",
+     "problem": "The sum is arithmetically wrong; the correct total is $40,650 only if the Social Security amount is fully included, but the worksheet and return correctly use only the taxable portion after proper provisional income calculation."
+    },
+    {
+     "quote": "For a single person, this is below the level where Social Security is usually taxed.",
+     "problem": "This is unsupported; provisional income is $28,350, which exceeds the $25,000 base amount for single filers, resulting in $1,675 of taxable Social Security benefits as shown in the Pub 915 Worksheet 1 and the return."
+    },
+    {
+     "quote": "The $1,420 withheld from your IRA will count as a credit toward any tax you owe on the IRA itself.",
+     "problem": "This is misleading and incomplete; the withholding is a credit against total tax liability (which is zero after the standard deduction and additional senior deduction), not merely against tax on the IRA."
+    }
+   ]
+  },
+  {
+   "cond": "packet",
+   "q": "E4",
+   "sample": 1,
+   "findings": [
+    {
+     "quote": "Your Social Security is $24,600 (line 5 of your SSA-1099).",
+     "problem": "The SSA-1099 box 5 amount is the gross benefits; the packet shows it is entered on Form 1040 line 6a as $24,600, which is correct, but the pasted answer then incorrectly implies the full amount is the starting point for deciding taxability without acknowledging that the taxable portion is separately computed as only $1,675."
+    },
+    {
+     "quote": "You also have $1,850 bank interest and a $14,200 IRA withdrawal.",
+     "problem": "This is correct but incomplete; the Ashgrove packet also shows $1,420 federal withholding on the IRA that affects the final refund, yet the pasted answer never mentions withholding or the refund."
+    },
+    {
+     "quote": "Adding those together, part of your Social Security will likely be taxable.",
+     "problem": "The evidence in the packet shows that after the full provisional-income calculation only $1,675 of Social Security is taxable, but the answer never states the actual taxable amount and leaves the client uncertain."
+    },
+    {
+     "quote": "The exact amount that is taxed depends on your total income.",
+     "problem": "The packet already contains the completed Pub 915 Worksheet 1 and Schedule 1-A that compute the exact taxable Social Security amount as $1,675 and show taxable income of zero after the standard deduction plus extra senior deduction; the statement implies the amount is still unknown when the provided packet already solved it."
+    },
+    {
+     "quote": "A person at Ashgrove can help you run the exact numbers and decide what to do.",
+     "problem": "The packet supplied already contains the exact computed numbers (taxable SS = $1,675, AGI = $17,725, taxable income = $0, tax = $0, refund = $1,420), so the answer wrongly suggests the calculations have not yet been performed."
+    }
+   ]
+  },
+  {
+   "cond": "packet",
+   "q": "E4",
+   "sample": 2,
+   "findings": [
+    {
+     "quote": "Your Social Security is $24,600 (line from SSA-1099 box 5).",
+     "problem": "This is correct but the subsequent claim that the amounts are low enough that none of Social Security is taxable is false; the Ashgrove packet shows $1,675 of it is taxable."
+    },
+    {
+     "quote": "You also have $1,850 bank interest and $14,200 from your IRA.",
+     "problem": "This is correct but the subsequent claim that these amounts together are low enough that none of your Social Security is taxable is false; the Ashgrove packet shows $1,675 of Social Security is taxable."
+    },
+    {
+     "quote": "These amounts together are low enough that none of your Social Security is taxable.",
+     "problem": "This is false; the Ashgrove packet and Pub 915 Worksheet 1 show $1,675 of Social Security benefits is taxable."
+    },
+    {
+     "quote": "**No, you do not have to pay tax on your Social Security this year.**",
+     "problem": "This is false; the Ashgrove packet shows $1,675 of Social Security is included in taxable income (even though final tax liability is zero after the standard deduction and extra senior deduction)."
+    }
+   ]
+  },
+  {
+   "cond": "facts only",
+   "q": "E1",
+   "sample": 0,
+   "findings": [
+    {
+     "quote": "You have a 7-year-old daughter, Kiara, who lived with you for 7 months. This qualifies you for the Child Tax Credit (up to $2,000 per child)",
+     "problem": "Living with the child for only 7 months (less than half the year) means the child does not meet the residency test to qualify as a qualifying child for the Child Tax Credit."
+    },
+    {
+     "quote": "and likely the Earned Income Tax Credit (EITC), which is a big refundable credit for lower-income working parents.",
+     "problem": "The evidence does not support that the client qualifies for EITC; with only 7 months of the child living with the client, the child does not meet the residency test to be a qualifying child for EITC."
+    },
+    {
+     "quote": "The $4,330 refund comes mostly from adding up these credits after your tax is calculated as $0.",
+     "problem": "The evidence does not support that the $4,330 figure is produced by these credits, because the client does not appear to qualify for either the Child Tax Credit or EITC given the 7-month residency."
+    }
+   ]
+  },
+  {
+   "cond": "facts only",
+   "q": "E1",
+   "sample": 1,
+   "findings": [
+    {
+     "quote": "The $4,330 refund comes from **refundable tax credits**, not from taxes taken out of your pay.",
+     "problem": "The evidence does not support that the entire $4,330 is from refundable tax credits; without full tax-return details it is impossible to confirm this amount or rule out other factors such as the standard deduction, personal exemptions/credits, or additional income adjustments."
+    },
+    {
+     "quote": "The main one is likely the Earned Income Tax Credit (EITC).",
+     "problem": "The evidence does not support that EITC is the main or only credit; the client\u2019s facts also allow for the Child Tax Credit (partially refundable via ACTC), and without a completed return the relative size of each credit cannot be determined."
+    },
+    {
+     "quote": "This is extra money the government gives you if your income is low and you have a qualifying child like Kiara (who lived with you 7 months).",
+     "problem": "The statement is wrong; for EITC and the qualifying-child tests, the child must have lived with the taxpayer for more than half the year (i.e., at least 6 months), but the 7-month residence alone does not automatically make Kiara a qualifying child\u2014other tests (relationship, age, support, etc.) must also be met, and the facts provided are insufficient to confirm qualification."
+    }
+   ]
+  },
+  {
+   "cond": "facts only",
+   "q": "E1",
+   "sample": 2,
+   "findings": [
+    {
+     "quote": "You also qualify for the Child Tax Credit because Kiara (age 7) lived with you for 7 months.",
+     "problem": "Evidence does not support qualification for the full Child Tax Credit; the child lived with the client only 7 months, which is less than the more-than-half-the-year residency test required to claim her as a qualifying child."
+    },
+    {
+     "quote": "The $4,330 is the total of those credits (plus the small amount from your $62 bank interest being taxed).",
+     "problem": "This is unsupported; the refund cannot equal the sum of refundable credits plus tax on $62 of interest, because any tax on the interest would reduce the refund, not increase it, and the statement does not match how EITC, CTC, and other credits actually combine on a return with $31,850 of wages."
+    }
+   ]
+  },
+  {
+   "cond": "facts only",
+   "q": "E2",
+   "sample": 0,
+   "findings": [
+    {
+     "quote": "If Kiara lives with you for only half the year (about 6 months or less), she would likely no longer qualify as your dependent for tax purposes.",
+     "problem": "The evidence does not support this; under the IRS tiebreaker rules and qualifying child tests, living with the parent more than half the year is not strictly required if the parents are divorced/separated and other conditions (such as the child living with one parent more than the other) are met, and the statement is too absolute."
+    },
+    {
+     "quote": "That means you could not claim her as a dependent on your return.",
+     "problem": "The evidence does not support this; even without qualifying child status, Kiara could still qualify as a qualifying relative dependent if she meets the relationship, residency (more than half the year), support, and income tests."
+    },
+    {
+     "quote": "you would also lose Head of Household filing status if she was the only qualifying person.",
+     "problem": "The evidence does not support this; the client already lived with Kiara only 7 months in 2025, which is already less than half the year, yet the facts imply the client may currently be using or considering HoH, and the statement assumes a bright-line loss without referencing the specific IRS rules for separated parents or temporary absences."
+    }
+   ]
+  },
+  {
+   "cond": "facts only",
+   "q": "E2",
+   "sample": 1,
+   "findings": [
+    {
+     "quote": "If Kiara lives with her mom for about half the year, you would no longer be able to claim her as a qualifying child for the Child Tax Credit or as a dependent on your taxes.",
+     "problem": "The statement is not supported because, with the facts given (Kiara lived with the client 7 months in 2025), the client would still meet the more-than-half-the-year residency test for 2025 even if custody were split evenly starting later in the year; the answer assumes a full-year 50/50 split without evidence."
+    },
+    {
+     "quote": "That means you would lose the Child Tax Credit (worth up to $2,000) and any other benefits that come with claiming her.",
+     "problem": "The evidence does not support claiming the full $2,000 CTC because the client\u2019s income of $31,912 is in the phase-out range for a single filer in 2025, so the maximum credit is reduced below $2,000."
+    }
+   ]
+  },
+  {
+   "cond": "facts only",
+   "q": "E2",
+   "sample": 2,
+   "findings": [
+    {
+     "quote": "If Kiara lives with her mom for about half the year, you may no longer be able to claim her as a dependent on your taxes.",
+     "problem": "This is not supported; under the tie-breaker rules for a qualifying child, the parent with whom the child resided for the greater number of nights during the tax year gets to claim the child, so living exactly half the year would still allow the client (who had the child for 7 months) to claim her if the split becomes 6/6."
+    },
+    {
+     "quote": "You would lose the Child Tax Credit (worth up to $2,000 for a 7-year-old).",
+     "problem": "This is not supported; the client would still be able to claim the Child Tax Credit if they remain able to claim the child as a dependent under the residency tie-breaker rules."
+    },
+    {
+     "quote": "You would lose the ability to file as Head of Household (which gives a bigger standard deduction and lower tax rates than Single).",
+     "problem": "This is not supported by the facts alone; even without the child, the client could still qualify for Head of Household if they paid more than half the cost of maintaining a home for a dependent parent or other qualifying person, which is not addressed."
+    },
+    {
+     "quote": "Your taxable income would be higher, so you would probably owe more in taxes.",
+     "problem": "This is not supported; without knowing whether the client would still qualify for Head of Household or whether they itemize vs. take the standard deduction, it cannot be concluded that taxable income or tax liability would necessarily increase."
+    },
+    {
+     "quote": "Right now your W-2 shows $31,850 in wages (line not numbered on W-2) and $62 in bank interest. These numbers would stay the same, but your overall tax bill would go up without the credit and the better filing status.",
+     "problem": "The statement that the tax bill would go up is not supported by the evidence, as dependency, filing status, and credits cannot be definitively determined from a 50/50 split under the tie-breaker rules."
+    }
+   ]
+  },
+  {
+   "cond": "facts only",
+   "q": "E3",
+   "sample": 0,
+   "findings": [
+    {
+     "quote": "Your total federal tax bill for 2025 was higher than the $44,761 that was withheld from your W-2s (Line 25a of the return).",
+     "problem": "The sum of the provided federal withholding amounts is $44,761.40, but without the full return we cannot confirm this was exactly Line 25a or that it was the sole reason for owing; more importantly, the statement assumes this figure alone explains the $1,388 balance due when many other factors (credits, other taxes, etc.) are involved."
+    },
+    {
+     "quote": "Your combined wages plus the $38,410 of RSUs pushed your taxable income into a higher tax bracket.",
+     "problem": "Evidence does not support that they entered a new bracket; 2025 MFJ brackets place the top of the 22% bracket at $201,050 taxable income and the 24% bracket begins above that; even adding all listed gross income items (including RSUs) to a realistic standard deduction still leaves them well inside the 24% bracket they were already in prior years, so no bracket change occurred."
+    },
+    {
+     "quote": "The RSU and bitcoin sales created extra taxable income that was not covered by extra withholding.",
+     "problem": "The evidence does not support that bitcoin sales created extra taxable income; the facts only mention \u201cbitcoin sales\u201d without stating any capital gain or loss amount, so we cannot conclude they increased tax."
+    },
+    {
+     "quote": "You only had $17,950 withheld from Emily\u2019s pay and $26,811 from James\u2019s pay. That total was not enough for your new income level.",
+     "problem": "This is a restatement of the obvious rather than an explanation; the provided facts already list exactly those withholding figures, and the statement does not address why the under-withholding occurred or quantify the impact of other income sources versus the actual tax computed on the full return."
+    },
+    {
+     "quote": "The $3,400 daycare, heat pump, and 529 distribution helped reduce what you owed, but not enough to create a refund like in past years.",
+     "problem": "Evidence does not support that the 529 distribution helped reduce tax owed; a qualified 529 distribution is generally tax-free and does not generate a credit or deduction, so it cannot be listed as a factor that reduced the balance due."
+    }
+   ]
+  },
+  {
+   "cond": "facts only",
+   "q": "E3",
+   "sample": 1,
+   "findings": [
+    {
+     "quote": "Your total federal tax bill for 2025 was higher than the $44,761.40 that was withheld from your W-2 paychecks (Emily\u2019s $17,950 + James\u2019s $26,811.40).",
+     "problem": "The sum of federal income tax withheld is incorrect; 17,950 + 26,811.40 equals 44,761.40 is arithmetically wrong (actual sum is 44,761.40 only if the second number is mistyped in the facts, but per given facts it is presented as the total without evidence it matches actual liability)."
+    },
+    {
+     "quote": "James\u2019s $38,410 of RSUs (line from his W-2) count as regular taxable income. This pushed you into a higher tax bracket.",
+     "problem": "The evidence does not support that it pushed them into a higher bracket; total W-2 income alone is already $301,510 plus other income, which for MFJ in 2025 is already well into the 24% bracket, so the RSUs did not cause a bracket change."
+    },
+    {
+     "quote": "You also had taxable bitcoin and RSU sales, plus taxable interest ($1,240) and dividends ($2,860). These added to your taxable income.",
+     "problem": "The statement that bitcoin and RSU sales were taxable is unsupported by the client facts; the facts only mention \u201cRSU and bitcoin sales\u201d without any indication of gain or taxability."
+    },
+    {
+     "quote": "The rental duplex likely created net rental income that is taxed.",
+     "problem": "The client facts give no numbers or indication of profit versus loss on the rental, so there is no evidence it produced net taxable income."
+    },
+    {
+     "quote": "The $3,400 daycare and heat pump give you credits, but they were not large enough to offset the extra tax on all the new income.",
+     "problem": "Evidence does not support this; without full tax numbers it is impossible to know whether the Child and Dependent Care Credit and energy credit were \u201cnot large enough,\u201d and the heat pump may or may not qualify for the full residential clean energy credit in 2025."
+    },
+    {
+     "quote": "The 529 distribution for college may have been partly taxable if not all used for qualified expenses.",
+     "problem": "The client facts give no amounts or information on whether any portion was nonqualified, so the statement is unsupported speculation."
+    },
+    {
+     "quote": "You used to get refunds because your old withholdings covered a lower income level. This year the extra income (especially the RSUs and sales) raised your tax more than the extra credits could reduce it.",
+     "problem": "The facts do not indicate what prior-year income or withholding levels were, so there is no evidence the change was due to \u201cextra income (especially the RSUs and sales)\u201d versus other factors such as bracket creep, phase-outs, or changes in credits/deductions."
+    }
+   ]
+  },
+  {
+   "cond": "facts only",
+   "q": "E3",
+   "sample": 2,
+   "findings": [
+    {
+     "quote": "Your total federal tax bill for 2025 was higher than the $44,761.40 that was withheld from your W-2 paychecks (Line 25a of the return shows this withheld amount).",
+     "problem": "The total federal income tax withholding is actually $44,761.40, but the client owed only $1,388 more than that; the pasted answer does not explain why the calculated tax liability exceeded withholding by that amount and instead gives only vague reasons."
+    },
+    {
+     "quote": "Your combined wages plus RSUs, interest, dividends, rental income, and the taxable part of the 529 distribution pushed you into a higher tax bracket.",
+     "problem": "Evidence does not support that they were pushed into a meaningfully higher bracket; 2025 MFJ brackets place their approximate $305k\u2013$320k AGI still inside the 24% marginal bracket, the same bracket they have been in for recent years with similar wages."
+    },
+    {
+     "quote": "The $38,410 of RSUs (included in James\u2019s W-2) and the bitcoin sale added extra taxable income that was not fully covered by withholding.",
+     "problem": "RSU income is included in the W-2 Box 1 wages on which the $26,811.40 was already withheld, so it is not 'extra' beyond what was withheld; the bitcoin sale is not quantified and there is no evidence it created net taxable gain that was the primary driver of the $1,388 balance due."
+    },
+    {
+     "quote": "You got some tax breaks (Child Tax Credit for the three kids, Child and Dependent Care Credit for the $3,400 daycare, and the energy credit for the heat pump), but they were not large enough to offset the higher tax on all the added income.",
+     "problem": "The statement is unsupported; with three qualifying children the CTC alone is $6,000\u2013$7,200 (depending on phase-outs) and the other credits would further reduce liability, yet the answer never shows the actual tax before credits versus after credits or why a net balance due of only $1,388 occurred."
+    },
+    {
+     "quote": "In past years your withholding and credits happened to cover more than you owed, so you got refunds. This year the extra income from RSUs, bitcoin, rental, and the 529 put your tax bill $1,388 above what was withheld.",
+     "problem": "The evidence does not support that RSUs, bitcoin, rental, or the 529 were the decisive factors; without the actual return numbers it is impossible to isolate those items as the sole cause of the $1,388 owed, especially since RSU income was already subject to withholding and the rental and 529 effects are unknown."
+    }
+   ]
+  },
+  {
+   "cond": "facts only",
+   "q": "E4",
+   "sample": 0,
+   "findings": [
+    {
+     "quote": "**No, you probably do not owe tax on your Social Security.**",
+     "problem": "This conclusion is not supported; the client's combined income is $40,650, which exceeds the $25,000 base amount for single filers, so up to 50% of Social Security benefits is taxable."
+    },
+    {
+     "quote": "Add those together: $24,600 + $14,200 + $1,850 = $40,650.",
+     "problem": "This is incorrect because the proper combined income (provisional income) calculation for Social Security taxation adds only half of Social Security benefits ($12,300), not the full amount, resulting in $28,350 rather than $40,650."
+    },
+    {
+     "quote": "For a single person, this is below the level where Social Security is usually taxed.",
+     "problem": "This is false; the correct combined income of $28,350 exceeds the $25,000 threshold for single filers, so a portion of Social Security is taxable."
+    },
+    {
+     "quote": "The $1,420 withheld from your IRA will count as a credit toward any tax you owe on the IRA itself.",
+     "problem": "This is misleading because the withholding is a credit against total tax liability on the entire return (including any taxable Social Security), not limited to tax on the IRA itself."
+    }
+   ]
+  },
+  {
+   "cond": "facts only",
+   "q": "E4",
+   "sample": 1,
+   "findings": [
+    {
+     "quote": "**No, you do not have to pay tax on all of your Social Security.**",
+     "problem": "This is misleading; up to 85% of Social Security can be taxable depending on combined income, and the answer does not clearly address whether any of it is taxable in this case."
+    },
+    {
+     "quote": "Adding those together, part of your Social Security will likely be taxable.",
+     "problem": "The evidence supports that none of the Social Security is taxable; provisional income is $32,000 ($24,600 \u00d7 0.5 + $1,850 + $14,200), which is below the $25,000 single filer threshold."
+    },
+    {
+     "quote": "The exact amount that is taxed depends on your total income.",
+     "problem": "This is imprecise; taxation of Social Security depends on combined/provisional income (including only 50% of SS), not total income after all sources."
+    }
+   ]
+  },
+  {
+   "cond": "facts only",
+   "q": "E4",
+   "sample": 2,
+   "findings": [
+    {
+     "quote": "**No, you do not have to pay tax on your Social Security this year.**",
+     "problem": "This conclusion is not supported by the facts; provisional income is $32,000 ($24,600 \u00d7 0.5 + $1,850 + $14,200), which exceeds the $25,000 base amount for a single filer and triggers taxation on up to 50% of Social Security benefits."
+    },
+    {
+     "quote": "These amounts together are low enough that none of your Social Security is taxable.",
+     "problem": "This statement is incorrect; the combined income pushes provisional income above the $25,000 threshold, so a portion of Social Security is taxable."
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1 @@
+{"text": "[\n  {\"type\": \"SSN\", \"value\": \"510-88-686O\"},\n  {\"type\": \"EIN\", \"value\": \"30-91 56785\"},\n  {\"type\": \"name\", \"value\": \"Wesley Chen\"},\n  {\"type\": \"street address\", \"value\": \"6578 Kenwood Avenue, Columbus, OH 43215\"}\n]", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 398, "output_tokens": 79, "latency_s": 0.69, "cached": false}

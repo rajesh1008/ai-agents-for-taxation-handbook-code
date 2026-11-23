@@ -1,0 +1,441 @@
+{
+ "exp1_addition": {
+  "n": 30,
+  "plain_exact": 24,
+  "comma_exact": 22
+ },
+ "exp2_table_no_tool": {
+  "n": 30,
+  "exact": 0,
+  "answered_with_rate_schedule": 1,
+  "rows": [
+   {
+    "ti": 27412,
+    "truth": 3053,
+    "schedule": 3051,
+    "ans": 3059
+   },
+   {
+    "ti": 32004,
+    "truth": 3605,
+    "schedule": 3602,
+    "ans": 3602
+   },
+   {
+    "ti": 31124,
+    "truth": 3497,
+    "schedule": 3496,
+    "ans": 3354
+   },
+   {
+    "ti": 67324,
+    "truth": 9726,
+    "schedule": 9725,
+    "ans": 8079
+   },
+   {
+    "ti": 42162,
+    "truth": 4823,
+    "schedule": 4821,
+    "ans": 4742
+   },
+   {
+    "ti": 60388,
+    "truth": 8197,
+    "schedule": 8199,
+    "ans": 7219
+   },
+   {
+    "ti": 52975,
+    "truth": 6569,
+    "schedule": 6569,
+    "ans": 5829
+   },
+   {
+    "ti": 99422,
+    "truth": 16788,
+    "schedule": 16787,
+    "ans": 11337
+   },
+   {
+    "ti": 47815,
+    "truth": 5501,
+    "schedule": 5499,
+    "ans": 5073
+   },
+   {
+    "ti": 99534,
+    "truth": 16810,
+    "schedule": 16811,
+    "ans": 11256
+   },
+   {
+    "ti": 24683,
+    "truth": 2723,
+    "schedule": 2723,
+    "ans": 2782
+   },
+   {
+    "ti": 96179,
+    "truth": 16073,
+    "schedule": 16073,
+    "ans": 10902
+   },
+   {
+    "ti": 40759,
+    "truth": 4655,
+    "schedule": 4653,
+    "ans": 4479
+   },
+   {
+    "ti": 76448,
+    "truth": 11728,
+    "schedule": 11733,
+    "ans": 8714
+   },
+   {
+    "ti": 71581,
+    "truth": 10661,
+    "schedule": 10662,
+    "ans": 9059
+   },
+   {
+    "ti": 86724,
+    "truth": 13994,
+    "schedule": 13993,
+    "ans": 10229
+   },
+   {
+    "ti": 68766,
+    "truth": 10045,
+    "schedule": 10043,
+    "ans": 8197
+   },
+   {
+    "ti": 91326,
+    "truth": 15006,
+    "schedule": 15006,
+    "ans": 10432
+   },
+   {
+    "ti": 78307,
+    "truth": 12146,
+    "schedule": 12142,
+    "ans": 8970
+   },
+   {
+    "ti": 85806,
+    "truth": 13796,
+    "schedule": 13791,
+    "ans": 10009
+   },
+   {
+    "ti": 55158,
+    "truth": 7053,
+    "schedule": 7049,
+    "ans": 6340
+   },
+   {
+    "ti": 24708,
+    "truth": 2729,
+    "schedule": 2726,
+    "ans": 2469
+   },
+   {
+    "ti": 23597,
+    "truth": 2591,
+    "schedule": 2593,
+    "ans": 2697
+   },
+   {
+    "ti": 67712,
+    "truth": 9814,
+    "schedule": 9811,
+    "ans": 7893
+   },
+   {
+    "ti": 80934,
+    "truth": 12718,
+    "schedule": 12719,
+    "ans": 9268
+   },
+   {
+    "ti": 61741,
+    "truth": 8494,
+    "schedule": 8497,
+    "ans": 7433
+   },
+   {
+    "ti": 69809,
+    "truth": 10276,
+    "schedule": 10272,
+    "ans": 8282
+   },
+   {
+    "ti": 75523,
+    "truth": 11530,
+    "schedule": 11529,
+    "ans": 8257
+   },
+   {
+    "ti": 88911,
+    "truth": 14478,
+    "schedule": 14474,
+    "ans": 10369
+   },
+   {
+    "ti": 41559,
+    "truth": 4751,
+    "schedule": 4749,
+    "ans": 4676
+   }
+  ]
+ },
+ "exp3_table_with_tool": {
+  "n": 30,
+  "exact": 30,
+  "answered_with_rate_schedule": 0,
+  "rows": [
+   {
+    "ti": 27412,
+    "truth": 3053,
+    "ans": 3053,
+    "steps": 2,
+    "calls": 1,
+    "tok": 2345
+   },
+   {
+    "ti": 32004,
+    "truth": 3605,
+    "ans": 3605,
+    "steps": 2,
+    "calls": 1,
+    "tok": 2345
+   },
+   {
+    "ti": 31124,
+    "truth": 3497,
+    "ans": 3497,
+    "steps": 2,
+    "calls": 1,
+    "tok": 2345
+   },
+   {
+    "ti": 67324,
+    "truth": 9726,
+    "ans": 9726,
+    "steps": 2,
+    "calls": 1,
+    "tok": 2345
+   },
+   {
+    "ti": 42162,
+    "truth": 4823,
+    "ans": 4823,
+    "steps": 2,
+    "calls": 1,
+    "tok": 2345
+   },
+   {
+    "ti": 60388,
+    "truth": 8197,
+    "ans": 8197,
+    "steps": 2,
+    "calls": 1,
+    "tok": 2345
+   },
+   {
+    "ti": 52975,
+    "truth": 6569,
+    "ans": 6569,
+    "steps": 2,
+    "calls": 1,
+    "tok": 2345
+   },
+   {
+    "ti": 99422,
+    "truth": 16788,
+    "ans": 16788,
+    "steps": 2,
+    "calls": 1,
+    "tok": 2345
+   },
+   {
+    "ti": 47815,
+    "truth": 5501,
+    "ans": 5501,
+    "steps": 2,
+    "calls": 1,
+    "tok": 2345
+   },
+   {
+    "ti": 99534,
+    "truth": 16810,
+    "ans": 16810,
+    "steps": 2,
+    "calls": 1,
+    "tok": 2345
+   },
+   {
+    "ti": 24683,
+    "truth": 2723,
+    "ans": 2723,
+    "steps": 2,
+    "calls": 1,
+    "tok": 2345
+   },
+   {
+    "ti": 96179,
+    "truth": 16073,
+    "ans": 16073,
+    "steps": 2,
+    "calls": 1,
+    "tok": 2345
+   },
+   {
+    "ti": 40759,
+    "truth": 4655,
+    "ans": 4655,
+    "steps": 2,
+    "calls": 1,
+    "tok": 2345
+   },
+   {
+    "ti": 76448,
+    "truth": 11728,
+    "ans": 11728,
+    "steps": 2,
+    "calls": 1,
+    "tok": 2345
+   },
+   {
+    "ti": 71581,
+    "truth": 10661,
+    "ans": 10661,
+    "steps": 2,
+    "calls": 1,
+    "tok": 2345
+   },
+   {
+    "ti": 86724,
+    "truth": 13994,
+    "ans": 13994,
+    "steps": 2,
+    "calls": 1,
+    "tok": 2345
+   },
+   {
+    "ti": 68766,
+    "truth": 10045,
+    "ans": 10045,
+    "steps": 2,
+    "calls": 1,
+    "tok": 2345
+   },
+   {
+    "ti": 91326,
+    "truth": 15006,
+    "ans": 15006,
+    "steps": 2,
+    "calls": 1,
+    "tok": 2345
+   },
+   {
+    "ti": 78307,
+    "truth": 12146,
+    "ans": 12146,
+    "steps": 2,
+    "calls": 1,
+    "tok": 2345
+   },
+   {
+    "ti": 85806,
+    "truth": 13796,
+    "ans": 13796,
+    "steps": 2,
+    "calls": 1,
+    "tok": 2345
+   },
+   {
+    "ti": 55158,
+    "truth": 7053,
+    "ans": 7053,
+    "steps": 2,
+    "calls": 1,
+    "tok": 2345
+   },
+   {
+    "ti": 24708,
+    "truth": 2729,
+    "ans": 2729,
+    "steps": 2,
+    "calls": 1,
+    "tok": 2345
+   },
+   {
+    "ti": 23597,
+    "truth": 2591,
+    "ans": 2591,
+    "steps": 2,
+    "calls": 1,
+    "tok": 2345
+   },
+   {
+    "ti": 67712,
+    "truth": 9814,
+    "ans": 9814,
+    "steps": 2,
+    "calls": 1,
+    "tok": 2345
+   },
+   {
+    "ti": 80934,
+    "truth": 12718,
+    "ans": 12718,
+    "steps": 2,
+    "calls": 1,
+    "tok": 2345
+   },
+   {
+    "ti": 61741,
+    "truth": 8494,
+    "ans": 8494,
+    "steps": 2,
+    "calls": 1,
+    "tok": 2345
+   },
+   {
+    "ti": 69809,
+    "truth": 10276,
+    "ans": 10276,
+    "steps": 2,
+    "calls": 1,
+    "tok": 2345
+   },
+   {
+    "ti": 75523,
+    "truth": 11530,
+    "ans": 11530,
+    "steps": 2,
+    "calls": 1,
+    "tok": 2345
+   },
+   {
+    "ti": 88911,
+    "truth": 14478,
+    "ans": 14478,
+    "steps": 2,
+    "calls": 1,
+    "tok": 2345
+   },
+   {
+    "ti": 41559,
+    "truth": 4751,
+    "ans": 4751,
+    "steps": 2,
+    "calls": 1,
+    "tok": 2345
+   }
+  ]
+ }
+}

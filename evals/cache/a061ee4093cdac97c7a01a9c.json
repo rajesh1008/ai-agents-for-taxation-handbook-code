@@ -1,0 +1,1 @@
+{"text": "{\n  \"int_fed_wh\": 0.00,\n  \"interest\": 5728.48\n}", "model": "qwen2.5:3b-instruct", "input_tokens": 123, "output_tokens": 33, "latency_s": 1.77, "cached": false, "cached_tokens": 0, "reasoning_tokens": 0, "cost_usd": null}

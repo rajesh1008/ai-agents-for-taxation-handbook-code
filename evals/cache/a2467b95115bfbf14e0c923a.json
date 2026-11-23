@@ -1,0 +1,1 @@
+{"text": "[\"Owen\", \"Mei Pryor\", \"Evanston\"]", "model": "qwen2.5:3b-instruct", "input_tokens": 136, "output_tokens": 16, "latency_s": 39.8, "cached": false}

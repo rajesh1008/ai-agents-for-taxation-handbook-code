@@ -1,0 +1,115 @@
+{
+ "oews": {
+  "00-0000": {
+   "title": "All occupations",
+   "emp": {
+    "2015": 137896660,
+    "2019": 146875480,
+    "2022": 147886000,
+    "2023": 151853870,
+    "2024": 154187380
+   },
+   "median": {
+    "2015": 36200,
+    "2019": 39810,
+    "2022": 46310,
+    "2023": 48060,
+    "2024": 49500
+   },
+   "emp_change_pct": 11.8,
+   "median_change_pct": 36.7,
+   "median_vs_all": 1.0,
+   "premium_over_all_last": 1.0
+  },
+  "13-2011": {
+   "title": "Accountants",
+   "emp": {
+    "2015": 1226910,
+    "2019": 1280700,
+    "2022": 1402420,
+    "2023": 1435770,
+    "2024": 1448290
+   },
+   "median": {
+    "2015": 67190,
+    "2019": 71550,
+    "2022": 78000,
+    "2023": 79880,
+    "2024": 81680
+   },
+   "emp_change_pct": 18.0,
+   "median_change_pct": 21.6,
+   "median_vs_all": 0.889,
+   "premium_over_all_last": 1.65
+  },
+  "13-2082": {
+   "title": "Tax preparers",
+   "emp": {
+    "2015": 72060,
+    "2019": 66670,
+    "2022": 82370,
+    "2023": 81650,
+    "2024": 73570
+   },
+   "median": {
+    "2015": 36450,
+    "2019": 43080,
+    "2022": 48250,
+    "2023": 49010,
+    "2024": 50560
+   },
+   "emp_change_pct": 2.1,
+   "median_change_pct": 38.7,
+   "median_vs_all": 1.014,
+   "premium_over_all_last": 1.02
+  },
+  "43-3031": {
+   "title": "Bookkeeping clerks",
+   "emp": {
+    "2015": 1580220,
+    "2019": 1512660,
+    "2022": 1550750,
+    "2023": 1501910,
+    "2024": 1455770
+   },
+   "median": {
+    "2015": 37250,
+    "2019": 41230,
+    "2022": 45860,
+    "2023": 47440,
+    "2024": 49210
+   },
+   "emp_change_pct": -7.9,
+   "median_change_pct": 32.1,
+   "median_vs_all": 0.966,
+   "premium_over_all_last": 0.99
+  }
+ },
+ "projections": {
+  "13-2011": {
+   "jobs_2025": 1595200,
+   "change_pct": 5,
+   "openings_per_year": 115300,
+   "median_2025": 83680
+  },
+  "13-2082": {
+   "jobs_2025": 95800,
+   "change_pct": "5 to 6",
+   "openings_per_year": 9400,
+   "median_2025": 54920
+  },
+  "43-3031": {
+   "jobs_2025": 1532400,
+   "change_pct": -6,
+   "openings_per_year": 144100,
+   "median_2025": 50670
+  }
+ },
+ "pipeline": {
+  "bachelor_completions_2024_25_change_pct": 8.5,
+  "cpa_exam_candidates_2025": 87660,
+  "cpa_exam_new_candidates_2025": 36590,
+  "cpa_exam_final_section_passers_2025": 23978
+ },
+ "tax_prep_peak_to_2024_pct": -10.7
+}

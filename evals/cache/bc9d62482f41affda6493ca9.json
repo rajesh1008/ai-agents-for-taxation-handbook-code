@@ -1,0 +1,1 @@
+{"text": "The document is a client email providing a W-2 from Brightline reporting wages of $48,200.", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 468, "output_tokens": 22, "latency_s": 0.7, "cached": false}

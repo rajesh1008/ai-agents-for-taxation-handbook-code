@@ -1,0 +1,81 @@
+Chapter 51 sources (verified 22 Nov 2026 IST; texts saved in this folder)
+
+IRS OPR, Issue Number 2026-19, "Introductory Guidelines for Responsible AI
+  Use in Federal Tax Practice" (24 Jun 2026). opr_2026-19.pdf, opr.txt.
+  10.22 verify facts, citations, calculations; cannot rely solely on AI.
+  10.27(a) billing for time not spent or double billing for AI-assisted
+    tasks may violate 10.27 depending on facts (pattern across clients,
+    size of differentials); disclose AI activities; credit cost reductions.
+  10.35 understand mechanics, limitations, risks.
+  10.36 training, internal protocols (secure data, accuracy monitoring),
+    vet third-party AI; document all steps.
+  10.37 opaque logic: reliance may be unreasonable; check citations, read
+    cases, confirm forecasts, inputs and formulas.
+  6713/7216 and 10.51(a)(15): only secure, enterprise-approved AI; footnote
+    to 301.7216-1(b)(3). States CA, CO, IL, UT; ABA Formal Op. 512
+    (29 Jul 2024); Deloitte Australia report (Jul 2025, partial refund,
+    "reportedly"). Best-practice list; conclusion.
+Journal of Accountancy, M. Waggoner, "IRS official signals additional
+  guidance on AI, practitioner fees" (9 Nov 2026). joa.txt. Curtin
+  (personal capacity): OPR "not suggesting that practitioners must reduce
+  fees simply because AI allows you to complete certain tasks more
+  effectively"; AICPA (Sept 2026) said language does not appear to allow
+  value pricing and overlooks implementation costs; more guidance expected
+  "in the next couple of months"; AI not a "person" under Circular 230;
+  Corcoran (RSM) on shadow AI and client-supplied AI analyses.
+Journal of Accountancy, "Tax practitioners need updated AI guidance,
+  council tells IRS" (19 Nov 2026): IRSAC annual report recommends
+  seeking comments on OPR guidance, reissuing it, and extending AI guidance
+  to all PTIN holders; vendor data handling gap in model security guidance.
+31 CFR Part 10 (eCFR, current): 10.22 (a), (b) reliance on work product of
+  another person with reasonable care in engaging, supervising, training,
+  evaluating; 10.27 (a)-(c); 10.29 (written consent within 30 days, keep 36
+  months); 10.34(a),(c); 10.35; 10.36(a),(b)(1)-(3) (willfulness,
+  recklessness or gross incompetence; pattern or practice); 10.37(a)(2)
+  (i)-(vi), (a)(3), (b)(1)-(3); 10.51(a)(15). Files c230_*.txt.
+26 U.S.C. 6713 (Cornell LII): $250 per disclosure or use, $10,000 per
+  calendar year; identity-theft related $1,000 / $50,000 with the cap
+  applied separately; no deficiency procedures. u6713.html.
+26 U.S.C. 7216: knowingly or recklessly; misdemeanor; fine up to $1,000
+  ($100,000 where 6713(b) applies) or up to 1 year, or both, plus costs;
+  exceptions (b)(1)-(3). u7216.html.
+26 CFR 301.7216-1 (b)(2) preparer includes auxiliary services and software
+  developers; -2(c) same-firm disclosure, consent before disclosure to an
+  employee outside the US; -2(d)(1) preparer-to-preparer in US, not
+  substantive determinations; -3(a)(3) form; -3(b)(4)(i) no consent to
+  disclose a 1040 filer's SSN abroad, (ii) exception with adequate data
+  protection safeguard verified in the consent request; -3(b)(5) one year;
+  -3(c)(1) separate documents. 301.7216-*.txt.
+Rev. Proc. 2013-14 (irs.gov rp-13-14.pdf, rp1314.txt): 5.01 separate
+  documents; 5.02 paper 8.5x11, 12-point; 5.03 electronic; 5.04(1)(a)-(c)
+  statements in sequence; (d) TIGTA statement 1-800-366-4484; (e)(i)
+  offshore without SSN statement, (e)(ii) offshore with SSN long statement;
+  5.06 entire return must offer narrower disclosure; 5.07 adequate data
+  protection safeguard = management-approved and implemented program with
+  administrative, technical, physical safeguards meeting one of six
+  frameworks (Commerce safe harbor or successor; foreign law with security
+  component; financial industry standard e.g. BITS/Shared Assessments;
+  AICPA/CICA Privacy Framework; IRS Pub 1075; equivalent), maintained by
+  both preparers when consent obtained and when disclosure made; sec. 6
+  electronic signatures (PIN of at least 5 characters, typed name, etc.).
+PCRT topical guidance, "Application of PCRT to the ethical use of
+  artificial intelligence tools" (19 Jan 2026; ACCA copy pcrt_ai.pdf):
+  seven bodies (AAT, ACCA, ATT, CIOT, ICAEW, ICAS, STEP). 1.3 engagement
+  letter statement, consider disclosing actual use; 1.4 explainability;
+  1.6 responsible for staff; 3.3 training; 3.4 treat output as if prepared
+  by a less experienced junior colleague; Harber v HMRC [2023] UKFTT 1007
+  (TC); 3.5 ultimately accountable; 3.7 outdated models; 4.2 public tools
+  likely breach of confidentiality unless consent; 4.4 anonymise; 4.5 loss
+  of control.
+ICAI Code of Ethics 2026 (effective 1 Apr 2026; Vol I entry (xxxii) AI
+  consultancy permitted, effective 11 Dec 2025 per Vol I preface; FAQ 18).
+  CA Journal articles (2026) on the technology-related revisions converged
+  with IESBA: understand, explain and evaluate technology; factors before
+  using technology output; confidentiality across the data lifecycle;
+  training a model on client data needs specific, informed authorisation.
+eCFR title 26 structure (versioner API, checked 22 Nov 2026): sections
+  1.179-0 to 1.179-6 exist; there is no 1.179-7 (used as the invented
+  citation in memos.py M3).
+Loving v. IRS, 742 F.3d 1013 (D.C. Cir. 2014): the IRS lacks authority
+  under 31 U.S.C. 330 to regulate unenrolled tax-return preparers (cited
+  for scope of Circular 230 only).

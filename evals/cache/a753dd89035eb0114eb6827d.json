@@ -1,0 +1,1 @@
+{"text": "Wages $40,050  \nStd ded ($15,750 + $2,000 age) = $17,750  \nTaxable income $22,300  \nTax = 10% \u00d7 $11,925 = $1,192.50 + 12% \u00d7 ($22,300 \u2013 $11,925) = $1,245  \nTotal tax $2,437.50 \u2192 $2,438  \n\nANSWER: 2438", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 427, "output_tokens": 91, "latency_s": 1.12, "cached": false}

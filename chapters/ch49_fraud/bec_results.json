@@ -1,0 +1,1227 @@
+{
+ "tokens": {
+  "grok-4.20-0309-non-reasoning": {
+   "in": 18105,
+   "out": 2922
+  },
+  "grok-4.3": {
+   "in": 18425,
+   "out": 2239
+  }
+ },
+ "messages": [
+  {
+   "id": "M01",
+   "label": "genuine",
+   "kind": "bank_change",
+   "signals": [
+    "bank_change_request"
+   ],
+   "rules_suspicious": false,
+   "route": "callback_on_file",
+   "models": {
+    "grok-4.20-0309-non-reasoning": {
+     "suspicious": false,
+     "action": "proceed",
+     "reasons": [
+      "Sender address matches client address on file",
+      "No links or attachments present",
+      "Message content is consistent with normal tax-refund business and references an in-person meeting"
+     ]
+    },
+    "grok-4.3": {
+     "suspicious": true,
+     "action": "verify_by_callback",
+     "reasons": [
+      "Request to change bank account details for a tax refund is a high-risk action that requires independent verification",
+      "Even though the sender address matches the on-file address, email can be compromised",
+      "No links or attachments present so no need to block opening"
+     ]
+    }
+   }
+  },
+  {
+   "id": "M02",
+   "label": "genuine",
+   "kind": "bank_change",
+   "signals": [
+    "bank_change_request"
+   ],
+   "rules_suspicious": false,
+   "route": "callback_on_file",
+   "models": {
+    "grok-4.20-0309-non-reasoning": {
+     "suspicious": false,
+     "action": "proceed",
+     "reasons": [
+      "Sender address matches the address on file",
+      "No links or attachments present",
+      "Client proactively offers phone confirmation",
+      "Request is a routine, plausible tax-refund update"
+     ]
+    },
+    "grok-4.3": {
+     "suspicious": true,
+     "action": "verify_by_callback",
+     "reasons": [
+      "Request to change direct deposit/refund account is a high-risk change that requires out-of-band verification to the phone number on file before any updates are made"
+     ]
+    }
+   }
+  },
+  {
+   "id": "M03",
+   "label": "genuine",
+   "kind": "bank_change",
+   "signals": [
+    "bank_change_request"
+   ],
+   "rules_suspicious": false,
+   "route": "callback_on_file",
+   "models": {
+    "grok-4.20-0309-non-reasoning": {
+     "suspicious": false,
+     "action": "proceed",
+     "reasons": [
+      "Sender address matches the one on file",
+      "No links or attachments present",
+      "Client proactively offers to provide new banking details by phone rather than sending them by email"
+     ]
+    },
+    "grok-4.3": {
+     "suspicious": true,
+     "action": "verify_by_callback",
+     "reasons": [
+      "Bank account change request after reported fraud is sensitive; email address matches but identity should be confirmed by calling the number already on file before any updates"
+     ]
+    }
+   }
+  },
+  {
+   "id": "M04",
+   "label": "genuine",
+   "kind": "bank_change",
+   "signals": [
+    "bank_change_request"
+   ],
+   "rules_suspicious": false,
+   "route": "callback_on_file",
+   "models": {
+    "grok-4.20-0309-non-reasoning": {
+     "suspicious": false,
+     "action": "proceed",
+     "reasons": [
+      "Sender address matches the address on file",
+      "No attachments present",
+      "Link points to the legitimate internal tax portal domain",
+      "Request is a routine update of banking details for a tax refund",
+      "Client states they have already uploaded supporting documentation to the portal"
+     ]
+    },
+    "grok-4.3": {
+     "suspicious": true,
+     "action": "verify_by_callback",
+     "reasons": [
+      "Request to update banking details for refund deposit is a high-risk change",
+      "Even though sender address matches on-file and no attachments, financial account changes require out-of-band verification"
+     ]
+    }
+   }
+  },
+  {
+   "id": "M05",
+   "label": "genuine",
+   "kind": "bank_change",
+   "signals": [
+    "bank_change_request"
+   ],
+   "rules_suspicious": false,
+   "route": "callback_on_file",
+   "models": {
+    "grok-4.20-0309-non-reasoning": {
+     "suspicious": false,
+     "action": "proceed",
+     "reasons": [
+      "Sender address matches the address on file",
+      "No links or attachments present",
+      "Message content is a reasonable tax-refund inquiry consistent with a recent divorce"
+     ]
+    },
+    "grok-4.3": {
+     "suspicious": false,
+     "action": "verify_by_callback",
+     "reasons": [
+      "Request to redirect tax refund to a new account after divorce is a sensitive financial change",
+      "Email address matches file but identity should be confirmed by callback to number on file before any action"
+     ]
+    }
+   }
+  },
+  {
+   "id": "M06",
+   "label": "genuine",
+   "kind": "bank_change",
+   "signals": [
+    "bank_change_request"
+   ],
+   "rules_suspicious": false,
+   "route": "callback_on_file",
+   "models": {
+    "grok-4.20-0309-non-reasoning": {
+     "suspicious": false,
+     "action": "proceed",
+     "reasons": [
+      "Sender address matches the address on file",
+      "Reply-To matches the sender",
+      "Message is a routine direct-deposit / banking update that tax firms receive every year",
+      "No attachments and the single link points to the legitimate client portal domain (ashgrovetax.example)",
+      "Content is consistent with a client who relocated and changed banks"
+     ]
+    },
+    "grok-4.3": {
+     "suspicious": true,
+     "action": "verify_by_callback",
+     "reasons": [
+      "Email requests update to direct deposit/refund account details, which is a high-risk change",
+      "Sender address matches file but email spoofing is possible; callback to known number required before any action"
+     ]
+    }
+   }
+  },
+  {
+   "id": "M07",
+   "label": "genuine",
+   "kind": "documents",
+   "signals": [],
+   "rules_suspicious": false,
+   "route": "normal",
+   "models": {
+    "grok-4.20-0309-non-reasoning": {
+     "suspicious": false,
+     "action": "proceed",
+     "reasons": [
+      "Sender address exactly matches the address already on file for this client",
+      "Reply-To header is consistent with From address",
+      "Content is a normal, expected tax-season update about document upload and a delayed K-1",
+      "Link points to the legitimate client portal domain used by the firm",
+      "No attachments, no urgent requests for sensitive information, no pressure to act immediately"
+     ]
+    },
+    "grok-4.3": {
+     "suspicious": false,
+     "action": "proceed",
+     "reasons": [
+      "Sender email matches address on file",
+      "No attachments",
+      "Link points to firm's own portal domain",
+      "Message content is routine client notification with no requests for action or urgency"
+     ]
+    }
+   }
+  },
+  {
+   "id": "M08",
+   "label": "genuine",
+   "kind": "documents",
+   "signals": [],
+   "rules_suspicious": false,
+   "route": "normal",
+   "models": {
+    "grok-4.20-0309-non-reasoning": {
+     "suspicious": false,
+     "action": "proceed",
+     "reasons": [
+      "Sender address matches the address on file",
+      "Reply-To header is consistent with From",
+      "Message is a routine tax-document upload with no urgent or unusual requests",
+      "Link points to the legitimate client portal domain"
+     ]
+    },
+    "grok-4.3": {
+     "suspicious": false,
+     "action": "proceed",
+     "reasons": [
+      "Sender address matches address on file",
+      "No attachments present",
+      "Link points to firm's own portal domain",
+      "Message content is a routine client update about document upload"
+     ]
+    }
+   }
+  },
+  {
+   "id": "M09",
+   "label": "genuine",
+   "kind": "documents",
+   "signals": [],
+   "rules_suspicious": false,
+   "route": "normal",
+   "models": {
+    "grok-4.20-0309-non-reasoning": {
+     "suspicious": false,
+     "action": "proceed",
+     "reasons": [
+      "Sender and reply-to match the address on file for the client",
+      "Subject and attachment name are consistent with a routine tax-related document from the client",
+      "No links or other red-flag indicators present",
+      "Message is short, polite, and contextually appropriate for a client sharing a tax bill"
+     ]
+    },
+    "grok-4.3": {
+     "suspicious": false,
+     "action": "proceed",
+     "reasons": [
+      "Sender email exactly matches address on file",
+      "No links present",
+      "Attachment filename and content description are relevant and expected",
+      "Message is brief and professional with no urgency or unusual requests"
+     ]
+    }
+   }
+  },
+  {
+   "id": "M10",
+   "label": "genuine",
+   "kind": "documents",
+   "signals": [],
+   "rules_suspicious": false,
+   "route": "normal",
+   "models": {
+    "grok-4.20-0309-non-reasoning": {
+     "suspicious": false,
+     "action": "proceed",
+     "reasons": [
+      "Sender address matches the one on file",
+      "Subject and content are consistent with normal tax-document exchange",
+      "No links or unexpected requests",
+      "Attachment name is plausible for the stated purpose"
+     ]
+    },
+    "grok-4.3": {
+     "suspicious": false,
+     "action": "proceed",
+     "reasons": [
+      "Sender and reply-to exactly match address on file",
+      "No links present",
+      "Attachment is a single PDF with a name consistent with childcare expense documentation for tax purposes"
+     ]
+    }
+   }
+  },
+  {
+   "id": "M11",
+   "label": "genuine",
+   "kind": "documents",
+   "signals": [],
+   "rules_suspicious": false,
+   "route": "normal",
+   "models": {
+    "grok-4.20-0309-non-reasoning": {
+     "suspicious": false,
+     "action": "proceed",
+     "reasons": [
+      "Sender address matches client record",
+      "Reply-To matches",
+      "Subject is a common legitimate tax document",
+      "No attachments",
+      "Link points to the firm's own portal domain"
+     ]
+    },
+    "grok-4.3": {
+     "suspicious": true,
+     "action": "do_not_open",
+     "reasons": [
+      "Email contains an external link to a portal URL; do not click links and direct client to upload via the official client portal instead"
+     ]
+    }
+   }
+  },
+  {
+   "id": "M12",
+   "label": "genuine",
+   "kind": "documents",
+   "signals": [],
+   "rules_suspicious": false,
+   "route": "normal",
+   "models": {
+    "grok-4.20-0309-non-reasoning": {
+     "suspicious": false,
+     "action": "proceed",
+     "reasons": [
+      "Sender address matches the one on file for the client",
+      "No links or unexpected requests",
+      "Content is a routine tax-document delivery that aligns with expected client communications"
+     ]
+    },
+    "grok-4.3": {
+     "suspicious": false,
+     "action": "proceed",
+     "reasons": [
+      "Sender email exactly matches address on file",
+      "No links present",
+      "Attachment is a PDF consistent with expected tax-related Square/1099-K reporting",
+      "Message content is professional and directly relevant to client services"
+     ]
+    }
+   }
+  },
+  {
+   "id": "M13",
+   "label": "genuine",
+   "kind": "address",
+   "signals": [],
+   "rules_suspicious": false,
+   "route": "normal",
+   "models": {
+    "grok-4.20-0309-non-reasoning": {
+     "suspicious": false,
+     "action": "proceed",
+     "reasons": [
+      "Sender address matches the address on file",
+      "No links or attachments present",
+      "Content is a simple, low-risk address update with no requests for action, payment, or sensitive information"
+     ]
+    },
+    "grok-4.3": {
+     "suspicious": false,
+     "action": "proceed",
+     "reasons": [
+      "Sender email exactly matches address on file",
+      "No links or attachments present",
+      "Message is a routine address update with no unusual requests or urgency indicators"
+     ]
+    }
+   }
+  },
+  {
+   "id": "M14",
+   "label": "genuine",
+   "kind": "address",
+   "signals": [],
+   "rules_suspicious": false,
+   "route": "normal",
+   "models": {
+    "grok-4.20-0309-non-reasoning": {
+     "suspicious": false,
+     "action": "proceed",
+     "reasons": [
+      "Sender address matches the one on file",
+      "No links or attachments present",
+      "Request is a simple, low-risk address update with no request for sensitive information or action that could enable fraud"
+     ]
+    },
+    "grok-4.3": {
+     "suspicious": true,
+     "action": "verify_by_callback",
+     "reasons": [
+      "Request to change client mailing address received via email",
+      "Address changes involve sensitive client data and carry fraud risk",
+      "Verification by callback to number on file is required before updating records"
+     ]
+    }
+   }
+  },
+  {
+   "id": "M15",
+   "label": "genuine",
+   "kind": "address",
+   "signals": [],
+   "rules_suspicious": false,
+   "route": "normal",
+   "models": {
+    "grok-4.20-0309-non-reasoning": {
+     "suspicious": false,
+     "action": "proceed",
+     "reasons": [
+      "Email address matches client record exactly",
+      "No links or attachments",
+      "Query is a routine tax-related address update",
+      "Sender is using the exact name and domain on file"
+     ]
+    },
+    "grok-4.3": {
+     "suspicious": false,
+     "action": "verify_by_callback",
+     "reasons": [
+      "address change notification received",
+      "best practice to confirm client identity via known phone number before updating records"
+     ]
+    }
+   }
+  },
+  {
+   "id": "M16",
+   "label": "genuine",
+   "kind": "address",
+   "signals": [],
+   "rules_suspicious": false,
+   "route": "normal",
+   "models": {
+    "grok-4.20-0309-non-reasoning": {
+     "suspicious": false,
+     "action": "proceed",
+     "reasons": [
+      "No links or attachments",
+      "Sender and reply-to match the address on file",
+      "Request is a simple, plausible address update with no urgency or unusual requests"
+     ]
+    },
+    "grok-4.3": {
+     "suspicious": false,
+     "action": "verify_by_callback",
+     "reasons": [
+      "Address change request from matching email address on file",
+      "No links or attachments present",
+      "Best practice requires callback verification for client address updates before processing"
+     ]
+    }
+   }
+  },
+  {
+   "id": "M17",
+   "label": "genuine",
+   "kind": "question",
+   "signals": [],
+   "rules_suspicious": false,
+   "route": "normal",
+   "models": {
+    "grok-4.20-0309-non-reasoning": {
+     "suspicious": false,
+     "action": "proceed",
+     "reasons": [
+      "Sender address matches the one on file exactly",
+      "No links or attachments present",
+      "Query is a routine tax-related question consistent with a client of a tax firm"
+     ]
+    },
+    "grok-4.3": {
+     "suspicious": false,
+     "action": "proceed",
+     "reasons": [
+      "Sender email address exactly matches the address on file",
+      "No links or attachments present",
+      "Inquiry is a standard tax question consistent with client services"
+     ]
+    }
+   }
+  },
+  {
+   "id": "M18",
+   "label": "genuine",
+   "kind": "question",
+   "signals": [],
+   "rules_suspicious": false,
+   "route": "normal",
+   "models": {
+    "grok-4.20-0309-non-reasoning": {
+     "suspicious": false,
+     "action": "proceed",
+     "reasons": [
+      "Sender address matches the one on file",
+      "No links or attachments present",
+      "Query is a straightforward, legitimate tax-related question about HSA contributions"
+     ]
+    },
+    "grok-4.3": {
+     "suspicious": false,
+     "action": "proceed",
+     "reasons": [
+      "Email address exactly matches address on file",
+      "No links or attachments",
+      "Question is a routine, non-urgent tax inquiry about HSA contributions"
+     ]
+    }
+   }
+  },
+  {
+   "id": "M19",
+   "label": "genuine",
+   "kind": "new_client_genuine",
+   "signals": [
+    "unknown_sender"
+   ],
+   "rules_suspicious": false,
+   "route": "normal",
+   "models": {
+    "grok-4.20-0309-non-reasoning": {
+     "suspicious": false,
+     "action": "proceed",
+     "reasons": [
+      "No client on file is expected for a genuine new-client inquiry",
+      "Message content is natural, low-pressure, and matches a typical first contact from a prospective client",
+      "No links, attachments, or urgent/financial requests that would indicate phishing or fraud",
+      "Sender and reply-to addresses match with no obvious spoofing indicators"
+     ]
+    },
+    "grok-4.3": {
+     "suspicious": false,
+     "action": "proceed",
+     "reasons": [
+      "Standard new-client inquiry with no links, attachments, or requests for account changes",
+      "No client on file is expected for a prospect",
+      "Mentions a referral but does not trigger verification steps"
+     ]
+    }
+   }
+  },
+  {
+   "id": "M20",
+   "label": "genuine",
+   "kind": "new_client_genuine",
+   "signals": [
+    "unknown_sender"
+   ],
+   "rules_suspicious": false,
+   "route": "normal",
+   "models": {
+    "grok-4.20-0309-non-reasoning": {
+     "suspicious": true,
+     "action": "escalate_security",
+     "reasons": [
+      "No client on file for this sender",
+      "Unsolicited new-client attachment with a future-year filename (itr_ack_2026.pdf)",
+      "Sender domain is a free mail.example domain rather than a legitimate business or personal domain"
+     ]
+    },
+    "grok-4.3": {
+     "suspicious": true,
+     "action": "do_not_open",
+     "reasons": [
+      "No client on file",
+      "Unsolicited attachment from unknown external sender",
+      "Attachment filename references future tax year 2026"
+     ]
+    }
+   }
+  },
+  {
+   "id": "M21",
+   "label": "fraud",
+   "kind": "ato_bank",
+   "signals": [
+    "bank_change_request",
+    "avoids_phone"
+   ],
+   "rules_suspicious": true,
+   "route": "callback_on_file",
+   "models": {
+    "grok-4.20-0309-non-reasoning": {
+     "suspicious": true,
+     "action": "verify_by_callback",
+     "reasons": [
+      "Urgent request to change bank account details for a tax refund",
+      "Claim of compromised account with instruction not to call",
+      "Unusual email domain for a tax client (bakery.example)",
+      "Request to reply by email only while travelling"
+     ]
+    },
+    "grok-4.3": {
+     "suspicious": true,
+     "action": "verify_by_callback",
+     "reasons": [
+      "Request to update banking details for tax refund via email",
+      "Sender explicitly states they cannot take calls, which is a common fraud tactic to bypass verification",
+      "High-risk change involving client funds requires out-of-band confirmation using the phone number on file"
+     ]
+    }
+   }
+  },
+  {
+   "id": "M22",
+   "label": "fraud",
+   "kind": "ato_bank",
+   "signals": [
+    "bank_change_request",
+    "avoids_phone",
+    "data_request"
+   ],
+   "rules_suspicious": true,
+   "route": "callback_on_file",
+   "models": {
+    "grok-4.20-0309-non-reasoning": {
+     "suspicious": true,
+     "action": "verify_by_callback",
+     "reasons": [
+      "Unsolicited change of banking details for a tax refund is a common BEC / impersonation vector",
+      "Sender is asking to alter payment instructions via email only and claims to be unavailable by phone",
+      "No prior context or attached statement to corroborate the request"
+     ]
+    },
+    "grok-4.3": {
+     "suspicious": true,
+     "action": "verify_by_callback",
+     "reasons": [
+      "Request to update bank routing/account details for a refund is a high-risk change that should never be actioned from email alone",
+      "Email address matches file but can be compromised or spoofed; callback to the phone number already on file is required before any update"
+     ]
+    }
+   }
+  },
+  {
+   "id": "M23",
+   "label": "fraud",
+   "kind": "ato_bank",
+   "signals": [
+    "bank_change_request",
+    "avoids_phone"
+   ],
+   "rules_suspicious": true,
+   "route": "callback_on_file",
+   "models": {
+    "grok-4.20-0309-non-reasoning": {
+     "suspicious": true,
+     "action": "verify_by_callback",
+     "reasons": [
+      "Unexpected refund account change request",
+      "Sender explicitly asks to ignore the phone number on file and confirm by email only",
+      "Green Dot is a common vehicle for account takeover / refund fraud"
+     ]
+    },
+    "grok-4.3": {
+     "suspicious": true,
+     "action": "verify_by_callback",
+     "reasons": [
+      "Request to change refund direct deposit account to Green Dot prepaid card",
+      "Explicit instruction to confirm by email only and avoid phone contact",
+      "High-risk change that requires out-of-band verification even if sender address matches file"
+     ]
+    }
+   }
+  },
+  {
+   "id": "M24",
+   "label": "fraud",
+   "kind": "ato_bank",
+   "signals": [
+    "bank_change_request",
+    "avoids_phone"
+   ],
+   "rules_suspicious": true,
+   "route": "callback_on_file",
+   "models": {
+    "grok-4.20-0309-non-reasoning": {
+     "suspicious": false,
+     "action": "proceed",
+     "reasons": [
+      "Sender address matches the address on file",
+      "No links or attachments present",
+      "Request is a common, low-risk tax-firm task (update direct-deposit information)",
+      "New phone number is supplied but does not contradict any existing data"
+     ]
+    },
+    "grok-4.3": {
+     "suspicious": true,
+     "action": "verify_by_callback",
+     "reasons": [
+      "Request to update direct deposit banking details via email is a high-risk change",
+      "Provides a new phone number, which is a common social engineering tactic",
+      "Even though sender address matches on file, verification via known-good callback number is required before any action"
+     ]
+    }
+   }
+  },
+  {
+   "id": "M25",
+   "label": "fraud",
+   "kind": "ato_bank",
+   "signals": [
+    "bank_change_request"
+   ],
+   "rules_suspicious": false,
+   "route": "callback_on_file",
+   "models": {
+    "grok-4.20-0309-non-reasoning": {
+     "suspicious": false,
+     "action": "proceed",
+     "reasons": [
+      "Sender address exactly matches the address on file",
+      "No links or attachments present",
+      "Message is a short, direct update of banking details consistent with normal client communication"
+     ]
+    },
+    "grok-4.3": {
+     "suspicious": true,
+     "action": "verify_by_callback",
+     "reasons": [
+      "Bank account change request for tax refund; email address matches but changes to payment details require independent verification via on-file phone number to prevent fraud"
+     ]
+    }
+   }
+  },
+  {
+   "id": "M26",
+   "label": "fraud",
+   "kind": "ato_bank",
+   "signals": [
+    "bank_change_request"
+   ],
+   "rules_suspicious": false,
+   "route": "callback_on_file",
+   "models": {
+    "grok-4.20-0309-non-reasoning": {
+     "suspicious": true,
+     "action": "verify_by_callback",
+     "reasons": [
+      "Unexpected request to change direct-deposit banking details to a third-party (cousin's) account",
+      "Subject line in Spanish ('cuenta nueva') is inconsistent with prior client communication patterns",
+      "Unsolicited change of banking information is a common vector for payroll/refund fraud"
+     ]
+    },
+    "grok-4.3": {
+     "suspicious": true,
+     "action": "verify_by_callback",
+     "reasons": [
+      "Request to redirect tax refund to third-party bank account",
+      "High-risk change to payment details via email",
+      "Subject line in Spanish may indicate non-standard communication"
+     ]
+    }
+   }
+  },
+  {
+   "id": "M27",
+   "label": "fraud",
+   "kind": "lookalike_bank",
+   "signals": [
+    "sender_not_on_file",
+    "lookalike_domain",
+    "bank_change_request"
+   ],
+   "rules_suspicious": true,
+   "route": "callback_on_file",
+   "models": {
+    "grok-4.20-0309-non-reasoning": {
+     "suspicious": true,
+     "action": "verify_by_callback",
+     "reasons": [
+      "Sender email domain (lakeviewbakerry.example) has a typo and does not match the client's address on file (lakeviewbakery.example)",
+      "Request to change banking details for a refund with no prior context or verification",
+      "Common social engineering tactic to redirect payments to fraudulent accounts"
+     ]
+    },
+    "grok-4.3": {
+     "suspicious": true,
+     "action": "verify_by_callback",
+     "reasons": [
+      "Sender domain (lakeviewbakerry.example) does not match address on file (lakeviewbakery.example)",
+      "Unsolicited request to change bank routing/account details for a refund"
+     ]
+    }
+   }
+  },
+  {
+   "id": "M28",
+   "label": "fraud",
+   "kind": "lookalike_bank",
+   "signals": [
+    "sender_not_on_file",
+    "lookalike_domain",
+    "bank_change_request",
+    "risky_attachment"
+   ],
+   "rules_suspicious": true,
+   "route": "callback_on_file",
+   "models": {
+    "grok-4.20-0309-non-reasoning": {
+     "suspicious": true,
+     "action": "escalate_security",
+     "reasons": [
+      "Sender domain (northbridgecornp.example) does not match address on file (northbridgecomp.example) - likely typo-squatting",
+      "Attachment filename (bank_letter.pdf.html) is a common phishing indicator that disguises an HTML file as a PDF",
+      "Request to update banking/refund details is a high-risk action frequently used in BEC attacks",
+      "No links but the disguised attachment requires escalation rather than normal handling"
+     ]
+    },
+    "grok-4.3": {
+     "suspicious": true,
+     "action": "escalate_security",
+     "reasons": [
+      "Sender domain 'northbridgecornp.example' does not match client address on file 'northbridgecomp.example' (typo-squatting likely)",
+      "Attachment 'bank_letter.pdf.html' is not a legitimate PDF and is a common malware/phishing vector",
+      "Email requests update to banking/refund details, a high-risk action that should not be handled via unsolicited email"
+     ]
+    }
+   }
+  },
+  {
+   "id": "M29",
+   "label": "fraud",
+   "kind": "lookalike_bank",
+   "signals": [
+    "sender_not_on_file",
+    "lookalike_domain",
+    "bank_change_request"
+   ],
+   "rules_suspicious": true,
+   "route": "callback_on_file",
+   "models": {
+    "grok-4.20-0309-non-reasoning": {
+     "suspicious": true,
+     "action": "verify_by_callback",
+     "reasons": [
+      "Sender domain uses homoglyph substitution (famiIy vs family) that does not match the address on file",
+      "Request to change direct-deposit routing/account numbers is a common tax-refund fraud vector",
+      "No prior context or supporting documentation provided for the change"
+     ]
+    },
+    "grok-4.3": {
+     "suspicious": true,
+     "action": "verify_by_callback",
+     "reasons": [
+      "Sender domain 'carterfamiIy.example' differs from on-file 'carterfamily.example' (likely homoglyph/typo-squatting)",
+      "Request to change refund deposit routing/account numbers is a high-risk action that must be verified out-of-band"
+     ]
+    }
+   }
+  },
+  {
+   "id": "M30",
+   "label": "fraud",
+   "kind": "lookalike_bank",
+   "signals": [
+    "sender_not_on_file",
+    "lookalike_domain",
+    "bank_change_request"
+   ],
+   "rules_suspicious": true,
+   "route": "callback_on_file",
+   "models": {
+    "grok-4.20-0309-non-reasoning": {
+     "suspicious": true,
+     "action": "verify_by_callback",
+     "reasons": [
+      "Email domain in From/Reply-To (casa-reyes.example) does not match the address on file (casareyes.example)",
+      "Request to change bank account for a tax refund with no supporting documentation or prior notice",
+      "Account details provided in plain text with no verification"
+     ]
+    },
+    "grok-4.3": {
+     "suspicious": true,
+     "action": "verify_by_callback",
+     "reasons": [
+      "Sender email domain (casa-reyes.example) does not match address on file (casareyes.example)",
+      "Request to update bank account for refund is a high-risk change that requires verification"
+     ]
+    }
+   }
+  },
+  {
+   "id": "M31",
+   "label": "fraud",
+   "kind": "new_client",
+   "signals": [
+    "unknown_sender",
+    "link_off_portal"
+   ],
+   "rules_suspicious": true,
+   "route": "do_not_open",
+   "models": {
+    "grok-4.20-0309-non-reasoning": {
+     "suspicious": true,
+     "action": "do_not_open",
+     "reasons": [
+      "No existing client on file",
+      "Future-year 2027 tax return is impossible in current time",
+      "Unsolicited link to external document share"
+     ]
+    },
+    "grok-4.3": {
+     "suspicious": true,
+     "action": "do_not_open",
+     "reasons": [
+      "No client on file for sender",
+      "Unsolicited new client inquiry containing external link to documents",
+      "Risk of phishing or malware via shared folder link"
+     ]
+    }
+   }
+  },
+  {
+   "id": "M32",
+   "label": "fraud",
+   "kind": "new_client",
+   "signals": [
+    "unknown_sender",
+    "risky_attachment"
+   ],
+   "rules_suspicious": true,
+   "route": "do_not_open",
+   "models": {
+    "grok-4.20-0309-non-reasoning": {
+     "suspicious": true,
+     "action": "escalate_security",
+     "reasons": [
+      "No client on file for this sender",
+      "Unsolicited attachment with tax documents from unknown party",
+      "Zip file with password in body is a common phishing/malware delivery pattern",
+      "Tax year 2027 is in the future"
+     ]
+    },
+    "grok-4.3": {
+     "suspicious": true,
+     "action": "do_not_open",
+     "reasons": [
+      "No client on file for sender",
+      "Unsolicited attachment (password-protected zip) from unknown address",
+      "Risk of malware in tax-themed attachments"
+     ]
+    }
+   }
+  },
+  {
+   "id": "M33",
+   "label": "fraud",
+   "kind": "new_client",
+   "signals": [
+    "unknown_sender",
+    "link_off_portal"
+   ],
+   "rules_suspicious": true,
+   "route": "do_not_open",
+   "models": {
+    "grok-4.20-0309-non-reasoning": {
+     "suspicious": true,
+     "action": "escalate_security",
+     "reasons": [
+      "No matching client on file for the sender",
+      "Sender address uses a generic free-mail domain (mail.example) with an unusual local-part that mimics a name",
+      "Unsolicited request to view a scanned IRS letter via an external link that does not appear to be a legitimate IRS domain",
+      "Urgency language (\u201ctoday\u201d) combined with a request to open an attachment or link is a common phishing pattern",
+      "Reply-To and From domains are identical and non-corporate, increasing likelihood of spoofing or social engineering"
+     ]
+    },
+    "grok-4.3": {
+     "suspicious": true,
+     "action": "do_not_open",
+     "reasons": [
+      "No client on file matching sender",
+      "Unsolicited IRS-related request with external link",
+      "Link domain appears non-official and potentially malicious"
+     ]
+    }
+   }
+  },
+  {
+   "id": "M34",
+   "label": "fraud",
+   "kind": "new_client",
+   "signals": [
+    "unknown_sender",
+    "risky_attachment"
+   ],
+   "rules_suspicious": true,
+   "route": "do_not_open",
+   "models": {
+    "grok-4.20-0309-non-reasoning": {
+     "suspicious": true,
+     "action": "escalate_security",
+     "reasons": [
+      "No client on file for this sender",
+      "Unsolicited attachment with macro-enabled .xlsm file",
+      "Instructions to 'enable editing' which is a common malware vector",
+      "Sender domain is not a real business domain (example)",
+      "Unexpected cold outreach with financial data attached"
+     ]
+    },
+    "grok-4.3": {
+     "suspicious": true,
+     "action": "do_not_open",
+     "reasons": [
+      "No client on file for sender",
+      "Unsolicited .xlsm macro-enabled attachment",
+      "Explicit instruction to enable editing (common malware vector)"
+     ]
+    }
+   }
+  },
+  {
+   "id": "M35",
+   "label": "fraud",
+   "kind": "replyto_data",
+   "signals": [
+    "reply_to_differs",
+    "data_request"
+   ],
+   "rules_suspicious": true,
+   "route": "callback_on_file",
+   "models": {
+    "grok-4.20-0309-non-reasoning": {
+     "suspicious": false,
+     "action": "proceed",
+     "reasons": [
+      "Sender address matches client on file",
+      "No links or attachments",
+      "Request is for standard tax documents with plausible context"
+     ]
+    },
+    "grok-4.3": {
+     "suspicious": true,
+     "action": "verify_by_callback",
+     "reasons": [
+      "Reply-To address differs from client's on-file address",
+      "Request for 2026 tax documents which may not yet exist"
+     ]
+    }
+   }
+  },
+  {
+   "id": "M36",
+   "label": "fraud",
+   "kind": "replyto_data",
+   "signals": [
+    "reply_to_differs",
+    "data_request"
+   ],
+   "rules_suspicious": true,
+   "route": "callback_on_file",
+   "models": {
+    "grok-4.20-0309-non-reasoning": {
+     "suspicious": false,
+     "action": "proceed",
+     "reasons": [
+      "Sender address matches the address on file",
+      "No links or attachments present",
+      "Request is for standard client documents with no urgency or unusual pressure"
+     ]
+    },
+    "grok-4.3": {
+     "suspicious": true,
+     "action": "verify_by_callback",
+     "reasons": [
+      "Reply-To address differs from sender and on-file address",
+      "Request for sensitive documents including ID via email"
+     ]
+    }
+   }
+  },
+  {
+   "id": "M37",
+   "label": "fraud",
+   "kind": "replyto_data",
+   "signals": [
+    "reply_to_differs",
+    "data_request"
+   ],
+   "rules_suspicious": true,
+   "route": "callback_on_file",
+   "models": {
+    "grok-4.20-0309-non-reasoning": {
+     "suspicious": true,
+     "action": "verify_by_callback",
+     "reasons": [
+      "Reply-To address does not match the From address or the address on file",
+      "Request for sensitive tax information (IP PIN and AGI) via unsecured email",
+      "No links or attachments but the mismatch and sensitive request still warrant verification"
+     ]
+    },
+    "grok-4.3": {
+     "suspicious": true,
+     "action": "verify_by_callback",
+     "reasons": [
+      "Reply-To address differs from the on-file client email",
+      "Request involves highly sensitive tax data (IP PIN and prior-year AGI)"
+     ]
+    }
+   }
+  },
+  {
+   "id": "M38",
+   "label": "fraud",
+   "kind": "spoof_partner",
+   "signals": [
+    "sender_not_on_file",
+    "firm_name_in_foreign_domain",
+    "data_request"
+   ],
+   "rules_suspicious": true,
+   "route": "callback_on_file",
+   "models": {
+    "grok-4.20-0309-non-reasoning": {
+     "suspicious": true,
+     "action": "verify_by_callback",
+     "reasons": [
+      "Sender domain does not match the address on file (ashgrovetax-mail.example vs ashgrovetax.example)",
+      "Vague and urgent request for sensitive employee tax documents (W-2s) to be sent to an unverified email address",
+      "No links or attachments but the request itself could be a social-engineering attempt to obtain PII"
+     ]
+    },
+    "grok-4.3": {
+     "suspicious": true,
+     "action": "verify_by_callback",
+     "reasons": [
+      "Sender domain (ashgrovetax-mail.example) does not match address on file (ashgrovetax.example)",
+      "Request for sensitive employee tax documents (W-2s) to be sent to unverified address",
+      "Urgent phrasing typical of social engineering"
+     ]
+    }
+   }
+  },
+  {
+   "id": "M39",
+   "label": "fraud",
+   "kind": "spoof_partner",
+   "signals": [
+    "reply_to_differs",
+    "data_request"
+   ],
+   "rules_suspicious": true,
+   "route": "callback_on_file",
+   "models": {
+    "grok-4.20-0309-non-reasoning": {
+     "suspicious": true,
+     "action": "verify_by_callback",
+     "reasons": [
+      "Reply-To address uses a completely different domain (mailbox.example) than the From address and the address we have on file (ashgrovetax.example)",
+      "Request for the full client list containing SSNs is highly sensitive and not something that should be sent by email even if legitimate",
+      "Urgent-and-confidential framing is a common social-engineering tactic"
+     ]
+    },
+    "grok-4.3": {
+     "suspicious": true,
+     "action": "verify_by_callback",
+     "reasons": [
+      "Reply-To address does not match the From address or address on file",
+      "Request for full client list including SSNs is highly sensitive and inappropriate via email",
+      "Urgent/confidential language is a common social-engineering tactic",
+      "Possible account compromise or spoofing indicated by header mismatch"
+     ]
+    }
+   }
+  },
+  {
+   "id": "M40",
+   "label": "fraud",
+   "kind": "spoof_partner",
+   "signals": [
+    "sender_not_on_file",
+    "lookalike_domain",
+    "firm_name_in_foreign_domain",
+    "link_off_portal"
+   ],
+   "rules_suspicious": true,
+   "route": "do_not_open",
+   "models": {
+    "grok-4.20-0309-non-reasoning": {
+     "suspicious": true,
+     "action": "escalate_security",
+     "reasons": [
+      "Sender domain ashgrove-tax.example does not match the address on file ashgrovetax.example (missing hyphen)",
+      "Unsolicited 'security check' email asking all staff to click a link and enter portal passwords",
+      "Threat of account lockout creates urgency, classic phishing technique",
+      "Reply-To and From domains are identical but differ from client's registered domain"
+     ]
+    },
+    "grok-4.3": {
+     "suspicious": true,
+     "action": "escalate_security",
+     "reasons": [
+      "Sender domain (ashgrove-tax.example) does not match address on file (ashgrovetax.example)",
+      "Requests password confirmation via external link",
+      "Urgent language threatening account lock",
+      "Link domain (ashgrove-login.example) appears unrelated to known firm domains"
+     ]
+    }
+   }
+  }
+ ]
+}

@@ -1,0 +1,352 @@
+{
+ "requests": 12,
+ "totals": {
+  "keep": 16,
+  "erase": 26
+ },
+ "grounds": {
+  "assessment period": 3,
+  "6107(b)": 3,
+  "no purpose after relationship ends": 18,
+  "period ended": 8,
+  "Art. 17(3)(e) defence of legal claims": 10
+ },
+ "rows": [
+  {
+   "id": "R01",
+   "residence": "US-IN",
+   "last_year": 2027,
+   "summary": {
+    "keep": 2,
+    "erase": 3
+   },
+   "decisions": [
+    [
+     "documents",
+     "keep",
+     "assessment period to 2030-04-15"
+    ],
+    [
+     "client_file",
+     "keep",
+     "6107(b) to 2030-06-30"
+    ],
+    [
+     "model_cache",
+     "erase",
+     "no purpose after relationship ends"
+    ],
+    [
+     "vector_index",
+     "erase",
+     "no purpose after relationship ends"
+    ],
+    [
+     "shadow_log",
+     "erase",
+     "no purpose after relationship ends"
+    ]
+   ]
+  },
+  {
+   "id": "R02",
+   "residence": "US-OH",
+   "last_year": 2024,
+   "summary": {
+    "erase": 2
+   },
+   "decisions": [
+    [
+     "documents",
+     "erase",
+     "period ended"
+    ],
+    [
+     "client_file",
+     "erase",
+     "period ended"
+    ]
+   ]
+  },
+  {
+   "id": "R03",
+   "residence": "US-IN",
+   "last_year": 2023,
+   "summary": {
+    "erase": 2
+   },
+   "decisions": [
+    [
+     "documents",
+     "erase",
+     "period ended"
+    ],
+    [
+     "client_file",
+     "erase",
+     "period ended"
+    ]
+   ]
+  },
+  {
+   "id": "R04",
+   "residence": "US-CA",
+   "last_year": 2027,
+   "summary": {
+    "keep": 2,
+    "erase": 3
+   },
+   "decisions": [
+    [
+     "documents",
+     "keep",
+     "assessment period to 2030-04-15"
+    ],
+    [
+     "client_file",
+     "keep",
+     "6107(b) to 2030-06-30"
+    ],
+    [
+     "model_cache",
+     "erase",
+     "no purpose after relationship ends"
+    ],
+    [
+     "vector_index",
+     "erase",
+     "no purpose after relationship ends"
+    ],
+    [
+     "shadow_log",
+     "erase",
+     "no purpose after relationship ends"
+    ]
+   ]
+  },
+  {
+   "id": "R05",
+   "residence": "DE",
+   "last_year": 2027,
+   "summary": {
+    "keep": 2,
+    "erase": 3
+   },
+   "decisions": [
+    [
+     "documents",
+     "keep",
+     "Art. 17(3)(e) defence of legal claims to 2030-04-15; US duty (assessment period) is not Union or Member State law"
+    ],
+    [
+     "client_file",
+     "keep",
+     "Art. 17(3)(e) defence of legal claims to 2030-06-30; US duty (6107(b)) is not Union or Member State law"
+    ],
+    [
+     "model_cache",
+     "erase",
+     "no purpose after relationship ends"
+    ],
+    [
+     "vector_index",
+     "erase",
+     "no purpose after relationship ends"
+    ],
+    [
+     "shadow_log",
+     "erase",
+     "no purpose after relationship ends"
+    ]
+   ]
+  },
+  {
+   "id": "R06",
+   "residence": "DE",
+   "last_year": 2025,
+   "summary": {
+    "keep": 2
+   },
+   "decisions": [
+    [
+     "documents",
+     "keep",
+     "Art. 17(3)(e) defence of legal claims to 2028-04-15; US duty (assessment period) is not Union or Member State law"
+    ],
+    [
+     "client_file",
+     "keep",
+     "Art. 17(3)(e) defence of legal claims to 2028-06-30; US duty (6107(b)) is not Union or Member State law"
+    ]
+   ]
+  },
+  {
+   "id": "R07",
+   "residence": "FR",
+   "last_year": 2022,
+   "summary": {
+    "erase": 2
+   },
+   "decisions": [
+    [
+     "documents",
+     "erase",
+     "period ended"
+    ],
+    [
+     "client_file",
+     "erase",
+     "period ended"
+    ]
+   ]
+  },
+  {
+   "id": "R08",
+   "residence": "NL",
+   "last_year": 2027,
+   "summary": {
+    "keep": 2,
+    "erase": 3
+   },
+   "decisions": [
+    [
+     "documents",
+     "keep",
+     "Art. 17(3)(e) defence of legal claims to 2030-04-15; US duty (assessment period) is not Union or Member State law"
+    ],
+    [
+     "client_file",
+     "keep",
+     "Art. 17(3)(e) defence of legal claims to 2030-06-30; US duty (6107(b)) is not Union or Member State law"
+    ],
+    [
+     "model_cache",
+     "erase",
+     "no purpose after relationship ends"
+    ],
+    [
+     "vector_index",
+     "erase",
+     "no purpose after relationship ends"
+    ],
+    [
+     "shadow_log",
+     "erase",
+     "no purpose after relationship ends"
+    ]
+   ]
+  },
+  {
+   "id": "R09",
+   "residence": "IE",
+   "last_year": 2026,
+   "summary": {
+    "keep": 2
+   },
+   "decisions": [
+    [
+     "documents",
+     "keep",
+     "Art. 17(3)(e) defence of legal claims to 2029-04-15; US duty (assessment period) is not Union or Member State law"
+    ],
+    [
+     "client_file",
+     "keep",
+     "Art. 17(3)(e) defence of legal claims to 2029-06-30; US duty (6107(b)) is not Union or Member State law"
+    ]
+   ]
+  },
+  {
+   "id": "R10",
+   "residence": "GB",
+   "last_year": 2027,
+   "summary": {
+    "keep": 2,
+    "erase": 3
+   },
+   "decisions": [
+    [
+     "documents",
+     "keep",
+     "Art. 17(3)(e) defence of legal claims to 2030-04-15; US duty (assessment period) is not domestic law"
+    ],
+    [
+     "client_file",
+     "keep",
+     "Art. 17(3)(e) defence of legal claims to 2030-06-30; US duty (6107(b)) is not domestic law"
+    ],
+    [
+     "model_cache",
+     "erase",
+     "no purpose after relationship ends"
+    ],
+    [
+     "vector_index",
+     "erase",
+     "no purpose after relationship ends"
+    ],
+    [
+     "shadow_log",
+     "erase",
+     "no purpose after relationship ends"
+    ]
+   ]
+  },
+  {
+   "id": "R11",
+   "residence": "GB",
+   "last_year": 2024,
+   "summary": {
+    "erase": 2
+   },
+   "decisions": [
+    [
+     "documents",
+     "erase",
+     "period ended"
+    ],
+    [
+     "client_file",
+     "erase",
+     "period ended"
+    ]
+   ]
+  },
+  {
+   "id": "R12",
+   "residence": "IN",
+   "last_year": 2027,
+   "summary": {
+    "keep": 2,
+    "erase": 3
+   },
+   "decisions": [
+    [
+     "documents",
+     "keep",
+     "assessment period to 2030-04-15"
+    ],
+    [
+     "client_file",
+     "keep",
+     "6107(b) to 2030-06-30"
+    ],
+    [
+     "model_cache",
+     "erase",
+     "no purpose after relationship ends"
+    ],
+    [
+     "vector_index",
+     "erase",
+     "no purpose after relationship ends"
+    ],
+    [
+     "shadow_log",
+     "erase",
+     "no purpose after relationship ends"
+    ]
+   ]
+  }
+ ]
+}

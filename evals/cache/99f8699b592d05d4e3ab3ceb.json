@@ -1,0 +1,1 @@
+{"text": "{\"status\": \"EXEMPT\", \"reason\": \"Marshmallows are a grocery food item typically sold for home consumption and are not subject to Indiana sales tax.\"}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 243, "output_tokens": 34, "latency_s": 2.04, "cached": false}

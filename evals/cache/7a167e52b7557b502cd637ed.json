@@ -1,0 +1,1 @@
+{"text": "[\n  {\"type\": \"name\", \"value\": \"Owen Fairbairn\"},\n  {\"type\": \"street address\", \"value\": \"2461 Harbor Lane, Oak Park, IL 60302\"},\n  {\"type\": \"SSN\", \"value\": \"612-59-4921\"}\n]", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 369, "output_tokens": 63, "latency_s": 0.73, "cached": false}

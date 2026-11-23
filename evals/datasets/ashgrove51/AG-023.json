@@ -1,0 +1,72 @@
+{
+  "segment": "hoh_children_low",
+  "input": {
+    "case_id": "AG-023",
+    "tax_year": 2025,
+    "filing_status": "head_of_household",
+    "primary_age": 49,
+    "spouse_age": null,
+    "primary_blind": false,
+    "spouse_blind": false,
+    "w2s": [
+      {
+        "employer": "Carmel Dental Group",
+        "wages": "31229.77",
+        "federal_withholding": "3122.90"
+      }
+    ],
+    "interest": [],
+    "dividends": [],
+    "dependents": [
+      {
+        "first_name": "Mia",
+        "age_at_year_end": 2,
+        "has_valid_ssn": true,
+        "months_lived_with_taxpayer": 12
+      }
+    ]
+  },
+  "gold": {
+    "wages": 31230,
+    "taxable_interest": 0,
+    "ordinary_dividends": 0,
+    "qualified_dividends": 0,
+    "total_income": 31230,
+    "agi": 31230,
+    "standard_deduction": 23625,
+    "taxable_income": 7605,
+    "tax": 763,
+    "ctc_odc_nonrefundable": 763,
+    "total_tax": 0,
+    "withholding": 3123,
+    "actc_refundable": 1437,
+    "total_payments": 4560,
+    "refund": 4560,
+    "amount_owed": 0
+  },
+  "trace": [
+    {
+      "step": "income",
+      "wages": "31230",
+      "interest": "0",
+      "ordinary_dividends": "0",
+      "agi": "31230",
+      "standard_deduction": "23625",
+      "taxable_income": "7605"
+    },
+    {
+      "step": "tax",
+      "method": "Tax Table",
+      "tax": "763"
+    },
+    {
+      "step": "credits",
+      "qualifying_children": 1,
+      "other_dependents": 0,
+      "gross_credit": "2200",
+      "phaseout_reduction": "0",
+      "nonrefundable": "763",
+      "actc": "1437"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+ "items": 10,
+ "clean": [],
+ "anchor": "cf958d42aaf9a4ba",
+ "edited_computation": [
+  "hash mismatch: computation.json"
+ ],
+ "missing_model_log": [
+  "missing: model_log"
+ ],
+ "8879_before_signoff": [
+  "order: form_8879 before review_signoff"
+ ],
+ "removed_rebuilt": [
+  "missing: verifier_report"
+ ],
+ "removed_rebuilt_anchor_ok": false,
+ "quiet_drop_verify": [],
+ "quiet_drop_anchor_ok": false
+}

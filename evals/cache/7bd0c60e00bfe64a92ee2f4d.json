@@ -1,0 +1,1 @@
+{"text": "{\"status\": \"TAXABLE\", \"reason\": \"Sweetened dried cranberries are considered a candy or snack food, which is taxable in Indiana even when sold at a grocery counter.\"}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 245, "output_tokens": 38, "latency_s": 0.68, "cached": false}

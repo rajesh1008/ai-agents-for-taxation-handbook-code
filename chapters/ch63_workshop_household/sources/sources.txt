@@ -1,0 +1,29 @@
+Chapter 63 sources (retrieved 23 Nov 2026 IST)
+
+- Rev. Proc. 2026-35 (IR-2026-133, 5 Nov 2026), inflation adjustments for
+  tax year 2027; saved as rp-26-35.pdf / rp.txt.
+  https://www.irs.gov/pub/irs-drop/rp-26-35.pdf
+  3.01 MFJ brackets 25,600 / 104,050 / 218,250 / 416,650 / 529,100 /
+  793,650; 3.03 0% to 102,100 and 15% to 633,600 (MFJ); 3.05 CTC 2,300,
+  refundable 1,800; 3.15 standard deduction MFJ 33,200.
+- IRS Quarterly interest rates page (irs.gov/payments/quarterly-interest-
+  rates): 2026 underpayment rates Q1 7%, Q2 6%, Q3 7%, Q4 7%. Q1 2027 not
+  published as of 22 Nov 2026 (rate set from the October 2026 federal
+  short-term rate plus 3 points; release expected late November).
+- IRC 6654(d)(1)(B), (d)(1)(C): required annual payment, lesser of 90%
+  of current-year tax or 100% of prior-year tax (110% if prior-year AGI
+  over $150,000). 6654(e)(1): no addition when the tax shown less
+  withholding is under $1,000. Form 2210 instructions (regular method,
+  withholding treated as paid evenly unless the taxpayer elects actual
+  dates).
+- IRC 164(b)(7) as amended by Pub. L. 119-21: SALT limit $40,400 for
+  2026, 101% of the prior year's amount for 2027-2029 ($40,804 in 2027).
+- IRC 170(b)(1)(I) as added by Pub. L. 119-21: 0.5% of AGI floor on
+  individual charitable deductions from 2026.
+- Treas. Reg. 1.83-4(b): basis of property received for services
+  includes the amount included in income.
+- Research notes (research-notes.md): TaxCalcBench arXiv 2507.16126;
+  TaxLab/TaxBench (Columbia DAPLab); DAR arXiv 2606.05009.
+- Carters' canon: Chapter 9 (TY2025), Chapter 25 (TY2026 household),
+  Chapter 30 (CP2000 method), Chapter 55 (pack), Chapter 60 (CP2000 for
+  TY2026 and lineage).

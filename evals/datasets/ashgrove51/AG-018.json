@@ -1,0 +1,75 @@
+{
+  "segment": "mfj_wages_interest",
+  "input": {
+    "case_id": "AG-018",
+    "tax_year": 2025,
+    "filing_status": "married_filing_jointly",
+    "primary_age": 33,
+    "spouse_age": 33,
+    "primary_blind": false,
+    "spouse_blind": false,
+    "w2s": [
+      {
+        "employer": "Fishers Logistics",
+        "wages": "82678.92",
+        "federal_withholding": "9094.58"
+      },
+      {
+        "employer": "Castleton Retail Inc",
+        "wages": "37145.66",
+        "federal_withholding": "4085.95"
+      }
+    ],
+    "interest": [
+      {
+        "payer": "Old Canal Bank",
+        "interest": "1076.08"
+      }
+    ],
+    "dividends": [],
+    "dependents": []
+  },
+  "gold": {
+    "wages": 119825,
+    "taxable_interest": 1076,
+    "ordinary_dividends": 0,
+    "qualified_dividends": 0,
+    "total_income": 120901,
+    "agi": 120901,
+    "standard_deduction": 31500,
+    "taxable_income": 89401,
+    "tax": 10254,
+    "ctc_odc_nonrefundable": 0,
+    "total_tax": 10254,
+    "withholding": 13181,
+    "actc_refundable": 0,
+    "total_payments": 13181,
+    "refund": 2927,
+    "amount_owed": 0
+  },
+  "trace": [
+    {
+      "step": "income",
+      "wages": "119825",
+      "interest": "1076",
+      "ordinary_dividends": "0",
+      "agi": "120901",
+      "standard_deduction": "31500",
+      "taxable_income": "89401"
+    },
+    {
+      "step": "tax",
+      "method": "Tax Table",
+      "tax": "10254"
+    },
+    {
+      "step": "credits",
+      "qualifying_children": 0,
+      "other_dependents": 0,
+      "gross_credit": "0",
+      "phaseout_reduction": "0",
+      "nonrefundable": "0",
+      "actc": "0"
+    }
+  ]
+}

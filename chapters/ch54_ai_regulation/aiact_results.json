@@ -1,0 +1,242 @@
+{
+ "day": "2028-04-24",
+ "tiers": {
+  "minimal": 5,
+  "limited": 4,
+  "out": 3
+ },
+ "annex_iii_listed": 4,
+ "annex_iii_high_if_in_scope": 3,
+ "co_narrow_systems": [
+  "S06",
+  "S08"
+ ],
+ "co_broad_systems": [
+  "S05",
+  "S06",
+  "S08",
+  "S09",
+  "S11"
+ ],
+ "rows": [
+  {
+   "key": "S01",
+   "name": "Intake organiser",
+   "eu_in_scope": true,
+   "eu_tier": "minimal",
+   "annex_iii_reading": "not listed in Annex III",
+   "eu_provisions": [
+    "Art 4"
+   ],
+   "note": "",
+   "co_narrow": [],
+   "co_broad": [],
+   "utah": [],
+   "utah_2027_06": []
+  },
+  {
+   "key": "S02",
+   "name": "Levy preparer",
+   "eu_in_scope": true,
+   "eu_tier": "limited",
+   "annex_iii_reading": "not listed in Annex III",
+   "eu_provisions": [
+    "Art 4",
+    "Art 50(2)"
+   ],
+   "note": "",
+   "co_narrow": [],
+   "co_broad": [],
+   "utah": [],
+   "utah_2027_06": []
+  },
+  {
+   "key": "S03",
+   "name": "Client desk (chat)",
+   "eu_in_scope": true,
+   "eu_tier": "limited",
+   "annex_iii_reading": "not listed in Annex III",
+   "eu_provisions": [
+    "Art 4",
+    "Art 50(1)",
+    "Art 50(2)"
+   ],
+   "note": "",
+   "co_narrow": [],
+   "co_broad": [],
+   "utah": [],
+   "utah_2027_06": [
+    "Utah Code 13-77"
+   ]
+  },
+  {
+   "key": "S04",
+   "name": "Voice line",
+   "eu_in_scope": true,
+   "eu_tier": "limited",
+   "annex_iii_reading": "not listed in Annex III",
+   "eu_provisions": [
+    "Art 4",
+    "Art 50(1)",
+    "Art 50(2)"
+   ],
+   "note": "",
+   "co_narrow": [],
+   "co_broad": [],
+   "utah": [],
+   "utah_2027_06": [
+    "Utah Code 13-77"
+   ]
+  },
+  {
+   "key": "S05",
+   "name": "Return risk score",
+   "eu_in_scope": true,
+   "eu_tier": "minimal",
+   "annex_iii_reading": "not listed in Annex III",
+   "eu_provisions": [
+    "Art 4"
+   ],
+   "note": "",
+   "co_narrow": [],
+   "co_broad": [
+    "6-1-1704(1)-(2)",
+    "6-1-1704(3)",
+    "6-1-1705",
+    "6-1-1703"
+   ],
+   "utah": [],
+   "utah_2027_06": []
+  },
+  {
+   "key": "S06",
+   "name": "Seasonal hiring screener",
+   "eu_in_scope": false,
+   "eu_tier": "out",
+   "annex_iii_reading": "Annex III 4(a) (recruitment or selection of natural persons); profiling, so Art 6(3) cannot apply",
+   "eu_provisions": [],
+   "note": "output not used in the Union, Art 2(1)(c)",
+   "co_narrow": [
+    "6-1-1704(1)-(2)",
+    "6-1-1704(3)",
+    "6-1-1705",
+    "6-1-1703"
+   ],
+   "co_broad": [
+    "6-1-1704(1)-(2)",
+    "6-1-1704(3)",
+    "6-1-1705",
+    "6-1-1703"
+   ],
+   "utah": [],
+   "utah_2027_06": []
+  },
+  {
+   "key": "S07",
+   "name": "Review allocator",
+   "eu_in_scope": false,
+   "eu_tier": "out",
+   "annex_iii_reading": "Annex III 4(b) (work relationships: terms, promotion, termination, task allocation on behaviour or traits, monitoring); profiling, so Art 6(3) cannot apply",
+   "eu_provisions": [],
+   "note": "output not used in the Union, Art 2(1)(c)",
+   "co_narrow": [],
+   "co_broad": [],
+   "utah": [],
+   "utah_2027_06": []
+  },
+  {
+   "key": "S08",
+   "name": "Staff quality dashboard",
+   "eu_in_scope": false,
+   "eu_tier": "out",
+   "annex_iii_reading": "Annex III 4(b) (work relationships: terms, promotion, termination, task allocation on behaviour or traits, monitoring); profiling, so Art 6(3) cannot apply",
+   "eu_provisions": [],
+   "note": "output not used in the Union, Art 2(1)(c)",
+   "co_narrow": [
+    "6-1-1704(1)-(2)",
+    "6-1-1704(3)",
+    "6-1-1705",
+    "6-1-1703"
+   ],
+   "co_broad": [
+    "6-1-1704(1)-(2)",
+    "6-1-1704(3)",
+    "6-1-1705",
+    "6-1-1703"
+   ],
+   "utah": [],
+   "utah_2027_06": []
+  },
+  {
+   "key": "S09",
+   "name": "Fee quote model",
+   "eu_in_scope": true,
+   "eu_tier": "minimal",
+   "annex_iii_reading": "not listed in Annex III",
+   "eu_provisions": [
+    "Art 4"
+   ],
+   "note": "",
+   "co_narrow": [],
+   "co_broad": [
+    "6-1-1704(1)-(2)",
+    "6-1-1704(3)",
+    "6-1-1705",
+    "6-1-1703"
+   ],
+   "utah": [],
+   "utah_2027_06": []
+  },
+  {
+   "key": "S10",
+   "name": "Newsletter drafter",
+   "eu_in_scope": true,
+   "eu_tier": "limited",
+   "annex_iii_reading": "not listed in Annex III",
+   "eu_provisions": [
+    "Art 4",
+    "Art 50(2)"
+   ],
+   "note": "",
+   "co_narrow": [],
+   "co_broad": [],
+   "utah": [],
+   "utah_2027_06": []
+  },
+  {
+   "key": "S11",
+   "name": "Identity check",
+   "eu_in_scope": true,
+   "eu_tier": "minimal",
+   "annex_iii_reading": "not listed in Annex III",
+   "eu_provisions": [
+    "Art 4"
+   ],
+   "note": "",
+   "co_narrow": [],
+   "co_broad": [
+    "6-1-1704(1)-(2)",
+    "6-1-1704(3)",
+    "6-1-1705",
+    "6-1-1703"
+   ],
+   "utah": [],
+   "utah_2027_06": []
+  },
+  {
+   "key": "S12",
+   "name": "Secondee interview scheduler",
+   "eu_in_scope": true,
+   "eu_tier": "minimal",
+   "annex_iii_reading": "Annex III 4(a) (recruitment or selection of natural persons); Art 6(3)(a) narrow procedural task; assessment to be documented, Art 6(4)",
+   "eu_provisions": [
+    "Art 4"
+   ],
+   "note": "Annex III 4(a) (recruitment or selection of natural persons); Art 6(3)(a) narrow procedural task; assessment to be documented, Art 6(4)",
+   "co_narrow": [],
+   "co_broad": [],
+   "utah": [],
+   "utah_2027_06": []
+  }
+ ]
+}

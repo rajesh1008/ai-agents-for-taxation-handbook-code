@@ -1,0 +1,1 @@
+{"text": "[\n  {\"type\": \"SSN\", \"value\": \"394.93.2216\"},\n  {\"type\": \"EIN\", \"value\": \"516515033\"},\n  {\"type\": \"name\", \"value\": \"Mei Mehta\"},\n  {\"type\": \"street address\", \"value\": \"2773 Ridge Road, Naperville, IL 60540\"}\n]", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 396, "output_tokens": 76, "latency_s": 0.64, "cached": false}

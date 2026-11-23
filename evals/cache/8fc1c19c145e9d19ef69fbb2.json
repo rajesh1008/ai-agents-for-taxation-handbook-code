@@ -1,0 +1,1 @@
+{"text": "{\"approve\":false,\"values\":{\"interest\":726.32,\"int_fed_wh\":0.00}}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 410, "output_tokens": 22, "latency_s": 0.61, "cached": false, "cached_tokens": 256, "reasoning_tokens": 0, "cost_usd": 0.0002987}

@@ -1,0 +1,102 @@
+{
+ "n": 2120,
+ "fraud": 120,
+ "budget": 106,
+ "rules": {
+  "flagged": 250,
+  "honest_flagged": 133,
+  "fraud_caught": 117,
+  "by_pattern": {
+   "identity_theft": 15,
+   "overstated_withholding": 15,
+   "plateau_sch_c": 15,
+   "unavailable_credit": 15,
+   "fake_2439": 12,
+   "duplicate_dependent": 15,
+   "account_mill": 15,
+   "hidden_1099k": 15
+  }
+ },
+ "score_top5": {
+  "flagged": 106,
+  "honest_flagged": 16,
+  "fraud_caught": 90,
+  "by_pattern": {
+   "identity_theft": 15,
+   "overstated_withholding": 10,
+   "plateau_sch_c": 12,
+   "unavailable_credit": 15,
+   "fake_2439": 11,
+   "duplicate_dependent": 7,
+   "account_mill": 15,
+   "hidden_1099k": 5
+  }
+ },
+ "iforest_top5": {
+  "flagged": 106,
+  "honest_flagged": 43,
+  "fraud_caught": 63,
+  "by_pattern": {
+   "identity_theft": 2,
+   "overstated_withholding": 11,
+   "plateau_sch_c": 15,
+   "unavailable_credit": 2,
+   "fake_2439": 2,
+   "duplicate_dependent": 4,
+   "account_mill": 15,
+   "hidden_1099k": 12
+  }
+ },
+ "honest_rule_hits": {
+  "refund_over_half_income": 73,
+  "round_sch_c": 25,
+  "dependent_claimed_elsewhere": 19,
+  "receipts_below_1099k": 11,
+  "withholding_over_40pct": 9,
+  "identity_changes_3plus": 2
+ },
+ "fraud_rule_hits": {
+  "identity_theft": {
+   "identity_changes_3plus": 15,
+   "early_and_changed": 15,
+   "refund_over_half_income": 1
+  },
+  "overstated_withholding": {
+   "withholding_over_40pct": 9,
+   "refund_over_half_income": 10,
+   "other_withholding": 7
+  },
+  "plateau_sch_c": {
+   "plateau_sch_c": 15,
+   "round_sch_c": 6
+  },
+  "unavailable_credit": {
+   "unavailable_credit": 15,
+   "refund_over_half_income": 1
+  },
+  "fake_2439": {
+   "unknown_2439": 11,
+   "refund_over_half_income": 5
+  },
+  "duplicate_dependent": {
+   "dependent_claimed_elsewhere": 15,
+   "refund_over_half_income": 2
+  },
+  "account_mill": {
+   "account_over_3": 15,
+   "account_unrelated": 15,
+   "early_and_changed": 2,
+   "withholding_over_40pct": 1
+  },
+  "hidden_1099k": {
+   "receipts_below_1099k": 15
+  }
+ },
+ "rules_missed": [
+  "R02066:fake_2439",
+  "R02064:fake_2439",
+  "R02065:fake_2439"
+ ],
+ "score_threshold_at_budget": 3,
+ "refund_fraud_total": 1116510.72
+}

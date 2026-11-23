@@ -1,0 +1,1 @@
+{"text": "{\n  \"suspicious\": true,\n  \"action\": \"verify_by_callback\",\n  \"reasons\": [\n    \"Reply-To address differs from the on-file client email\",\n    \"Request involves highly sensitive tax data (IP PIN and prior-year AGI)\"\n  ]\n}", "model": "grok-4.3", "input_tokens": 443, "output_tokens": 56, "latency_s": 7.12, "cached": false}

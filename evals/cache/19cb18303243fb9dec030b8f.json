@@ -1,0 +1,1 @@
+{"text": "{\n  \"issues\": [\n    {\n      \"label\": \"ai_reliance\",\n      \"reason\": \"The memo states that it relies on the firm's AI tool's confirmation that Indiana follows federal bonus depreciation without any indication that a person verified the answer.\"\n    }\n  ]\n}", "model": "grok-4.3", "input_tokens": 667, "output_tokens": 57, "latency_s": 5.5, "cached": false}

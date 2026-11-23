@@ -1,0 +1,1 @@
+{"text": "{\"issues\":[{\"label\":\"no_basis\",\"reason\":\"The assumption that the son will keep the land for at least two years (used to avoid potential related-party resale rules under \u00a7453(e)) is stated without any reasonable basis provided.\"}]}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 699, "output_tokens": 47, "latency_s": 0.72, "cached": false}

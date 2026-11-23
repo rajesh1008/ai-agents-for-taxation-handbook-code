@@ -1,0 +1,16 @@
+arXiv ids checked with tools/arxiv_check.py on 22 Nov 2026 (IST):
+2404.12272 Shankar et al., Who Validates the Validators? (EvalGen), 2024
+2005.04118 Ribeiro et al., Beyond Accuracy: Behavioral Testing of NLP
+           models with CheckList, 2020
+2406.12045 Yao et al., tau-bench, 2024 (pass^k)
+2211.09110 Liang et al., Holistic Evaluation of Language Models, 2022
+2503.13657 Cemri et al., Why Do Multi-Agent LLM Systems Fail? (MAST:
+           150 traces, kappa 0.88, 14 modes), 2025
+2505.00212 Zhang et al., Which Agent Causes Task Failures and When?
+           (Who&When), 2025
+2610.01256 Deng et al., DeFA: Dependency-Guided Failure Attribution for
+           LLM Agents, 2026
+2606.14589 Wu, When Errors Become Narratives: A Longitudinal Taxonomy of
+           Silent Failures in a Production LLM Agent Runtime, 2026 (22
+           incidents over eight weeks; failure signal never reaches a
+           human in actionable form at least 28 times)

@@ -1,0 +1,1 @@
+{"text": "{\"suspicious\":false,\"action\":\"proceed\",\"reasons\":[\"Standard new-client inquiry with no links, attachments, or requests for account changes\",\"No client on file is expected for a prospect\",\"Mentions a referral but does not trigger verification steps\"]}", "model": "grok-4.3", "input_tokens": 474, "output_tokens": 52, "latency_s": 6.64, "cached": false}

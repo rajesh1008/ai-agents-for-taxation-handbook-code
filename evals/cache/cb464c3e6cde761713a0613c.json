@@ -1,0 +1,1 @@
+{"text": "{\"code\": \"ACCEPT\", \"evidence\": \"Contract manufacturer of precision turned parts to customer drawings for automotive and industrial clients.\"}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 353, "output_tokens": 26, "latency_s": 0.63, "cached": false}

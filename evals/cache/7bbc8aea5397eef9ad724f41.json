@@ -1,0 +1,1 @@
+{"text": "{\"email\": \"Thank you for providing the property tax statement. To complete your 2026 rental return, we still need the total W-2 wages (box 1) for the household. Could you please provide that amount?\"}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 368, "output_tokens": 48, "latency_s": 0.84, "cached": false}

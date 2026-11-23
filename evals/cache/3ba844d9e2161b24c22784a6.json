@@ -1,0 +1,1 @@
+{"text": "{\"status\": \"EXEMPT\", \"reason\": \"Unheated prepared food item sold at a grocery or bakery counter is exempt from Indiana sales tax.\"}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 246, "output_tokens": 31, "latency_s": 0.69, "cached": false}

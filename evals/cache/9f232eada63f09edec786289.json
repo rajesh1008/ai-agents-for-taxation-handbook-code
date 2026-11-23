@@ -1,0 +1,1 @@
+{"text": "{\n  \"issues\": [\n    {\n      \"label\": \"no_basis\",\n      \"reason\": \"The memo assumes without any stated reasonable basis that the son will retain the land for at least two years, an assumption about future events prohibited by 10.37(a)(2)(i).\"\n    }\n  ]\n}", "model": "grok-4.3", "input_tokens": 707, "output_tokens": 64, "latency_s": 7.13, "cached": false}

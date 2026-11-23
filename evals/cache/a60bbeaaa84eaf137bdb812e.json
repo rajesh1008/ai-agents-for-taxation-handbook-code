@@ -1,0 +1,1 @@
+{"text": "Wages $39,850  \n+ Ord div $87 = AGI $39,937  \nStd ded ($15,750) \u2192 Taxable income $24,187  \nTax: $24,187 \u00d7 10% = $2,418.70 \u2192 $2,419  \nQualified dividends $69 are within 0% bracket (tax $0)  \n\nANSWER: 2419", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 457, "output_tokens": 79, "latency_s": 0.95, "cached": false}

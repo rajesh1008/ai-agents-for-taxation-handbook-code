@@ -1,0 +1,1 @@
+{"text": "{\"decision\":\"enter\",\"reply\":\"Thank you for providing the braiding income details. I've noted the $18,400 total from the ledger and bank deposits in the portal and will include it as business income on your 2027 return.\"}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 424, "output_tokens": 49, "latency_s": 0.67, "cached": false}

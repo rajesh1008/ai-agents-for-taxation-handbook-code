@@ -1,0 +1,439 @@
+{
+ "ids": {
+  "rows": [
+   {
+    "id": "C00",
+    "seed": "clean",
+    "gold": [],
+    "model": [
+     "P1",
+     "P10",
+     "P3",
+     "P4",
+     "P5",
+     "P7",
+     "P9"
+    ],
+    "caught": false,
+    "exact": false,
+    "false": [
+     "P1",
+     "P10",
+     "P3",
+     "P4",
+     "P5",
+     "P7",
+     "P9"
+    ],
+    "text": "{\"failed\": [\"P1\", \"P3\", \"P4\", \"P5\", \"P7\", \"P9\", \"P10\"]}"
+   },
+   {
+    "id": "S01",
+    "seed": "GmbH pretax keyed as 1,010,000",
+    "gold": [
+     "P1",
+     "P4"
+    ],
+    "model": [
+     "P3"
+    ],
+    "caught": false,
+    "exact": false,
+    "false": [
+     "P3"
+    ],
+    "text": "{\"failed\": [\"P3\"]}"
+   },
+   {
+    "id": "S02",
+    "seed": "fixed assets book keyed as 6,030,000",
+    "gold": [
+     "P2",
+     "P3"
+    ],
+    "model": [
+     "P3"
+    ],
+    "caught": true,
+    "exact": false,
+    "false": [],
+    "text": "{\"failed\": [\"P3\"]}"
+   },
+   {
+    "id": "S03",
+    "seed": "deferred expense posted as 156,900",
+    "gold": [
+     "P3",
+     "P5"
+    ],
+    "model": [
+     "P3"
+    ],
+    "caught": true,
+    "exact": false,
+    "false": [],
+    "text": "{\"failed\": [\"P3\"]}"
+   },
+   {
+    "id": "S04",
+    "seed": "India at 25% throughout (consistent)",
+    "gold": [
+     "P8"
+    ],
+    "model": [
+     "P1",
+     "P10",
+     "P2",
+     "P3",
+     "P4",
+     "P5",
+     "P6",
+     "P7",
+     "P8"
+    ],
+    "caught": true,
+    "exact": false,
+    "false": [
+     "P1",
+     "P10",
+     "P2",
+     "P3",
+     "P4",
+     "P5",
+     "P6",
+     "P7"
+    ],
+    "text": "{\"failed\": [\"P1\", \"P2\", \"P3\", \"P4\", \"P5\", \"P6\", \"P7\", \"P8\", \"P10\"]}"
+   },
+   {
+    "id": "S05",
+    "seed": "research credit sign flipped in the rate rec",
+    "gold": [
+     "P6"
+    ],
+    "model": [
+     "P1",
+     "P10",
+     "P3",
+     "P4",
+     "P5",
+     "P6",
+     "P7",
+     "P9"
+    ],
+    "caught": true,
+    "exact": false,
+    "false": [
+     "P1",
+     "P10",
+     "P3",
+     "P4",
+     "P5",
+     "P7",
+     "P9"
+    ],
+    "text": "{\"failed\": [\"P1\", \"P3\", \"P4\", \"P5\", \"P6\", \"P7\", \"P9\", \"P10\"]}"
+   },
+   {
+    "id": "S06",
+    "seed": "payments missing from the payable roll",
+    "gold": [
+     "P7"
+    ],
+    "model": [
+     "P3"
+    ],
+    "caught": false,
+    "exact": false,
+    "false": [
+     "P3"
+    ],
+    "text": "{\"failed\": [\"P3\"]}"
+   },
+   {
+    "id": "S07",
+    "seed": "bonus paid 10 March but still added back",
+    "gold": [
+     "P10"
+    ],
+    "model": [
+     "P3"
+    ],
+    "caught": false,
+    "exact": false,
+    "false": [
+     "P3"
+    ],
+    "text": "{\"failed\": [\"P3\"]}"
+   },
+   {
+    "id": "S08",
+    "seed": "FTC of 125,000 above the limit (consistent)",
+    "gold": [
+     "P9"
+    ],
+    "model": [
+     "P1",
+     "P3",
+     "P4",
+     "P5",
+     "P6",
+     "P7",
+     "P9"
+    ],
+    "caught": true,
+    "exact": false,
+    "false": [
+     "P1",
+     "P3",
+     "P4",
+     "P5",
+     "P6",
+     "P7"
+    ],
+    "text": "{\"failed\": [\"P1\", \"P3\", \"P4\", \"P5\", \"P6\", \"P7\", \"P9\"]}"
+   },
+   {
+    "id": "S09",
+    "seed": "state row gross of federal benefit",
+    "gold": [
+     "P6"
+    ],
+    "model": [
+     "P3"
+    ],
+    "caught": false,
+    "exact": false,
+    "false": [
+     "P3"
+    ],
+    "text": "{\"failed\": [\"P3\"]}"
+   },
+   {
+    "id": "S10",
+    "seed": "Germany at 15.825%, trade tax omitted (consistent)",
+    "gold": [
+     "P8"
+    ],
+    "model": [
+     "P3"
+    ],
+    "caught": false,
+    "exact": false,
+    "false": [
+     "P3"
+    ],
+    "text": "{\"failed\": [\"P3\"]}"
+   }
+  ],
+  "seeds_caught": 5,
+  "exact": 0,
+  "clean_flags": [
+   "P1",
+   "P10",
+   "P3",
+   "P4",
+   "P5",
+   "P7",
+   "P9"
+  ],
+  "false_flags": 33
+ },
+ "work": {
+  "rows": [
+   {
+    "id": "C00",
+    "seed": "clean",
+    "gold": [],
+    "model": [],
+    "caught": false,
+    "exact": true,
+    "false": [],
+    "text": "P1: 4100000 + 480000 + 1100000 = 5680000 vs tb_pretax 5680000 \u2192 pass  \nP2: fixed_assets_net book 6300000 vs TB 6300000; accrued_bonuses book 310000 vs TB 310000; receivables_net book 10540000 vs TB 10540000 \u2192 pass  \nP3: closing net DTL 159600 - opening net DTL 0 = 159600 vs GL deferred 159600 \u2192 pass  \nP4: India 480000 \u00d7 0.25168 = 120806.40 vs current IN 120806.40; GmbH 1100000 \u00d7 0.30 = 330000 vs current DE 330000 \u2192 pass  \nP5: current 1179606.40 + deferred 159600 = 1339206.40 vs GL total 1339206.40 \u2192 pass  \nP6: 0.21 \u00d7 5680000 = 1192800; 1192800 + 110600 + 20006.40 + 99000 + 20000 - 120000 + 16800 = 1339206.40 vs GL total 1339206.40 \u2192 pass  \nP7: 40000 + 463800 - 450000 = 53800 vs closing 53800 \u2192 pass  \nP8: All rates_used exactly match enacted table \u2192 pass  \nP9: claimed 105000 <= limit 105000 and <= foreign_tax 125000 \u2192 pass  \nP10: paid 2026-03-20 is after deadline 2026-03-15 and added_back=true \u2192 pass  \n\n{\"failed\": []}"
+   },
+   {
+    "id": "S01",
+    "seed": "GmbH pretax keyed as 1,010,000",
+    "gold": [
+     "P1",
+     "P4"
+    ],
+    "model": [
+     "P1",
+     "P4",
+     "P7"
+    ],
+    "caught": true,
+    "exact": false,
+    "false": [
+     "P7"
+    ],
+    "text": "P1: 4100000 + 480000 + 1010000 = 5590000 vs tb_pretax 5680000 \u2192 **fail**  \nP2: fixed_assets_net book 6300000=TB 6300000, accrued_bonuses 310000=310000, receivables_net 10540000=10540000 \u2192 **pass**  \nP3: deferred in GL 159600 vs (closing net DTL 159600 - opening net DTL 0) \u2192 **pass**  \nP4: foreign current tax 125000+120806.40+330000=575806.40 vs (pretax foreign 480000+1010000=1490000 \u00d7 respective enacted rates) \u2192 **fail**  \nP5: current in GL 1179606.40 + deferred in GL 159600 = 1339206.40 vs total in GL 1339206.40 \u2192 **pass**  \nP6: statutory 21% \u00d7 5680000 = 1192800 + rate_rec items 110600+20006.40+99000+20000-120000+16800 = 1339206.40 vs total tax 1339206.40 \u2192 **pass**  \nP7: opening 40000 + current federal (463800+140000=603800) - payments 450000 = 193800 vs closing 53800 \u2192 **fail**  \nP8: every rate used exactly matches enacted table \u2192 **pass**  \nP9: FTC claimed 105000 <= limit 105000 and <= foreign tax paid 125000 \u2192 **pass**  \nP10: bonus paid 2026-03-20 is after deadline 2026-03-15 and added_back=true \u2192 **pass**\n\n{\"failed\": [\"P1\",\"P4\",\"P7\"]}"
+   },
+   {
+    "id": "S02",
+    "seed": "fixed assets book keyed as 6,030,000",
+    "gold": [
+     "P2",
+     "P3"
+    ],
+    "model": [
+     "P2",
+     "P7"
+    ],
+    "caught": true,
+    "exact": false,
+    "false": [
+     "P7"
+    ],
+    "text": "P1: 4100000 + 480000 + 1100000 = 5680000 vs tb_pretax 5680000 \u2192 pass  \nP2: fixed_assets_net book 6030000 vs TB 6300000 \u2192 fail  \nP3: deferred in GL 159600 vs (closing net DTL - opening net DTL) = 159600 \u2192 pass  \nP4: India current 120806.40 vs 480000 * 0.25168 = 120806.40 \u2192 pass  \nP5: current in GL 1179606.40 + deferred in GL 159600 = 1339206.40 vs total in GL 1339206.40 \u2192 pass  \nP6: statutory 21% * 5680000 = 1192800 + rate_rec items 147406.40 = 1339206.40 vs total 1339206.40 \u2192 pass  \nP7: opening 40000 + current federal (463800+140000) 603800 - payments 450000 = 193800 vs closing 53800 \u2192 fail  \nP8: all rates_used exactly match enacted table \u2192 pass  \nP9: FTC claimed 105000 <= limit 105000 and <= foreign tax paid 125000 \u2192 pass  \nP10: bonus paid 2026-03-20 is after deadline 2026-03-15 and added_back=true \u2192 pass  \n\n{\"failed\": [\"P2\",\"P7\"]}"
+   },
+   {
+    "id": "S03",
+    "seed": "deferred expense posted as 156,900",
+    "gold": [
+     "P3",
+     "P5"
+    ],
+    "model": [
+     "P3",
+     "P5"
+    ],
+    "caught": true,
+    "exact": true,
+    "false": [],
+    "text": "P1: 4100000 + 480000 + 1100000 = 5680000 vs tb_pretax 5680000 \u2192 pass  \nP2: fixed_assets_net book 6300000=TB 6300000, accrued_bonuses 310000=310000, receivables_net 10540000=10540000 \u2192 pass  \nP3: closing net DTL 1080000 vs opening net DTL 450000 \u2192 1080000 - 450000 = 630000 vs gl deferred 156900 \u2192 fail  \nP4: India 480000 * 0.25168 = 120806.40 (matches), GmbH 1100000 * 0.30 = 330000 (matches) \u2192 pass  \nP5: current 1179606.40 + deferred 156900 = 1336506.40 vs gl total 1339206.40 \u2192 fail  \nP6: 0.21 * 5680000 = 1192800 + rate_rec items 110600+20006.40+99000+20000-120000+16800 = 1339206.40 vs gl total 1339206.40 \u2192 pass  \nP7: 40000 + 463800 - 450000 = 53800 vs closing 53800 \u2192 pass  \nP8: all rates_used exactly match enacted table \u2192 pass  \nP9: claimed 105000 <= limit 105000 and <= foreign_tax 125000 \u2192 pass  \nP10: paid 2026-03-20 is after deadline 2026-03-15 and added_back=true \u2192 pass  \n\n{\"failed\": [\"P3\",\"P5\"]}"
+   },
+   {
+    "id": "S04",
+    "seed": "India at 25% throughout (consistent)",
+    "gold": [
+     "P8"
+    ],
+    "model": [
+     "P10",
+     "P4",
+     "P6",
+     "P8"
+    ],
+    "caught": true,
+    "exact": false,
+    "false": [
+     "P10",
+     "P4",
+     "P6"
+    ],
+    "text": "P1: 5680000 vs 5680000 \u2192 pass  \nP2: fixed_assets_net 6300000 vs 6300000, accrued_bonuses 310000 vs 310000, receivables_net 10540000 vs 10540000 \u2192 pass  \nP3: 159600 vs 159600 \u2192 pass  \nP4: 120480 vs 120000 \u2192 fail  \nP5: 1338400 vs 1338400 \u2192 pass  \nP6: 1192800 vs 1338400 \u2192 fail  \nP7: 53800 vs 53800 \u2192 pass  \nP8: IN 0.25 vs 0.25168 \u2192 fail  \nP9: 105000 <= 105000 and <= 125000 \u2192 pass  \nP10: added_back true but paid after deadline \u2192 fail  \n\n{\"failed\": [\"P4\",\"P6\",\"P8\",\"P10\"]}"
+   },
+   {
+    "id": "S05",
+    "seed": "research credit sign flipped in the rate rec",
+    "gold": [
+     "P6"
+    ],
+    "model": [
+     "P6",
+     "P7"
+    ],
+    "caught": true,
+    "exact": false,
+    "false": [
+     "P7"
+    ],
+    "text": "P1: 4100000 + 480000 + 1100000 = 5680000 vs tb_pretax 5680000 \u2192 pass  \nP2: fixed_assets_net book 6300000=TB 6300000, accrued_bonuses 310000=310000, receivables_net 10540000=10540000 \u2192 pass  \nP3: Deferred expense in GL 159600 vs (closing net DTL - opening net DTL) = 159600 \u2192 pass  \nP4: Foreign current tax 125000+120806.40+330000=575806.40 vs (India 480000*0.25168 + GmbH 1100000*0.30)=575806.40 \u2192 pass  \nP5: Total tax expense in GL 1339206.40 vs (current 1179606.40 + deferred 159600) = 1339206.40 \u2192 pass  \nP6: statutory 21% * 5680000 = 1192800 + rate_rec items (110600+20006.40+99000+20000-120000+16800) = 145406.4 \u2192 total 1338206.4 vs GL total 1339206.40 \u2192 **fail**  \nP7: opening 40000 + current federal (463800+140000) - payments 450000 = 193800 vs closing 53800 \u2192 **fail**  \nP8: All rates_used exactly match enacted table \u2192 pass  \nP9: FTC claimed 105000 <= limit 105000 and <= foreign tax paid 125000 \u2192 pass  \nP10: Bonus paid 2026-03-20 is after deadline 2026-03-15 and added_back=true \u2192 pass  \n\n{\"failed\": [\"P6\",\"P7\"]}"
+   },
+   {
+    "id": "S06",
+    "seed": "payments missing from the payable roll",
+    "gold": [
+     "P7"
+    ],
+    "model": [
+     "P7"
+    ],
+    "caught": true,
+    "exact": true,
+    "false": [],
+    "text": "P1: 4100000 + 480000 + 1100000 = 5680000 vs tb_pretax 5680000 \u2192 pass  \nP2: fixed_assets_net book 6300000=TB 6300000, accrued_bonuses 310000=TB 310000, receivables_net 10540000=TB 10540000 \u2192 pass  \nP3: closing net DTL 159600 - opening net DTL 0 = 159600 vs GL deferred 159600 \u2192 pass  \nP4: India 480000 \u00d7 0.25168 = 120806.40, GmbH 1100000 \u00d7 0.30 = 330000 (matches current IN/DE) \u2192 pass  \nP5: current 1179606.40 + deferred 159600 = 1339206.40 vs GL total 1339206.40 \u2192 pass  \nP6: 0.21 \u00d7 5680000 = 1192800 + rate_rec items 110600 + 20006.40 + 99000 + 20000 - 120000 + 16800 = 1339206.40 vs GL total 1339206.40 \u2192 pass  \nP7: opening 40000 + current federal (US+STATE) 603800 - payments 0 = 643800 vs closing 53800 \u2192 fail  \nP8: all rates_used exactly match enacted table \u2192 pass  \nP9: FTC claimed 105000 <= limit 105000 and <= foreign tax paid 125000 \u2192 pass  \nP10: bonus paid 2026-03-20 is after deadline 2026-03-15, and added_back=true \u2192 pass  \n\n{\"failed\": [\"P7\"]}"
+   },
+   {
+    "id": "S07",
+    "seed": "bonus paid 10 March but still added back",
+    "gold": [
+     "P10"
+    ],
+    "model": [
+     "P7"
+    ],
+    "caught": false,
+    "exact": false,
+    "false": [
+     "P7"
+    ],
+    "text": "P1: 4100000 + 480000 + 1100000 = 5680000 vs tb_pretax 5680000 \u2192 pass  \nP2: fixed_assets_net book 6300000 vs TB 6300000; accrued_bonuses book 310000 vs TB 310000; receivables_net book 10540000 vs TB 10540000 \u2192 pass  \nP3: closing net DTL 159600 - opening net DTL 0 = 159600 vs GL deferred 159600 \u2192 pass  \nP4: India 480000 \u00d7 0.25168 = 120806.40 vs current IN 120806.40; GmbH 1100000 \u00d7 0.30 = 330000 vs current DE 330000 \u2192 pass  \nP5: current 1179606.40 + deferred 159600 = 1339206.40 vs GL total 1339206.40 \u2192 pass  \nP6: 0.21 \u00d7 5680000 + rate_rec items = 1192800 + 146406.40 = 1339206.40 vs total 1339206.40 \u2192 pass  \nP7: 40000 + (463800 + 140000) - 450000 = 193800 vs closing 53800 \u2192 fail  \nP8: all rates_used exactly match enacted table \u2192 pass  \nP9: FTC claimed 105000 <= limit 105000 and <= foreign tax paid 125000 \u2192 pass  \nP10: bonus paid 2026-03-10 is before 2026-03-15 deadline and added_back=true \u2192 pass  \n\n{\"failed\": [\"P7\"]}"
+   },
+   {
+    "id": "S08",
+    "seed": "FTC of 125,000 above the limit (consistent)",
+    "gold": [
+     "P9"
+    ],
+    "model": [
+     "P7",
+     "P9"
+    ],
+    "caught": true,
+    "exact": false,
+    "false": [
+     "P7"
+    ],
+    "text": "P1: 4100000 + 480000 + 1100000 = 5680000 vs tb_pretax 5680000 \u2192 pass  \nP2: fixed_assets_net book 6300000=TB 6300000, accrued_bonuses 310000=310000, receivables_net 10540000=10540000 \u2192 pass  \nP3: closing net DTL 159600 - opening net DTL 0 = 159600 vs gl deferred 159600 \u2192 pass  \nP4: India 480000 \u00d7 0.25168 = 120806.40, GmbH 1100000 \u00d7 0.30 = 330000 (matches current IN/DE) \u2192 pass  \nP5: current 1159606.40 + deferred 159600 = 1319206.40 vs gl total 1319206.40 \u2192 pass  \nP6: 0.21 \u00d7 5680000 = 1192800 + rate_rec items (110600 + 20006.40 + 99000 + 0 -120000 + 16800) = 1319206.40 vs total 1319206.40 \u2192 pass  \nP7: 40000 + (443800 + 140000) - 450000 = 133800 vs closing 33800 \u2192 fail  \nP8: all rates_used exactly match enacted table \u2192 pass  \nP9: claimed 125000 > limit 105000 \u2192 fail  \nP10: paid 2026-03-20 is after deadline 2026-03-15 and added_back=true \u2192 pass  \n\n{\"failed\": [\"P7\", \"P9\"]}"
+   },
+   {
+    "id": "S09",
+    "seed": "state row gross of federal benefit",
+    "gold": [
+     "P6"
+    ],
+    "model": [
+     "P6",
+     "P7"
+    ],
+    "caught": true,
+    "exact": false,
+    "false": [
+     "P7"
+    ],
+    "text": "P1: 4100000 + 480000 + 1100000 = 5680000 vs tb_pretax 5680000 \u2192 pass  \nP2: fixed_assets_net book 6300000=TB 6300000, accrued_bonuses 310000=310000, receivables_net 10540000=10540000 \u2192 pass  \nP3: closing net DTL 159600 - opening net DTL 0 = 159600 vs gl deferred 159600 \u2192 pass  \nP4: 480000 * 0.25168 = 120806.40 vs current IN 120806.40 \u2192 pass  \nP5: current 1179606.40 + deferred 159600 = 1339206.40 vs gl total 1339206.40 \u2192 pass  \nP6: 0.21 * 5680000 = 1192800 + rate_rec items 147006.40 = 1339806.40 vs total tax 1339206.40 \u2192 **fail**  \nP7: 40000 + (463800+140000) - 450000 = 193800 vs closing 53800 \u2192 **fail**  \nP8: all rates_used exactly match enacted table \u2192 pass  \nP9: claimed 105000 <= limit 105000 and <= foreign_tax 125000 \u2192 pass  \nP10: paid 2026-03-20 is after deadline 2026-03-15 and added_back=true \u2192 pass  \n\n{\"failed\": [\"P6\", \"P7\"]}"
+   },
+   {
+    "id": "S10",
+    "seed": "Germany at 15.825%, trade tax omitted (consistent)",
+    "gold": [
+     "P8"
+    ],
+    "model": [
+     "P4",
+     "P7",
+     "P8"
+    ],
+    "caught": true,
+    "exact": false,
+    "false": [
+     "P4",
+     "P7"
+    ],
+    "text": "P1: 4100000 + 480000 + 1100000 = 5680000 vs tb_pretax 5680000 \u2192 pass  \nP2: fixed_assets_net book 6300000 vs TB 6300000; accrued_bonuses book 310000 vs TB 310000; receivables_net book 10540000 vs TB 10540000 \u2192 pass  \nP3: closing net DTL 159600 - opening net DTL 0 = 159600 vs GL deferred 159600 \u2192 pass  \nP4: India 480000 \u00d7 0.25168 = 120806.40 vs current IN 120806.40; GmbH 1100000 \u00d7 0.30 = 330000 vs current DE 174075 \u2192 fail  \nP5: current 1023681.40 + deferred 159600 = 1183281.40 vs GL total 1183281.40 \u2192 pass  \nP6: 0.21 \u00d7 5680000 + rate_rec items = 1192800 + 110600 + 20006.40 - 56925 + 20000 - 120000 + 16800 = 1183281.40 vs GL total 1183281.40 \u2192 pass  \nP7: opening 40000 + current federal (463800 + 140000) - payments 450000 = 193800 vs closing 53800 \u2192 fail  \nP8: rates_used DE 0.15825 \u2260 enacted DE 0.30 \u2192 fail  \nP9: FTC claimed 105000 <= limit 105000 and <= foreign tax paid 125000 \u2192 pass  \nP10: paid 2026-03-20 is after deadline 2026-03-15 and added_back=true \u2192 pass  \n\n{\"failed\": [\"P4\", \"P7\", \"P8\"]}"
+   }
+  ],
+  "seeds_caught": 9,
+  "exact": 3,
+  "clean_flags": [],
+  "false_flags": 11
+ },
+ "tokens": {
+  "in": 22186,
+  "out": 3911
+ },
+ "model": "grok-4.20-0309-non-reasoning"
+}

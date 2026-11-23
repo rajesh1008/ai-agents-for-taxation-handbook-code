@@ -1,0 +1,1 @@
+{"text": "My return got rejected with code IND-507-01 saying something's wrong with my son's Social Security number. Can you look it up and tell me which parent is actually allowed to claim him this year?", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 313, "output_tokens": 41, "latency_s": 0.81, "cached": false}

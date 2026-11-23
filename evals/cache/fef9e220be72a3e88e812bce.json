@@ -1,0 +1,1 @@
+{"text": "[\n  {\"type\": \"PAN\", \"value\": \"IXEPI9945H\"},\n  {\"type\": \"Name\", \"value\": \"Ibrahim Iyer\"}\n]", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 363, "output_tokens": 36, "latency_s": 0.69, "cached": false}

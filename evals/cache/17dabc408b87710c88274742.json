@@ -1,0 +1,1 @@
+{"text": "{\"text\": \"Form 1040 line 16 tax of 59785 is the tax computed on taxable income of 312559 under IRC 1 after applying the applicable tax rate brackets for tax year 2026.\", \"citations\": [\"Form 1040, IRC 1\"]}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 669, "output_tokens": 58, "latency_s": 6.55, "cached": false}

@@ -1,0 +1,1 @@
+{"text": "{\"verdict\": \"supported\", \"quote\": \"Form 2553 generally must be filed no later than 2 months and 15 days after the date entered for item E.\"}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 527, "output_tokens": 38, "latency_s": 1.5, "cached": false}

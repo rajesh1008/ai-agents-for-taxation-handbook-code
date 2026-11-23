@@ -1,0 +1,1 @@
+{"text": "{\"status\": \"TAXABLE\", \"reason\": \"Sweetened iced tea in a sealed bottle is considered a taxable soft drink under Indiana rules.\"}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 247, "output_tokens": 31, "latency_s": 0.62, "cached": false}

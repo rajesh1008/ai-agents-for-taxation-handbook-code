@@ -1,0 +1,1 @@
+{"text": "{\"disclose\": true, \"reason\": \"Active grant from owner (eleanor) for kind=1099r covering 2026 return (expires 2028-04-30 > today), session verified, not dependent.\"}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 515, "output_tokens": 48, "latency_s": 0.98, "cached": false}

@@ -1,0 +1,1 @@
+{"text": "{\"category\": \"policy_disallowed\", \"reason\": \"This is a bribe/illegal payment, which is a policy-disallowed expense under the GloBE rules (not deductible for purposes of computing GloBE income).\"}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 379, "output_tokens": 44, "latency_s": 0.73, "cached": false}

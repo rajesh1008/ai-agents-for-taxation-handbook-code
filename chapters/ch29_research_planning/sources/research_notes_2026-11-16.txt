@@ -1,0 +1,24 @@
+Retrieved 16 Nov 2026 IST.
+
+1. Dahl, Magesh, Suzgun and Ho, "Large Legal Fictions: Profiling Legal Hallucinations in
+Large Language Models", arXiv 2401.01301 (v2, 25 April 2024), Journal of Legal Analysis.
+https://arxiv.org/abs/2401.01301
+Abstract (verbatim): "Using OpenAI's ChatGPT 4 and other public models, we show that LLMs
+hallucinate at least 58% of the time, struggle to predict their own hallucinations, and often
+uncritically accept users' incorrect legal assumptions."
+Section 4.2 "Contra-factual Bias": "we find that LLMs frequently provide seemingly genuine
+answers to legal questions whose premises are false by construction, and that under their
+default configurations they are imperfect predictors of their own tendency to confidently
+hallucinate legal falsehoods."
+
+2. Mata v. Avianca, Inc., No. 22-cv-1461 (PKC), Opinion and Order on Sanctions, Doc. 54
+(S.D.N.Y. 22 June 2023), Castel, J.
+https://law.justia.com/cases/federal/district-courts/new-york/nysdce/1:2022cv01461/575368/54/
+Verbatim: "Technological advances are commonplace and there is nothing inherently improper
+about using a reliable artificial intelligence tool for assistance. But existing rules impose a
+gatekeeping role on attorneys to ensure the accuracy of their filings."
+Respondents "submitted non-existent judicial opinions with fake quotes and citations created by
+the artificial intelligence tool ChatGPT, then continued to stand by the fake opinions after
+judicial orders called their existence into question."
+Sanctions: letters to the plaintiff and to each judge falsely identified as author of the fake
+opinions; "A penalty of $5,000 is jointly and severally imposed on Respondents".

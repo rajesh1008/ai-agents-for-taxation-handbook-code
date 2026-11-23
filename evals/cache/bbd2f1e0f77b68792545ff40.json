@@ -1,0 +1,1 @@
+{"text": "[\n  {\"type\": \"name\", \"value\": \"Dana Adeyemi\"},\n  {\"type\": \"street address\", \"value\": \"3410 Maple Court, Oak Park, IL 60302\"},\n  {\"type\": \"SSN\", \"value\": \"345110205\"}\n]", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 365, "output_tokens": 59, "latency_s": 0.96, "cached": false}

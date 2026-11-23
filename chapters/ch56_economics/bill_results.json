@@ -1,0 +1,86 @@
+{
+ "raw": {
+  "grok-4.20-0309-non-reasoning": {
+   "calls": 10468.0,
+   "prompt": 11096627.0,
+   "cached": 8399104.0,
+   "completion": 321565.0,
+   "reasoning": 0.0,
+   "naive": 14.674696250000057,
+   "cache_priced": 5.855637050000018,
+   "full": 5.855637050000018,
+   "provider": 5.85563705000002,
+   "cached_share": 0.7569060400065714,
+   "reasoning_per_visible": 0.0,
+   "cache_saving": 0.6009704766461523,
+   "understated_without_reasoning": 0.0
+  },
+  "grok-4.3": {
+   "calls": 3861.0,
+   "prompt": 4399079.0,
+   "cached": 2620032.0,
+   "completion": 108374.0,
+   "reasoning": 830321.0,
+   "naive": 5.76978375,
+   "cache_priced": 3.0187501500000007,
+   "full": 5.094552650000008,
+   "provider": 5.094552650000008,
+   "cached_share": 0.5955864852620287,
+   "reasoning_per_visible": 7.661625482126709,
+   "cache_saving": 0.47680012270823835,
+   "understated_without_reasoning": 0.4074553042454089
+  }
+ },
+ "records": {
+  "grok-4.20-0309-non-reasoning": {
+   "calls": 4935.0,
+   "prompt": 3024484.0,
+   "completion": 614891.0,
+   "naive": 5.317832500000023
+  },
+  "grok-4.3": {
+   "calls": 193.0,
+   "prompt": 100659.0,
+   "completion": 14447.0,
+   "naive": 0.16194125000000004
+  }
+ },
+ "exact_matches": {
+  "grok-4.20-0309-non-reasoning": 10468,
+  "grok-4.3": 3861
+ },
+ "long_context_calls": 0,
+ "other_models": {
+  "claude-haiku-4-5-20251001": 553,
+  "qwen2.5:3b-instruct": 42,
+  "qwen3-1.7b-q4_k_m": 24,
+  "qwen3-1.7b:latest": 5,
+  "qwen3-1.7b": 1
+ },
+ "per_call": {
+  "grok-4.20-0309-non-reasoning": {
+   "median": 0.0004716,
+   "p90": 0.0010024,
+   "p99": 0.00181935,
+   "max": 0.0042987
+  },
+  "grok-4.3": {
+   "median": 0.00124475,
+   "p90": 0.00198245,
+   "p99": 0.0027043,
+   "max": 0.00404435
+  }
+ },
+ "latency": {
+  "grok-4.20-0309-non-reasoning": {
+   "n": 4935,
+   "p50": 0.91,
+   "p95": 2.89
+  },
+  "grok-4.3": {
+   "n": 193,
+   "p50": 6.49,
+   "p95": 19.31
+  }
+ }
+}

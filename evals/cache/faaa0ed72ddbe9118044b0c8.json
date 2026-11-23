@@ -1,0 +1,1 @@
+{"text": "{\n  \"ordinary_div\": 9709.31,\n  \"qualified_div\": 7440.38\n}", "model": "qwen2.5:7b-instruct", "input_tokens": 125, "output_tokens": 31, "latency_s": 4.05, "cached": false, "cached_tokens": 0, "reasoning_tokens": 0, "cost_usd": null}

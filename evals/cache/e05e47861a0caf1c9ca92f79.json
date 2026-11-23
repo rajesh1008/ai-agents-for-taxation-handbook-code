@@ -1,0 +1,1 @@
+{"text": "{\"question\": \"Will you be single, married, or head of household next year? We ask to prepare your taxes correctly. It is fine to say you are not sure.\"}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 311, "output_tokens": 37, "latency_s": 0.77, "cached": false}

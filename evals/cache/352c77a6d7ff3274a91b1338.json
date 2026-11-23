@@ -1,0 +1,1 @@
+{"text": "[\n  {\"type\": \"name\", \"value\": \"Ibrahim Pemberton\"},\n  {\"type\": \"street address\", \"value\": \"8894 Ridge Road, Ann Arbor, MI 48104\"},\n  {\"type\": \"SSN\", \"value\": \"486 915 927\"}\n]", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 371, "output_tokens": 62, "latency_s": 0.77, "cached": false}

@@ -1,0 +1,159 @@
+{
+ "ranked": [
+  {
+   "id": "P02",
+   "name": "India TDS statements and deposits",
+   "value": 16.0,
+   "feasibility": 3.67,
+   "score": 58.72,
+   "units_90d": 1900,
+   "fails": []
+  },
+  {
+   "id": "P03",
+   "name": "India GST input credit reconciliation",
+   "value": 12.0,
+   "feasibility": 4.0,
+   "score": 48.0,
+   "units_90d": 1200,
+   "fails": []
+  },
+  {
+   "id": "P01",
+   "name": "Intercompany tie, three entities",
+   "value": 12.0,
+   "feasibility": 3.67,
+   "score": 44.04,
+   "units_90d": 150,
+   "fails": []
+  },
+  {
+   "id": "P09",
+   "name": "German VAT return review",
+   "value": 12.0,
+   "feasibility": 3.33,
+   "score": 39.96,
+   "units_90d": 9,
+   "fails": [
+    "enough_units",
+    "unblocked"
+   ]
+  },
+  {
+   "id": "P05",
+   "name": "US exemption certificate validation",
+   "value": 9.0,
+   "feasibility": 3.67,
+   "score": 33.03,
+   "units_90d": 200,
+   "fails": []
+  },
+  {
+   "id": "P04",
+   "name": "Group filing calendar and register",
+   "value": 8.0,
+   "feasibility": 3.67,
+   "score": 29.36,
+   "units_90d": 300,
+   "fails": [
+    "do_first"
+   ]
+  },
+  {
+   "id": "P12",
+   "name": "Employee expense review",
+   "value": 10.0,
+   "feasibility": 2.67,
+   "score": 26.7,
+   "units_90d": 3000,
+   "fails": [
+    "do_first",
+    "checkable",
+    "unblocked"
+   ]
+  },
+  {
+   "id": "P11",
+   "name": "US payroll tax reconciliation",
+   "value": 6.0,
+   "feasibility": 4.33,
+   "score": 25.98,
+   "units_90d": 13,
+   "fails": [
+    "do_first",
+    "enough_units"
+   ]
+  },
+  {
+   "id": "P06",
+   "name": "Provision rate reconciliation tie-out",
+   "value": 9.0,
+   "feasibility": 2.67,
+   "score": 24.03,
+   "units_90d": 1,
+   "fails": [
+    "do_first",
+    "enough_units",
+    "unblocked"
+   ]
+  },
+  {
+   "id": "P10",
+   "name": "Transfer-pricing margin monitoring",
+   "value": 8.0,
+   "feasibility": 2.67,
+   "score": 21.36,
+   "units_90d": 1,
+   "fails": [
+    "do_first",
+    "checkable",
+    "enough_units",
+    "not_advice"
+   ]
+  },
+  {
+   "id": "P08",
+   "name": "Notice triage, three countries",
+   "value": 6.0,
+   "feasibility": 3.33,
+   "score": 19.98,
+   "units_90d": 25,
+   "fails": [
+    "do_first",
+    "enough_units",
+    "not_advice"
+   ]
+  },
+  {
+   "id": "P07",
+   "name": "Treaty research memos",
+   "value": 4.0,
+   "feasibility": 2.0,
+   "score": 8.0,
+   "units_90d": 6,
+   "fails": [
+    "do_first",
+    "checkable",
+    "enough_units",
+    "not_advice"
+   ]
+  }
+ ],
+ "pick": "P02",
+ "draws": 10000,
+ "p_first": {
+  "P02": 0.37,
+  "P03": 0.349,
+  "P01": 0.197,
+  "P05": 0.047,
+  "P04": 0.028
+ },
+ "p_top2": {
+  "P03": 0.66,
+  "P02": 0.543,
+  "P01": 0.432,
+  "P05": 0.144,
+  "P04": 0.102
+ },
+ "none_eligible": 0.009
+}

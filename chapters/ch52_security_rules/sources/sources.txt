@@ -1,0 +1,60 @@
+Chapter 52 sources (verified 22 Nov 2026 IST; texts saved in this folder)
+
+16 CFR Part 314, FTC Safeguards Rule (eCFR current; p314.txt):
+  314.2 definitions: authorized user; customer information; encryption;
+    information system; MFA (two of knowledge, possession, inherence);
+    security event; service provider; (h)(2)(viii) an accountant or other
+    tax preparation service completing income tax returns is a financial
+    institution.
+  314.4(a)-(j) elements: QI; written risk assessment (b)(1) and periodic
+    reassessment (b)(2); safeguards (c)(1)-(8) incl. encryption at rest
+    and in transit (or QI-approved compensating controls), MFA for any
+    individual (or QI written approval of equivalent), disposal no later
+    than two years after last use (with exceptions), change management,
+    monitoring and logging; (d)(1) test or monitor; (d)(2) continuous
+    monitoring or annual pen test and vulnerability assessments at least
+    every six months; (e) training and qualified personnel; (f) service
+    providers: select, contract, periodically assess; (g) evaluate and
+    adjust; (h) written incident response plan, seven areas; (i) QI
+    report in writing at least annually to the board or senior officer;
+    (j) notification. 314.5: (j) effective 13 May 2024. 314.6: (b)(1),
+    (d)(2), (h), (i) do not apply below 5,000 consumers.
+IRS Publication 4557 (Rev. 6-2024), Safeguarding Taxpayer Data (p4557.txt).
+IRS Publication 5708 (Rev. 8-2024), Creating a WISP for your Tax &
+  Accounting Practice (p5708.txt): requirements list; outline I-VII;
+  physical, technical, administrative safeguards; employee
+  acknowledgment; evergreen document; sample template.
+IRS Form W-12 (Rev. 10-2026), line 11 Data Security Responsibilities:
+  "I am aware that paid tax return preparers are required by law to create
+  and maintain a written information security plan..." Yes/No; see Pubs
+  5708 and 4557 (fw12.txt).
+IRS Publication 1345 (Rev. 10-2026): ERO keeps Forms 8878 and 8879 for
+  three years from the return due date or the IRS received date,
+  whichever is later (p1345.txt).
+26 U.S.C. 6107(b): preparer retains a copy of the return, or a list of
+  names and TINs, for 3 years after the close of the return period
+  (u6107.html). (Return period: 12 months beginning 1 July, 6060(c).)
+IRS Publication 1075 (Rev. 11-2021) is current; early-release DRAFT
+  Rev. 12-2026 (p1075dft.txt, "DRAFT - NOT FOR FILING"), effective six
+  months after final publication; adds 3.3.9 Artificial Intelligence:
+  AI treated as any system component under NIST SP 800-53 controls;
+  maximize US-developed AI; multitenant AI must not share FTI between
+  tenants including FTI-trained models; FTI must not improve vendor's
+  public or commercial AI; derived data and products (including
+  generated grounding queries) treated as FTI; prior authorization by
+  the AO; documented AUP acknowledged by users; inventory of AI systems
+  listed in the SSR; contract clause (8) no FTI with any AI system
+  without written prior permission. Pub 1075 binds agencies receiving
+  FTI under 6103(p)(4), not preparers; used here as a reference.
+ISO/IEC 27001:2022: Annex A 93 controls in four themes (37 organizational,
+  8 people, 14 physical, 34 technological); transition from 2013 edition
+  ended 31 Oct 2025 (ISACA Journal 2024 vol. 3; TUV SUD).
+ISO/IEC 42001:2023: Annex A 38 reference controls across nine objective
+  areas A.2-A.10 (policies; internal organization; resources; impact
+  assessment; AI system life cycle; data; information for interested
+  parties; use of AI systems; third-party and customer relationships).
+AICPA SOC 2: Trust Services Criteria (security, availability, processing
+  integrity, confidentiality, privacy); exposure drafts of revised TSC
+  (Oct 2026) and 2027 description criteria (Nov 2026; implementation
+  guidance on AI/ML, APIs, cloud); comments through 15 Jan 2027 (JoA,
+  17 Nov 2026).

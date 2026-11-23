@@ -1,0 +1,1 @@
+{"text": "{\"category\": \"none\", \"reason\": \"Wages, salaries and social security are ordinary operating expenses with no GloBE-specific adjustment under any of the listed categories.\"}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 368, "output_tokens": 35, "latency_s": 1.1, "cached": false}

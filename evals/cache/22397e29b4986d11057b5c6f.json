@@ -1,0 +1,1 @@
+{"text": "{\"kind\": \"deposit_in_transit\", \"entry\": null, \"why\": \"Wholesale deposit recorded in books but not yet on bank statement\"}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 589, "output_tokens": 31, "latency_s": 0.57, "cached": false}

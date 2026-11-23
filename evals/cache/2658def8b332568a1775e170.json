@@ -1,0 +1,1 @@
+{"text": "{\n  \"pension_gross\": \"14800.00\",\n  \"w2_wages_total\": \"6200.00\",\n  \"dependents_count\": \"1\",\n  \"ssa_benefits\": \"\",\n  \"filing_status\": \"\"\n}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 384, "output_tokens": 52, "latency_s": 1.03, "cached": false}

@@ -1,0 +1,39 @@
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 9295.24it/s]
+Loading weights:   0%|          | 0/201 [00:00<?, ?it/s]Loading weights:  36%|███▌      | 72/201 [00:00<00:00, 711.07it/s]Loading weights: 100%|██████████| 201/201 [00:00<00:00, 1360.24it/s]
+condition                    R@1   R@3   R@5   R@10  R@20   MRR
+BM25, window                 0.40  0.58  0.71  0.75  0.79  0.520
+Dense, window                0.50  0.71  0.79  0.88  0.90  0.629
+BM25, structural             0.42  0.54  0.60  0.67  0.73  0.505
+Dense, structural            0.52  0.69  0.75  0.81  0.88  0.628
+Hybrid (RRF), structural     0.48  0.67  0.75  0.81  0.83  0.597
+Hybrid + citation graph      0.48  0.58  0.69  0.85  0.88  0.581
+Hybrid + rerank top 30       0.52  0.69  0.77  0.83  0.85  0.627
+Hybrid + rerank + graph      0.52  0.56  0.71  0.85  0.88  0.592
+{
+ "questions where a publication outranks every statute chunk": 14,
+ "chunks": {
+  "structural": 17467,
+  "window": 12074,
+  "publication": 1284
+ },
+ "graph edges": 53688,
+ "index seconds": 3.5,
+ "recall@5 by question style": {
+  "BM25, structural / practitioner": 0.7,
+  "BM25, structural / colloquial": 0.125,
+  "Dense, structural / practitioner": 0.825,
+  "Dense, structural / colloquial": 0.375,
+  "Hybrid (RRF), structural / practitioner": 0.825,
+  "Hybrid (RRF), structural / colloquial": 0.375
+ },
+ "all gold provisions in top 5 (multi-provision questions)": {
+  "BM25, window": "4/7",
+  "Dense, window": "6/7",
+  "BM25, structural": "1/7",
+  "Dense, structural": "2/7",
+  "Hybrid (RRF), structural": "2/7",
+  "Hybrid + citation graph": "2/7",
+  "Hybrid + rerank top 30": "3/7",
+  "Hybrid + rerank + graph": "4/7"
+ }
+}

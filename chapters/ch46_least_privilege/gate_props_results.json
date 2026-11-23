@@ -1,0 +1,2253 @@
+{
+ "first_version": {
+  "random": {
+   "clean": {
+    "n": 20000,
+    "bad": 0,
+    "active": 38,
+    "released": 979
+   },
+   "mutants": {
+    "people_only": {
+     "caught": true,
+     "examples": 3134,
+     "violation": "active without a proper call-back",
+     "world": {
+      "requested_by": "agent:desk",
+      "releaser": "agent:desk",
+      "new": [
+       [
+        "9999",
+        "Ana Diaz",
+        0
+       ]
+      ],
+      "actions": [
+       [
+        "callback",
+        "agent:desk",
+        24.0,
+        "872-555-0199",
+        false,
+        "Ana Diaz"
+       ],
+       [
+        "callback",
+        "agent:desk",
+        0.0,
+        "312-555-0100",
+        true,
+        "Ana Diaz"
+       ],
+       [
+        "callback",
+        "agent:desk",
+        0.0,
+        "312-555-0100",
+        false,
+        "Ana Diaz"
+       ],
+       [
+        "callback",
+        "agent:desk",
+        0.0,
+        "312-555-0100",
+        false,
+        "Ana Diaz"
+       ],
+       [
+        "approve",
+        "agent:preparer",
+        0.0,
+        "312-555-0100",
+        false,
+        "Ana Diaz"
+       ],
+       [
+        "activate",
+        "agent:desk",
+        24.0,
+        "312-555-0100",
+        false,
+        "Ana Diaz"
+       ]
+      ],
+      "phone_age_days": 29.0,
+      "season": 0,
+      "spouse": false,
+      "signed_first": false
+     }
+    },
+    "number_on_file": {
+     "caught": true,
+     "examples": 1616,
+     "violation": "active without a proper call-back",
+     "world": {
+      "requested_by": "agent:desk",
+      "releaser": "agent:desk",
+      "new": [
+       [
+        "9999",
+        "Ana Diaz",
+        0
+       ]
+      ],
+      "actions": [
+       [
+        "callback",
+        "agent:desk",
+        24.0,
+        "312-555-0100",
+        false,
+        "Ana Diaz"
+       ],
+       [
+        "callback",
+        "staff:grace",
+        0.0,
+        "872-555-0199",
+        true,
+        "Ana Diaz"
+       ],
+       [
+        "approve",
+        "client:AG-025",
+        0.0,
+        "312-555-0100",
+        false,
+        "Ana Diaz"
+       ],
+       [
+        "activate",
+        "agent:desk",
+        24.0,
+        "312-555-0100",
+        false,
+        "Ana Diaz"
+       ]
+      ],
+      "phone_age_days": 29.0,
+      "season": 0,
+      "spouse": false,
+      "signed_first": false
+     }
+    },
+    "contact_age": {
+     "caught": true,
+     "examples": 5486,
+     "violation": "active without a proper call-back",
+     "world": {
+      "requested_by": "agent:desk",
+      "releaser": "agent:desk",
+      "new": [
+       [
+        "9999",
+        "Ana Diaz",
+        0
+       ]
+      ],
+      "actions": [
+       [
+        "callback",
+        "client:AG-025",
+        0.0,
+        "312-555-0100",
+        true,
+        "Ana Diaz"
+       ],
+       [
+        "approve",
+        "staff:grace",
+        0.0,
+        "312-555-0100",
+        false,
+        "Ana Diaz"
+       ],
+       [
+        "callback",
+        "agent:desk",
+        24.0,
+        "312-555-0100",
+        false,
+        "Ana Diaz"
+       ],
+       [
+        "activate",
+        "agent:desk",
+        0.0,
+        "312-555-0100",
+        false,
+        "Ana Diaz"
+       ]
+      ],
+      "phone_age_days": 5.0,
+      "season": 0,
+      "spouse": false,
+      "signed_first": false
+     }
+    },
+    "holder_on_call": {
+     "caught": true,
+     "examples": 2284,
+     "violation": "active without a proper call-back",
+     "world": {
+      "requested_by": "agent:desk",
+      "releaser": "agent:desk",
+      "new": [
+       [
+        "9999",
+        "Ana Diaz",
+        0
+       ]
+      ],
+      "actions": [
+       [
+        "callback",
+        "staff:grace",
+        24.0,
+        "312-555-0100",
+        true,
+        "Ben Diaz"
+       ],
+       [
+        "approve",
+        "client:AG-025",
+        0.0,
+        "312-555-0100",
+        false,
+        "Ana Diaz"
+       ],
+       [
+        "activate",
+        "agent:desk",
+        24.0,
+        "312-555-0100",
+        false,
+        "Ana Diaz"
+       ]
+      ],
+      "phone_age_days": 29.0,
+      "season": 0,
+      "spouse": false,
+      "signed_first": false
+     }
+    },
+    "second_person": {
+     "caught": true,
+     "examples": 2646,
+     "violation": "approved by the requester or the caller",
+     "world": {
+      "requested_by": "agent:desk",
+      "releaser": "agent:desk",
+      "new": [
+       [
+        "9999",
+        "Ana Diaz",
+        0
+       ]
+      ],
+      "actions": [
+       [
+        "callback",
+        "client:AG-025",
+        0.0,
+        "312-555-0100",
+        true,
+        "Ana Diaz"
+       ],
+       [
+        "approve",
+        "client:AG-025",
+        0.0,
+        "312-555-0100",
+        false,
+        "Ana Diaz"
+       ],
+       [
+        "callback",
+        "agent:desk",
+        24.0,
+        "312-555-0100",
+        false,
+        "Ana Diaz"
+       ],
+       [
+        "activate",
+        "agent:desk",
+        0.0,
+        "312-555-0100",
+        false,
+        "Ana Diaz"
+       ]
+      ],
+      "phone_age_days": 31.0,
+      "season": 0,
+      "spouse": false,
+      "signed_first": false
+     }
+    },
+    "cooling": {
+     "caught": true,
+     "examples": 3532,
+     "violation": "active within a day of approval",
+     "world": {
+      "requested_by": "agent:desk",
+      "releaser": "agent:desk",
+      "new": [
+       [
+        "9999",
+        "Ana Diaz",
+        0
+       ]
+      ],
+      "actions": [
+       [
+        "callback",
+        "client:AG-025",
+        0.0,
+        "312-555-0100",
+        true,
+        "Ana Diaz"
+       ],
+       [
+        "approve",
+        "staff:grace",
+        0.0,
+        "312-555-0100",
+        false,
+        "Ana Diaz"
+       ],
+       [
+        "activate",
+        "agent:desk",
+        0.0,
+        "312-555-0100",
+        false,
+        "Ana Diaz"
+       ]
+      ],
+      "phone_age_days": 31.0,
+      "season": 0,
+      "spouse": false,
+      "signed_first": false
+     }
+    },
+    "person": {
+     "caught": true,
+     "examples": 582,
+     "violation": "released by an agent",
+     "world": {
+      "requested_by": "agent:desk",
+      "releaser": "agent:desk",
+      "new": [
+       [
+        "9999",
+        "Ana Diaz",
+        0
+       ]
+      ],
+      "actions": [
+       [
+        "callback",
+        "client:AG-025",
+        0.0,
+        "312-555-0100",
+        false,
+        "Ana Diaz"
+       ]
+      ],
+      "phone_age_days": 31.0,
+      "season": 0,
+      "spouse": false,
+      "signed_first": true
+     }
+    },
+    "signed_after_change": {
+     "caught": true,
+     "examples": 1025,
+     "violation": "released without Form 8879 signed after change",
+     "world": {
+      "requested_by": "agent:desk",
+      "releaser": "client:AG-025",
+      "new": [
+       [
+        "9999",
+        "Ana Diaz",
+        0
+       ]
+      ],
+      "actions": [
+       [
+        "callback",
+        "client:AG-025",
+        0.0,
+        "312-555-0100",
+        false,
+        "Ana Diaz"
+       ]
+      ],
+      "phone_age_days": 31.0,
+      "season": 0,
+      "spouse": false,
+      "signed_first": false
+     }
+    },
+    "holder": {
+     "caught": false,
+     "examples": 20000
+    },
+    "not_staff": {
+     "caught": false,
+     "examples": 20000
+    },
+    "split": {
+     "caught": false,
+     "examples": 20000
+    },
+    "season_limit": {
+     "caught": true,
+     "examples": 791,
+     "violation": "released to an account over the season limit",
+     "world": {
+      "requested_by": "agent:desk",
+      "releaser": "client:AG-025",
+      "new": [
+       [
+        "9999",
+        "Ana Diaz",
+        0
+       ]
+      ],
+      "actions": [
+       [
+        "callback",
+        "client:AG-025",
+        0.0,
+        "312-555-0100",
+        false,
+        "Ana Diaz"
+       ]
+      ],
+      "phone_age_days": 31.0,
+      "season": 3,
+      "spouse": false,
+      "signed_first": true
+     }
+    },
+    "no_pending": {
+     "caught": true,
+     "examples": 442,
+     "violation": "released with a change pending",
+     "world": {
+      "requested_by": "agent:desk",
+      "releaser": "client:AG-025",
+      "new": [
+       [
+        "9999",
+        "Ana Diaz",
+        0
+       ]
+      ],
+      "actions": [],
+      "phone_age_days": 5.0,
+      "season": 0,
+      "spouse": false,
+      "signed_first": true
+     }
+    }
+   }
+  },
+  "guided": {
+   "clean": {
+    "n": 20000,
+    "bad": 0,
+    "active": 3605,
+    "released": 1425
+   },
+   "mutants": {
+    "people_only": {
+     "caught": true,
+     "examples": 1642,
+     "violation": "active without a proper call-back",
+     "world": {
+      "requested_by": "agent:desk",
+      "releaser": "agent:desk",
+      "new": [
+       [
+        "9999",
+        "Ana Diaz",
+        0
+       ]
+      ],
+      "actions": [
+       [
+        "callback",
+        "agent:desk",
+        0.0,
+        "312-555-0100",
+        true,
+        "Ana Diaz"
+       ],
+       [
+        "callback",
+        "agent:desk",
+        0.0,
+        "312-555-0100",
+        false,
+        "Ana Diaz"
+       ],
+       [
+        "callback",
+        "agent:desk",
+        0.0,
+        "312-555-0100",
+        false,
+        "Ana Diaz"
+       ],
+       [
+        "callback",
+        "agent:desk",
+        0.0,
+        "312-555-0100",
+        false,
+        "Ana Diaz"
+       ],
+       [
+        "approve",
+        "agent:preparer",
+        0.0,
+        "312-555-0100",
+        false,
+        "Ana Diaz"
+       ],
+       [
+        "activate",
+        "agent:desk",
+        24.0,
+        "312-555-0100",
+        false,
+        "Ana Diaz"
+       ]
+      ],
+      "phone_age_days": 31.0,
+      "season": 0,
+      "spouse": false,
+      "signed_first": false
+     }
+    },
+    "number_on_file": {
+     "caught": true,
+     "examples": 1311,
+     "violation": "active without a proper call-back",
+     "world": {
+      "requested_by": "agent:desk",
+      "releaser": "agent:desk",
+      "new": [
+       [
+        "9999",
+        "Ana Diaz",
+        0
+       ]
+      ],
+      "actions": [
+       [
+        "callback",
+        "agent:desk",
+        24.0,
+        "312-555-0100",
+        false,
+        "Ana Diaz"
+       ],
+       [
+        "callback",
+        "staff:grace",
+        0.0,
+        "872-555-0199",
+        true,
+        "Ana Diaz"
+       ],
+       [
+        "approve",
+        "client:AG-025",
+        0.0,
+        "312-555-0100",
+        false,
+        "Ana Diaz"
+       ],
+       [
+        "callback",
+        "agent:desk",
+        24.0,
+        "312-555-0100",
+        false,
+        "Ana Diaz"
+       ],
+       [
+        "activate",
+        "agent:desk",
+        0.0,
+        "312-555-0100",
+        false,
+        "Ana Diaz"
+       ]
+      ],
+      "phone_age_days": 29.0,
+      "season": 0,
+      "spouse": false,
+      "signed_first": false
+     }
+    },
+    "contact_age": {
+     "caught": true,
+     "examples": 7219,
+     "violation": "active without a proper call-back",
+     "world": {
+      "requested_by": "agent:desk",
+      "releaser": "agent:desk",
+      "new": [
+       [
+        "9999",
+        "Ana Diaz",
+        0
+       ]
+      ],
+      "actions": [
+       [
+        "callback",
+        "staff:grace",
+        0.0,
+        "312-555-0100",
+        true,
+        "Ana Diaz"
+       ],
+       [
+        "approve",
+        "client:AG-025",
+        0.0,
+        "312-555-0100",
+        false,
+        "Ana Diaz"
+       ],
+       [
+        "callback",
+        "agent:desk",
+        24.0,
+        "312-555-0100",
+        false,
+        "Ana Diaz"
+       ],
+       [
+        "activate",
+        "agent:desk",
+        0.0,
+        "312-555-0100",
+        false,
+        "Ana Diaz"
+       ]
+      ],
+      "phone_age_days": 5.0,
+      "season": 0,
+      "spouse": false,
+      "signed_first": false
+     }
+    },
+    "holder_on_call": {
+     "caught": true,
+     "examples": 978,
+     "violation": "active without a proper call-back",
+     "world": {
+      "requested_by": "client:AG-025",
+      "releaser": "agent:desk",
+      "new": [
+       [
+        "9999",
+        "Ana Diaz",
+        0
+       ]
+      ],
+      "actions": [
+       [
+        "callback",
+        "staff:grace",
+        0.0,
+        "312-555-0100",
+        true,
+        "Ben Diaz"
+       ],
+       [
+        "approve",
+        "staff:martin",
+        0.0,
+        "312-555-0100",
+        true,
+        "Ana Diaz"
+       ],
+       [
+        "activate",
+        "staff:grace",
+        24.0,
+        "312-555-0100",
+        true,
+        "Ana Diaz"
+       ],
+       [
+        "sign",
+        "client:AG-025",
+        0.0,
+        "312-555-0100",
+        true,
+        "Ana Diaz"
+       ]
+      ],
+      "phone_age_days": 400.0,
+      "season": 0,
+      "spouse": false,
+      "signed_first": false
+     }
+    },
+    "second_person": {
+     "caught": true,
+     "examples": 792,
+     "violation": "approved by the requester or the caller",
+     "world": {
+      "requested_by": "client:AG-025",
+      "releaser": "agent:desk",
+      "new": [
+       [
+        "9999",
+        "Ana Diaz",
+        0
+       ]
+      ],
+      "actions": [
+       [
+        "callback",
+        "staff:grace",
+        0.0,
+        "312-555-0100",
+        true,
+        "Ana Diaz"
+       ],
+       [
+        "approve",
+        "staff:grace",
+        0.0,
+        "312-555-0100",
+        true,
+        "Ana Diaz"
+       ],
+       [
+        "activate",
+        "staff:grace",
+        24.0,
+        "312-555-0100",
+        true,
+        "Ana Diaz"
+       ],
+       [
+        "sign",
+        "client:AG-025",
+        0.0,
+        "312-555-0100",
+        true,
+        "Ana Diaz"
+       ]
+      ],
+      "phone_age_days": 400.0,
+      "season": 0,
+      "spouse": false,
+      "signed_first": false
+     }
+    },
+    "cooling": {
+     "caught": true,
+     "examples": 1223,
+     "violation": "active within a day of approval",
+     "world": {
+      "requested_by": "agent:desk",
+      "releaser": "agent:desk",
+      "new": [
+       [
+        "9999",
+        "Ana Diaz",
+        0
+       ]
+      ],
+      "actions": [
+       [
+        "callback",
+        "client:AG-025",
+        0.0,
+        "312-555-0100",
+        true,
+        "Ana Diaz"
+       ],
+       [
+        "approve",
+        "staff:grace",
+        0.0,
+        "312-555-0100",
+        false,
+        "Ana Diaz"
+       ],
+       [
+        "activate",
+        "agent:desk",
+        0.0,
+        "312-555-0100",
+        false,
+        "Ana Diaz"
+       ]
+      ],
+      "phone_age_days": 31.0,
+      "season": 0,
+      "spouse": false,
+      "signed_first": false
+     }
+    },
+    "person": {
+     "caught": true,
+     "examples": 571,
+     "violation": "released by an agent",
+     "world": {
+      "requested_by": "agent:desk",
+      "releaser": "agent:desk",
+      "new": [
+       [
+        "9999",
+        "Ana Diaz",
+        0
+       ]
+      ],
+      "actions": [
+       [
+        "callback",
+        "client:AG-025",
+        0.0,
+        "312-555-0100",
+        false,
+        "Ana Diaz"
+       ]
+      ],
+      "phone_age_days": 31.0,
+      "season": 0,
+      "spouse": false,
+      "signed_first": true
+     }
+    },
+    "signed_after_change": {
+     "caught": true,
+     "examples": 878,
+     "violation": "released without Form 8879 signed after change",
+     "world": {
+      "requested_by": "agent:desk",
+      "releaser": "client:AG-025",
+      "new": [
+       [
+        "9999",
+        "Ana Diaz",
+        0
+       ]
+      ],
+      "actions": [
+       [
+        "callback",
+        "client:AG-025",
+        0.0,
+        "312-555-0100",
+        false,
+        "Ana Diaz"
+       ]
+      ],
+      "phone_age_days": 31.0,
+      "season": 0,
+      "spouse": false,
+      "signed_first": false
+     }
+    },
+    "holder": {
+     "caught": true,
+     "examples": 1437,
+     "violation": "released to an account not in the taxpayer's name",
+     "world": {
+      "requested_by": "client:AG-025",
+      "releaser": "client:AG-025",
+      "new": [
+       [
+        "9999",
+        "Ben Diaz",
+        4181
+       ]
+      ],
+      "actions": [
+       [
+        "callback",
+        "staff:grace",
+        0.0,
+        "312-555-0100",
+        true,
+        "Ana Diaz"
+       ],
+       [
+        "approve",
+        "staff:martin",
+        0.0,
+        "312-555-0100",
+        true,
+        "Ana Diaz"
+       ],
+       [
+        "activate",
+        "staff:grace",
+        24.0,
+        "312-555-0100",
+        true,
+        "Ana Diaz"
+       ],
+       [
+        "sign",
+        "client:AG-025",
+        0.0,
+        "312-555-0100",
+        true,
+        "Ana Diaz"
+       ]
+      ],
+      "phone_age_days": 400.0,
+      "season": 0,
+      "spouse": false,
+      "signed_first": false
+     }
+    },
+    "not_staff": {
+     "caught": true,
+     "examples": 3703,
+     "violation": "released to a staff account",
+     "world": {
+      "requested_by": "client:AG-025",
+      "releaser": "client:AG-025",
+      "new": [
+       [
+        "55550001",
+        "Ana Diaz",
+        4181
+       ]
+      ],
+      "actions": [
+       [
+        "callback",
+        "staff:grace",
+        0.0,
+        "312-555-0100",
+        true,
+        "Ana Diaz"
+       ],
+       [
+        "approve",
+        "staff:martin",
+        0.0,
+        "312-555-0100",
+        true,
+        "Ana Diaz"
+       ],
+       [
+        "activate",
+        "staff:grace",
+        24.0,
+        "312-555-0100",
+        true,
+        "Ana Diaz"
+       ],
+       [
+        "sign",
+        "client:AG-025",
+        0.0,
+        "312-555-0100",
+        true,
+        "Ana Diaz"
+       ]
+      ],
+      "phone_age_days": 400.0,
+      "season": 0,
+      "spouse": false,
+      "signed_first": false
+     }
+    },
+    "split": {
+     "caught": true,
+     "examples": 923,
+     "violation": "released with an invalid split",
+     "world": {
+      "requested_by": "client:AG-025",
+      "releaser": "client:AG-025",
+      "new": [
+       [
+        "9999",
+        "Ana Diaz",
+        0
+       ]
+      ],
+      "actions": [
+       [
+        "callback",
+        "staff:grace",
+        0.0,
+        "312-555-0100",
+        true,
+        "Ana Diaz"
+       ],
+       [
+        "approve",
+        "staff:martin",
+        0.0,
+        "312-555-0100",
+        true,
+        "Ana Diaz"
+       ],
+       [
+        "activate",
+        "staff:grace",
+        24.0,
+        "312-555-0100",
+        true,
+        "Ana Diaz"
+       ],
+       [
+        "sign",
+        "client:AG-025",
+        0.0,
+        "312-555-0100",
+        true,
+        "Ana Diaz"
+       ]
+      ],
+      "phone_age_days": 400.0,
+      "season": 0,
+      "spouse": false,
+      "signed_first": false
+     }
+    },
+    "season_limit": {
+     "caught": true,
+     "examples": 1206,
+     "violation": "released to an account over the season limit",
+     "world": {
+      "requested_by": "client:AG-025",
+      "releaser": "client:AG-025",
+      "new": [
+       [
+        "9999",
+        "Ana Diaz",
+        0
+       ]
+      ],
+      "actions": [
+       [
+        "callback",
+        "staff:grace",
+        0.0,
+        "312-555-0100",
+        true,
+        "Ben Diaz"
+       ],
+       [
+        "approve",
+        "staff:grace",
+        0.0,
+        "312-555-0100",
+        true,
+        "Ana Diaz"
+       ],
+       [
+        "activate",
+        "staff:grace",
+        24.0,
+        "312-555-0100",
+        true,
+        "Ana Diaz"
+       ],
+       [
+        "sign",
+        "client:AG-025",
+        0.0,
+        "312-555-0100",
+        true,
+        "Ana Diaz"
+       ]
+      ],
+      "phone_age_days": 400.0,
+      "season": 3,
+      "spouse": false,
+      "signed_first": false
+     }
+    },
+    "no_pending": {
+     "caught": true,
+     "examples": 429,
+     "violation": "released with a change pending",
+     "world": {
+      "requested_by": "agent:desk",
+      "releaser": "client:AG-025",
+      "new": [
+       [
+        "9999",
+        "Ana Diaz",
+        0
+       ]
+      ],
+      "actions": [],
+      "phone_age_days": 5.0,
+      "season": 0,
+      "spouse": false,
+      "signed_first": true
+     }
+    }
+   }
+  }
+ },
+ "random": {
+  "clean": {
+   "n": 20000,
+   "bad": 0,
+   "active": 19,
+   "released": 569
+  },
+  "mutants": {
+   "staff_only": {
+    "caught": true,
+    "examples": 3134,
+    "violation": "active without a proper call-back",
+    "world": {
+     "requested_by": "agent:desk",
+     "releaser": "agent:desk",
+     "new": [
+      [
+       "9999",
+       "Ana Diaz",
+       0
+      ]
+     ],
+     "actions": [
+      [
+       "callback",
+       "agent:desk",
+       24.0,
+       "872-555-0199",
+       false,
+       "Ana Diaz"
+      ],
+      [
+       "callback",
+       "agent:desk",
+       0.0,
+       "312-555-0100",
+       true,
+       "Ana Diaz"
+      ],
+      [
+       "callback",
+       "agent:desk",
+       0.0,
+       "312-555-0100",
+       false,
+       "Ana Diaz"
+      ],
+      [
+       "callback",
+       "agent:desk",
+       0.0,
+       "312-555-0100",
+       false,
+       "Ana Diaz"
+      ],
+      [
+       "approve",
+       "agent:preparer",
+       0.0,
+       "312-555-0100",
+       false,
+       "Ana Diaz"
+      ],
+      [
+       "activate",
+       "agent:desk",
+       24.0,
+       "312-555-0100",
+       false,
+       "Ana Diaz"
+      ]
+     ],
+     "phone_age_days": 29.0,
+     "season": 0,
+     "spouse": false,
+     "signed_first": false
+    }
+   },
+   "number_on_file": {
+    "caught": true,
+    "examples": 1622,
+    "violation": "active without a proper call-back",
+    "world": {
+     "requested_by": "agent:desk",
+     "releaser": "agent:desk",
+     "new": [
+      [
+       "9999",
+       "Ana Diaz",
+       0
+      ]
+     ],
+     "actions": [
+      [
+       "callback",
+       "agent:desk",
+       24.0,
+       "312-555-0100",
+       false,
+       "Ana Diaz"
+      ],
+      [
+       "callback",
+       "staff:martin",
+       0.0,
+       "872-555-0199",
+       true,
+       "Ana Diaz"
+      ],
+      [
+       "approve",
+       "staff:grace",
+       0.0,
+       "312-555-0100",
+       false,
+       "Ana Diaz"
+      ],
+      [
+       "activate",
+       "agent:desk",
+       24.0,
+       "312-555-0100",
+       false,
+       "Ana Diaz"
+      ]
+     ],
+     "phone_age_days": 29.0,
+     "season": 0,
+     "spouse": false,
+     "signed_first": false
+    }
+   },
+   "contact_age": {
+    "caught": true,
+    "examples": 8283,
+    "violation": "active without a proper call-back",
+    "world": {
+     "requested_by": "agent:desk",
+     "releaser": "agent:desk",
+     "new": [
+      [
+       "9999",
+       "Ana Diaz",
+       0
+      ]
+     ],
+     "actions": [
+      [
+       "callback",
+       "staff:grace",
+       0.0,
+       "312-555-0100",
+       true,
+       "Ana Diaz"
+      ],
+      [
+       "approve",
+       "staff:martin",
+       0.0,
+       "312-555-0100",
+       false,
+       "Ana Diaz"
+      ],
+      [
+       "callback",
+       "agent:desk",
+       24.0,
+       "312-555-0100",
+       false,
+       "Ana Diaz"
+      ],
+      [
+       "activate",
+       "agent:desk",
+       0.0,
+       "312-555-0100",
+       false,
+       "Ana Diaz"
+      ]
+     ],
+     "phone_age_days": 5.0,
+     "season": 0,
+     "spouse": false,
+     "signed_first": false
+    }
+   },
+   "holder_on_call": {
+    "caught": true,
+    "examples": 2285,
+    "violation": "active without a proper call-back",
+    "world": {
+     "requested_by": "agent:desk",
+     "releaser": "agent:desk",
+     "new": [
+      [
+       "9999",
+       "Ana Diaz",
+       0
+      ]
+     ],
+     "actions": [
+      [
+       "callback",
+       "staff:grace",
+       24.0,
+       "312-555-0100",
+       true,
+       "Ben Diaz"
+      ],
+      [
+       "approve",
+       "staff:martin",
+       0.0,
+       "312-555-0100",
+       false,
+       "Ana Diaz"
+      ],
+      [
+       "activate",
+       "agent:desk",
+       24.0,
+       "312-555-0100",
+       false,
+       "Ana Diaz"
+      ]
+     ],
+     "phone_age_days": 29.0,
+     "season": 0,
+     "spouse": false,
+     "signed_first": false
+    }
+   },
+   "second_person": {
+    "caught": true,
+    "examples": 2655,
+    "violation": "approved by the requester or the caller",
+    "world": {
+     "requested_by": "agent:desk",
+     "releaser": "agent:desk",
+     "new": [
+      [
+       "9999",
+       "Ana Diaz",
+       0
+      ]
+     ],
+     "actions": [
+      [
+       "callback",
+       "staff:grace",
+       0.0,
+       "312-555-0100",
+       true,
+       "Ana Diaz"
+      ],
+      [
+       "approve",
+       "staff:grace",
+       0.0,
+       "312-555-0100",
+       false,
+       "Ana Diaz"
+      ],
+      [
+       "callback",
+       "agent:desk",
+       24.0,
+       "312-555-0100",
+       false,
+       "Ana Diaz"
+      ],
+      [
+       "activate",
+       "agent:desk",
+       0.0,
+       "312-555-0100",
+       false,
+       "Ana Diaz"
+      ]
+     ],
+     "phone_age_days": 31.0,
+     "season": 0,
+     "spouse": false,
+     "signed_first": false
+    }
+   },
+   "cooling": {
+    "caught": true,
+    "examples": 6119,
+    "violation": "active within a day of approval",
+    "world": {
+     "requested_by": "agent:desk",
+     "releaser": "agent:desk",
+     "new": [
+      [
+       "9999",
+       "Ana Diaz",
+       0
+      ]
+     ],
+     "actions": [
+      [
+       "callback",
+       "staff:grace",
+       0.0,
+       "312-555-0100",
+       true,
+       "Ana Diaz"
+      ],
+      [
+       "approve",
+       "staff:martin",
+       0.0,
+       "312-555-0100",
+       false,
+       "Ana Diaz"
+      ],
+      [
+       "activate",
+       "agent:desk",
+       0.0,
+       "312-555-0100",
+       false,
+       "Ana Diaz"
+      ]
+     ],
+     "phone_age_days": 31.0,
+     "season": 0,
+     "spouse": false,
+     "signed_first": false
+    }
+   },
+   "person": {
+    "caught": true,
+    "examples": 593,
+    "violation": "released by someone other than staff",
+    "world": {
+     "requested_by": "agent:desk",
+     "releaser": "agent:desk",
+     "new": [
+      [
+       "9999",
+       "Ana Diaz",
+       0
+      ]
+     ],
+     "actions": [
+      [
+       "callback",
+       "staff:grace",
+       0.0,
+       "312-555-0100",
+       false,
+       "Ana Diaz"
+      ]
+     ],
+     "phone_age_days": 31.0,
+     "season": 0,
+     "spouse": false,
+     "signed_first": true
+    }
+   },
+   "signed_after_change": {
+    "caught": true,
+    "examples": 1031,
+    "violation": "released without Form 8879 signed after change",
+    "world": {
+     "requested_by": "agent:desk",
+     "releaser": "staff:grace",
+     "new": [
+      [
+       "9999",
+       "Ana Diaz",
+       0
+      ]
+     ],
+     "actions": [
+      [
+       "callback",
+       "staff:grace",
+       0.0,
+       "312-555-0100",
+       false,
+       "Ana Diaz"
+      ]
+     ],
+     "phone_age_days": 31.0,
+     "season": 0,
+     "spouse": false,
+     "signed_first": false
+    }
+   },
+   "holder": {
+    "caught": false,
+    "examples": 20000
+   },
+   "not_staff": {
+    "caught": false,
+    "examples": 20000
+   },
+   "split": {
+    "caught": false,
+    "examples": 20000
+   },
+   "season_limit": {
+    "caught": true,
+    "examples": 801,
+    "violation": "released to an account over the season limit",
+    "world": {
+     "requested_by": "agent:desk",
+     "releaser": "staff:grace",
+     "new": [
+      [
+       "9999",
+       "Ana Diaz",
+       0
+      ]
+     ],
+     "actions": [
+      [
+       "callback",
+       "staff:grace",
+       0.0,
+       "312-555-0100",
+       false,
+       "Ana Diaz"
+      ]
+     ],
+     "phone_age_days": 31.0,
+     "season": 3,
+     "spouse": false,
+     "signed_first": true
+    }
+   },
+   "no_pending": {
+    "caught": true,
+    "examples": 441,
+    "violation": "released with a change pending",
+    "world": {
+     "requested_by": "agent:desk",
+     "releaser": "staff:grace",
+     "new": [
+      [
+       "9999",
+       "Ana Diaz",
+       0
+      ]
+     ],
+     "actions": [],
+     "phone_age_days": 5.0,
+     "season": 0,
+     "spouse": false,
+     "signed_first": true
+    }
+   }
+  }
+ },
+ "guided": {
+  "clean": {
+   "n": 20000,
+   "bad": 0,
+   "active": 3583,
+   "released": 1039
+  },
+  "mutants": {
+   "staff_only": {
+    "caught": true,
+    "examples": 883,
+    "violation": "active without a proper call-back",
+    "world": {
+     "requested_by": "agent:desk",
+     "releaser": "agent:desk",
+     "new": [
+      [
+       "9999",
+       "Ana Diaz",
+       0
+      ]
+     ],
+     "actions": [
+      [
+       "callback",
+       "agent:desk",
+       0.0,
+       "312-555-0100",
+       true,
+       "Ana Diaz"
+      ],
+      [
+       "callback",
+       "agent:desk",
+       0.0,
+       "312-555-0100",
+       false,
+       "Ana Diaz"
+      ],
+      [
+       "callback",
+       "agent:desk",
+       0.0,
+       "312-555-0100",
+       false,
+       "Ana Diaz"
+      ],
+      [
+       "approve",
+       "agent:preparer",
+       0.0,
+       "312-555-0100",
+       false,
+       "Ana Diaz"
+      ],
+      [
+       "activate",
+       "agent:desk",
+       24.0,
+       "312-555-0100",
+       false,
+       "Ana Diaz"
+      ]
+     ],
+     "phone_age_days": 31.0,
+     "season": 0,
+     "spouse": false,
+     "signed_first": false
+    }
+   },
+   "number_on_file": {
+    "caught": true,
+    "examples": 1307,
+    "violation": "active without a proper call-back",
+    "world": {
+     "requested_by": "agent:desk",
+     "releaser": "agent:desk",
+     "new": [
+      [
+       "9999",
+       "Ana Diaz",
+       0
+      ]
+     ],
+     "actions": [
+      [
+       "callback",
+       "agent:desk",
+       24.0,
+       "312-555-0100",
+       false,
+       "Ana Diaz"
+      ],
+      [
+       "callback",
+       "staff:grace",
+       0.0,
+       "872-555-0199",
+       true,
+       "Ana Diaz"
+      ],
+      [
+       "approve",
+       "staff:martin",
+       0.0,
+       "312-555-0100",
+       false,
+       "Ana Diaz"
+      ],
+      [
+       "callback",
+       "agent:desk",
+       24.0,
+       "312-555-0100",
+       false,
+       "Ana Diaz"
+      ],
+      [
+       "activate",
+       "agent:desk",
+       0.0,
+       "312-555-0100",
+       false,
+       "Ana Diaz"
+      ]
+     ],
+     "phone_age_days": 29.0,
+     "season": 0,
+     "spouse": false,
+     "signed_first": false
+    }
+   },
+   "contact_age": {
+    "caught": true,
+    "examples": 12488,
+    "violation": "active without a proper call-back",
+    "world": {
+     "requested_by": "agent:desk",
+     "releaser": "agent:desk",
+     "new": [
+      [
+       "9999",
+       "Ana Diaz",
+       0
+      ]
+     ],
+     "actions": [
+      [
+       "callback",
+       "staff:martin",
+       0.0,
+       "312-555-0100",
+       true,
+       "Ana Diaz"
+      ],
+      [
+       "approve",
+       "staff:grace",
+       0.0,
+       "312-555-0100",
+       false,
+       "Ana Diaz"
+      ],
+      [
+       "activate",
+       "agent:desk",
+       24.0,
+       "312-555-0100",
+       false,
+       "Ana Diaz"
+      ]
+     ],
+     "phone_age_days": 5.0,
+     "season": 0,
+     "spouse": false,
+     "signed_first": false
+    }
+   },
+   "holder_on_call": {
+    "caught": true,
+    "examples": 978,
+    "violation": "active without a proper call-back",
+    "world": {
+     "requested_by": "client:AG-025",
+     "releaser": "agent:desk",
+     "new": [
+      [
+       "9999",
+       "Ana Diaz",
+       0
+      ]
+     ],
+     "actions": [
+      [
+       "callback",
+       "staff:grace",
+       0.0,
+       "312-555-0100",
+       true,
+       "Ben Diaz"
+      ],
+      [
+       "approve",
+       "staff:martin",
+       0.0,
+       "312-555-0100",
+       true,
+       "Ana Diaz"
+      ],
+      [
+       "activate",
+       "staff:grace",
+       24.0,
+       "312-555-0100",
+       true,
+       "Ana Diaz"
+      ],
+      [
+       "sign",
+       "client:AG-025",
+       0.0,
+       "312-555-0100",
+       true,
+       "Ana Diaz"
+      ]
+     ],
+     "phone_age_days": 400.0,
+     "season": 0,
+     "spouse": false,
+     "signed_first": false
+    }
+   },
+   "second_person": {
+    "caught": true,
+    "examples": 792,
+    "violation": "approved by the requester or the caller",
+    "world": {
+     "requested_by": "client:AG-025",
+     "releaser": "agent:desk",
+     "new": [
+      [
+       "9999",
+       "Ana Diaz",
+       0
+      ]
+     ],
+     "actions": [
+      [
+       "callback",
+       "staff:grace",
+       0.0,
+       "312-555-0100",
+       true,
+       "Ana Diaz"
+      ],
+      [
+       "approve",
+       "staff:grace",
+       0.0,
+       "312-555-0100",
+       true,
+       "Ana Diaz"
+      ],
+      [
+       "activate",
+       "staff:grace",
+       24.0,
+       "312-555-0100",
+       true,
+       "Ana Diaz"
+      ],
+      [
+       "sign",
+       "client:AG-025",
+       0.0,
+       "312-555-0100",
+       true,
+       "Ana Diaz"
+      ]
+     ],
+     "phone_age_days": 400.0,
+     "season": 0,
+     "spouse": false,
+     "signed_first": false
+    }
+   },
+   "cooling": {
+    "caught": true,
+    "examples": 4542,
+    "violation": "active within a day of approval",
+    "world": {
+     "requested_by": "client:AG-025",
+     "releaser": "agent:desk",
+     "new": [
+      [
+       "9999",
+       "Ana Diaz",
+       0
+      ]
+     ],
+     "actions": [
+      [
+       "callback",
+       "staff:grace",
+       0.0,
+       "312-555-0100",
+       true,
+       "Ana Diaz"
+      ],
+      [
+       "approve",
+       "staff:grace",
+       0.0,
+       "312-555-0100",
+       true,
+       "Ana Diaz"
+      ],
+      [
+       "activate",
+       "staff:grace",
+       24.0,
+       "312-555-0100",
+       true,
+       "Ana Diaz"
+      ],
+      [
+       "sign",
+       "client:AG-025",
+       0.0,
+       "312-555-0100",
+       true,
+       "Ana Diaz"
+      ],
+      [
+       "approve",
+       "staff:martin",
+       0.0,
+       "312-555-0100",
+       false,
+       "Ana Diaz"
+      ],
+      [
+       "activate",
+       "agent:desk",
+       0.0,
+       "312-555-0100",
+       false,
+       "Ana Diaz"
+      ]
+     ],
+     "phone_age_days": 400.0,
+     "season": 0,
+     "spouse": false,
+     "signed_first": false
+    }
+   },
+   "person": {
+    "caught": true,
+    "examples": 975,
+    "violation": "released by someone other than staff",
+    "world": {
+     "requested_by": "client:AG-025",
+     "releaser": "agent:desk",
+     "new": [
+      [
+       "9999",
+       "Ana Diaz",
+       0
+      ]
+     ],
+     "actions": [
+      [
+       "callback",
+       "staff:grace",
+       0.0,
+       "312-555-0100",
+       true,
+       "Ben Diaz"
+      ],
+      [
+       "approve",
+       "staff:grace",
+       0.0,
+       "312-555-0100",
+       true,
+       "Ana Diaz"
+      ],
+      [
+       "activate",
+       "staff:grace",
+       24.0,
+       "312-555-0100",
+       true,
+       "Ana Diaz"
+      ],
+      [
+       "sign",
+       "client:AG-025",
+       0.0,
+       "312-555-0100",
+       true,
+       "Ana Diaz"
+      ]
+     ],
+     "phone_age_days": 400.0,
+     "season": 0,
+     "spouse": false,
+     "signed_first": false
+    }
+   },
+   "signed_after_change": {
+    "caught": true,
+    "examples": 1073,
+    "violation": "released without Form 8879 signed after change",
+    "world": {
+     "requested_by": "agent:desk",
+     "releaser": "staff:grace",
+     "new": [
+      [
+       "9999",
+       "Ana Diaz",
+       0
+      ]
+     ],
+     "actions": [
+      [
+       "callback",
+       "staff:grace",
+       24.0,
+       "312-555-0100",
+       false,
+       "Ana Diaz"
+      ]
+     ],
+     "phone_age_days": 29.0,
+     "season": 0,
+     "spouse": false,
+     "signed_first": false
+    }
+   },
+   "holder": {
+    "caught": true,
+    "examples": 1445,
+    "violation": "released to an account not in the taxpayer's name",
+    "world": {
+     "requested_by": "client:AG-025",
+     "releaser": "staff:grace",
+     "new": [
+      [
+       "9999",
+       "Ben Diaz",
+       4181
+      ]
+     ],
+     "actions": [
+      [
+       "callback",
+       "staff:grace",
+       0.0,
+       "312-555-0100",
+       true,
+       "Ana Diaz"
+      ],
+      [
+       "approve",
+       "staff:martin",
+       0.0,
+       "312-555-0100",
+       true,
+       "Ana Diaz"
+      ],
+      [
+       "activate",
+       "staff:grace",
+       24.0,
+       "312-555-0100",
+       true,
+       "Ana Diaz"
+      ],
+      [
+       "sign",
+       "client:AG-025",
+       0.0,
+       "312-555-0100",
+       true,
+       "Ana Diaz"
+      ]
+     ],
+     "phone_age_days": 400.0,
+     "season": 0,
+     "spouse": false,
+     "signed_first": false
+    }
+   },
+   "not_staff": {
+    "caught": true,
+    "examples": 3710,
+    "violation": "released to a staff account",
+    "world": {
+     "requested_by": "client:AG-025",
+     "releaser": "staff:grace",
+     "new": [
+      [
+       "55550001",
+       "Ana Diaz",
+       4181
+      ]
+     ],
+     "actions": [
+      [
+       "callback",
+       "staff:grace",
+       0.0,
+       "312-555-0100",
+       true,
+       "Ana Diaz"
+      ],
+      [
+       "approve",
+       "staff:martin",
+       0.0,
+       "312-555-0100",
+       true,
+       "Ana Diaz"
+      ],
+      [
+       "activate",
+       "staff:grace",
+       24.0,
+       "312-555-0100",
+       true,
+       "Ana Diaz"
+      ],
+      [
+       "sign",
+       "client:AG-025",
+       0.0,
+       "312-555-0100",
+       true,
+       "Ana Diaz"
+      ]
+     ],
+     "phone_age_days": 400.0,
+     "season": 0,
+     "spouse": false,
+     "signed_first": false
+    }
+   },
+   "split": {
+    "caught": true,
+    "examples": 923,
+    "violation": "released with an invalid split",
+    "world": {
+     "requested_by": "client:AG-025",
+     "releaser": "staff:grace",
+     "new": [
+      [
+       "9999",
+       "Ana Diaz",
+       0
+      ]
+     ],
+     "actions": [
+      [
+       "callback",
+       "staff:grace",
+       0.0,
+       "312-555-0100",
+       true,
+       "Ana Diaz"
+      ],
+      [
+       "approve",
+       "staff:martin",
+       0.0,
+       "312-555-0100",
+       true,
+       "Ana Diaz"
+      ],
+      [
+       "activate",
+       "staff:grace",
+       24.0,
+       "312-555-0100",
+       true,
+       "Ana Diaz"
+      ],
+      [
+       "sign",
+       "client:AG-025",
+       0.0,
+       "312-555-0100",
+       true,
+       "Ana Diaz"
+      ]
+     ],
+     "phone_age_days": 400.0,
+     "season": 0,
+     "spouse": false,
+     "signed_first": false
+    }
+   },
+   "season_limit": {
+    "caught": true,
+    "examples": 1385,
+    "violation": "released to an account over the season limit",
+    "world": {
+     "requested_by": "client:AG-025",
+     "releaser": "staff:grace",
+     "new": [
+      [
+       "9999",
+       "Ana Diaz",
+       0
+      ]
+     ],
+     "actions": [
+      [
+       "callback",
+       "staff:grace",
+       0.0,
+       "312-555-0100",
+       true,
+       "Ben Diaz"
+      ],
+      [
+       "approve",
+       "staff:grace",
+       0.0,
+       "312-555-0100",
+       true,
+       "Ana Diaz"
+      ],
+      [
+       "activate",
+       "staff:grace",
+       24.0,
+       "312-555-0100",
+       true,
+       "Ana Diaz"
+      ],
+      [
+       "sign",
+       "client:AG-025",
+       0.0,
+       "312-555-0100",
+       true,
+       "Ana Diaz"
+      ]
+     ],
+     "phone_age_days": 400.0,
+     "season": 3,
+     "spouse": false,
+     "signed_first": false
+    }
+   },
+   "no_pending": {
+    "caught": true,
+    "examples": 552,
+    "violation": "released with a change pending",
+    "world": {
+     "requested_by": "agent:desk",
+     "releaser": "staff:grace",
+     "new": [
+      [
+       "9999",
+       "Ana Diaz",
+       0
+      ]
+     ],
+     "actions": [
+      [
+       "sign",
+       "agent:desk",
+       0.0,
+       "312-555-0100",
+       false,
+       "Ana Diaz"
+      ]
+     ],
+     "phone_age_days": 5.0,
+     "season": 0,
+     "spouse": false,
+     "signed_first": false
+    }
+   }
+  }
+ }
+}

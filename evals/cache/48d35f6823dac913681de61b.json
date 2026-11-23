@@ -1,0 +1,1 @@
+{"text": "[\n  {\"type\": \"SSN\", \"value\": \"206-57-4442\"},\n  {\"type\": \"EIN\", \"value\": \"88-7717388\"},\n  {\"type\": \"name\", \"value\": \"Kavya Pryor\"},\n  {\"type\": \"street address\", \"value\": \"7149 Ridge Road, Evanston, IL 60201\"}\n]", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 398, "output_tokens": 80, "latency_s": 0.78, "cached": false}

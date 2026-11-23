@@ -1,0 +1,1 @@
+{"text": "{\"status\": \"TAXABLE\", \"reason\": \"Cotton candy is a candy or confection, and even when sold at a grocery, items from a confectioner in sealed packaging are considered taxable prepared food or candy under Indiana rules.\"}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 245, "output_tokens": 49, "latency_s": 0.78, "cached": false}

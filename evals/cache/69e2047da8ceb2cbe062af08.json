@@ -1,0 +1,1 @@
+{"text": "{\"status\": \"TAXABLE\", \"reason\": \"Prepared food served for immediate consumption at a bakery counter is taxable in Indiana.\"}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 243, "output_tokens": 28, "latency_s": 0.54, "cached": false}

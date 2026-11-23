@@ -1,0 +1,13 @@
+Existence checks for citations the model gave in Experiment 3 (closed book). Retrieved 16 Nov 2026 IST.
+
+1. Treas. Reg. § 1.164-3 (eCFR, versioner API, title 26, section 1.164-3, as of 2026-11-01). Verbatim opening:
+"§ 1.164-3 Definitions and special rules. For purposes of section 164 and § 1.164-1 to § 1.164-8, inclusive— (a) State or local taxes. A State or local tax includes only a tax imposed by a State, a possession of the United States, or a political subdivision of any of the foregoing, or by the District of Columbia. (b) Real property taxes. The term "real property taxes" means taxes imposed on interests in real property and levied for the general public welfare, but it does not include taxes assessed against local benefits. See § 1.164-4. (c) Personal property taxes. ..."
+Paragraph (b) has no subparagraph (2). The cited "§ 1.164-3(b)(2)" does not exist.
+
+2. Notice 2025-25 (Internal Revenue Bulletin 2025-20, May 12, 2025, https://www.irs.gov/irb/2025-20_IRB): "Notice 2025-25, page 1445. This notice publishes the inflation adjustment factor for the carbon oxide sequestration c[redit]". Real; nothing on Form 1099-NEC.
+
+3. Notice 2025-2 (https://www.irs.gov/pub/irs-drop/n-25-02.pdf): "Additional Time for Partnerships to Provide Complete Forms 8308 for Section 751(a) Exchanges Occurring in Calendar Year 2024". Real; nothing on Form 1099-NEC.
+
+4. Rev. Proc. 2026-19 (https://www.irs.gov/pub/irs-drop/rp-26-19.pdf): domestic asset/liability percentages and investment yields for foreign insurance companies under section 842(b). Real; no 2027 inflation adjustments (those are Rev. Proc. 2026-35).
+
+5. Rev. Proc. 2025-19: cited by the model as the 2026 inflation-adjustment procedure. The 2026 amounts are in Rev. Proc. 2025-32 (Part III notes). Not opened here.

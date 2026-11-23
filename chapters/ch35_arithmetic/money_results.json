@@ -1,0 +1,99 @@
+{
+ "fica": {
+  "amounts": 2000000,
+  "float_round_differs": 2179,
+  "float_halfup_differs": 324,
+  "first": [
+   2.5,
+   "0.15",
+   "0.16"
+  ]
+ },
+ "json": {
+  "n": 10000,
+  "float_sum": "24665155.83",
+  "decimal_sum": "24665155.83",
+  "float_sum_cents_off": "0.000000",
+  "parse_float_decimal_equal": true
+ },
+ "order": {
+  "lines": 100000,
+  "differ": 44957,
+  "worst": "2"
+ },
+ "nic": {
+  "payments": 870001,
+  "differ": 579290,
+  "worst": "0.02",
+  "example": [
+   "726.07",
+   {
+    "method_1": [
+     "0.01",
+     "65.71"
+    ],
+    "method_2": [
+     "0.00",
+     "65.70"
+    ],
+    "method_3": [
+     "0.01",
+     "65.71"
+    ]
+   }
+  ],
+  "decimal_division_wrong": 313,
+  "decimal_example": [
+   "300.5",
+   {
+    "method_1": [
+     "0.00",
+     "1.87"
+    ],
+    "method_2": [
+     "0.00",
+     "1.89"
+    ],
+    "method_3": [
+     "0.00",
+     "1.88"
+    ]
+   },
+   {
+    "method_1": [
+     "0.00",
+     "1.87"
+    ],
+    "method_2": [
+     "0.00",
+     "1.86"
+    ],
+    "method_3": [
+     "0.00",
+     "1.87"
+    ]
+   }
+  ]
+ },
+ "vat": {
+  "invoices": 10000,
+  "line_down_vs_total": 0,
+  "nearest_vs_total": 6384,
+  "max_nearest_minus_total": "0.05"
+ },
+ "vat_5": {
+  "invoices": 10000,
+  "line_down_vs_total": 2870,
+  "nearest_vs_total": 7071,
+  "max_nearest_minus_total": "0.05"
+ },
+ "india": {
+  "incomes": 10000,
+  "python_round_differs": 500,
+  "first": [
+   250005,
+   "250010",
+   250000
+  ]
+ }
+}

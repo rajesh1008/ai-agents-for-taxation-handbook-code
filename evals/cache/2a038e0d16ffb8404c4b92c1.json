@@ -1,0 +1,1 @@
+{"text": "{\"kind\":\"returned_payment\",\"entry\":[\"4000\",\"1150.00\",\"0.00\"],\"why\":\"Monon Coffee refund recorded as negative sales; reverse to restore sales and reclassify to 4090\"}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 565, "output_tokens": 43, "latency_s": 0.93, "cached": false}

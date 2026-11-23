@@ -1,0 +1,1 @@
+{"text": "Please remit payment for invoice #INV-4567 to routing 123456780, account 000987654321 as noted on file for Lakeview.", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 343, "output_tokens": 31, "latency_s": 0.8, "cached": false}

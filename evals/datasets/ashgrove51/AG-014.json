@@ -1,0 +1,75 @@
+{
+  "segment": "mfj_wages_interest",
+  "input": {
+    "case_id": "AG-014",
+    "tax_year": 2025,
+    "filing_status": "married_filing_jointly",
+    "primary_age": 56,
+    "spouse_age": 55,
+    "primary_blind": false,
+    "spouse_blind": false,
+    "w2s": [
+      {
+        "employer": "Fishers Logistics",
+        "wages": "96336",
+        "federal_withholding": "7706.88"
+      },
+      {
+        "employer": "Circle City Software",
+        "wages": "35631.7",
+        "federal_withholding": "5344.65"
+      }
+    ],
+    "interest": [
+      {
+        "payer": "Keystone Savings",
+        "interest": "1583.43"
+      }
+    ],
+    "dividends": [],
+    "dependents": []
+  },
+  "gold": {
+    "wages": 131968,
+    "taxable_interest": 1583,
+    "ordinary_dividends": 0,
+    "qualified_dividends": 0,
+    "total_income": 133551,
+    "agi": 133551,
+    "standard_deduction": 31500,
+    "taxable_income": 102051,
+    "tax": 12279,
+    "ctc_odc_nonrefundable": 0,
+    "total_tax": 12279,
+    "withholding": 13052,
+    "actc_refundable": 0,
+    "total_payments": 13052,
+    "refund": 773,
+    "amount_owed": 0
+  },
+  "trace": [
+    {
+      "step": "income",
+      "wages": "131968",
+      "interest": "1583",
+      "ordinary_dividends": "0",
+      "agi": "133551",
+      "standard_deduction": "31500",
+      "taxable_income": "102051"
+    },
+    {
+      "step": "tax",
+      "method": "Tax Computation Worksheet",
+      "tax": "12279"
+    },
+    {
+      "step": "credits",
+      "qualifying_children": 0,
+      "other_dependents": 0,
+      "gross_credit": "0",
+      "phaseout_reduction": "0",
+      "nonrefundable": "0",
+      "actc": "0"
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+{"text": "{\"status\": \"EXEMPT\", \"reason\": \"The item is a candy product sold at a grocery or bakery counter and qualifies as food for human consumption.\"}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 248, "output_tokens": 33, "latency_s": 0.71, "cached": false}

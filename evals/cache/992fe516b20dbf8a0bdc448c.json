@@ -1,0 +1,1 @@
+{"text": "{\"code\": \"ACCEPT\", \"evidence\": \"Engineering services company offering product design, value engineering and testing support to industrial clients.\"}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 360, "output_tokens": 27, "latency_s": 0.69, "cached": false}

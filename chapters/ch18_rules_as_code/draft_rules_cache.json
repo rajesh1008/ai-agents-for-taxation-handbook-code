@@ -1,0 +1,19 @@
+{
+ "212bb0e0c047b0545cd8fc4ec3e046066fb59c73ee38bb9c2c0accd30dd5a362": "{\"op\": \"sub\", \"args\": [\"credit\", \"mul\", \"status\", \"50\", \"magi\", \"1000\"]}",
+ "ad921abf4db4dd2bd8e01793b7a2aec134354e81a5a9a85f5d0fff6a7738afe3": "{\"op\": \"sub\", \"args\": [\"credit\", \"mul\", \"magi\", \"div\", \"1000\"]}",
+ "f18b45478be0a8a5227f027b497689d11e692fa81bd84e87df698ed9b7c791ba": "{\"input\": \"dependent_standard_deduction\"}",
+ "a530b1e6957ba0ba72190b30757f3f335b57721aa57bc03f488b707dc0bd35f9": "{\"input\": \"dependent_standard_deduction\"}",
+ "a6d5a688892ab5156053b9577d9ca9c08ecef14b5162dee371ee819a32a1748d": "{\"input\": \"boxes\"}",
+ "6c88e6add074edb5bbeb9614eb0800651627c5ffd809b351b600106dd233220b": "{\"additional_standard_deduction_2026\": \"1650\"}",
+ "264d0c11e54c0fa51e8f7f093ed56b2dd4721065668566786a2033586281577b": "{\"input\": \"magi\"}",
+ "a14331a490e54821f71e78daa6fb584e08f093a40aa2615af34b33c1b144d421": "{\"input\": \"spouse\"}",
+ "64503bcd78c9d5e87b3a22decdea26810e7def4f0f088fcc8ddab4d05aa27522": "{\"op\": \"if\", \"args\": [{\"cmp\": \">\", \"args\": [\"turnover12m\", \"90000\"]}, {\"bool\": true}, {\"bool\": false}]}",
+ "3d0b53782e0c2332e3c03648f550ed912fd7d9d031faa9b2280e99293e3c5364": "{\"input\": \"supplier_state\"}",
+ "2b316df4bf969d3ad9c367fc6a5b1303805e20df3fdc03a5c84a36dd9ccf7065": "{\"op\": \"sub\", \"args\": [{\"op\": \"mul\", \"args\": [{\"num\": \"0.5\"}, {\"input\": \"credit\"}]}, {\"op\": \"mul\", \"args\": [{\"num\": \"0.01\"}, {\"input\": \"magi\"}]}]}",
+ "ce4f8721bf3eaac2a21131cd153dbf6d6cf454de3d2da0bf1cf930583d8a0360": "{\"op\": \"max\", \"args\": [{\"op\": \"add\", \"args\": [{\"num\": \"250\"}, {\"input\": \"earned\"}]}, {\"num\": \"1350\"}]}",
+ "2862545a688d1d166fc94152a5dd92f22c9955c9b03dab8abac9660f4af87629": "{\"op\": \"if\", \"args\": [{\"cmp\": \">\", \"args\": [{\"input\": \"boxes\"}, {\"num\": \"0\"}]}, {\"input\": \"unmarried\"}, {\"num\": \"12345\"}]}",
+ "6cb42d119b26d73d2858c3980131e929fea789bf9133416a4fd7aa7fe31a6a38": "{\"input\": \"magi\"}",
+ "edfed761f97eaa3b77e543ec94b7be69868253379c8afd29146e84af8150bed3": "{\"op\": \"add\", \"args\": [{\"op\": \"if\", \"args\": [{\"bool\": \"spouse\"}, {\"num\": \"1000\"}, {\"num\": \"1000\"}]}, {\"op\": \"if\", \"args\": [{\"op\": \"mul\", \"args\": [{\"num\": \"1000\"}, {\"num\": \"dependents\"}]}, {\"num\": \"1000\"}]}, {\"op\": \"if\", \"args\": [{\"op\": \"mul\", \"args\": [{\"num\": \"1000\"}, {\"num\": \"additional\"}]}, {\"num\": \"1000\"}]}]}",
+ "9e72c926d1cddbd0a4fb723c1ff83221f96ad67e0c9ea07e2b7d1c7d788d02e3": "{\"op\": \"if\", \"args\": [{\"cmp\": \">\", \"args\": [{\"input\": \"turnover12m\"}, {\"num\": \"90000\"}], {\"cmp\": \">\", \"args\": [{\"input\": \"next30\"}, {\"num\": \"90000\"}]}, {\"op\": \"and\", \"args\": [{\"op\": \"not\", \"args\": [{\"cmp\": \">\", \"args\": [{\"input\": \"turnover12m\"}, {\"num\": \"90000\"}]}], [{\"cmp\": \">\", \"args\": [{\"input\": \"next30\"}, {\"num\": \"90000\"}]}]}]}, {\"bool\": true}]}",
+ "e7e79c0c48213118c3b54e9a02d78a4b1cc08198b6e9c573ea1b19c2fbd1405f": "{\"op\": \"if\", \"args\": [{\"cmp\": \"==\", \"args\": [{\"input\": \"supplier_state\"}, {\"input\": \"place_of_supply\"}]}, {\"num\": \"0.0\"}, {\"num\": \"0.18\"}]}"
+}

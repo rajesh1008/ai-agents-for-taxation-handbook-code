@@ -1,0 +1,1 @@
+{"text": "[\n  {\"type\": \"SSN\", \"value\": \"582-16-4131\"},\n  {\"type\": \"EIN\", \"value\": \"68-1356949\"},\n  {\"type\": \"name\", \"value\": \"Nadia Lindqvist\"},\n  {\"type\": \"street address\", \"value\": \"5222 Larch Street, Madison, WI 53703\"}\n]", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 404, "output_tokens": 79, "latency_s": 0.68, "cached": false}

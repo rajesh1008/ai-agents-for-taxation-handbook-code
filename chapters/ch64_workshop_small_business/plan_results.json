@@ -1,0 +1,83 @@
+{
+ "profit_before_officer": "173790.0000",
+ "salary": [
+  {
+   "salary": "48000",
+   "K-1 ordinary": "120678",
+   "AGI": "167572",
+   "QBI deduction": "22667",
+   "federal income tax": "23152",
+   "FICA both halves": "7344",
+   "Indiana 2.9%": "4860",
+   "total tax": "35356",
+   "SIMPLE match": "1440"
+  },
+  {
+   "salary": "60000",
+   "K-1 ordinary": "107400",
+   "AGI": "165934",
+   "QBI deduction": "20011",
+   "federal income tax": "23397",
+   "FICA both halves": "9180",
+   "Indiana 2.9%": "4812",
+   "total tax": "37389",
+   "SIMPLE match": "1800"
+  },
+  {
+   "salary": "72000",
+   "K-1 ordinary": "94122",
+   "AGI": "164296",
+   "QBI deduction": "17356",
+   "federal income tax": "23641",
+   "FICA both halves": "11016",
+   "Indiana 2.9%": "4765",
+   "total tax": "39422",
+   "SIMPLE match": "2160"
+  },
+  {
+   "salary": "84000",
+   "K-1 ordinary": "80844",
+   "AGI": "162658",
+   "QBI deduction": "14700",
+   "federal income tax": "23885",
+   "FICA both halves": "12852",
+   "Indiana 2.9%": "4717",
+   "total tax": "41454",
+   "SIMPLE match": "2520"
+  },
+  {
+   "salary": "96000",
+   "K-1 ordinary": "67566",
+   "AGI": "161020",
+   "QBI deduction": "12044",
+   "federal income tax": "24129",
+   "FICA both halves": "14688",
+   "Indiana 2.9%": "4670",
+   "total tax": "43487",
+   "SIMPLE match": "2880"
+  }
+ ],
+ "indiana_179": {
+  "A: section 179 on both": {
+   "Indiana net add-back 2026": "1427.00",
+   "Indiana tax at 2.95%": "42"
+  },
+  "B: bonus on both": {
+   "Indiana net add-back 2026": "22855.00",
+   "Indiana tax at 2.95%": "674"
+  },
+  "C: 179 to 25,000, bonus on rest": {
+   "Indiana net add-back 2026": "1427.00",
+   "Indiana tax at 2.95%": "42"
+  }
+ },
+ "sole_prop": {
+  "Schedule C profit": "173790",
+  "AGI": "154502",
+  "QBI deduction": "27580",
+  "federal income tax": "18836",
+  "SE tax": "24556",
+  "Indiana 2.9%": "4481",
+  "total tax": "47873"
+ }
+}

@@ -1,0 +1,1 @@
+{"text": "**No**\n\nThe source text states that the premiums are *deductible by the S corporation and reportable as wages* on the shareholder-employee\u2019s Form W-2 (included in Box 1). It does not support the claim that they are excluded from Form W-2 wages.", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 460, "output_tokens": 58, "latency_s": 0.67, "cached": false}

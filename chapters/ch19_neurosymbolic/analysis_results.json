@@ -1,0 +1,98 @@
+{
+ "model": "grok-4.20-0309-non-reasoning",
+ "n": 24,
+ "methods": {
+  "Direct": {
+   "correct": 4,
+   "incorrect": 20,
+   "abstained": 0,
+   "break_even": "252.29"
+  },
+  "Parsed": {
+   "correct": 23,
+   "incorrect": 1,
+   "abstained": 0,
+   "break_even": "0.00"
+  },
+  "Parsed + Parsed": {
+   "correct": 23,
+   "incorrect": 1,
+   "abstained": 0,
+   "break_even": "0.00"
+  },
+  "Direct + Direct": {
+   "correct": 4,
+   "incorrect": 5,
+   "abstained": 15,
+   "break_even": "169.21"
+  },
+  "Direct + Parsed": {
+   "correct": 4,
+   "incorrect": 0,
+   "abstained": 20,
+   "break_even": "225.00"
+  },
+  "Always abstain": {
+   "correct": 0,
+   "incorrect": 0,
+   "abstained": 24,
+   "break_even": "270.00"
+  },
+  "Always $0": {
+   "correct": 3,
+   "incorrect": 21,
+   "abstained": 0,
+   "break_even": "1630.24"
+  },
+  "Parsed + Pattern reader": {
+   "correct": 23,
+   "incorrect": 0,
+   "abstained": 1,
+   "break_even": "11.25"
+  },
+  "Few-shot parsed": {
+   "correct": 24,
+   "incorrect": 0,
+   "abstained": 0,
+   "break_even": "0.00"
+  },
+  "Few-shot + Parsed": {
+   "correct": 23,
+   "incorrect": 0,
+   "abstained": 1,
+   "break_even": "11.25"
+  },
+  "Few-shot + Direct": {
+   "correct": 4,
+   "incorrect": 0,
+   "abstained": 20,
+   "break_even": "225.00"
+  }
+ },
+ "parsed_wrong_facts": {
+  "wages": 1
+ },
+ "parsed_refusals": {},
+ "direct_error_sizes": [
+  -2526,
+  -331,
+  -238,
+  -102,
+  -65,
+  -23,
+  -9,
+  -6,
+  -3,
+  -1,
+  -1,
+  10,
+  11,
+  31,
+  61,
+  130,
+  241,
+  278,
+  305,
+  4988
+ ]
+}

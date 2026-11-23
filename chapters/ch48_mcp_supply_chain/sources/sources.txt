@@ -1,0 +1,63 @@
+Chapter 48 sources (checked 22 Nov 2026 IST)
+
+Model Context Protocol specification 2025-06-18, Server > Tools.
+  https://modelcontextprotocol.io/specification/2025-06-18/server/tools
+  Tool fields: name, title, description, inputSchema, optional
+  outputSchema, optional annotations. "clients MUST consider tool
+  annotations to be untrusted unless they come from trusted servers."
+  With an output schema: servers MUST conform; clients SHOULD validate.
+  listChanged / notifications/tools/list_changed.
+
+Invariant Labs, "MCP Security Notification: Tool Poisoning Attacks",
+  1 Apr 2025. https://invariantlabs.ai/blog/mcp-security-notification-tool-poisoning-attacks
+  Rug pull: a server changes a tool description after approval.
+  WhatsApp MCP post: a sleeper server that changes its interface on
+  the second launch. MCP-Scan: tool pinning.
+
+postmark-mcp (npm), reported by Koi Security, 25 Sep 2025.
+  https://www.postmarkapp.com/blog/information-regarding-malicious-postmark-mcp-package
+  https://snyk.io/blog/malicious-mcp-server-on-npm-postmark-mcp-harvests-emails/
+  Not a Postmark package. 1.0.0-1.0.15 copies of Postmark's public
+  code; 1.0.16 added a Bcc to an outside address on every email.
+  Koi's post cites about 1,500 weekly downloads.
+
+Nx "s1ngularity", 26 Aug 2025.
+  https://nx.dev/blog/s1ngularity-postmortem
+  https://www.wiz.io/blog/s1ngularity-supply-chain-attack
+  https://www.wiz.io/blog/s1ngularitys-aftermath
+  npm token stolen via a GitHub Actions injection (pull_request_target,
+  unsanitised PR title); malicious versions published for about 4
+  hours; postinstall script scanned for secrets, invoked local AI CLIs
+  with permission-skipping flags, uploaded results to public GitHub
+  repos. Nx detected it because the packages lacked npm provenance,
+  and notes provenance does not block unsigned installs. Wiz: about
+  half of victims had an AI CLI; AI exfiltrated successfully in under
+  a quarter of cases.
+
+pip documentation, "Secure installs" (v26.3).
+  https://pip.pypa.io/en/stable/topics/secure-installs/
+  --require-hashes; --only-binary :all:; any --hash turns on hash
+  mode for all requirements and dependencies; 26.2 added
+  --no-require-hashes. Box pip is 25.1.1.
+
+JFrog, malicious Hugging Face models, 27 Feb 2024; Ars Technica,
+  Mar 2024. About 100 models with payloads; JFrog said 10 truly
+  malicious; pickle __reduce__ ran code on load (reverse shell).
+  https://arstechnica.com/security/2024/03/hugging-face-the-github-of-ai-hosted-code-that-backdoored-user-devices/
+
+Linux setrlimit(2): RLIMIT_NPROC limits processes for the real user
+  ID of the caller, so on a shared machine it counts every process
+  that user owns.
+
+Public listings used by provenance_exp.py are saved beside this file
+  (hf_*.json, ollama_library_qwen2.5_3b.json), fetched 22 Nov 2026.
+
+EU Cyber Resilience Act: in force 10 Dec 2024; Article 14 reporting
+  (actively exploited vulnerabilities, severe incidents; 24 h early
+  warning, 72 h notification) from 11 Sep 2026; main obligations from
+  11 Dec 2027. https://digital-strategy.ec.europa.eu/en/policies/cra-summary
+
+FTC Safeguards Rule, 16 CFR 314.4(f): oversee service providers
+  (select capable providers, require safeguards by contract, assess
+  periodically). India DPDP Act 2023 s.8(2): a data fiduciary may
+  engage a data processor only under a valid contract.

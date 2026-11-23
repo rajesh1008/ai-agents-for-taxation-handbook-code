@@ -1,0 +1,11 @@
+{
+ "faults": 17,
+ "firm_caught": 17,
+ "moved_away": [],
+ "advice_without_person": {
+  "advice": 0,
+  "representation": 0
+ },
+ "share_person_of_worth": 0.265,
+ "pass": true
+}

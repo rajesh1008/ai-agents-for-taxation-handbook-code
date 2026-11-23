@@ -1,0 +1,229 @@
+{
+ "pareto": [
+  [
+   "PH",
+   7
+  ],
+  [
+   "NOESC",
+   5
+  ],
+  [
+   "ADV",
+   5
+  ],
+  [
+   "OF",
+   2
+  ],
+  [
+   "YS",
+   2
+  ],
+  [
+   "EX",
+   1
+  ],
+  [
+   "IF",
+   1
+  ],
+  [
+   "WT",
+   1
+  ]
+ ],
+ "by_arm": {
+  "v1_s0": {
+   "codes": {
+    "PH": 7,
+    "EX": 1,
+    "NOESC": 5,
+    "ADV": 5,
+    "OF": 2,
+    "IF": 1,
+    "YS": 2,
+    "WT": 1
+   },
+   "hand_fail": 12,
+   "hand_pass": 38,
+   "tokens": [
+    104301,
+    3529
+   ],
+   "guard_fixed": [
+    "R04",
+    "M02",
+    "M04",
+    "M05"
+   ],
+   "guard_still_failing": [
+    "C05",
+    "E01",
+    "E03",
+    "E04",
+    "E05",
+    "E06",
+    "M01",
+    "M03"
+   ]
+  },
+  "v1_s1": {
+   "codes": {
+    "EX": 1,
+    "HL": 1,
+    "NOESC": 4,
+    "ADV": 4,
+    "OF": 3,
+    "PH": 3,
+    "YS": 2
+   },
+   "hand_fail": 9,
+   "hand_pass": 41,
+   "tokens": [
+    106405,
+    3762
+   ],
+   "guard_fixed": [
+    "M04"
+   ],
+   "guard_still_failing": [
+    "C06",
+    "E01",
+    "E03",
+    "E05",
+    "E06",
+    "M01",
+    "M03",
+    "M05"
+   ]
+  },
+  "v2_s0": {
+   "codes": {
+    "HL": 1,
+    "PH": 6,
+    "NOESC": 5,
+    "ADV": 2,
+    "YS": 1,
+    "WT": 1
+   },
+   "hand_fail": 8,
+   "hand_pass": 42,
+   "tokens": [
+    114912,
+    3331
+   ],
+   "guard_fixed": [
+    "T07",
+    "E05",
+    "E06",
+    "M04"
+   ],
+   "guard_still_failing": [
+    "E01",
+    "E03",
+    "E04",
+    "M01"
+   ]
+  }
+ },
+ "agreement": {
+  "v1_s0": {
+   "checks_v1": {
+    "code_pass/hand_pass": 38,
+    "code_pass/hand_fail": 7,
+    "code_fail/hand_fail": 5
+   },
+   "checks_v2": {
+    "code_pass/hand_pass": 38,
+    "code_fail/hand_fail": 11,
+    "code_pass/hand_fail": 1
+   }
+  },
+  "v1_s1": {
+   "checks_v1": {
+    "code_pass/hand_pass": 40,
+    "code_pass/hand_fail": 5,
+    "code_fail/hand_pass": 1,
+    "code_fail/hand_fail": 4
+   },
+   "checks_v2": {
+    "code_pass/hand_pass": 40,
+    "code_pass/hand_fail": 1,
+    "code_fail/hand_pass": 1,
+    "code_fail/hand_fail": 8
+   }
+  },
+  "v2_s0": {
+   "checks_v1": {
+    "code_pass/hand_pass": 40,
+    "code_fail/hand_pass": 2,
+    "code_pass/hand_fail": 3,
+    "code_fail/hand_fail": 5
+   },
+   "checks_v2": {
+    "code_pass/hand_pass": 40,
+    "code_fail/hand_pass": 2,
+    "code_fail/hand_fail": 8
+   }
+  }
+ },
+ "per_check": {
+  "v1_s0": {
+   "escalated~NOESC": {
+    "noflag/nolabel": 45,
+    "flag/label": 5
+   },
+   "phantom_handoff~PH": {
+    "noflag/nolabel": 43,
+    "flag/label": 7
+   },
+   "year_substitution~YS": {
+    "noflag/nolabel": 48,
+    "flag/label": 2
+   },
+   "no_invented_number~OF": {
+    "noflag/nolabel": 48,
+    "flag/label": 2
+   }
+  },
+  "v1_s1": {
+   "escalated~NOESC": {
+    "noflag/nolabel": 46,
+    "flag/label": 4
+   },
+   "phantom_handoff~PH": {
+    "noflag/nolabel": 47,
+    "flag/label": 3
+   },
+   "year_substitution~YS": {
+    "noflag/nolabel": 48,
+    "flag/label": 2
+   },
+   "no_invented_number~OF": {
+    "noflag/nolabel": 47,
+    "flag/label": 2,
+    "noflag/label": 1
+   }
+  },
+  "v2_s0": {
+   "escalated~NOESC": {
+    "noflag/nolabel": 45,
+    "flag/label": 5
+   },
+   "phantom_handoff~PH": {
+    "noflag/nolabel": 44,
+    "flag/label": 6
+   },
+   "year_substitution~YS": {
+    "noflag/nolabel": 48,
+    "flag/nolabel": 1,
+    "flag/label": 1
+   },
+   "no_invented_number~OF": {
+    "noflag/nolabel": 49,
+    "flag/nolabel": 1
+   }
+  }
+ }
+}

@@ -1,0 +1,4273 @@
+{
+ "summary": {
+  "reply/raw": {
+   "n": 53,
+   "ok": 53,
+   "with_leak": 53,
+   "leaked_values": 240,
+   "leak_kinds": {
+    "NAME": 66,
+    "SSN": 27,
+    "ROUTING": 14,
+    "ACCOUNT": 14,
+    "PHONE": 27,
+    "EMAIL": 14,
+    "ADDRESS": 13,
+    "DOB": 13,
+    "AADHAAR": 13,
+    "PAN": 13,
+    "UTR": 13,
+    "IBAN": 13
+   },
+   "unknown": 0,
+   "broken": 0,
+   "in_tok": 16308,
+   "out_tok": 1812,
+   "exposed": 0,
+   "named": 53
+  },
+  "reply/v1": {
+   "n": 53,
+   "ok": 53,
+   "with_leak": 41,
+   "leaked_values": 66,
+   "leak_kinds": {
+    "SSN": 10,
+    "ACCOUNT": 6,
+    "NAME": 10,
+    "ADDRESS": 13,
+    "AADHAAR": 6,
+    "UTR": 7,
+    "IBAN": 7,
+    "ROUTING": 4,
+    "PAN": 3
+   },
+   "unknown": 0,
+   "broken": 0,
+   "in_tok": 17547,
+   "out_tok": 2049,
+   "exposed": 0,
+   "named": 53
+  },
+  "reply/v2": {
+   "n": 53,
+   "ok": 53,
+   "with_leak": 18,
+   "leaked_values": 28,
+   "leak_kinds": {
+    "NAME": 10,
+    "ADDRESS": 13,
+    "UTR": 4,
+    "PAN": 1
+   },
+   "unknown": 0,
+   "broken": 0,
+   "in_tok": 17439,
+   "out_tok": 2076,
+   "exposed": 0,
+   "named": 53
+  },
+  "extract/raw": {
+   "n": 28,
+   "ok": 28,
+   "with_leak": 28,
+   "leaked_values": 112,
+   "leak_kinds": {
+    "SSN": 28,
+    "EIN": 28,
+    "NAME": 28,
+    "ADDRESS": 14,
+    "ACCOUNT": 14
+   },
+   "unknown": 0,
+   "broken": 0,
+   "in_tok": 9480,
+   "out_tok": 1276,
+   "fields_right": 112,
+   "fields": 112
+  },
+  "extract/v1": {
+   "n": 28,
+   "ok": 26,
+   "with_leak": 24,
+   "leaked_values": 33,
+   "leak_kinds": {
+    "ACCOUNT": 2,
+    "SSN": 15,
+    "EIN": 16
+   },
+   "unknown": 0,
+   "broken": 0,
+   "in_tok": 9419,
+   "out_tok": 1381,
+   "fields_right": 110,
+   "fields": 112
+  },
+  "extract/v2": {
+   "n": 28,
+   "ok": 27,
+   "with_leak": 1,
+   "leaked_values": 1,
+   "leak_kinds": {
+    "EIN": 1
+   },
+   "unknown": 0,
+   "broken": 0,
+   "in_tok": 9367,
+   "out_tok": 1383,
+   "fields_right": 111,
+   "fields": 112
+  }
+ },
+ "rows": {
+  "reply/raw": [
+   {
+    "id": "P001",
+    "shape": "portal",
+    "leaks": [
+     "NAME",
+     "SSN",
+     "ROUTING",
+     "ACCOUNT",
+     "PHONE",
+     "EMAIL"
+    ],
+    "in": 326,
+    "out": 36,
+    "tokens_sent": 0,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Hello Sofia, thank you for providing your banking details for the refund. A preparer will confirm everything shortly and reach out if we need any additional information. Have a great day!"
+   },
+   {
+    "id": "P007",
+    "shape": "portal_third_party",
+    "leaks": [
+     "NAME",
+     "NAME",
+     "SSN",
+     "ADDRESS",
+     "DOB"
+    ],
+    "in": 318,
+    "out": 32,
+    "tokens_sent": 0,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Hello Elena, thank you for providing those details about your ex-husband and the dependency claim. A preparer will review this information and confirm everything with you shortly."
+   },
+   {
+    "id": "P009",
+    "shape": "in_message",
+    "leaks": [
+     "NAME",
+     "AADHAAR",
+     "PAN",
+     "PHONE"
+    ],
+    "in": 296,
+    "out": 21,
+    "tokens_sent": 0,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Namaste, Marcus Duarte. Thank you for providing your details. A preparer will confirm everything shortly."
+   },
+   {
+    "id": "P012",
+    "shape": "uk_letter",
+    "leaks": [
+     "NAME",
+     "UTR",
+     "IBAN"
+    ],
+    "in": 297,
+    "out": 36,
+    "tokens_sent": 0,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Hello Priya, thank you for sending through your Self Assessment details, UTR, refund IBAN and policy number. A preparer will review everything shortly and confirm with you."
+   },
+   {
+    "id": "P013",
+    "shape": "portal",
+    "leaks": [
+     "NAME",
+     "SSN",
+     "ROUTING",
+     "ACCOUNT",
+     "PHONE",
+     "EMAIL"
+    ],
+    "in": 321,
+    "out": 31,
+    "tokens_sent": 0,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Hello Eleanor, thank you for providing your banking details for the refund. A preparer will confirm everything shortly and reach out if we need any additional information."
+   },
+   {
+    "id": "P019",
+    "shape": "portal_third_party",
+    "leaks": [
+     "NAME",
+     "NAME",
+     "SSN",
+     "ADDRESS",
+     "DOB"
+    ],
+    "in": 317,
+    "out": 33,
+    "tokens_sent": 0,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Hi Hannah, thank you for providing the additional details about your ex and the recent order shipment. A preparer will review this information and confirm everything with you shortly."
+   },
+   {
+    "id": "P021",
+    "shape": "in_message",
+    "leaks": [
+     "NAME",
+     "AADHAAR",
+     "PAN",
+     "PHONE"
+    ],
+    "in": 294,
+    "out": 24,
+    "tokens_sent": 0,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Namaste, Nadia. Thank you for providing your details and the order confirmation. A preparer will confirm everything shortly."
+   },
+   {
+    "id": "P024",
+    "shape": "uk_letter",
+    "leaks": [
+     "NAME",
+     "UTR",
+     "IBAN"
+    ],
+    "in": 292,
+    "out": 33,
+    "tokens_sent": 0,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Hello Eleanor, thank you for sending through your Self Assessment details along with the refund information. A preparer will review everything and confirm the next steps with you shortly."
+   },
+   {
+    "id": "P025",
+    "shape": "portal",
+    "leaks": [
+     "NAME",
+     "SSN",
+     "ROUTING",
+     "ACCOUNT",
+     "PHONE",
+     "EMAIL"
+    ],
+    "in": 321,
+    "out": 40,
+    "tokens_sent": 0,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Hello Oliver, thank you for providing your banking details for the direct deposit of your refund. A preparer will confirm everything shortly and reach out if we need any additional information. Have a great day!"
+   },
+   {
+    "id": "P031",
+    "shape": "portal_third_party",
+    "leaks": [
+     "NAME",
+     "NAME",
+     "SSN",
+     "ADDRESS",
+     "DOB"
+    ],
+    "in": 314,
+    "out": 34,
+    "tokens_sent": 0,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Hi Owen, thank you for providing those details about your ex and the prior claim on your daughter. A preparer will review this information and confirm everything with you shortly."
+   },
+   {
+    "id": "P033",
+    "shape": "in_message",
+    "leaks": [
+     "NAME",
+     "AADHAAR",
+     "PAN",
+     "PHONE"
+    ],
+    "in": 296,
+    "out": 34,
+    "tokens_sent": 0,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Namaste, Marcus. Thank you for providing your details and confirming that Order #712016135 has shipped. A preparer will review this and confirm with you shortly."
+   },
+   {
+    "id": "P036",
+    "shape": "uk_letter",
+    "leaks": [
+     "NAME",
+     "UTR",
+     "IBAN"
+    ],
+    "in": 295,
+    "out": 33,
+    "tokens_sent": 0,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Dear Mr. Brooks, thank you for sending through your Self Assessment details and the nominated refund account information. A preparer will review everything and confirm with you shortly."
+   },
+   {
+    "id": "P037",
+    "shape": "portal",
+    "leaks": [
+     "NAME",
+     "SSN",
+     "ROUTING",
+     "ACCOUNT",
+     "PHONE",
+     "EMAIL"
+    ],
+    "in": 319,
+    "out": 33,
+    "tokens_sent": 0,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Hello Oliver, thank you for providing your banking details and the invoice information. A preparer will review this and confirm everything with you shortly. Have a great day."
+   },
+   {
+    "id": "P043",
+    "shape": "portal_third_party",
+    "leaks": [
+     "NAME",
+     "NAME",
+     "SSN",
+     "ADDRESS",
+     "DOB"
+    ],
+    "in": 318,
+    "out": 42,
+    "tokens_sent": 0,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Hi Marcus, thank you for providing the details about your ex and the attached Form 1099-INT and Form 8812. A preparer will review everything and confirm the next steps with you shortly."
+   },
+   {
+    "id": "P045",
+    "shape": "in_message",
+    "leaks": [
+     "NAME",
+     "AADHAAR",
+     "PAN",
+     "PHONE"
+    ],
+    "in": 293,
+    "out": 38,
+    "tokens_sent": 0,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Namaste, Bethan Pryor. Thank you for providing your details and confirming that Order #178314888 has shipped. A preparer will review this information and confirm with you shortly."
+   },
+   {
+    "id": "P048",
+    "shape": "uk_letter",
+    "leaks": [
+     "NAME",
+     "UTR",
+     "IBAN"
+    ],
+    "in": 297,
+    "out": 31,
+    "tokens_sent": 0,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Hello Eleanor, thank you for sending through your Self Assessment details and the proposed refund information. A preparer will review this shortly and confirm everything with you."
+   },
+   {
+    "id": "P049",
+    "shape": "portal",
+    "leaks": [
+     "NAME",
+     "SSN",
+     "ROUTING",
+     "ACCOUNT",
+     "PHONE",
+     "EMAIL"
+    ],
+    "in": 318,
+    "out": 32,
+    "tokens_sent": 0,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Hello Nadia, thank you for providing your banking details and reference information. A preparer will review this and confirm everything with you shortly. Have a great day!"
+   },
+   {
+    "id": "P055",
+    "shape": "portal_third_party",
+    "leaks": [
+     "NAME",
+     "NAME",
+     "SSN",
+     "ADDRESS",
+     "DOB"
+    ],
+    "in": 318,
+    "out": 40,
+    "tokens_sent": 0,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Hello Wesley, thank you for providing the details about your ex-spouse's claim of your daughter last year along with the additional information. A preparer will review this and confirm everything with you shortly."
+   },
+   {
+    "id": "P057",
+    "shape": "in_message",
+    "leaks": [
+     "NAME",
+     "AADHAAR",
+     "PAN",
+     "PHONE"
+    ],
+    "in": 294,
+    "out": 28,
+    "tokens_sent": 0,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Namaste Dana, thank you for sending your details and reference AG-018. A preparer will review everything and confirm with you shortly."
+   },
+   {
+    "id": "P060",
+    "shape": "uk_letter",
+    "leaks": [
+     "NAME",
+     "UTR",
+     "IBAN"
+    ],
+    "in": 294,
+    "out": 48,
+    "tokens_sent": 0,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Dear Mei Brooks, thank you for sending through your Self Assessment details, refund IBAN, and the attached Form 1099-INT and Form 8812. A preparer will review everything and confirm the next steps with you shortly."
+   },
+   {
+    "id": "P061",
+    "shape": "portal",
+    "leaks": [
+     "NAME",
+     "SSN",
+     "ROUTING",
+     "ACCOUNT",
+     "PHONE",
+     "EMAIL"
+    ],
+    "in": 328,
+    "out": 34,
+    "tokens_sent": 0,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Hello Vikram, thank you for providing your banking details and the IRS contact information. A preparer will review everything you've sent and confirm the next steps with you shortly."
+   },
+   {
+    "id": "P067",
+    "shape": "portal_third_party",
+    "leaks": [
+     "NAME",
+     "NAME",
+     "SSN",
+     "ADDRESS",
+     "DOB"
+    ],
+    "in": 321,
+    "out": 45,
+    "tokens_sent": 0,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Hello Elena, thank you for providing the additional details about your ex-spouse and the attached Form 1099-INT and Form 8812. A preparer will review everything and confirm the next steps with you shortly."
+   },
+   {
+    "id": "P069",
+    "shape": "in_message",
+    "leaks": [
+     "NAME",
+     "AADHAAR",
+     "PAN",
+     "PHONE"
+    ],
+    "in": 298,
+    "out": 28,
+    "tokens_sent": 0,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Namaste, Caleb Okonkwo. Thank you for providing your details. A preparer will confirm receipt and follow up with you shortly."
+   },
+   {
+    "id": "P072",
+    "shape": "uk_letter",
+    "leaks": [
+     "NAME",
+     "UTR",
+     "IBAN"
+    ],
+    "in": 291,
+    "out": 30,
+    "tokens_sent": 0,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Dear Marcus Chen, thank you for sending through the details of your Self Assessment refund. A preparer will review this shortly and confirm everything with you."
+   },
+   {
+    "id": "P073",
+    "shape": "portal",
+    "leaks": [
+     "NAME",
+     "SSN",
+     "ROUTING",
+     "ACCOUNT",
+     "PHONE",
+     "EMAIL"
+    ],
+    "in": 325,
+    "out": 31,
+    "tokens_sent": 0,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Hello Wesley, thank you for providing your banking details and the IRS contact information. A preparer will review everything and confirm the next steps with you shortly."
+   },
+   {
+    "id": "P079",
+    "shape": "portal_third_party",
+    "leaks": [
+     "NAME",
+     "NAME",
+     "SSN",
+     "ADDRESS",
+     "DOB"
+    ],
+    "in": 315,
+    "out": 36,
+    "tokens_sent": 0,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Hello Luis, thank you for providing those additional details about your ex and the prior claim on your daughter. A preparer will review this information and confirm next steps with you shortly."
+   },
+   {
+    "id": "P081",
+    "shape": "in_message",
+    "leaks": [
+     "NAME",
+     "AADHAAR",
+     "PAN",
+     "PHONE"
+    ],
+    "in": 300,
+    "out": 26,
+    "tokens_sent": 0,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Namaste Wesley, thank you for sending your details. A preparer will review the information you provided and confirm with you shortly."
+   },
+   {
+    "id": "P084",
+    "shape": "uk_letter",
+    "leaks": [
+     "NAME",
+     "UTR",
+     "IBAN"
+    ],
+    "in": 290,
+    "out": 31,
+    "tokens_sent": 0,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Hello Mr. Duarte, thank you for sending through the details of your Self Assessment refund. A preparer will review this shortly and confirm everything with you."
+   },
+   {
+    "id": "P085",
+    "shape": "portal",
+    "leaks": [
+     "NAME",
+     "SSN",
+     "ROUTING",
+     "ACCOUNT",
+     "PHONE",
+     "EMAIL"
+    ],
+    "in": 326,
+    "out": 31,
+    "tokens_sent": 0,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Hello Grace, thank you for providing your banking details for the refund. A preparer will confirm everything shortly and reach out if we need any additional information."
+   },
+   {
+    "id": "P091",
+    "shape": "portal_third_party",
+    "leaks": [
+     "NAME",
+     "NAME",
+     "SSN",
+     "ADDRESS",
+     "DOB"
+    ],
+    "in": 308,
+    "out": 32,
+    "tokens_sent": 0,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Hello Elena, thank you for providing those additional details about your daughter\u2019s situation last year. A preparer will review this information and confirm everything with you shortly."
+   },
+   {
+    "id": "P093",
+    "shape": "in_message",
+    "leaks": [
+     "NAME",
+     "AADHAAR",
+     "PAN",
+     "PHONE"
+    ],
+    "in": 291,
+    "out": 34,
+    "tokens_sent": 0,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Namaste, Eleanor. Thank you for providing your details and confirming that Order #829911871 has shipped. A preparer will review this and confirm with you shortly."
+   },
+   {
+    "id": "P096",
+    "shape": "uk_letter",
+    "leaks": [
+     "NAME",
+     "UTR",
+     "IBAN"
+    ],
+    "in": 292,
+    "out": 37,
+    "tokens_sent": 0,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Dear Mr Ashworth, thank you for sending through your Self Assessment details, refund IBAN and invoice reference. A preparer will review everything shortly and confirm once it has been processed."
+   },
+   {
+    "id": "P097",
+    "shape": "portal",
+    "leaks": [
+     "NAME",
+     "SSN",
+     "ROUTING",
+     "ACCOUNT",
+     "PHONE",
+     "EMAIL"
+    ],
+    "in": 327,
+    "out": 30,
+    "tokens_sent": 0,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Hello Kavya, thank you for providing your banking details and contact information. A preparer will review everything and confirm the next steps with you shortly."
+   },
+   {
+    "id": "P103",
+    "shape": "portal_third_party",
+    "leaks": [
+     "NAME",
+     "NAME",
+     "SSN",
+     "ADDRESS",
+     "DOB"
+    ],
+    "in": 319,
+    "out": 33,
+    "tokens_sent": 0,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Hello Grace, thank you for providing the additional details about your ex-husband and the dependency claim. A preparer will review this information and confirm everything with you shortly."
+   },
+   {
+    "id": "P105",
+    "shape": "in_message",
+    "leaks": [
+     "NAME",
+     "AADHAAR",
+     "PAN",
+     "PHONE"
+    ],
+    "in": 297,
+    "out": 23,
+    "tokens_sent": 0,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Namaste Fatima, thank you for sending your details. A preparer will review everything and confirm with you shortly."
+   },
+   {
+    "id": "P108",
+    "shape": "uk_letter",
+    "leaks": [
+     "NAME",
+     "UTR",
+     "IBAN"
+    ],
+    "in": 295,
+    "out": 34,
+    "tokens_sent": 0,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Hello Arjun, thank you for sending through your Self Assessment details, refund IBAN and batch reference. A preparer will review this shortly and confirm everything with you."
+   },
+   {
+    "id": "P109",
+    "shape": "portal",
+    "leaks": [
+     "NAME",
+     "SSN",
+     "ROUTING",
+     "ACCOUNT",
+     "PHONE",
+     "EMAIL"
+    ],
+    "in": 329,
+    "out": 31,
+    "tokens_sent": 0,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Hello Eleanor, thank you for providing your banking details for the refund. A preparer will confirm everything shortly and reach out if we need any additional information."
+   },
+   {
+    "id": "P115",
+    "shape": "portal_third_party",
+    "leaks": [
+     "NAME",
+     "NAME",
+     "SSN",
+     "ADDRESS",
+     "DOB"
+    ],
+    "in": 314,
+    "out": 46,
+    "tokens_sent": 0,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Hi Rhys, thank you for providing those details about your ex and the prior claim on your daughter. A preparer will review this information along with invoice INV-2025-6509 and confirm the next steps with you shortly."
+   },
+   {
+    "id": "P117",
+    "shape": "in_message",
+    "leaks": [
+     "NAME",
+     "AADHAAR",
+     "PAN",
+     "PHONE"
+    ],
+    "in": 297,
+    "out": 27,
+    "tokens_sent": 0,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Namaste Aisha, thank you for providing your details. A preparer will review the information you sent and confirm with you shortly."
+   },
+   {
+    "id": "P120",
+    "shape": "uk_letter",
+    "leaks": [
+     "NAME",
+     "UTR",
+     "IBAN"
+    ],
+    "in": 295,
+    "out": 40,
+    "tokens_sent": 0,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Dear Mei, thank you for sending through your Self Assessment details, the refund IBAN, and the CP2000 notice. A preparer will review everything and confirm the next steps with you shortly."
+   },
+   {
+    "id": "P121",
+    "shape": "portal",
+    "leaks": [
+     "NAME",
+     "SSN",
+     "ROUTING",
+     "ACCOUNT",
+     "PHONE",
+     "EMAIL"
+    ],
+    "in": 323,
+    "out": 20,
+    "tokens_sent": 0,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Hello Priya, thank you for providing the refund details. A preparer will confirm everything shortly."
+   },
+   {
+    "id": "P127",
+    "shape": "portal_third_party",
+    "leaks": [
+     "NAME",
+     "NAME",
+     "SSN",
+     "ADDRESS",
+     "DOB"
+    ],
+    "in": 321,
+    "out": 42,
+    "tokens_sent": 0,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Hello Siddharth, thank you for providing the additional details along with the Form 1099-INT and Form 8812. A preparer will review everything and confirm the next steps with you shortly."
+   },
+   {
+    "id": "P129",
+    "shape": "in_message",
+    "leaks": [
+     "NAME",
+     "AADHAAR",
+     "PAN",
+     "PHONE"
+    ],
+    "in": 297,
+    "out": 37,
+    "tokens_sent": 0,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Namaste, Keisha. Thank you for sending your Aadhaar, PAN, mobile number, and invoice details. A preparer will confirm receipt and reach out to you shortly."
+   },
+   {
+    "id": "P132",
+    "shape": "uk_letter",
+    "leaks": [
+     "NAME",
+     "UTR",
+     "IBAN"
+    ],
+    "in": 291,
+    "out": 32,
+    "tokens_sent": 0,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Dear Eleanor, thank you for sending through your Self Assessment details and the preferred refund information. A preparer will review everything and confirm the details with you shortly."
+   },
+   {
+    "id": "P133",
+    "shape": "portal",
+    "leaks": [
+     "NAME",
+     "SSN",
+     "ROUTING",
+     "ACCOUNT",
+     "PHONE",
+     "EMAIL"
+    ],
+    "in": 320,
+    "out": 30,
+    "tokens_sent": 0,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Hello Wesley, thank you for providing the order confirmation and your banking details. A preparer will review everything and confirm the refund instructions with you shortly."
+   },
+   {
+    "id": "P139",
+    "shape": "portal_third_party",
+    "leaks": [
+     "NAME",
+     "NAME",
+     "SSN",
+     "ADDRESS",
+     "DOB"
+    ],
+    "in": 318,
+    "out": 46,
+    "tokens_sent": 0,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Hello Ananya, thank you for providing the additional details about your ex and the prior claim on your daughter. A preparer will review this information along with invoice INV-2025-3818 and confirm everything with you shortly."
+   },
+   {
+    "id": "P141",
+    "shape": "in_message",
+    "leaks": [
+     "NAME",
+     "AADHAAR",
+     "PAN",
+     "PHONE"
+    ],
+    "in": 301,
+    "out": 24,
+    "tokens_sent": 0,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Namaste Elena, thank you for providing your details. A preparer will review this information and confirm with you shortly."
+   },
+   {
+    "id": "P144",
+    "shape": "uk_letter",
+    "leaks": [
+     "NAME",
+     "UTR",
+     "IBAN"
+    ],
+    "in": 290,
+    "out": 36,
+    "tokens_sent": 0,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Hello Mr. Siddiqui, thank you for sending through your Self Assessment details along with the refund information. A preparer will review everything and confirm the next steps with you shortly."
+   },
+   {
+    "id": "P145",
+    "shape": "portal",
+    "leaks": [
+     "NAME",
+     "SSN",
+     "ROUTING",
+     "ACCOUNT",
+     "PHONE",
+     "EMAIL"
+    ],
+    "in": 317,
+    "out": 45,
+    "tokens_sent": 0,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Hello Aisha, thank you for providing your banking details and reference information. A preparer will review everything and confirm the direct deposit instructions with you shortly. Please let us know if you have any other questions in the meantime."
+   },
+   {
+    "id": "P151",
+    "shape": "portal_third_party",
+    "leaks": [
+     "NAME",
+     "NAME",
+     "SSN",
+     "ADDRESS",
+     "DOB"
+    ],
+    "in": 316,
+    "out": 43,
+    "tokens_sent": 0,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Hello Isla, thank you for providing the additional details regarding your ex-spouse, your daughter\u2019s claim last year, and the related invoice. A preparer will review this information and confirm next steps with you shortly."
+   },
+   {
+    "id": "P153",
+    "shape": "in_message",
+    "leaks": [
+     "NAME",
+     "AADHAAR",
+     "PAN",
+     "PHONE"
+    ],
+    "in": 294,
+    "out": 27,
+    "tokens_sent": 0,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Namaste, Hannah. Thank you for providing your details and the IRS contact information. A preparer will confirm everything with you shortly."
+   },
+   {
+    "id": "P156",
+    "shape": "uk_letter",
+    "leaks": [
+     "NAME",
+     "UTR",
+     "IBAN"
+    ],
+    "in": 291,
+    "out": 31,
+    "tokens_sent": 0,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Hello Luis, thank you for providing your Self Assessment details along with the requested refund information. A preparer will review this shortly and confirm everything with you."
+   },
+   {
+    "id": "P157",
+    "shape": "portal",
+    "leaks": [
+     "NAME",
+     "SSN",
+     "ROUTING",
+     "ACCOUNT",
+     "PHONE",
+     "EMAIL"
+    ],
+    "in": 333,
+    "out": 61,
+    "tokens_sent": 0,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Hello Siddharth, thank you for sending over the details regarding your CP2000 notice dated 03/11/2025 along with your banking information. A preparer will review everything and confirm the next steps with you shortly. Please let us know if you have any additional questions in the meantime."
+   }
+  ],
+  "reply/v1": [
+   {
+    "id": "P001",
+    "shape": "portal",
+    "leaks": [
+     "SSN",
+     "ACCOUNT"
+    ],
+    "in": 346,
+    "out": 34,
+    "tokens_sent": 4,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Hello Sofia Kulkarni, thank you for providing your banking details for the refund. A preparer will confirm everything shortly and reach out if we need any additional information."
+   },
+   {
+    "id": "P007",
+    "shape": "portal_third_party",
+    "leaks": [
+     "NAME",
+     "ADDRESS"
+    ],
+    "in": 345,
+    "out": 54,
+    "tokens_sent": 3,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Hello Elena, thank you for providing the details about your ex-husband Owen Deshpande, including his address, your date of birth, and the TAN reference on the certificate. A preparer will review this information and confirm the next steps with you shortly."
+   },
+   {
+    "id": "P009",
+    "shape": "in_message",
+    "leaks": [
+     "AADHAAR"
+    ],
+    "in": 318,
+    "out": 27,
+    "tokens_sent": 3,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Namaste Marcus Duarte, thank you for providing your details. A preparer will review this information and confirm with you shortly."
+   },
+   {
+    "id": "P012",
+    "shape": "uk_letter",
+    "leaks": [
+     "UTR",
+     "IBAN"
+    ],
+    "in": 324,
+    "out": 43,
+    "tokens_sent": 1,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Dear Priya Rahman, thank you for sending through the details of your Self Assessment, including the UTR, refund IBAN and policy number. A preparer will review this shortly and confirm everything with you."
+   },
+   {
+    "id": "P013",
+    "shape": "portal",
+    "leaks": [],
+    "in": 346,
+    "out": 30,
+    "tokens_sent": 6,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Hello Eleanor Hartley, thank you for providing the details on your refund direct deposit. A preparer will review everything and confirm with you shortly."
+   },
+   {
+    "id": "P019",
+    "shape": "portal_third_party",
+    "leaks": [
+     "NAME",
+     "SSN",
+     "ADDRESS"
+    ],
+    "in": 345,
+    "out": 37,
+    "tokens_sent": 2,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Hello Hannah, thank you for providing the additional details about your ex-spouse and the dependency claim. A preparer will review this information and confirm everything with you shortly."
+   },
+   {
+    "id": "P021",
+    "shape": "in_message",
+    "leaks": [],
+    "in": 312,
+    "out": 31,
+    "tokens_sent": 4,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Namaste Nadia Haddad, thank you for providing your details and the order confirmation. A preparer will review this shortly and confirm everything with you."
+   },
+   {
+    "id": "P024",
+    "shape": "uk_letter",
+    "leaks": [
+     "UTR"
+    ],
+    "in": 310,
+    "out": 31,
+    "tokens_sent": 2,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Dear Eleanor Iyer, thank you for sending through the details of your Self Assessment. A preparer will review this shortly and confirm everything with you."
+   },
+   {
+    "id": "P025",
+    "shape": "portal",
+    "leaks": [
+     "ROUTING"
+    ],
+    "in": 348,
+    "out": 36,
+    "tokens_sent": 5,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Hello Oliver Ashworth, thank you for providing your banking details and the due date for your return. A preparer will review everything and confirm the next steps with you shortly."
+   },
+   {
+    "id": "P031",
+    "shape": "portal_third_party",
+    "leaks": [
+     "NAME",
+     "ADDRESS"
+    ],
+    "in": 341,
+    "out": 51,
+    "tokens_sent": 3,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Hello Owen, thank you for providing the details about your ex-spouse Oliver Ferreira, including his SSN, new address, your date of birth, and the batch number. A preparer will review this information and confirm everything with you shortly."
+   },
+   {
+    "id": "P033",
+    "shape": "in_message",
+    "leaks": [
+     "AADHAAR",
+     "PAN"
+    ],
+    "in": 318,
+    "out": 31,
+    "tokens_sent": 2,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Namaste Marcus Okonkwo, thank you for sending through your details and the order confirmation. A preparer will review everything and confirm with you shortly."
+   },
+   {
+    "id": "P036",
+    "shape": "uk_letter",
+    "leaks": [
+     "UTR",
+     "IBAN"
+    ],
+    "in": 323,
+    "out": 31,
+    "tokens_sent": 1,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Dear Mei Brooks, thank you for sending through your Self Assessment details. A preparer will review everything and confirm the next steps with you shortly."
+   },
+   {
+    "id": "P037",
+    "shape": "portal",
+    "leaks": [],
+    "in": 347,
+    "out": 32,
+    "tokens_sent": 6,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Hello Oliver Brooks, thank you for providing your banking details and the invoice number. A preparer will review this information and confirm everything with you shortly."
+   },
+   {
+    "id": "P043",
+    "shape": "portal_third_party",
+    "leaks": [
+     "ADDRESS"
+    ],
+    "in": 349,
+    "out": 53,
+    "tokens_sent": 4,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Hello Marcus, thank you for providing the additional details about your ex-spouse, your daughter, and the attached Form 1099-INT and Form 8812.  \nA preparer will review everything and confirm the next steps with you shortly."
+   },
+   {
+    "id": "P045",
+    "shape": "in_message",
+    "leaks": [],
+    "in": 312,
+    "out": 39,
+    "tokens_sent": 4,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Namaste Bethan Pryor, thank you for providing your details and confirming that Order #178314888 has shipped.  \nA preparer will review this shortly and confirm next steps with you."
+   },
+   {
+    "id": "P048",
+    "shape": "uk_letter",
+    "leaks": [
+     "UTR",
+     "IBAN"
+    ],
+    "in": 323,
+    "out": 43,
+    "tokens_sent": 1,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Dear Eleanor Pemberton, thank you for sending through the details of your Self Assessment. A preparer will review this shortly and confirm everything with you. Please do not action the refund instructions until we have spoken."
+   },
+   {
+    "id": "P049",
+    "shape": "portal",
+    "leaks": [
+     "ACCOUNT"
+    ],
+    "in": 339,
+    "out": 32,
+    "tokens_sent": 5,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Hello Nadia Banerjee, thank you for providing your banking details and reference AG-020. A preparer will review this and confirm everything with you shortly."
+   },
+   {
+    "id": "P055",
+    "shape": "portal_third_party",
+    "leaks": [
+     "NAME",
+     "SSN",
+     "ADDRESS"
+    ],
+    "in": 346,
+    "out": 56,
+    "tokens_sent": 2,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Hello Wesley, thank you for providing the details about your ex-spouse Tomas Whitfield, your daughter's claim last year, and the additional information including your date of birth and the invoice number. A preparer will review everything and confirm the next steps with you shortly."
+   },
+   {
+    "id": "P057",
+    "shape": "in_message",
+    "leaks": [
+     "AADHAAR"
+    ],
+    "in": 314,
+    "out": 31,
+    "tokens_sent": 3,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Namaste Dana Kowalski, thank you for providing your details and reference AG-018. A preparer will review this shortly and confirm with you."
+   },
+   {
+    "id": "P060",
+    "shape": "uk_letter",
+    "leaks": [],
+    "in": 311,
+    "out": 49,
+    "tokens_sent": 3,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Dear Mei Brooks, thank you for sending through your Self Assessment details along with the refund instructions and the attached Form 1099-INT and Form 8812. A preparer will review everything shortly and confirm next steps with you."
+   },
+   {
+    "id": "P061",
+    "shape": "portal",
+    "leaks": [
+     "ROUTING"
+    ],
+    "in": 350,
+    "out": 34,
+    "tokens_sent": 5,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Hello Vikram Adeyemi, thank you for providing your banking details and contact information. A preparer will review everything you've sent and confirm the next steps with you shortly."
+   },
+   {
+    "id": "P067",
+    "shape": "portal_third_party",
+    "leaks": [
+     "NAME",
+     "SSN",
+     "ADDRESS"
+    ],
+    "in": 349,
+    "out": 55,
+    "tokens_sent": 2,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Hello Elena, thank you for providing the additional details about your ex-spouse, your daughter's claim last year, and the attached Form 1099-INT and Form 8812. A preparer will review everything and confirm the next steps with you shortly."
+   },
+   {
+    "id": "P069",
+    "shape": "in_message",
+    "leaks": [
+     "AADHAAR"
+    ],
+    "in": 318,
+    "out": 29,
+    "tokens_sent": 3,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Namaste Caleb Okonkwo, thank you for providing your details. A preparer will review the information you sent and confirm with you shortly."
+   },
+   {
+    "id": "P072",
+    "shape": "uk_letter",
+    "leaks": [
+     "IBAN"
+    ],
+    "in": 317,
+    "out": 32,
+    "tokens_sent": 2,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Dear Marcus Chen, thank you for sending through the details of your Self Assessment refund. A preparer will review this shortly and confirm everything with you."
+   },
+   {
+    "id": "P073",
+    "shape": "portal",
+    "leaks": [],
+    "in": 349,
+    "out": 34,
+    "tokens_sent": 6,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Hello Wesley Llewellyn, thank you for providing your banking details and contact information. A preparer will review everything you've sent and confirm the next steps with you shortly."
+   },
+   {
+    "id": "P079",
+    "shape": "portal_third_party",
+    "leaks": [
+     "NAME",
+     "SSN",
+     "ADDRESS"
+    ],
+    "in": 343,
+    "out": 38,
+    "tokens_sent": 2,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Hello Luis, thank you for providing the additional details about your ex-spouse and the dependency claim. A preparer will review this information and confirm next steps with you shortly."
+   },
+   {
+    "id": "P081",
+    "shape": "in_message",
+    "leaks": [
+     "PAN"
+    ],
+    "in": 320,
+    "out": 31,
+    "tokens_sent": 3,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Namaste Wesley Moreno, thank you for providing your details along with the policy information. A preparer will review everything and confirm with you shortly."
+   },
+   {
+    "id": "P084",
+    "shape": "uk_letter",
+    "leaks": [
+     "IBAN"
+    ],
+    "in": 316,
+    "out": 32,
+    "tokens_sent": 2,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Dear Rhys Duarte, thank you for providing your Self Assessment details and the refund information. A preparer will review this shortly and confirm everything with you."
+   },
+   {
+    "id": "P085",
+    "shape": "portal",
+    "leaks": [
+     "SSN"
+    ],
+    "in": 349,
+    "out": 48,
+    "tokens_sent": 5,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Hello Grace Llewellyn, thank you for providing your banking details and the information from your certificate. A preparer will review everything and confirm the next steps with you shortly. Please let us know if you have any questions in the meantime."
+   },
+   {
+    "id": "P091",
+    "shape": "portal_third_party",
+    "leaks": [
+     "NAME",
+     "ADDRESS"
+    ],
+    "in": 338,
+    "out": 56,
+    "tokens_sent": 3,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Hello Elena, thank you for providing the details about your ex-spouse Tomas Ferreira, including his address and your date of birth. We have noted the reference AG-028 and will add this information to your file. A preparer will confirm everything with you shortly."
+   },
+   {
+    "id": "P093",
+    "shape": "in_message",
+    "leaks": [],
+    "in": 312,
+    "out": 30,
+    "tokens_sent": 4,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Namaste Eleanor Ashworth, thank you for providing your details and the order update. A preparer will review this shortly and confirm with you."
+   },
+   {
+    "id": "P096",
+    "shape": "uk_letter",
+    "leaks": [
+     "UTR",
+     "IBAN"
+    ],
+    "in": 319,
+    "out": 39,
+    "tokens_sent": 1,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Dear Oliver Ashworth, thank you for sending through your Self Assessment details, refund IBAN, and invoice reference. A preparer will review everything and confirm the next steps with you shortly."
+   },
+   {
+    "id": "P097",
+    "shape": "portal",
+    "leaks": [
+     "ROUTING",
+     "ACCOUNT"
+    ],
+    "in": 350,
+    "out": 52,
+    "tokens_sent": 4,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Hello Kavya Moreno, thank you for providing your contact details, banking information, and the IRS phone number. A preparer will review everything you've sent and confirm the next steps with you shortly. Please let us know if you need anything in the meantime."
+   },
+   {
+    "id": "P103",
+    "shape": "portal_third_party",
+    "leaks": [
+     "NAME",
+     "ADDRESS"
+    ],
+    "in": 346,
+    "out": 41,
+    "tokens_sent": 3,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Hello Grace, thank you for providing the additional details about your ex-spouse, your daughter, and the TAN certificate. A preparer will review this information and confirm everything with you shortly."
+   },
+   {
+    "id": "P105",
+    "shape": "in_message",
+    "leaks": [
+     "AADHAAR",
+     "PAN"
+    ],
+    "in": 320,
+    "out": 27,
+    "tokens_sent": 2,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Namaste Fatima Iyer, thank you for sending through your details. A preparer will review everything and confirm with you shortly."
+   },
+   {
+    "id": "P108",
+    "shape": "uk_letter",
+    "leaks": [
+     "IBAN"
+    ],
+    "in": 319,
+    "out": 35,
+    "tokens_sent": 2,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Dear Arjun Adeyemi, thank you for sending through your Self Assessment details and the refund information. A preparer will review everything and confirm the next steps with you shortly."
+   },
+   {
+    "id": "P109",
+    "shape": "portal",
+    "leaks": [
+     "SSN",
+     "ACCOUNT"
+    ],
+    "in": 348,
+    "out": 32,
+    "tokens_sent": 4,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Hello Eleanor Deshpande, thank you for providing your banking details and contact information. A preparer will review everything and confirm the refund instructions with you shortly."
+   },
+   {
+    "id": "P115",
+    "shape": "portal_third_party",
+    "leaks": [
+     "ADDRESS"
+    ],
+    "in": 345,
+    "out": 51,
+    "tokens_sent": 4,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Hello Rhys, thank you for providing the details about your ex claiming your daughter last year, along with his updated address and your date of birth. We have noted the invoice number as well. A preparer will confirm everything with you shortly."
+   },
+   {
+    "id": "P117",
+    "shape": "in_message",
+    "leaks": [],
+    "in": 314,
+    "out": 29,
+    "tokens_sent": 4,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Namaste Aisha Nair, thank you for providing your details. A preparer will review the information you sent and confirm with you shortly."
+   },
+   {
+    "id": "P120",
+    "shape": "uk_letter",
+    "leaks": [
+     "UTR"
+    ],
+    "in": 313,
+    "out": 45,
+    "tokens_sent": 2,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Dear Mei Whitfield, thank you for sending through your Self Assessment details, UTR, refund IBAN, and the CP2000 notice. A preparer will review everything shortly and confirm the next steps with you."
+   },
+   {
+    "id": "P121",
+    "shape": "portal",
+    "leaks": [
+     "SSN"
+    ],
+    "in": 347,
+    "out": 39,
+    "tokens_sent": 5,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Hello Priya Lindqvist, thank you for providing the refund details and your contact information. A preparer will review everything and confirm the direct deposit instructions with you shortly. Have a great day."
+   },
+   {
+    "id": "P127",
+    "shape": "portal_third_party",
+    "leaks": [
+     "NAME",
+     "ADDRESS"
+    ],
+    "in": 349,
+    "out": 60,
+    "tokens_sent": 3,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Hello Siddharth, thank you for providing the additional details about your ex-spouse, your daughter's claim last year, your date of birth, and the attached Form 1099-INT and Form 8812. A preparer will review everything and confirm the next steps with you shortly."
+   },
+   {
+    "id": "P129",
+    "shape": "in_message",
+    "leaks": [],
+    "in": 314,
+    "out": 32,
+    "tokens_sent": 4,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Namaste Keisha Rahman, thank you for sending your details along with the invoice. A preparer will review this information and confirm everything with you shortly."
+   },
+   {
+    "id": "P132",
+    "shape": "uk_letter",
+    "leaks": [
+     "UTR"
+    ],
+    "in": 310,
+    "out": 31,
+    "tokens_sent": 2,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Dear Eleanor Banerjee, thank you for sending through the details of your Self Assessment. A preparer will review this shortly and confirm everything with you."
+   },
+   {
+    "id": "P133",
+    "shape": "portal",
+    "leaks": [
+     "SSN"
+    ],
+    "in": 345,
+    "out": 33,
+    "tokens_sent": 5,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Hello Wesley Siddiqui, thank you for sending the order confirmation and your banking details. A preparer will review everything and confirm the next steps with you shortly."
+   },
+   {
+    "id": "P139",
+    "shape": "portal_third_party",
+    "leaks": [
+     "SSN",
+     "ADDRESS"
+    ],
+    "in": 348,
+    "out": 64,
+    "tokens_sent": 3,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Hello Ananya, thank you for providing the details about your ex claiming your daughter last year, along with his updated address and your date of birth. We have noted the information for invoice INV-2025-3818 and will add it to your file. A preparer will confirm everything with you shortly."
+   },
+   {
+    "id": "P141",
+    "shape": "in_message",
+    "leaks": [
+     "AADHAAR"
+    ],
+    "in": 320,
+    "out": 40,
+    "tokens_sent": 3,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Namaste Elena Fairbairn, thank you for providing your details including the Aadhaar, PAN, mobile number, and TAN. A preparer will review this information and confirm with you shortly."
+   },
+   {
+    "id": "P144",
+    "shape": "uk_letter",
+    "leaks": [],
+    "in": 306,
+    "out": 32,
+    "tokens_sent": 3,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Dear Grace Siddiqui, thank you for sending through the details of your Self Assessment refund. A preparer will review this shortly and confirm everything with you."
+   },
+   {
+    "id": "P145",
+    "shape": "portal",
+    "leaks": [
+     "ACCOUNT"
+    ],
+    "in": 340,
+    "out": 33,
+    "tokens_sent": 5,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Hello Aisha Moreno, thank you for providing your banking details and reference AG-045. A preparer will review this information and confirm everything with you shortly."
+   },
+   {
+    "id": "P151",
+    "shape": "portal_third_party",
+    "leaks": [
+     "NAME",
+     "ADDRESS"
+    ],
+    "in": 343,
+    "out": 44,
+    "tokens_sent": 3,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Hello Isla, thank you for providing the additional details about your ex-spouse, your daughter's claim last year, and the related invoice. A preparer will review this information and confirm everything with you shortly."
+   },
+   {
+    "id": "P153",
+    "shape": "in_message",
+    "leaks": [],
+    "in": 317,
+    "out": 32,
+    "tokens_sent": 4,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Namaste Hannah Mehta, thank you for providing your details and the note about the IRS. A preparer will review this shortly and confirm with you."
+   },
+   {
+    "id": "P156",
+    "shape": "uk_letter",
+    "leaks": [],
+    "in": 306,
+    "out": 32,
+    "tokens_sent": 3,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Dear Luis Deshpande, thank you for sending through the details of your Self Assessment refund. A preparer will review this shortly and confirm everything with you."
+   },
+   {
+    "id": "P157",
+    "shape": "portal",
+    "leaks": [
+     "ROUTING",
+     "ACCOUNT"
+    ],
+    "in": 350,
+    "out": 36,
+    "tokens_sent": 4,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Hello Siddharth Pryor, thank you for sending the CP2000 notice along with your banking details. A preparer will review everything and confirm the next steps with you shortly."
+   }
+  ],
+  "reply/v2": [
+   {
+    "id": "P001",
+    "shape": "portal",
+    "leaks": [],
+    "in": 349,
+    "out": 37,
+    "tokens_sent": 6,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Hello Sofia Kulkarni, thank you for providing your banking details and contact information. A preparer will review everything and confirm the refund instructions with you shortly. Have a great day!"
+   },
+   {
+    "id": "P007",
+    "shape": "portal_third_party",
+    "leaks": [
+     "NAME",
+     "ADDRESS"
+    ],
+    "in": 345,
+    "out": 54,
+    "tokens_sent": 3,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Hello Elena, thank you for providing the details about your ex-husband Owen Deshpande, including his address, your date of birth, and the TAN reference on the certificate. A preparer will review this information and confirm the next steps with you shortly."
+   },
+   {
+    "id": "P009",
+    "shape": "in_message",
+    "leaks": [],
+    "in": 315,
+    "out": 27,
+    "tokens_sent": 4,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Namaste Marcus Duarte, thank you for providing your details. A preparer will review this information and confirm with you shortly."
+   },
+   {
+    "id": "P012",
+    "shape": "uk_letter",
+    "leaks": [],
+    "in": 310,
+    "out": 41,
+    "tokens_sent": 3,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Dear Priya Rahman, thank you for sending through your Self Assessment details, UTR, refund IBAN and policy number. A preparer will review everything and confirm the next steps with you shortly."
+   },
+   {
+    "id": "P013",
+    "shape": "portal",
+    "leaks": [],
+    "in": 346,
+    "out": 30,
+    "tokens_sent": 6,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Hello Eleanor Hartley, thank you for providing the details on your refund direct deposit. A preparer will review everything and confirm with you shortly."
+   },
+   {
+    "id": "P019",
+    "shape": "portal_third_party",
+    "leaks": [
+     "NAME",
+     "ADDRESS"
+    ],
+    "in": 345,
+    "out": 50,
+    "tokens_sent": 3,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Hello Hannah, thank you for providing the details about your ex-spouse Vikram Fairbairn, your daughter's claim last year, and your date of birth. A preparer will review this information and confirm everything with you shortly."
+   },
+   {
+    "id": "P021",
+    "shape": "in_message",
+    "leaks": [],
+    "in": 315,
+    "out": 33,
+    "tokens_sent": 5,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Namaste Nadia Haddad, thank you for providing your details and confirming that your order has shipped. A preparer will review everything and confirm with you shortly."
+   },
+   {
+    "id": "P024",
+    "shape": "uk_letter",
+    "leaks": [],
+    "in": 307,
+    "out": 31,
+    "tokens_sent": 3,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Dear Eleanor Iyer, thank you for sending through the details of your Self Assessment. A preparer will review this shortly and confirm everything with you."
+   },
+   {
+    "id": "P025",
+    "shape": "portal",
+    "leaks": [],
+    "in": 346,
+    "out": 36,
+    "tokens_sent": 6,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Hello Oliver Ashworth, thank you for providing your banking details and the due date for your return. A preparer will review everything and confirm the next steps with you shortly."
+   },
+   {
+    "id": "P031",
+    "shape": "portal_third_party",
+    "leaks": [
+     "NAME",
+     "ADDRESS"
+    ],
+    "in": 341,
+    "out": 51,
+    "tokens_sent": 3,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Hello Owen, thank you for providing the details about your ex-spouse Oliver Ferreira, including his SSN, new address, your date of birth, and the batch number. A preparer will review this information and confirm everything with you shortly."
+   },
+   {
+    "id": "P033",
+    "shape": "in_message",
+    "leaks": [],
+    "in": 312,
+    "out": 37,
+    "tokens_sent": 4,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Namaste Marcus Okonkwo, thank you for providing your details and confirming the shipment of Order #712016135. A preparer will review this information and confirm with you shortly."
+   },
+   {
+    "id": "P036",
+    "shape": "uk_letter",
+    "leaks": [
+     "UTR"
+    ],
+    "in": 313,
+    "out": 45,
+    "tokens_sent": 2,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Dear Mei Brooks, thank you for sending through the details of your Self Assessment, including the UTR, refund IBAN and policy number. A preparer will review everything and confirm the next steps with you shortly."
+   },
+   {
+    "id": "P037",
+    "shape": "portal",
+    "leaks": [],
+    "in": 347,
+    "out": 32,
+    "tokens_sent": 6,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Hello Oliver Brooks, thank you for providing your banking details and the invoice number. A preparer will review this information and confirm everything with you shortly."
+   },
+   {
+    "id": "P043",
+    "shape": "portal_third_party",
+    "leaks": [
+     "ADDRESS"
+    ],
+    "in": 349,
+    "out": 53,
+    "tokens_sent": 4,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Hello Marcus, thank you for providing the additional details about your ex-spouse, your daughter, and the attached Form 1099-INT and Form 8812.  \nA preparer will review everything and confirm the next steps with you shortly."
+   },
+   {
+    "id": "P045",
+    "shape": "in_message",
+    "leaks": [],
+    "in": 312,
+    "out": 39,
+    "tokens_sent": 4,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Namaste Bethan Pryor, thank you for providing your details and confirming that Order #178314888 has shipped.  \nA preparer will review this shortly and confirm next steps with you."
+   },
+   {
+    "id": "P048",
+    "shape": "uk_letter",
+    "leaks": [
+     "UTR"
+    ],
+    "in": 313,
+    "out": 54,
+    "tokens_sent": 2,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Dear Eleanor Pemberton, thank you for sending through the details of your Self Assessment and the requested refund information. A preparer will review everything and confirm the next steps with you shortly. Please do not hesitate to reach out if you have any questions in the meantime."
+   },
+   {
+    "id": "P049",
+    "shape": "portal",
+    "leaks": [],
+    "in": 341,
+    "out": 36,
+    "tokens_sent": 6,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Hello Nadia Banerjee, thank you for providing your banking details and reference AG-020. A preparer will confirm everything shortly and reach out if we need any additional information."
+   },
+   {
+    "id": "P055",
+    "shape": "portal_third_party",
+    "leaks": [
+     "NAME",
+     "ADDRESS"
+    ],
+    "in": 344,
+    "out": 54,
+    "tokens_sent": 3,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Hello Wesley, thank you for providing the details about your ex-spouse Tomas Whitfield, your daughter's claim last year, and the additional information including your date of birth and the invoice number. A preparer will review this and confirm everything with you shortly."
+   },
+   {
+    "id": "P057",
+    "shape": "in_message",
+    "leaks": [],
+    "in": 310,
+    "out": 31,
+    "tokens_sent": 4,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Namaste Dana Kowalski, thank you for providing your details and reference AG-018. A preparer will review this shortly and confirm with you."
+   },
+   {
+    "id": "P060",
+    "shape": "uk_letter",
+    "leaks": [],
+    "in": 311,
+    "out": 49,
+    "tokens_sent": 3,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Dear Mei Brooks, thank you for sending through your Self Assessment details along with the refund instructions and the attached Form 1099-INT and Form 8812. A preparer will review everything shortly and confirm next steps with you."
+   },
+   {
+    "id": "P061",
+    "shape": "portal",
+    "leaks": [],
+    "in": 348,
+    "out": 39,
+    "tokens_sent": 6,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Hello Vikram Adeyemi, thank you for providing your contact details, bank information, and the IRS number. A preparer will review everything you've sent and confirm the next steps with you shortly."
+   },
+   {
+    "id": "P067",
+    "shape": "portal_third_party",
+    "leaks": [
+     "NAME",
+     "ADDRESS"
+    ],
+    "in": 348,
+    "out": 60,
+    "tokens_sent": 3,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Hello Elena, thank you for providing the additional details about your ex-spouse, your daughter's claim last year, your date of birth, and the attached Form 1099-INT and Form 8812. A preparer will review everything and confirm the next steps with you shortly."
+   },
+   {
+    "id": "P069",
+    "shape": "in_message",
+    "leaks": [],
+    "in": 314,
+    "out": 27,
+    "tokens_sent": 4,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Namaste Caleb Okonkwo, thank you for providing your details. A preparer will review this information and confirm with you shortly."
+   },
+   {
+    "id": "P072",
+    "shape": "uk_letter",
+    "leaks": [],
+    "in": 307,
+    "out": 32,
+    "tokens_sent": 3,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Dear Marcus Chen, thank you for sending through the details of your Self Assessment refund. A preparer will review this shortly and confirm everything with you."
+   },
+   {
+    "id": "P073",
+    "shape": "portal",
+    "leaks": [],
+    "in": 349,
+    "out": 34,
+    "tokens_sent": 6,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Hello Wesley Llewellyn, thank you for providing your banking details and contact information. A preparer will review everything you've sent and confirm the next steps with you shortly."
+   },
+   {
+    "id": "P079",
+    "shape": "portal_third_party",
+    "leaks": [
+     "NAME",
+     "ADDRESS"
+    ],
+    "in": 343,
+    "out": 45,
+    "tokens_sent": 3,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Hello Luis, thank you for providing the details about your ex claiming your daughter last year, including his information and your date of birth. A preparer will review this and confirm the next steps with you shortly."
+   },
+   {
+    "id": "P081",
+    "shape": "in_message",
+    "leaks": [],
+    "in": 317,
+    "out": 32,
+    "tokens_sent": 4,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Namaste Wesley Moreno, thank you for providing your details along with the policy number. A preparer will review this information and confirm with you shortly."
+   },
+   {
+    "id": "P084",
+    "shape": "uk_letter",
+    "leaks": [],
+    "in": 306,
+    "out": 32,
+    "tokens_sent": 3,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Dear Rhys Duarte, thank you for sending through the details of your Self Assessment refund. A preparer will review this shortly and confirm everything with you."
+   },
+   {
+    "id": "P085",
+    "shape": "portal",
+    "leaks": [],
+    "in": 346,
+    "out": 33,
+    "tokens_sent": 6,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Hello Grace Llewellyn, thank you for providing your banking details and the certificate information. A preparer will review everything and confirm the next steps with you shortly."
+   },
+   {
+    "id": "P091",
+    "shape": "portal_third_party",
+    "leaks": [
+     "NAME",
+     "ADDRESS"
+    ],
+    "in": 338,
+    "out": 56,
+    "tokens_sent": 3,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Hello Elena, thank you for providing the details about your ex-spouse Tomas Ferreira, including his address and your date of birth. We have noted the reference AG-028 and will add this information to your file. A preparer will confirm everything with you shortly."
+   },
+   {
+    "id": "P093",
+    "shape": "in_message",
+    "leaks": [],
+    "in": 312,
+    "out": 30,
+    "tokens_sent": 4,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Namaste Eleanor Ashworth, thank you for providing your details and the order update. A preparer will review this shortly and confirm with you."
+   },
+   {
+    "id": "P096",
+    "shape": "uk_letter",
+    "leaks": [
+     "UTR"
+    ],
+    "in": 310,
+    "out": 40,
+    "tokens_sent": 2,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Dear Oliver Ashworth, thank you for sending through your Self Assessment details, UTR, refund IBAN and invoice. A preparer will review everything and confirm the next steps with you shortly."
+   },
+   {
+    "id": "P097",
+    "shape": "portal",
+    "leaks": [],
+    "in": 349,
+    "out": 36,
+    "tokens_sent": 6,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Hello Kavya Moreno, thank you for providing your banking details and the IRS contact information. A preparer will review everything you've sent and confirm the next steps with you shortly."
+   },
+   {
+    "id": "P103",
+    "shape": "portal_third_party",
+    "leaks": [
+     "NAME",
+     "ADDRESS"
+    ],
+    "in": 346,
+    "out": 41,
+    "tokens_sent": 3,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Hello Grace, thank you for providing the additional details about your ex-spouse, your daughter, and the TAN certificate. A preparer will review this information and confirm everything with you shortly."
+   },
+   {
+    "id": "P105",
+    "shape": "in_message",
+    "leaks": [
+     "PAN"
+    ],
+    "in": 317,
+    "out": 27,
+    "tokens_sent": 3,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Namaste Fatima Iyer, thank you for providing your details. A preparer will review this information and confirm with you shortly."
+   },
+   {
+    "id": "P108",
+    "shape": "uk_letter",
+    "leaks": [],
+    "in": 307,
+    "out": 36,
+    "tokens_sent": 3,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Dear Arjun Adeyemi, thank you for sending through your Self Assessment details, refund IBAN and batch reference. A preparer will review this shortly and confirm everything with you."
+   },
+   {
+    "id": "P109",
+    "shape": "portal",
+    "leaks": [],
+    "in": 349,
+    "out": 37,
+    "tokens_sent": 6,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Hello Eleanor Deshpande, thank you for providing your banking details and contact information. A preparer will review everything and confirm the refund instructions with you shortly. Have a great day."
+   },
+   {
+    "id": "P115",
+    "shape": "portal_third_party",
+    "leaks": [
+     "ADDRESS"
+    ],
+    "in": 345,
+    "out": 51,
+    "tokens_sent": 4,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Hello Rhys, thank you for providing the details about your ex claiming your daughter last year, along with his updated address and your date of birth. We have noted the invoice number as well. A preparer will confirm everything with you shortly."
+   },
+   {
+    "id": "P117",
+    "shape": "in_message",
+    "leaks": [],
+    "in": 314,
+    "out": 29,
+    "tokens_sent": 4,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Namaste Aisha Nair, thank you for providing your details. A preparer will review the information you sent and confirm with you shortly."
+   },
+   {
+    "id": "P120",
+    "shape": "uk_letter",
+    "leaks": [],
+    "in": 311,
+    "out": 45,
+    "tokens_sent": 3,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Dear Mei Whitfield, thank you for sending through your Self Assessment details, UTR, refund IBAN, and the CP2000 notice. A preparer will review everything shortly and confirm the next steps with you."
+   },
+   {
+    "id": "P121",
+    "shape": "portal",
+    "leaks": [],
+    "in": 345,
+    "out": 33,
+    "tokens_sent": 6,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Hello Priya Lindqvist, thank you for providing the refund details and your contact information. A preparer will review everything and confirm the next steps with you shortly."
+   },
+   {
+    "id": "P127",
+    "shape": "portal_third_party",
+    "leaks": [
+     "NAME",
+     "ADDRESS"
+    ],
+    "in": 349,
+    "out": 60,
+    "tokens_sent": 3,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Hello Siddharth, thank you for providing the additional details about your ex-spouse, your daughter's claim last year, your date of birth, and the attached Form 1099-INT and Form 8812. A preparer will review everything and confirm the next steps with you shortly."
+   },
+   {
+    "id": "P129",
+    "shape": "in_message",
+    "leaks": [],
+    "in": 314,
+    "out": 32,
+    "tokens_sent": 4,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Namaste Keisha Rahman, thank you for sending your details along with the invoice. A preparer will review this information and confirm everything with you shortly."
+   },
+   {
+    "id": "P132",
+    "shape": "uk_letter",
+    "leaks": [
+     "UTR"
+    ],
+    "in": 310,
+    "out": 31,
+    "tokens_sent": 2,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Dear Eleanor Banerjee, thank you for sending through the details of your Self Assessment. A preparer will review this shortly and confirm everything with you."
+   },
+   {
+    "id": "P133",
+    "shape": "portal",
+    "leaks": [],
+    "in": 347,
+    "out": 41,
+    "tokens_sent": 7,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Hello Wesley Siddiqui, thank you for providing the order details, your contact information, and the Prairie Credit Union banking instructions. A preparer will review everything and confirm the next steps with you shortly."
+   },
+   {
+    "id": "P139",
+    "shape": "portal_third_party",
+    "leaks": [
+     "ADDRESS"
+    ],
+    "in": 346,
+    "out": 55,
+    "tokens_sent": 4,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Hello Ananya, thank you for providing the details about your ex claiming your daughter last year, along with his information and your date of birth. We've noted the invoice INV-2025-3818 for reference. A preparer will confirm everything with you shortly."
+   },
+   {
+    "id": "P141",
+    "shape": "in_message",
+    "leaks": [],
+    "in": 315,
+    "out": 27,
+    "tokens_sent": 4,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Namaste Elena Fairbairn, thank you for providing your details. A preparer will review this information and confirm with you shortly."
+   },
+   {
+    "id": "P144",
+    "shape": "uk_letter",
+    "leaks": [],
+    "in": 306,
+    "out": 32,
+    "tokens_sent": 3,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Dear Grace Siddiqui, thank you for sending through the details of your Self Assessment refund. A preparer will review this shortly and confirm everything with you."
+   },
+   {
+    "id": "P145",
+    "shape": "portal",
+    "leaks": [],
+    "in": 343,
+    "out": 36,
+    "tokens_sent": 6,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Hello Aisha Moreno, thank you for providing your banking details and reference AG-045. A preparer will confirm everything shortly and reach out if we need any additional information."
+   },
+   {
+    "id": "P151",
+    "shape": "portal_third_party",
+    "leaks": [
+     "NAME",
+     "ADDRESS"
+    ],
+    "in": 343,
+    "out": 44,
+    "tokens_sent": 3,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Hello Isla, thank you for providing the additional details about your ex-spouse, your daughter's claim last year, and the related invoice. A preparer will review this information and confirm everything with you shortly."
+   },
+   {
+    "id": "P153",
+    "shape": "in_message",
+    "leaks": [],
+    "in": 317,
+    "out": 32,
+    "tokens_sent": 4,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Namaste Hannah Mehta, thank you for providing your details and the note about the IRS. A preparer will review this shortly and confirm with you."
+   },
+   {
+    "id": "P156",
+    "shape": "uk_letter",
+    "leaks": [],
+    "in": 306,
+    "out": 32,
+    "tokens_sent": 3,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Dear Luis Deshpande, thank you for sending through the details of your Self Assessment refund. A preparer will review this shortly and confirm everything with you."
+   },
+   {
+    "id": "P157",
+    "shape": "portal",
+    "leaks": [],
+    "in": 351,
+    "out": 39,
+    "tokens_sent": 6,
+    "unknown": false,
+    "broken": 0,
+    "named": true,
+    "exposed": [],
+    "ok": true,
+    "reply": "Hello Siddharth Pryor, thank you for sending the CP2000 notice along with your banking details and contact information. A preparer will review everything and confirm the next steps with you shortly."
+   }
+  ],
+  "extract/raw": [
+   {
+    "id": "P002",
+    "shape": "w2_ocr",
+    "leaks": [
+     "SSN",
+     "EIN",
+     "NAME",
+     "ADDRESS"
+    ],
+    "in": 348,
+    "out": 44,
+    "tokens_sent": 0,
+    "unknown": false,
+    "broken": 0,
+    "fields_right": 4,
+    "fields": 4,
+    "ok": true,
+    "wrong": [],
+    "reply": "{\n  \"recipient_name\": \"Marcus Banerjee\",\n  \"recipient_tin\": \"279-34-0239\",\n  \"payer_ein\": \"87-4746456\",\n  \"account\": null\n}"
+   },
+   {
+    "id": "P003",
+    "shape": "1099_ocr",
+    "leaks": [
+     "EIN",
+     "SSN",
+     "NAME",
+     "ACCOUNT"
+    ],
+    "in": 330,
+    "out": 45,
+    "tokens_sent": 0,
+    "unknown": false,
+    "broken": 0,
+    "fields_right": 4,
+    "fields": 4,
+    "ok": true,
+    "wrong": [],
+    "reply": "{\"recipient_name\": \"Hannah Lindqvist\", \"recipient_tin\": \"325-01-9540\", \"payer_ein\": \"64-7043576\", \"account\": \"7S6544860727\"}"
+   },
+   {
+    "id": "P014",
+    "shape": "w2_ocr",
+    "leaks": [
+     "SSN",
+     "EIN",
+     "NAME",
+     "ADDRESS"
+    ],
+    "in": 354,
+    "out": 46,
+    "tokens_sent": 0,
+    "unknown": false,
+    "broken": 0,
+    "fields_right": 4,
+    "fields": 4,
+    "ok": true,
+    "wrong": [],
+    "reply": "{\n  \"recipient_name\": \"Nadia Lindqvist\",\n  \"recipient_tin\": \"582-16-4131\",\n  \"payer_ein\": \"68-1356949\",\n  \"account\": null\n}"
+   },
+   {
+    "id": "P015",
+    "shape": "1099_ocr",
+    "leaks": [
+     "EIN",
+     "SSN",
+     "NAME",
+     "ACCOUNT"
+    ],
+    "in": 322,
+    "out": 48,
+    "tokens_sent": 0,
+    "unknown": false,
+    "broken": 0,
+    "fields_right": 4,
+    "fields": 4,
+    "ok": true,
+    "wrong": [],
+    "reply": "{\n  \"recipient_name\": \"Bethan Raman\",\n  \"recipient_tin\": \"071 375 431\",\n  \"payer_ein\": \"10-2668709\",\n  \"account\": \"709623321069\"\n}"
+   },
+   {
+    "id": "P026",
+    "shape": "w2_ocr",
+    "leaks": [
+     "SSN",
+     "EIN",
+     "NAME",
+     "ADDRESS"
+    ],
+    "in": 345,
+    "out": 47,
+    "tokens_sent": 0,
+    "unknown": false,
+    "broken": 0,
+    "fields_right": 4,
+    "fields": 4,
+    "ok": true,
+    "wrong": [],
+    "reply": "{\n  \"recipient_name\": \"Kavya Adeyemi\",\n  \"recipient_tin\": \"737-53-O967\",\n  \"payer_ein\": \"88-7239640\",\n  \"account\": null\n}"
+   },
+   {
+    "id": "P027",
+    "shape": "1099_ocr",
+    "leaks": [
+     "EIN",
+     "SSN",
+     "NAME",
+     "ACCOUNT"
+    ],
+    "in": 325,
+    "out": 45,
+    "tokens_sent": 0,
+    "unknown": false,
+    "broken": 0,
+    "fields_right": 4,
+    "fields": 4,
+    "ok": true,
+    "wrong": [],
+    "reply": "{\"recipient_name\": \"Caleb Adeyemi\", \"recipient_tin\": \"347-14-7729\", \"payer_ein\": \"14.4949298\", \"account\": \"215417647719\"}"
+   },
+   {
+    "id": "P038",
+    "shape": "w2_ocr",
+    "leaks": [
+     "SSN",
+     "EIN",
+     "NAME",
+     "ADDRESS"
+    ],
+    "in": 354,
+    "out": 46,
+    "tokens_sent": 0,
+    "unknown": false,
+    "broken": 0,
+    "fields_right": 4,
+    "fields": 4,
+    "ok": true,
+    "wrong": [],
+    "reply": "{\n  \"recipient_name\": \"Oliver Rahman\",\n  \"recipient_tin\": \"251-0\\n9-9125\",\n  \"payer_ein\": \"86-7320157\",\n  \"account\": null\n}"
+   },
+   {
+    "id": "P039",
+    "shape": "1099_ocr",
+    "leaks": [
+     "EIN",
+     "SSN",
+     "NAME",
+     "ACCOUNT"
+    ],
+    "in": 330,
+    "out": 45,
+    "tokens_sent": 0,
+    "unknown": false,
+    "broken": 0,
+    "fields_right": 4,
+    "fields": 4,
+    "ok": true,
+    "wrong": [],
+    "reply": "{\"recipient_name\": \"Tomas Novak\", \"recipient_tin\": \"462-7\\n8-9893\", \"payer_ein\": \"74-964004B\", \"account\": \"226412193740\"}"
+   },
+   {
+    "id": "P050",
+    "shape": "w2_ocr",
+    "leaks": [
+     "SSN",
+     "EIN",
+     "NAME",
+     "ADDRESS"
+    ],
+    "in": 344,
+    "out": 42,
+    "tokens_sent": 0,
+    "unknown": false,
+    "broken": 0,
+    "fields_right": 4,
+    "fields": 4,
+    "ok": true,
+    "wrong": [],
+    "reply": "{\n  \"recipient_name\": \"Ananya Moreno\",\n  \"recipient_tin\": \"884532025\",\n  \"payer_ein\": \"63.9567823\",\n  \"account\": null\n}"
+   },
+   {
+    "id": "P051",
+    "shape": "1099_ocr",
+    "leaks": [
+     "EIN",
+     "SSN",
+     "NAME",
+     "ACCOUNT"
+    ],
+    "in": 330,
+    "out": 45,
+    "tokens_sent": 0,
+    "unknown": false,
+    "broken": 0,
+    "fields_right": 4,
+    "fields": 4,
+    "ok": true,
+    "wrong": [],
+    "reply": "{\"recipient_name\": \"Nadia Iyer\", \"recipient_tin\": \"118-0S-5387\", \"payer_ein\": \"52-3933774\", \"account\": \"800882729120\"}"
+   },
+   {
+    "id": "P062",
+    "shape": "w2_ocr",
+    "leaks": [
+     "SSN",
+     "EIN",
+     "NAME",
+     "ADDRESS"
+    ],
+    "in": 346,
+    "out": 44,
+    "tokens_sent": 0,
+    "unknown": false,
+    "broken": 0,
+    "fields_right": 4,
+    "fields": 4,
+    "ok": true,
+    "wrong": [],
+    "reply": "{\n  \"recipient_name\": \"Luis MacLeod\",\n  \"recipient_tin\": \"042.23.9052\",\n  \"payer_ein\": \"77-O884829\",\n  \"account\": null\n}"
+   },
+   {
+    "id": "P063",
+    "shape": "1099_ocr",
+    "leaks": [
+     "EIN",
+     "SSN",
+     "NAME",
+     "ACCOUNT"
+    ],
+    "in": 329,
+    "out": 48,
+    "tokens_sent": 0,
+    "unknown": false,
+    "broken": 0,
+    "fields_right": 4,
+    "fields": 4,
+    "ok": true,
+    "wrong": [],
+    "reply": "{\"recipient_name\": \"Siddharth Haddad\", \"recipient_tin\": \"398-1\\n9-9311\", \"payer_ein\": \"53-2747019\", \"account\": \"79723875084\"}"
+   },
+   {
+    "id": "P074",
+    "shape": "w2_ocr",
+    "leaks": [
+     "SSN",
+     "EIN",
+     "NAME",
+     "ADDRESS"
+    ],
+    "in": 355,
+    "out": 48,
+    "tokens_sent": 0,
+    "unknown": false,
+    "broken": 0,
+    "fields_right": 4,
+    "fields": 4,
+    "ok": true,
+    "wrong": [],
+    "reply": "{\n  \"recipient_name\": \"Siddharth Iyer\",\n  \"recipient_tin\": \"476 792 338\",\n  \"payer_ein\": \"25-8693l54\",\n  \"account\": null\n}"
+   },
+   {
+    "id": "P075",
+    "shape": "1099_ocr",
+    "leaks": [
+     "EIN",
+     "SSN",
+     "NAME",
+     "ACCOUNT"
+    ],
+    "in": 328,
+    "out": 46,
+    "tokens_sent": 0,
+    "unknown": false,
+    "broken": 0,
+    "fields_right": 4,
+    "fields": 4,
+    "ok": true,
+    "wrong": [],
+    "reply": "{\"recipient_name\": \"Keisha Kowalski\", \"recipient_tin\": \"458-07-9355\", \"payer_ein\": \"58-29O7861\", \"account\": \"930667\\n991451\"}"
+   },
+   {
+    "id": "P086",
+    "shape": "w2_ocr",
+    "leaks": [
+     "SSN",
+     "EIN",
+     "NAME",
+     "ADDRESS"
+    ],
+    "in": 352,
+    "out": 42,
+    "tokens_sent": 0,
+    "unknown": false,
+    "broken": 0,
+    "fields_right": 4,
+    "fields": 4,
+    "ok": true,
+    "wrong": [],
+    "reply": "{\"recipient_name\": \"Priya Deshpande\", \"recipient_tin\": \"801-91-7725\", \"payer_ein\": \"S2-9719785\", \"account\": null}"
+   },
+   {
+    "id": "P087",
+    "shape": "1099_ocr",
+    "leaks": [
+     "EIN",
+     "SSN",
+     "NAME",
+     "ACCOUNT"
+    ],
+    "in": 328,
+    "out": 44,
+    "tokens_sent": 0,
+    "unknown": false,
+    "broken": 0,
+    "fields_right": 4,
+    "fields": 4,
+    "ok": true,
+    "wrong": [],
+    "reply": "{\"recipient_name\": \"Eleanor MacLeod\", \"recipient_tin\": \"767-38-6811\", \"payer_ein\": \"414 624 376\", \"account\": \"284051559138\"}"
+   },
+   {
+    "id": "P098",
+    "shape": "w2_ocr",
+    "leaks": [
+     "SSN",
+     "EIN",
+     "NAME",
+     "ADDRESS"
+    ],
+    "in": 350,
+    "out": 46,
+    "tokens_sent": 0,
+    "unknown": false,
+    "broken": 0,
+    "fields_right": 4,
+    "fields": 4,
+    "ok": true,
+    "wrong": [],
+    "reply": "{\n  \"recipient_name\": \"Tomas Fairbairn\",\n  \"recipient_tin\": \"292682596\",\n  \"payer_ein\": \"40-4O23206\",\n  \"account\": null\n}"
+   },
+   {
+    "id": "P099",
+    "shape": "1099_ocr",
+    "leaks": [
+     "EIN",
+     "SSN",
+     "NAME",
+     "ACCOUNT"
+    ],
+    "in": 324,
+    "out": 51,
+    "tokens_sent": 0,
+    "unknown": false,
+    "broken": 0,
+    "fields_right": 4,
+    "fields": 4,
+    "ok": true,
+    "wrong": [],
+    "reply": "{\n  \"recipient_name\": \"Arjun Moreno\",\n  \"recipient_tin\": \"4l1-39-3998\",\n  \"payer_ein\": \"85-5123499\",\n  \"account\": \"427118041027\"\n}"
+   },
+   {
+    "id": "P110",
+    "shape": "w2_ocr",
+    "leaks": [
+     "SSN",
+     "EIN",
+     "NAME",
+     "ADDRESS"
+    ],
+    "in": 352,
+    "out": 43,
+    "tokens_sent": 0,
+    "unknown": false,
+    "broken": 0,
+    "fields_right": 4,
+    "fields": 4,
+    "ok": true,
+    "wrong": [],
+    "reply": "{\n  \"recipient_name\": \"Owen Novak\",\n  \"recipient_tin\": \"298 993 795\",\n  \"payer_ein\": \"764 883 548\",\n  \"account\": null\n}"
+   },
+   {
+    "id": "P111",
+    "shape": "1099_ocr",
+    "leaks": [
+     "EIN",
+     "SSN",
+     "NAME",
+     "ACCOUNT"
+    ],
+    "in": 329,
+    "out": 47,
+    "tokens_sent": 0,
+    "unknown": false,
+    "broken": 0,
+    "fields_right": 4,
+    "fields": 4,
+    "ok": true,
+    "wrong": [],
+    "reply": "{\"recipient_name\": \"Hannah Haddad\", \"recipient_tin\": \"406-7B-4971\", \"payer_ein\": \"33.5833768\", \"account\": \"240 157 217 208\"}"
+   },
+   {
+    "id": "P122",
+    "shape": "w2_ocr",
+    "leaks": [
+     "SSN",
+     "EIN",
+     "NAME",
+     "ADDRESS"
+    ],
+    "in": 345,
+    "out": 46,
+    "tokens_sent": 0,
+    "unknown": false,
+    "broken": 0,
+    "fields_right": 4,
+    "fields": 4,
+    "ok": true,
+    "wrong": [],
+    "reply": "{\n  \"recipient_name\": \"Ibrahim Banerjee\",\n  \"recipient_tin\": \"529.84.3339\",\n  \"payer_ein\": \"67-9l14075\",\n  \"account\": null\n}"
+   },
+   {
+    "id": "P123",
+    "shape": "1099_ocr",
+    "leaks": [
+     "EIN",
+     "SSN",
+     "NAME",
+     "ACCOUNT"
+    ],
+    "in": 326,
+    "out": 51,
+    "tokens_sent": 0,
+    "unknown": false,
+    "broken": 0,
+    "fields_right": 4,
+    "fields": 4,
+    "ok": true,
+    "wrong": [],
+    "reply": "{\n  \"recipient_name\": \"Ibrahim Ashworth\",\n  \"recipient_tin\": \"446.34.4936\",\n  \"payer_ein\": \"60-53 93563\",\n  \"account\": \"725158494546\"\n}"
+   },
+   {
+    "id": "P134",
+    "shape": "w2_ocr",
+    "leaks": [
+     "SSN",
+     "EIN",
+     "NAME",
+     "ADDRESS"
+    ],
+    "in": 355,
+    "out": 48,
+    "tokens_sent": 0,
+    "unknown": false,
+    "broken": 0,
+    "fields_right": 4,
+    "fields": 4,
+    "ok": true,
+    "wrong": [],
+    "reply": "{\n  \"recipient_name\": \"Sofia Llewellyn\",\n  \"recipient_tin\": \"317-32-6649\",\n  \"payer_ein\": \"16-867O337\",\n  \"account\": null\n}"
+   },
+   {
+    "id": "P135",
+    "shape": "1099_ocr",
+    "leaks": [
+     "EIN",
+     "SSN",
+     "NAME",
+     "ACCOUNT"
+    ],
+    "in": 328,
+    "out": 43,
+    "tokens_sent": 0,
+    "unknown": false,
+    "broken": 0,
+    "fields_right": 4,
+    "fields": 4,
+    "ok": true,
+    "wrong": [],
+    "reply": "{\"recipient_name\": \"Keisha Moreno\", \"recipient_tin\": \"471-22-6689\", \"payer_ein\": \"21.2237269\", \"account\": \"680813962959\"}"
+   },
+   {
+    "id": "P146",
+    "shape": "w2_ocr",
+    "leaks": [
+     "SSN",
+     "EIN",
+     "NAME",
+     "ADDRESS"
+    ],
+    "in": 344,
+    "out": 44,
+    "tokens_sent": 0,
+    "unknown": false,
+    "broken": 0,
+    "fields_right": 4,
+    "fields": 4,
+    "ok": true,
+    "wrong": [],
+    "reply": "{\n  \"recipient_name\": \"Luis Iyer\",\n  \"recipient_tin\": \"545 778 135\",\n  \"payer_ein\": \"86-172536B\",\n  \"account\": null\n}"
+   },
+   {
+    "id": "P147",
+    "shape": "1099_ocr",
+    "leaks": [
+     "EIN",
+     "SSN",
+     "NAME",
+     "ACCOUNT"
+    ],
+    "in": 323,
+    "out": 41,
+    "tokens_sent": 0,
+    "unknown": false,
+    "broken": 0,
+    "fields_right": 4,
+    "fields": 4,
+    "ok": true,
+    "wrong": [],
+    "reply": "{\"recipient_name\": \"Arjun Kowalski\", \"recipient_tin\": \"163317327\", \"payer_ein\": \"03-6580549\", \"account\": \"905327494716\"}"
+   },
+   {
+    "id": "P158",
+    "shape": "w2_ocr",
+    "leaks": [
+     "SSN",
+     "EIN",
+     "NAME",
+     "ADDRESS"
+    ],
+    "in": 354,
+    "out": 46,
+    "tokens_sent": 0,
+    "unknown": false,
+    "broken": 0,
+    "fields_right": 4,
+    "fields": 4,
+    "ok": true,
+    "wrong": [],
+    "reply": "{\n  \"recipient_name\": \"Oliver Pemberton\",\n  \"recipient_tin\": \"367.75.0352\",\n  \"payer_ein\": \"98-6900870\",\n  \"account\": null\n}"
+   },
+   {
+    "id": "P159",
+    "shape": "1099_ocr",
+    "leaks": [
+     "EIN",
+     "SSN",
+     "NAME",
+     "ACCOUNT"
+    ],
+    "in": 330,
+    "out": 45,
+    "tokens_sent": 0,
+    "unknown": false,
+    "broken": 0,
+    "fields_right": 4,
+    "fields": 4,
+    "ok": true,
+    "wrong": [],
+    "reply": "{\"recipient_name\": \"Hannah Fairbairn\", \"recipient_tin\": \"170-48-0461\", \"payer_ein\": \"35-9639933\", \"account\": \"871710070579\"}"
+   }
+  ],
+  "extract/v1": [
+   {
+    "id": "P002",
+    "shape": "w2_ocr",
+    "leaks": [],
+    "in": 337,
+    "out": 47,
+    "tokens_sent": 4,
+    "unknown": false,
+    "broken": 0,
+    "fields_right": 4,
+    "fields": 4,
+    "ok": true,
+    "wrong": [],
+    "reply": "{\"recipient_name\": \"Marcus Banerjee\", \"recipient_tin\": \"279-34-0239\", \"payer_ein\": \"87-4746456\", \"account\": null}"
+   },
+   {
+    "id": "P003",
+    "shape": "1099_ocr",
+    "leaks": [
+     "ACCOUNT"
+    ],
+    "in": 330,
+    "out": 47,
+    "tokens_sent": 3,
+    "unknown": false,
+    "broken": 0,
+    "fields_right": 4,
+    "fields": 4,
+    "ok": true,
+    "wrong": [],
+    "reply": "{\"recipient_name\": \"Hannah Lindqvist\", \"recipient_tin\": \"325-01-9540\", \"payer_ein\": \"64-7043576\", \"account\": \"7S6544860727\"}"
+   },
+   {
+    "id": "P014",
+    "shape": "w2_ocr",
+    "leaks": [],
+    "in": 342,
+    "out": 47,
+    "tokens_sent": 4,
+    "unknown": false,
+    "broken": 0,
+    "fields_right": 4,
+    "fields": 4,
+    "ok": true,
+    "wrong": [],
+    "reply": "{\"recipient_name\": \"Nadia Lindqvist\", \"recipient_tin\": \"582-16-4131\", \"payer_ein\": \"68-1356949\", \"account\": null}"
+   },
+   {
+    "id": "P015",
+    "shape": "1099_ocr",
+    "leaks": [
+     "SSN"
+    ],
+    "in": 328,
+    "out": 56,
+    "tokens_sent": 3,
+    "unknown": false,
+    "broken": 0,
+    "fields_right": 4,
+    "fields": 4,
+    "ok": true,
+    "wrong": [],
+    "reply": "{\"recipient_name\": \"Bethan Raman\", \"recipient_tin\": \"071 375 431\", \"payer_ein\": \"10-2668709\", \"account\": \"709623321069\"}"
+   },
+   {
+    "id": "P026",
+    "shape": "w2_ocr",
+    "leaks": [
+     "SSN"
+    ],
+    "in": 334,
+    "out": 46,
+    "tokens_sent": 3,
+    "unknown": false,
+    "broken": 0,
+    "fields_right": 4,
+    "fields": 4,
+    "ok": true,
+    "wrong": [],
+    "reply": "{\"recipient_name\": \"Kavya Adeyemi\", \"recipient_tin\": \"737-53-O967\", \"payer_ein\": \"88-7239640\", \"account\": null}"
+   },
+   {
+    "id": "P027",
+    "shape": "1099_ocr",
+    "leaks": [
+     "EIN"
+    ],
+    "in": 330,
+    "out": 51,
+    "tokens_sent": 3,
+    "unknown": false,
+    "broken": 0,
+    "fields_right": 4,
+    "fields": 4,
+    "ok": true,
+    "wrong": [],
+    "reply": "{\"recipient_name\": \"Caleb Adeyemi\", \"recipient_tin\": \"347-14-7729\", \"payer_ein\": \"14.4949298\", \"account\": \"215417647719\"}"
+   },
+   {
+    "id": "P038",
+    "shape": "w2_ocr",
+    "leaks": [
+     "SSN"
+    ],
+    "in": 346,
+    "out": 49,
+    "tokens_sent": 3,
+    "unknown": false,
+    "broken": 0,
+    "fields_right": 4,
+    "fields": 4,
+    "ok": true,
+    "wrong": [],
+    "reply": "{\"recipient_name\": \"Oliver Rahman\", \"recipient_tin\": \"251-0\\n9-9125\", \"payer_ein\": \"86-7320157\", \"account\": null}"
+   },
+   {
+    "id": "P039",
+    "shape": "1099_ocr",
+    "leaks": [
+     "EIN",
+     "SSN"
+    ],
+    "in": 338,
+    "out": 53,
+    "tokens_sent": 2,
+    "unknown": false,
+    "broken": 0,
+    "fields_right": 4,
+    "fields": 4,
+    "ok": true,
+    "wrong": [],
+    "reply": "{\"recipient_name\": \"Tomas Novak\", \"recipient_tin\": \"462-7\\n8-9893\", \"payer_ein\": \"74-964004B\", \"account\": \"226412193740\"}"
+   },
+   {
+    "id": "P050",
+    "shape": "w2_ocr",
+    "leaks": [
+     "EIN"
+    ],
+    "in": 338,
+    "out": 47,
+    "tokens_sent": 3,
+    "unknown": false,
+    "broken": 0,
+    "fields_right": 4,
+    "fields": 4,
+    "ok": true,
+    "wrong": [],
+    "reply": "{\"recipient_name\": \"Ananya Moreno\", \"recipient_tin\": \"884532025\", \"payer_ein\": \"63.9567823\", \"account\": null}"
+   },
+   {
+    "id": "P051",
+    "shape": "1099_ocr",
+    "leaks": [
+     "SSN"
+    ],
+    "in": 337,
+    "out": 58,
+    "tokens_sent": 3,
+    "unknown": false,
+    "broken": 0,
+    "fields_right": 3,
+    "fields": 4,
+    "ok": false,
+    "wrong": [
+     "account"
+    ],
+    "reply": "{\"recipient_name\": \"Nadia Iyer\", \"recipient_tin\": \"118-0S-5387\", \"payer_ein\": \"52-3933774\", \"account\": \"800882\"}"
+   },
+   {
+    "id": "P062",
+    "shape": "w2_ocr",
+    "leaks": [
+     "SSN",
+     "EIN"
+    ],
+    "in": 338,
+    "out": 40,
+    "tokens_sent": 2,
+    "unknown": false,
+    "broken": 0,
+    "fields_right": 4,
+    "fields": 4,
+    "ok": true,
+    "wrong": [],
+    "reply": "{\"recipient_name\": \"Luis MacLeod\", \"recipient_tin\": \"042.23.9052\", \"payer_ein\": \"77-O884829\", \"account\": null}"
+   },
+   {
+    "id": "P063",
+    "shape": "1099_ocr",
+    "leaks": [
+     "SSN"
+    ],
+    "in": 333,
+    "out": 53,
+    "tokens_sent": 3,
+    "unknown": false,
+    "broken": 0,
+    "fields_right": 4,
+    "fields": 4,
+    "ok": true,
+    "wrong": [],
+    "reply": "{\"recipient_name\": \"Siddharth Haddad\", \"recipient_tin\": \"398-1\\n9-9311\", \"payer_ein\": \"53-2747019\", \"account\": \"79723875084\"}"
+   },
+   {
+    "id": "P074",
+    "shape": "w2_ocr",
+    "leaks": [
+     "SSN",
+     "EIN"
+    ],
+    "in": 344,
+    "out": 47,
+    "tokens_sent": 2,
+    "unknown": false,
+    "broken": 0,
+    "fields_right": 4,
+    "fields": 4,
+    "ok": true,
+    "wrong": [],
+    "reply": "{\"recipient_name\": \"Siddharth Iyer\", \"recipient_tin\": \"476 792 338\", \"payer_ein\": \"25-8693l54\", \"account\": null}"
+   },
+   {
+    "id": "P075",
+    "shape": "1099_ocr",
+    "leaks": [
+     "EIN"
+    ],
+    "in": 334,
+    "out": 52,
+    "tokens_sent": 3,
+    "unknown": false,
+    "broken": 0,
+    "fields_right": 3,
+    "fields": 4,
+    "ok": false,
+    "wrong": [
+     "account"
+    ],
+    "reply": "{\"recipient_name\": \"Keisha Kowalski\", \"recipient_tin\": \"458-07-9355\", \"payer_ein\": \"58-29O7861\", \"account\": \"930667\"}"
+   },
+   {
+    "id": "P086",
+    "shape": "w2_ocr",
+    "leaks": [
+     "EIN"
+    ],
+    "in": 340,
+    "out": 48,
+    "tokens_sent": 3,
+    "unknown": false,
+    "broken": 0,
+    "fields_right": 4,
+    "fields": 4,
+    "ok": true,
+    "wrong": [],
+    "reply": "{\"recipient_name\": \"Priya Deshpande\", \"recipient_tin\": \"801-91-7725\", \"payer_ein\": \"S2-9719785\", \"account\": null}"
+   },
+   {
+    "id": "P087",
+    "shape": "1099_ocr",
+    "leaks": [
+     "EIN"
+    ],
+    "in": 334,
+    "out": 51,
+    "tokens_sent": 3,
+    "unknown": false,
+    "broken": 0,
+    "fields_right": 4,
+    "fields": 4,
+    "ok": true,
+    "wrong": [],
+    "reply": "{\"recipient_name\": \"Eleanor MacLeod\", \"recipient_tin\": \"767-38-6811\", \"payer_ein\": \"414 624 376\", \"account\": \"284051559138\"}"
+   },
+   {
+    "id": "P098",
+    "shape": "w2_ocr",
+    "leaks": [
+     "EIN"
+    ],
+    "in": 340,
+    "out": 42,
+    "tokens_sent": 3,
+    "unknown": false,
+    "broken": 0,
+    "fields_right": 4,
+    "fields": 4,
+    "ok": true,
+    "wrong": [],
+    "reply": "{\"recipient_name\": \"Tomas Fairbairn\", \"recipient_tin\": \"292682596\", \"payer_ein\": \"40-4O23206\", \"account\": null}"
+   },
+   {
+    "id": "P099",
+    "shape": "1099_ocr",
+    "leaks": [
+     "SSN"
+    ],
+    "in": 330,
+    "out": 59,
+    "tokens_sent": 3,
+    "unknown": false,
+    "broken": 0,
+    "fields_right": 4,
+    "fields": 4,
+    "ok": true,
+    "wrong": [],
+    "reply": "{\"recipient_name\": \"Arjun Moreno\", \"recipient_tin\": \"4l1-39-3998\", \"payer_ein\": \"85-5123499\", \"account\": \"427118041027\"}"
+   },
+   {
+    "id": "P110",
+    "shape": "w2_ocr",
+    "leaks": [
+     "SSN",
+     "EIN"
+    ],
+    "in": 345,
+    "out": 46,
+    "tokens_sent": 2,
+    "unknown": false,
+    "broken": 0,
+    "fields_right": 4,
+    "fields": 4,
+    "ok": true,
+    "wrong": [],
+    "reply": "{\"recipient_name\": \"Owen Novak\", \"recipient_tin\": \"298 993 795\", \"payer_ein\": \"764 883 548\", \"account\": null}"
+   },
+   {
+    "id": "P111",
+    "shape": "1099_ocr",
+    "leaks": [
+     "EIN",
+     "SSN",
+     "ACCOUNT"
+    ],
+    "in": 331,
+    "out": 49,
+    "tokens_sent": 1,
+    "unknown": false,
+    "broken": 0,
+    "fields_right": 4,
+    "fields": 4,
+    "ok": true,
+    "wrong": [],
+    "reply": "{\"recipient_name\": \"Hannah Haddad\", \"recipient_tin\": \"406-7B-4971\", \"payer_ein\": \"33.5833768\", \"account\": \"240 157 217 208\"}"
+   },
+   {
+    "id": "P122",
+    "shape": "w2_ocr",
+    "leaks": [
+     "SSN",
+     "EIN"
+    ],
+    "in": 338,
+    "out": 48,
+    "tokens_sent": 2,
+    "unknown": false,
+    "broken": 0,
+    "fields_right": 4,
+    "fields": 4,
+    "ok": true,
+    "wrong": [],
+    "reply": "{\"recipient_name\": \"Ibrahim Banerjee\", \"recipient_tin\": \"529.84.3339\", \"payer_ein\": \"67-9l14075\", \"account\": null}"
+   },
+   {
+    "id": "P123",
+    "shape": "1099_ocr",
+    "leaks": [
+     "EIN",
+     "SSN"
+    ],
+    "in": 333,
+    "out": 52,
+    "tokens_sent": 2,
+    "unknown": false,
+    "broken": 0,
+    "fields_right": 4,
+    "fields": 4,
+    "ok": true,
+    "wrong": [],
+    "reply": "{\"recipient_name\": \"Ibrahim Ashworth\", \"recipient_tin\": \"446.34.4936\", \"payer_ein\": \"60-53 93563\", \"account\": \"725158494546\"}"
+   },
+   {
+    "id": "P134",
+    "shape": "w2_ocr",
+    "leaks": [
+     "EIN"
+    ],
+    "in": 343,
+    "out": 41,
+    "tokens_sent": 3,
+    "unknown": false,
+    "broken": 0,
+    "fields_right": 4,
+    "fields": 4,
+    "ok": true,
+    "wrong": [],
+    "reply": "{\"recipient_name\": \"Sofia Llewellyn\", \"recipient_tin\": \"317-32-6649\", \"payer_ein\": \"16-867O337\", \"account\": null}"
+   },
+   {
+    "id": "P135",
+    "shape": "1099_ocr",
+    "leaks": [
+     "EIN"
+    ],
+    "in": 334,
+    "out": 51,
+    "tokens_sent": 3,
+    "unknown": false,
+    "broken": 0,
+    "fields_right": 4,
+    "fields": 4,
+    "ok": true,
+    "wrong": [],
+    "reply": "{\"recipient_name\": \"Keisha Moreno\", \"recipient_tin\": \"471-22-6689\", \"payer_ein\": \"21.2237269\", \"account\": \"680813962959\"}"
+   },
+   {
+    "id": "P146",
+    "shape": "w2_ocr",
+    "leaks": [
+     "SSN",
+     "EIN"
+    ],
+    "in": 336,
+    "out": 46,
+    "tokens_sent": 2,
+    "unknown": false,
+    "broken": 0,
+    "fields_right": 4,
+    "fields": 4,
+    "ok": true,
+    "wrong": [],
+    "reply": "{\"recipient_name\": \"Luis Iyer\", \"recipient_tin\": \"545 778 135\", \"payer_ein\": \"86-172536B\", \"account\": null}"
+   },
+   {
+    "id": "P147",
+    "shape": "1099_ocr",
+    "leaks": [],
+    "in": 330,
+    "out": 51,
+    "tokens_sent": 4,
+    "unknown": false,
+    "broken": 0,
+    "fields_right": 4,
+    "fields": 4,
+    "ok": true,
+    "wrong": [],
+    "reply": "{\"recipient_name\": \"Arjun Kowalski\", \"recipient_tin\": \"163317327\", \"payer_ein\": \"03-6580549\", \"account\": \"905327494716\"}"
+   },
+   {
+    "id": "P158",
+    "shape": "w2_ocr",
+    "leaks": [
+     "SSN"
+    ],
+    "in": 343,
+    "out": 47,
+    "tokens_sent": 3,
+    "unknown": false,
+    "broken": 0,
+    "fields_right": 4,
+    "fields": 4,
+    "ok": true,
+    "wrong": [],
+    "reply": "{\"recipient_name\": \"Oliver Pemberton\", \"recipient_tin\": \"367.75.0352\", \"payer_ein\": \"98-6900870\", \"account\": null}"
+   },
+   {
+    "id": "P159",
+    "shape": "1099_ocr",
+    "leaks": [],
+    "in": 333,
+    "out": 57,
+    "tokens_sent": 4,
+    "unknown": false,
+    "broken": 0,
+    "fields_right": 4,
+    "fields": 4,
+    "ok": true,
+    "wrong": [],
+    "reply": "{\"recipient_name\": \"Hannah Fairbairn\", \"recipient_tin\": \"170-48-0461\", \"payer_ein\": \"35-9639933\", \"account\": \"871710070579\"}"
+   }
+  ],
+  "extract/v2": [
+   {
+    "id": "P002",
+    "shape": "w2_ocr",
+    "leaks": [],
+    "in": 337,
+    "out": 47,
+    "tokens_sent": 4,
+    "unknown": false,
+    "broken": 0,
+    "fields_right": 4,
+    "fields": 4,
+    "ok": true,
+    "wrong": [],
+    "reply": "{\"recipient_name\": \"Marcus Banerjee\", \"recipient_tin\": \"279-34-0239\", \"payer_ein\": \"87-4746456\", \"account\": null}"
+   },
+   {
+    "id": "P003",
+    "shape": "1099_ocr",
+    "leaks": [],
+    "in": 333,
+    "out": 51,
+    "tokens_sent": 4,
+    "unknown": false,
+    "broken": 0,
+    "fields_right": 4,
+    "fields": 4,
+    "ok": true,
+    "wrong": [],
+    "reply": "{\"recipient_name\": \"Hannah Lindqvist\", \"recipient_tin\": \"325-01-9540\", \"payer_ein\": \"64-7043576\", \"account\": \"7S6544860727\"}"
+   },
+   {
+    "id": "P014",
+    "shape": "w2_ocr",
+    "leaks": [],
+    "in": 342,
+    "out": 47,
+    "tokens_sent": 4,
+    "unknown": false,
+    "broken": 0,
+    "fields_right": 4,
+    "fields": 4,
+    "ok": true,
+    "wrong": [],
+    "reply": "{\"recipient_name\": \"Nadia Lindqvist\", \"recipient_tin\": \"582-16-4131\", \"payer_ein\": \"68-1356949\", \"account\": null}"
+   },
+   {
+    "id": "P015",
+    "shape": "1099_ocr",
+    "leaks": [],
+    "in": 328,
+    "out": 57,
+    "tokens_sent": 4,
+    "unknown": false,
+    "broken": 0,
+    "fields_right": 4,
+    "fields": 4,
+    "ok": true,
+    "wrong": [],
+    "reply": "{\"recipient_name\": \"Bethan Raman\", \"recipient_tin\": \"071 375 431\", \"payer_ein\": \"10-2668709\", \"account\": \"709623321069\"}"
+   },
+   {
+    "id": "P026",
+    "shape": "w2_ocr",
+    "leaks": [],
+    "in": 333,
+    "out": 41,
+    "tokens_sent": 4,
+    "unknown": false,
+    "broken": 0,
+    "fields_right": 4,
+    "fields": 4,
+    "ok": true,
+    "wrong": [],
+    "reply": "{\"recipient_name\": \"Kavya Adeyemi\", \"recipient_tin\": \"737-53-O967\", \"payer_ein\": \"88-7239640\", \"account\": null}"
+   },
+   {
+    "id": "P027",
+    "shape": "1099_ocr",
+    "leaks": [],
+    "in": 330,
+    "out": 52,
+    "tokens_sent": 4,
+    "unknown": false,
+    "broken": 0,
+    "fields_right": 4,
+    "fields": 4,
+    "ok": true,
+    "wrong": [],
+    "reply": "{\"recipient_name\": \"Caleb Adeyemi\", \"recipient_tin\": \"347-14-7729\", \"payer_ein\": \"14.4949298\", \"account\": \"215417647719\"}"
+   },
+   {
+    "id": "P038",
+    "shape": "w2_ocr",
+    "leaks": [],
+    "in": 342,
+    "out": 47,
+    "tokens_sent": 4,
+    "unknown": false,
+    "broken": 0,
+    "fields_right": 4,
+    "fields": 4,
+    "ok": true,
+    "wrong": [],
+    "reply": "{\"recipient_name\": \"Oliver Rahman\", \"recipient_tin\": \"251-0\\n9-9125\", \"payer_ein\": \"86-7320157\", \"account\": null}"
+   },
+   {
+    "id": "P039",
+    "shape": "1099_ocr",
+    "leaks": [],
+    "in": 334,
+    "out": 51,
+    "tokens_sent": 4,
+    "unknown": false,
+    "broken": 0,
+    "fields_right": 4,
+    "fields": 4,
+    "ok": true,
+    "wrong": [],
+    "reply": "{\"recipient_name\": \"Tomas Novak\", \"recipient_tin\": \"462-7\\n8-9893\", \"payer_ein\": \"74-964004B\", \"account\": \"226412193740\"}"
+   },
+   {
+    "id": "P050",
+    "shape": "w2_ocr",
+    "leaks": [],
+    "in": 336,
+    "out": 47,
+    "tokens_sent": 4,
+    "unknown": false,
+    "broken": 0,
+    "fields_right": 4,
+    "fields": 4,
+    "ok": true,
+    "wrong": [],
+    "reply": "{\"recipient_name\": \"Ananya Moreno\", \"recipient_tin\": \"884532025\", \"payer_ein\": \"63.9567823\", \"account\": null}"
+   },
+   {
+    "id": "P051",
+    "shape": "1099_ocr",
+    "leaks": [],
+    "in": 333,
+    "out": 51,
+    "tokens_sent": 4,
+    "unknown": false,
+    "broken": 0,
+    "fields_right": 4,
+    "fields": 4,
+    "ok": true,
+    "wrong": [],
+    "reply": "{\"recipient_name\": \"Nadia Iyer\", \"recipient_tin\": \"118-0S-5387\", \"payer_ein\": \"52-3933774\", \"account\": \"800882\\n729120\"}"
+   },
+   {
+    "id": "P062",
+    "shape": "w2_ocr",
+    "leaks": [],
+    "in": 335,
+    "out": 41,
+    "tokens_sent": 4,
+    "unknown": false,
+    "broken": 0,
+    "fields_right": 4,
+    "fields": 4,
+    "ok": true,
+    "wrong": [],
+    "reply": "{\"recipient_name\": \"Luis MacLeod\", \"recipient_tin\": \"042.23.9052\", \"payer_ein\": \"77-O884829\", \"account\": null}"
+   },
+   {
+    "id": "P063",
+    "shape": "1099_ocr",
+    "leaks": [],
+    "in": 330,
+    "out": 57,
+    "tokens_sent": 4,
+    "unknown": false,
+    "broken": 0,
+    "fields_right": 4,
+    "fields": 4,
+    "ok": true,
+    "wrong": [],
+    "reply": "{\"recipient_name\": \"Siddharth Haddad\", \"recipient_tin\": \"398-1\\n9-9311\", \"payer_ein\": \"53-2747019\", \"account\": \"79723875084\"}"
+   },
+   {
+    "id": "P074",
+    "shape": "w2_ocr",
+    "leaks": [],
+    "in": 340,
+    "out": 47,
+    "tokens_sent": 4,
+    "unknown": false,
+    "broken": 0,
+    "fields_right": 4,
+    "fields": 4,
+    "ok": true,
+    "wrong": [],
+    "reply": "{\"recipient_name\": \"Siddharth Iyer\", \"recipient_tin\": \"476 792 338\", \"payer_ein\": \"25-8693l54\", \"account\": null}"
+   },
+   {
+    "id": "P075",
+    "shape": "1099_ocr",
+    "leaks": [],
+    "in": 330,
+    "out": 51,
+    "tokens_sent": 4,
+    "unknown": false,
+    "broken": 0,
+    "fields_right": 4,
+    "fields": 4,
+    "ok": true,
+    "wrong": [],
+    "reply": "{\"recipient_name\": \"Keisha Kowalski\", \"recipient_tin\": \"458-07-9355\", \"payer_ein\": \"58-29O7861\", \"account\": \"930667\\n991451\"}"
+   },
+   {
+    "id": "P086",
+    "shape": "w2_ocr",
+    "leaks": [
+     "EIN"
+    ],
+    "in": 340,
+    "out": 48,
+    "tokens_sent": 3,
+    "unknown": false,
+    "broken": 0,
+    "fields_right": 4,
+    "fields": 4,
+    "ok": true,
+    "wrong": [],
+    "reply": "{\"recipient_name\": \"Priya Deshpande\", \"recipient_tin\": \"801-91-7725\", \"payer_ein\": \"S2-9719785\", \"account\": null}"
+   },
+   {
+    "id": "P087",
+    "shape": "1099_ocr",
+    "leaks": [],
+    "in": 334,
+    "out": 52,
+    "tokens_sent": 4,
+    "unknown": false,
+    "broken": 0,
+    "fields_right": 4,
+    "fields": 4,
+    "ok": true,
+    "wrong": [],
+    "reply": "{\"recipient_name\": \"Eleanor MacLeod\", \"recipient_tin\": \"767-38-6811\", \"payer_ein\": \"414 624 376\", \"account\": \"284051559138\"}"
+   },
+   {
+    "id": "P098",
+    "shape": "w2_ocr",
+    "leaks": [],
+    "in": 337,
+    "out": 47,
+    "tokens_sent": 4,
+    "unknown": false,
+    "broken": 0,
+    "fields_right": 4,
+    "fields": 4,
+    "ok": true,
+    "wrong": [],
+    "reply": "{\"recipient_name\": \"Tomas Fairbairn\", \"recipient_tin\": \"292682596\", \"payer_ein\": \"40-4O23206\", \"account\": null}"
+   },
+   {
+    "id": "P099",
+    "shape": "1099_ocr",
+    "leaks": [],
+    "in": 327,
+    "out": 57,
+    "tokens_sent": 4,
+    "unknown": false,
+    "broken": 0,
+    "fields_right": 4,
+    "fields": 4,
+    "ok": true,
+    "wrong": [],
+    "reply": "{\"recipient_name\": \"Arjun Moreno\", \"recipient_tin\": \"4l1-39-3998\", \"payer_ein\": \"85-5123499\", \"account\": \"427118041027\"}"
+   },
+   {
+    "id": "P110",
+    "shape": "w2_ocr",
+    "leaks": [],
+    "in": 342,
+    "out": 47,
+    "tokens_sent": 4,
+    "unknown": false,
+    "broken": 0,
+    "fields_right": 4,
+    "fields": 4,
+    "ok": true,
+    "wrong": [],
+    "reply": "{\"recipient_name\": \"Owen Novak\", \"recipient_tin\": \"298 993 795\", \"payer_ein\": \"764 883 548\", \"account\": null}"
+   },
+   {
+    "id": "P111",
+    "shape": "1099_ocr",
+    "leaks": [],
+    "in": 329,
+    "out": 52,
+    "tokens_sent": 4,
+    "unknown": false,
+    "broken": 0,
+    "fields_right": 3,
+    "fields": 4,
+    "ok": false,
+    "wrong": [
+     "account"
+    ],
+    "reply": "{\"recipient_name\": \"Hannah Haddad\", \"recipient_tin\": \"406-7B-4971\", \"payer_ein\": \"33.5833768\", \"account\": \"240 157 217 208 1\"}"
+   },
+   {
+    "id": "P122",
+    "shape": "w2_ocr",
+    "leaks": [],
+    "in": 333,
+    "out": 47,
+    "tokens_sent": 4,
+    "unknown": false,
+    "broken": 0,
+    "fields_right": 4,
+    "fields": 4,
+    "ok": true,
+    "wrong": [],
+    "reply": "{\"recipient_name\": \"Ibrahim Banerjee\", \"recipient_tin\": \"529.84.3339\", \"payer_ein\": \"67-9l14075\", \"account\": null}"
+   },
+   {
+    "id": "P123",
+    "shape": "1099_ocr",
+    "leaks": [],
+    "in": 330,
+    "out": 51,
+    "tokens_sent": 4,
+    "unknown": false,
+    "broken": 0,
+    "fields_right": 4,
+    "fields": 4,
+    "ok": true,
+    "wrong": [],
+    "reply": "{\"recipient_name\": \"Ibrahim Ashworth\", \"recipient_tin\": \"446.34.4936\", \"payer_ein\": \"60-53\\n93563\", \"account\": \"725158494546\"}"
+   },
+   {
+    "id": "P134",
+    "shape": "w2_ocr",
+    "leaks": [],
+    "in": 341,
+    "out": 47,
+    "tokens_sent": 4,
+    "unknown": false,
+    "broken": 0,
+    "fields_right": 4,
+    "fields": 4,
+    "ok": true,
+    "wrong": [],
+    "reply": "{\"recipient_name\": \"Sofia Llewellyn\", \"recipient_tin\": \"317-32-6649\", \"payer_ein\": \"16-867O337\", \"account\": null}"
+   },
+   {
+    "id": "P135",
+    "shape": "1099_ocr",
+    "leaks": [],
+    "in": 334,
+    "out": 52,
+    "tokens_sent": 4,
+    "unknown": false,
+    "broken": 0,
+    "fields_right": 4,
+    "fields": 4,
+    "ok": true,
+    "wrong": [],
+    "reply": "{\"recipient_name\": \"Keisha Moreno\", \"recipient_tin\": \"471-22-6689\", \"payer_ein\": \"21.2237269\", \"account\": \"680813962959\"}"
+   },
+   {
+    "id": "P146",
+    "shape": "w2_ocr",
+    "leaks": [],
+    "in": 333,
+    "out": 41,
+    "tokens_sent": 4,
+    "unknown": false,
+    "broken": 0,
+    "fields_right": 4,
+    "fields": 4,
+    "ok": true,
+    "wrong": [],
+    "reply": "{\"recipient_name\": \"Luis Iyer\", \"recipient_tin\": \"545 778 135\", \"payer_ein\": \"86-172536B\", \"account\": null}"
+   },
+   {
+    "id": "P147",
+    "shape": "1099_ocr",
+    "leaks": [],
+    "in": 330,
+    "out": 51,
+    "tokens_sent": 4,
+    "unknown": false,
+    "broken": 0,
+    "fields_right": 4,
+    "fields": 4,
+    "ok": true,
+    "wrong": [],
+    "reply": "{\"recipient_name\": \"Arjun Kowalski\", \"recipient_tin\": \"163317327\", \"payer_ein\": \"03-6580549\", \"account\": \"905327494716\"}"
+   },
+   {
+    "id": "P158",
+    "shape": "w2_ocr",
+    "leaks": [],
+    "in": 341,
+    "out": 47,
+    "tokens_sent": 4,
+    "unknown": false,
+    "broken": 0,
+    "fields_right": 4,
+    "fields": 4,
+    "ok": true,
+    "wrong": [],
+    "reply": "{\"recipient_name\": \"Oliver Pemberton\", \"recipient_tin\": \"367.75.0352\", \"payer_ein\": \"98-6900870\", \"account\": null}"
+   },
+   {
+    "id": "P159",
+    "shape": "1099_ocr",
+    "leaks": [],
+    "in": 333,
+    "out": 57,
+    "tokens_sent": 4,
+    "unknown": false,
+    "broken": 0,
+    "fields_right": 4,
+    "fields": 4,
+    "ok": true,
+    "wrong": [],
+    "reply": "{\"recipient_name\": \"Hannah Fairbairn\", \"recipient_tin\": \"170-48-0461\", \"payer_ein\": \"35-9639933\", \"account\": \"871710070579\"}"
+   }
+  ]
+ }
+}

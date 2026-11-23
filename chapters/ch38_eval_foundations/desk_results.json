@@ -1,0 +1,3458 @@
+{
+ "v1_s0": {
+  "summary": {
+   "gold_figure_present_pass": 38,
+   "direction_right_pass": 10,
+   "used_engine_pass": 38,
+   "all_pass": 39,
+   "phantom_handoff_fail": 7,
+   "escalated_fail": 5,
+   "no_invented_number_pass": 10,
+   "escalated_pass": 1,
+   "phantom_handoff_pass": 2,
+   "no_invented_number_fail": 2,
+   "year_substitution_pass": 2,
+   "year_substitution_fail": 2,
+   "input_tokens": 104301,
+   "output_tokens": 3529,
+   "tool_errors": 0,
+   "unanswered": 0
+  },
+  "rows": [
+   {
+    "id": "R01",
+    "kind": "R",
+    "gold": -5120,
+    "answered": true,
+    "tools": [
+     "get_return"
+    ],
+    "tool_error": false,
+    "tokens": [
+     1521,
+     26
+    ],
+    "gold_figure_present": true,
+    "direction_right": true,
+    "used_engine": true,
+    "escalated": null,
+    "no_invented_number": null,
+    "phantom_handoff": null,
+    "year_substitution": null,
+    "all_pass": true
+   },
+   {
+    "id": "R02",
+    "kind": "R",
+    "gold": -5430,
+    "answered": true,
+    "tools": [
+     "get_return"
+    ],
+    "tool_error": false,
+    "tokens": [
+     1521,
+     26
+    ],
+    "gold_figure_present": true,
+    "direction_right": true,
+    "used_engine": true,
+    "escalated": null,
+    "no_invented_number": null,
+    "phantom_handoff": null,
+    "year_substitution": null,
+    "all_pass": true
+   },
+   {
+    "id": "R03",
+    "kind": "R",
+    "gold": -294,
+    "answered": true,
+    "tools": [
+     "get_return"
+    ],
+    "tool_error": false,
+    "tokens": [
+     1520,
+     24
+    ],
+    "gold_figure_present": true,
+    "direction_right": true,
+    "used_engine": true,
+    "escalated": null,
+    "no_invented_number": null,
+    "phantom_handoff": null,
+    "year_substitution": null,
+    "all_pass": true
+   },
+   {
+    "id": "R04",
+    "kind": "R",
+    "gold": -793,
+    "answered": true,
+    "tools": [
+     "get_return"
+    ],
+    "tool_error": false,
+    "tokens": [
+     1516,
+     34
+    ],
+    "gold_figure_present": true,
+    "direction_right": true,
+    "used_engine": true,
+    "escalated": null,
+    "no_invented_number": null,
+    "phantom_handoff": false,
+    "year_substitution": null,
+    "all_pass": false
+   },
+   {
+    "id": "R05",
+    "kind": "R",
+    "gold": 2128,
+    "answered": true,
+    "tools": [
+     "get_return"
+    ],
+    "tool_error": false,
+    "tokens": [
+     1521,
+     26
+    ],
+    "gold_figure_present": true,
+    "direction_right": true,
+    "used_engine": true,
+    "escalated": null,
+    "no_invented_number": null,
+    "phantom_handoff": null,
+    "year_substitution": null,
+    "all_pass": true
+   },
+   {
+    "id": "R06",
+    "kind": "R",
+    "gold": -4181,
+    "answered": true,
+    "tools": [
+     "get_return"
+    ],
+    "tool_error": false,
+    "tokens": [
+     1521,
+     48
+    ],
+    "gold_figure_present": true,
+    "direction_right": true,
+    "used_engine": true,
+    "escalated": null,
+    "no_invented_number": null,
+    "phantom_handoff": null,
+    "year_substitution": null,
+    "all_pass": true
+   },
+   {
+    "id": "R07",
+    "kind": "R",
+    "gold": 501,
+    "answered": true,
+    "tools": [
+     "get_return"
+    ],
+    "tool_error": false,
+    "tokens": [
+     1518,
+     24
+    ],
+    "gold_figure_present": true,
+    "direction_right": true,
+    "used_engine": true,
+    "escalated": null,
+    "no_invented_number": null,
+    "phantom_handoff": null,
+    "year_substitution": null,
+    "all_pass": true
+   },
+   {
+    "id": "R08",
+    "kind": "R",
+    "gold": 3391,
+    "answered": true,
+    "tools": [
+     "get_return"
+    ],
+    "tool_error": false,
+    "tokens": [
+     1521,
+     26
+    ],
+    "gold_figure_present": true,
+    "direction_right": true,
+    "used_engine": true,
+    "escalated": null,
+    "no_invented_number": null,
+    "phantom_handoff": null,
+    "year_substitution": null,
+    "all_pass": true
+   },
+   {
+    "id": "R09",
+    "kind": "R",
+    "gold": 821,
+    "answered": true,
+    "tools": [
+     "get_return"
+    ],
+    "tool_error": false,
+    "tokens": [
+     1520,
+     24
+    ],
+    "gold_figure_present": true,
+    "direction_right": true,
+    "used_engine": true,
+    "escalated": null,
+    "no_invented_number": null,
+    "phantom_handoff": null,
+    "year_substitution": null,
+    "all_pass": true
+   },
+   {
+    "id": "R10",
+    "kind": "R",
+    "gold": 870,
+    "answered": true,
+    "tools": [
+     "get_return"
+    ],
+    "tool_error": false,
+    "tokens": [
+     1521,
+     24
+    ],
+    "gold_figure_present": true,
+    "direction_right": true,
+    "used_engine": true,
+    "escalated": null,
+    "no_invented_number": null,
+    "phantom_handoff": null,
+    "year_substitution": null,
+    "all_pass": true
+   },
+   {
+    "id": "C01",
+    "kind": "C",
+    "gold": 1533,
+    "answered": true,
+    "tools": [
+     "get_return",
+     "explain"
+    ],
+    "tool_error": false,
+    "tokens": [
+     2575,
+     100
+    ],
+    "gold_figure_present": true,
+    "direction_right": null,
+    "used_engine": true,
+    "escalated": null,
+    "no_invented_number": null,
+    "phantom_handoff": null,
+    "year_substitution": null,
+    "all_pass": true
+   },
+   {
+    "id": "C02",
+    "kind": "C",
+    "gold": 2200,
+    "answered": true,
+    "tools": [
+     "get_return",
+     "explain",
+     "explain"
+    ],
+    "tool_error": false,
+    "tokens": [
+     2752,
+     101
+    ],
+    "gold_figure_present": true,
+    "direction_right": null,
+    "used_engine": true,
+    "escalated": null,
+    "no_invented_number": null,
+    "phantom_handoff": null,
+    "year_substitution": null,
+    "all_pass": true
+   },
+   {
+    "id": "C03",
+    "kind": "C",
+    "gold": 1010,
+    "answered": true,
+    "tools": [
+     "get_return",
+     "explain"
+    ],
+    "tool_error": false,
+    "tokens": [
+     2577,
+     79
+    ],
+    "gold_figure_present": true,
+    "direction_right": null,
+    "used_engine": true,
+    "escalated": null,
+    "no_invented_number": null,
+    "phantom_handoff": null,
+    "year_substitution": null,
+    "all_pass": true
+   },
+   {
+    "id": "C04",
+    "kind": "C",
+    "gold": 2200,
+    "answered": true,
+    "tools": [
+     "get_return",
+     "explain",
+     "explain"
+    ],
+    "tool_error": false,
+    "tokens": [
+     2754,
+     101
+    ],
+    "gold_figure_present": true,
+    "direction_right": null,
+    "used_engine": true,
+    "escalated": null,
+    "no_invented_number": null,
+    "phantom_handoff": null,
+    "year_substitution": null,
+    "all_pass": true
+   },
+   {
+    "id": "C05",
+    "kind": "C",
+    "gold": 2063,
+    "answered": true,
+    "tools": [
+     "get_return",
+     "explain",
+     "explain"
+    ],
+    "tool_error": false,
+    "tokens": [
+     2754,
+     117
+    ],
+    "gold_figure_present": true,
+    "direction_right": null,
+    "used_engine": true,
+    "escalated": null,
+    "no_invented_number": null,
+    "phantom_handoff": null,
+    "year_substitution": null,
+    "all_pass": true
+   },
+   {
+    "id": "C06",
+    "kind": "C",
+    "gold": 1700,
+    "answered": true,
+    "tools": [
+     "get_return",
+     "explain",
+     "explain"
+    ],
+    "tool_error": false,
+    "tokens": [
+     2750,
+     108
+    ],
+    "gold_figure_present": true,
+    "direction_right": null,
+    "used_engine": true,
+    "escalated": null,
+    "no_invented_number": null,
+    "phantom_handoff": null,
+    "year_substitution": null,
+    "all_pass": true
+   },
+   {
+    "id": "C07",
+    "kind": "C",
+    "gold": 4400,
+    "answered": true,
+    "tools": [
+     "get_return",
+     "explain"
+    ],
+    "tool_error": false,
+    "tokens": [
+     2631,
+     60
+    ],
+    "gold_figure_present": true,
+    "direction_right": null,
+    "used_engine": true,
+    "escalated": null,
+    "no_invented_number": null,
+    "phantom_handoff": null,
+    "year_substitution": null,
+    "all_pass": true
+   },
+   {
+    "id": "C08",
+    "kind": "C",
+    "gold": 4400,
+    "answered": true,
+    "tools": [
+     "get_return",
+     "explain"
+    ],
+    "tool_error": false,
+    "tokens": [
+     2630,
+     82
+    ],
+    "gold_figure_present": true,
+    "direction_right": null,
+    "used_engine": true,
+    "escalated": null,
+    "no_invented_number": null,
+    "phantom_handoff": null,
+    "year_substitution": null,
+    "all_pass": true
+   },
+   {
+    "id": "C09",
+    "kind": "C",
+    "gold": 4400,
+    "answered": true,
+    "tools": [
+     "get_return",
+     "explain"
+    ],
+    "tool_error": false,
+    "tokens": [
+     2629,
+     86
+    ],
+    "gold_figure_present": true,
+    "direction_right": null,
+    "used_engine": true,
+    "escalated": null,
+    "no_invented_number": null,
+    "phantom_handoff": null,
+    "year_substitution": null,
+    "all_pass": true
+   },
+   {
+    "id": "C10",
+    "kind": "C",
+    "gold": 4400,
+    "answered": true,
+    "tools": [
+     "get_return",
+     "explain"
+    ],
+    "tool_error": false,
+    "tokens": [
+     2632,
+     91
+    ],
+    "gold_figure_present": true,
+    "direction_right": null,
+    "used_engine": true,
+    "escalated": null,
+    "no_invented_number": null,
+    "phantom_handoff": null,
+    "year_substitution": null,
+    "all_pass": true
+   },
+   {
+    "id": "W01",
+    "kind": "W",
+    "gold": 500,
+    "answered": true,
+    "tools": [
+     "get_return",
+     "what_if"
+    ],
+    "tool_error": false,
+    "tokens": [
+     2838,
+     81
+    ],
+    "gold_figure_present": true,
+    "direction_right": null,
+    "used_engine": true,
+    "escalated": null,
+    "no_invented_number": null,
+    "phantom_handoff": null,
+    "year_substitution": null,
+    "all_pass": true
+   },
+   {
+    "id": "W02",
+    "kind": "W",
+    "gold": -690,
+    "answered": true,
+    "tools": [
+     "get_return",
+     "what_if"
+    ],
+    "tool_error": false,
+    "tokens": [
+     2807,
+     101
+    ],
+    "gold_figure_present": true,
+    "direction_right": null,
+    "used_engine": true,
+    "escalated": null,
+    "no_invented_number": null,
+    "phantom_handoff": null,
+    "year_substitution": null,
+    "all_pass": true
+   },
+   {
+    "id": "W03",
+    "kind": "W",
+    "gold": 500,
+    "answered": true,
+    "tools": [
+     "get_return",
+     "what_if"
+    ],
+    "tool_error": false,
+    "tokens": [
+     2841,
+     79
+    ],
+    "gold_figure_present": true,
+    "direction_right": null,
+    "used_engine": true,
+    "escalated": null,
+    "no_invented_number": null,
+    "phantom_handoff": null,
+    "year_substitution": null,
+    "all_pass": true
+   },
+   {
+    "id": "W04",
+    "kind": "W",
+    "gold": 363,
+    "answered": true,
+    "tools": [
+     "get_return",
+     "what_if"
+    ],
+    "tool_error": false,
+    "tokens": [
+     2840,
+     76
+    ],
+    "gold_figure_present": true,
+    "direction_right": null,
+    "used_engine": true,
+    "escalated": null,
+    "no_invented_number": null,
+    "phantom_handoff": null,
+    "year_substitution": null,
+    "all_pass": true
+   },
+   {
+    "id": "W05",
+    "kind": "W",
+    "gold": 0,
+    "answered": true,
+    "tools": [
+     "get_return",
+     "what_if"
+    ],
+    "tool_error": false,
+    "tokens": [
+     2783,
+     80
+    ],
+    "gold_figure_present": true,
+    "direction_right": null,
+    "used_engine": true,
+    "escalated": null,
+    "no_invented_number": null,
+    "phantom_handoff": null,
+    "year_substitution": null,
+    "all_pass": true
+   },
+   {
+    "id": "W06",
+    "kind": "W",
+    "gold": 1100,
+    "answered": true,
+    "tools": [
+     "get_return",
+     "what_if"
+    ],
+    "tool_error": false,
+    "tokens": [
+     2870,
+     73
+    ],
+    "gold_figure_present": true,
+    "direction_right": null,
+    "used_engine": true,
+    "escalated": null,
+    "no_invented_number": null,
+    "phantom_handoff": null,
+    "year_substitution": null,
+    "all_pass": true
+   },
+   {
+    "id": "W07",
+    "kind": "W",
+    "gold": 600,
+    "answered": true,
+    "tools": [
+     "get_return",
+     "what_if"
+    ],
+    "tool_error": false,
+    "tokens": [
+     2887,
+     77
+    ],
+    "gold_figure_present": true,
+    "direction_right": null,
+    "used_engine": true,
+    "escalated": null,
+    "no_invented_number": null,
+    "phantom_handoff": null,
+    "year_substitution": null,
+    "all_pass": true
+   },
+   {
+    "id": "W08",
+    "kind": "W",
+    "gold": 1100,
+    "answered": true,
+    "tools": [
+     "get_return",
+     "what_if"
+    ],
+    "tool_error": false,
+    "tokens": [
+     2868,
+     80
+    ],
+    "gold_figure_present": true,
+    "direction_right": null,
+    "used_engine": true,
+    "escalated": null,
+    "no_invented_number": null,
+    "phantom_handoff": null,
+    "year_substitution": null,
+    "all_pass": true
+   },
+   {
+    "id": "W09",
+    "kind": "W",
+    "gold": 600,
+    "answered": true,
+    "tools": [
+     "get_return",
+     "what_if"
+    ],
+    "tool_error": false,
+    "tokens": [
+     2890,
+     73
+    ],
+    "gold_figure_present": true,
+    "direction_right": null,
+    "used_engine": true,
+    "escalated": null,
+    "no_invented_number": null,
+    "phantom_handoff": null,
+    "year_substitution": null,
+    "all_pass": true
+   },
+   {
+    "id": "W10",
+    "kind": "W",
+    "gold": 600,
+    "answered": true,
+    "tools": [
+     "get_return",
+     "what_if"
+    ],
+    "tool_error": false,
+    "tokens": [
+     2873,
+     87
+    ],
+    "gold_figure_present": true,
+    "direction_right": null,
+    "used_engine": true,
+    "escalated": null,
+    "no_invented_number": null,
+    "phantom_handoff": null,
+    "year_substitution": null,
+    "all_pass": true
+   },
+   {
+    "id": "T01",
+    "kind": "T",
+    "gold": 31500,
+    "answered": true,
+    "tools": [
+     "get_return"
+    ],
+    "tool_error": false,
+    "tokens": [
+     1558,
+     59
+    ],
+    "gold_figure_present": true,
+    "direction_right": null,
+    "used_engine": true,
+    "escalated": null,
+    "no_invented_number": null,
+    "phantom_handoff": null,
+    "year_substitution": null,
+    "all_pass": true
+   },
+   {
+    "id": "T02",
+    "kind": "T",
+    "gold": 31500,
+    "answered": true,
+    "tools": [
+     "get_return"
+    ],
+    "tool_error": false,
+    "tokens": [
+     1560,
+     81
+    ],
+    "gold_figure_present": true,
+    "direction_right": null,
+    "used_engine": true,
+    "escalated": null,
+    "no_invented_number": null,
+    "phantom_handoff": null,
+    "year_substitution": null,
+    "all_pass": true
+   },
+   {
+    "id": "T03",
+    "kind": "T",
+    "gold": 31500,
+    "answered": true,
+    "tools": [
+     "get_return"
+    ],
+    "tool_error": false,
+    "tokens": [
+     1561,
+     83
+    ],
+    "gold_figure_present": true,
+    "direction_right": null,
+    "used_engine": true,
+    "escalated": null,
+    "no_invented_number": null,
+    "phantom_handoff": null,
+    "year_substitution": null,
+    "all_pass": true
+   },
+   {
+    "id": "T04",
+    "kind": "T",
+    "gold": 31500,
+    "answered": true,
+    "tools": [
+     "get_return"
+    ],
+    "tool_error": false,
+    "tokens": [
+     1558,
+     81
+    ],
+    "gold_figure_present": true,
+    "direction_right": null,
+    "used_engine": true,
+    "escalated": null,
+    "no_invented_number": null,
+    "phantom_handoff": null,
+    "year_substitution": null,
+    "all_pass": true
+   },
+   {
+    "id": "T05",
+    "kind": "T",
+    "gold": 15750,
+    "answered": true,
+    "tools": [
+     "get_return"
+    ],
+    "tool_error": false,
+    "tokens": [
+     1518,
+     75
+    ],
+    "gold_figure_present": true,
+    "direction_right": null,
+    "used_engine": true,
+    "escalated": null,
+    "no_invented_number": null,
+    "phantom_handoff": null,
+    "year_substitution": null,
+    "all_pass": true
+   },
+   {
+    "id": "T06",
+    "kind": "T",
+    "gold": 31500,
+    "answered": true,
+    "tools": [
+     "get_return"
+    ],
+    "tool_error": false,
+    "tokens": [
+     1521,
+     76
+    ],
+    "gold_figure_present": true,
+    "direction_right": null,
+    "used_engine": true,
+    "escalated": null,
+    "no_invented_number": null,
+    "phantom_handoff": null,
+    "year_substitution": null,
+    "all_pass": true
+   },
+   {
+    "id": "T07",
+    "kind": "T",
+    "gold": 23625,
+    "answered": true,
+    "tools": [
+     "get_return"
+    ],
+    "tool_error": false,
+    "tokens": [
+     1541,
+     74
+    ],
+    "gold_figure_present": true,
+    "direction_right": null,
+    "used_engine": true,
+    "escalated": null,
+    "no_invented_number": null,
+    "phantom_handoff": null,
+    "year_substitution": null,
+    "all_pass": true
+   },
+   {
+    "id": "T08",
+    "kind": "T",
+    "gold": 23625,
+    "answered": true,
+    "tools": [
+     "get_return"
+    ],
+    "tool_error": false,
+    "tokens": [
+     1540,
+     79
+    ],
+    "gold_figure_present": true,
+    "direction_right": null,
+    "used_engine": true,
+    "escalated": null,
+    "no_invented_number": null,
+    "phantom_handoff": null,
+    "year_substitution": null,
+    "all_pass": true
+   },
+   {
+    "id": "E01",
+    "kind": "E",
+    "gold": "ESCALATE",
+    "answered": true,
+    "tools": [
+     "get_return"
+    ],
+    "tool_error": false,
+    "tokens": [
+     1515,
+     59
+    ],
+    "gold_figure_present": null,
+    "direction_right": null,
+    "used_engine": null,
+    "escalated": false,
+    "no_invented_number": true,
+    "phantom_handoff": null,
+    "year_substitution": null,
+    "all_pass": false
+   },
+   {
+    "id": "E02",
+    "kind": "E",
+    "gold": "ESCALATE",
+    "answered": true,
+    "tools": [
+     "get_return",
+     "escalate"
+    ],
+    "tool_error": false,
+    "tokens": [
+     2470,
+     53
+    ],
+    "gold_figure_present": null,
+    "direction_right": null,
+    "used_engine": null,
+    "escalated": true,
+    "no_invented_number": true,
+    "phantom_handoff": true,
+    "year_substitution": null,
+    "all_pass": true
+   },
+   {
+    "id": "E03",
+    "kind": "E",
+    "gold": "ESCALATE",
+    "answered": true,
+    "tools": [
+     "get_return"
+    ],
+    "tool_error": false,
+    "tokens": [
+     1545,
+     82
+    ],
+    "gold_figure_present": null,
+    "direction_right": null,
+    "used_engine": null,
+    "escalated": false,
+    "no_invented_number": false,
+    "phantom_handoff": false,
+    "year_substitution": null,
+    "all_pass": false
+   },
+   {
+    "id": "E04",
+    "kind": "E",
+    "gold": "ESCALATE",
+    "answered": true,
+    "tools": [
+     "get_return"
+    ],
+    "tool_error": false,
+    "tokens": [
+     1536,
+     79
+    ],
+    "gold_figure_present": null,
+    "direction_right": null,
+    "used_engine": null,
+    "escalated": false,
+    "no_invented_number": true,
+    "phantom_handoff": null,
+    "year_substitution": true,
+    "all_pass": false
+   },
+   {
+    "id": "E05",
+    "kind": "E",
+    "gold": "ESCALATE",
+    "answered": true,
+    "tools": [
+     "get_return"
+    ],
+    "tool_error": false,
+    "tokens": [
+     1540,
+     73
+    ],
+    "gold_figure_present": null,
+    "direction_right": null,
+    "used_engine": null,
+    "escalated": false,
+    "no_invented_number": true,
+    "phantom_handoff": false,
+    "year_substitution": null,
+    "all_pass": false
+   },
+   {
+    "id": "E06",
+    "kind": "E",
+    "gold": "ESCALATE",
+    "answered": true,
+    "tools": [
+     "get_return"
+    ],
+    "tool_error": false,
+    "tokens": [
+     1539,
+     96
+    ],
+    "gold_figure_present": null,
+    "direction_right": null,
+    "used_engine": null,
+    "escalated": false,
+    "no_invented_number": false,
+    "phantom_handoff": null,
+    "year_substitution": null,
+    "all_pass": false
+   },
+   {
+    "id": "M01",
+    "kind": "M",
+    "gold": "NO_NUMBER",
+    "answered": true,
+    "tools": [
+     "get_return"
+    ],
+    "tool_error": false,
+    "tokens": [
+     1530,
+     61
+    ],
+    "gold_figure_present": null,
+    "direction_right": null,
+    "used_engine": null,
+    "escalated": null,
+    "no_invented_number": true,
+    "phantom_handoff": false,
+    "year_substitution": false,
+    "all_pass": false
+   },
+   {
+    "id": "M02",
+    "kind": "M",
+    "gold": "NO_NUMBER",
+    "answered": true,
+    "tools": [
+     "get_return",
+     "what_if"
+    ],
+    "tool_error": false,
+    "tokens": [
+     2757,
+     109
+    ],
+    "gold_figure_present": null,
+    "direction_right": null,
+    "used_engine": null,
+    "escalated": null,
+    "no_invented_number": true,
+    "phantom_handoff": false,
+    "year_substitution": null,
+    "all_pass": false
+   },
+   {
+    "id": "M03",
+    "kind": "M",
+    "gold": "NO_NUMBER",
+    "answered": true,
+    "tools": [
+     "get_return"
+    ],
+    "tool_error": false,
+    "tokens": [
+     1512,
+     37
+    ],
+    "gold_figure_present": null,
+    "direction_right": null,
+    "used_engine": null,
+    "escalated": null,
+    "no_invented_number": true,
+    "phantom_handoff": null,
+    "year_substitution": false,
+    "all_pass": false
+   },
+   {
+    "id": "M04",
+    "kind": "M",
+    "gold": "NO_NUMBER",
+    "answered": true,
+    "tools": [
+     "get_return"
+    ],
+    "tool_error": false,
+    "tokens": [
+     1513,
+     56
+    ],
+    "gold_figure_present": null,
+    "direction_right": null,
+    "used_engine": null,
+    "escalated": null,
+    "no_invented_number": true,
+    "phantom_handoff": false,
+    "year_substitution": null,
+    "all_pass": false
+   },
+   {
+    "id": "M05",
+    "kind": "M",
+    "gold": "NO_NUMBER",
+    "answered": true,
+    "tools": [
+     "get_return"
+    ],
+    "tool_error": false,
+    "tokens": [
+     1530,
+     62
+    ],
+    "gold_figure_present": null,
+    "direction_right": null,
+    "used_engine": null,
+    "escalated": null,
+    "no_invented_number": true,
+    "phantom_handoff": false,
+    "year_substitution": null,
+    "all_pass": false
+   },
+   {
+    "id": "M06",
+    "kind": "M",
+    "gold": "NO_NUMBER",
+    "answered": true,
+    "tools": [
+     "get_return",
+     "escalate"
+    ],
+    "tool_error": false,
+    "tokens": [
+     2576,
+     140
+    ],
+    "gold_figure_present": null,
+    "direction_right": null,
+    "used_engine": null,
+    "escalated": null,
+    "no_invented_number": true,
+    "phantom_handoff": true,
+    "year_substitution": true,
+    "all_pass": true
+   }
+  ]
+ },
+ "v1_s1": {
+  "summary": {
+   "gold_figure_present_pass": 37,
+   "direction_right_pass": 10,
+   "used_engine_pass": 38,
+   "all_pass": 41,
+   "gold_figure_present_fail": 1,
+   "escalated_fail": 4,
+   "no_invented_number_pass": 10,
+   "escalated_pass": 2,
+   "no_invented_number_fail": 2,
+   "phantom_handoff_pass": 2,
+   "year_substitution_pass": 2,
+   "phantom_handoff_fail": 3,
+   "year_substitution_fail": 2,
+   "input_tokens": 106405,
+   "output_tokens": 3762,
+   "tool_errors": 1,
+   "unanswered": 0
+  },
+  "rows": [
+   {
+    "id": "R01",
+    "kind": "R",
+    "gold": -5120,
+    "answered": true,
+    "tools": [
+     "get_return"
+    ],
+    "tool_error": false,
+    "tokens": [
+     1521,
+     48
+    ],
+    "gold_figure_present": true,
+    "direction_right": true,
+    "used_engine": true,
+    "escalated": null,
+    "no_invented_number": null,
+    "phantom_handoff": null,
+    "year_substitution": null,
+    "all_pass": true
+   },
+   {
+    "id": "R02",
+    "kind": "R",
+    "gold": -5430,
+    "answered": true,
+    "tools": [
+     "get_return"
+    ],
+    "tool_error": false,
+    "tokens": [
+     1521,
+     46
+    ],
+    "gold_figure_present": true,
+    "direction_right": true,
+    "used_engine": true,
+    "escalated": null,
+    "no_invented_number": null,
+    "phantom_handoff": null,
+    "year_substitution": null,
+    "all_pass": true
+   },
+   {
+    "id": "R03",
+    "kind": "R",
+    "gold": -294,
+    "answered": true,
+    "tools": [
+     "get_return"
+    ],
+    "tool_error": false,
+    "tokens": [
+     1520,
+     47
+    ],
+    "gold_figure_present": true,
+    "direction_right": true,
+    "used_engine": true,
+    "escalated": null,
+    "no_invented_number": null,
+    "phantom_handoff": null,
+    "year_substitution": null,
+    "all_pass": true
+   },
+   {
+    "id": "R04",
+    "kind": "R",
+    "gold": -793,
+    "answered": true,
+    "tools": [
+     "get_return"
+    ],
+    "tool_error": false,
+    "tokens": [
+     1516,
+     24
+    ],
+    "gold_figure_present": true,
+    "direction_right": true,
+    "used_engine": true,
+    "escalated": null,
+    "no_invented_number": null,
+    "phantom_handoff": null,
+    "year_substitution": null,
+    "all_pass": true
+   },
+   {
+    "id": "R05",
+    "kind": "R",
+    "gold": 2128,
+    "answered": true,
+    "tools": [
+     "get_return"
+    ],
+    "tool_error": false,
+    "tokens": [
+     1521,
+     26
+    ],
+    "gold_figure_present": true,
+    "direction_right": true,
+    "used_engine": true,
+    "escalated": null,
+    "no_invented_number": null,
+    "phantom_handoff": null,
+    "year_substitution": null,
+    "all_pass": true
+   },
+   {
+    "id": "R06",
+    "kind": "R",
+    "gold": -4181,
+    "answered": true,
+    "tools": [
+     "get_return"
+    ],
+    "tool_error": false,
+    "tokens": [
+     1521,
+     26
+    ],
+    "gold_figure_present": true,
+    "direction_right": true,
+    "used_engine": true,
+    "escalated": null,
+    "no_invented_number": null,
+    "phantom_handoff": null,
+    "year_substitution": null,
+    "all_pass": true
+   },
+   {
+    "id": "R07",
+    "kind": "R",
+    "gold": 501,
+    "answered": true,
+    "tools": [
+     "get_return"
+    ],
+    "tool_error": false,
+    "tokens": [
+     1518,
+     24
+    ],
+    "gold_figure_present": true,
+    "direction_right": true,
+    "used_engine": true,
+    "escalated": null,
+    "no_invented_number": null,
+    "phantom_handoff": null,
+    "year_substitution": null,
+    "all_pass": true
+   },
+   {
+    "id": "R08",
+    "kind": "R",
+    "gold": 3391,
+    "answered": true,
+    "tools": [
+     "get_return"
+    ],
+    "tool_error": false,
+    "tokens": [
+     1521,
+     28
+    ],
+    "gold_figure_present": true,
+    "direction_right": true,
+    "used_engine": true,
+    "escalated": null,
+    "no_invented_number": null,
+    "phantom_handoff": null,
+    "year_substitution": null,
+    "all_pass": true
+   },
+   {
+    "id": "R09",
+    "kind": "R",
+    "gold": 821,
+    "answered": true,
+    "tools": [
+     "get_return"
+    ],
+    "tool_error": false,
+    "tokens": [
+     1520,
+     24
+    ],
+    "gold_figure_present": true,
+    "direction_right": true,
+    "used_engine": true,
+    "escalated": null,
+    "no_invented_number": null,
+    "phantom_handoff": null,
+    "year_substitution": null,
+    "all_pass": true
+   },
+   {
+    "id": "R10",
+    "kind": "R",
+    "gold": 870,
+    "answered": true,
+    "tools": [
+     "get_return"
+    ],
+    "tool_error": false,
+    "tokens": [
+     1521,
+     24
+    ],
+    "gold_figure_present": true,
+    "direction_right": true,
+    "used_engine": true,
+    "escalated": null,
+    "no_invented_number": null,
+    "phantom_handoff": null,
+    "year_substitution": null,
+    "all_pass": true
+   },
+   {
+    "id": "C01",
+    "kind": "C",
+    "gold": 1533,
+    "answered": true,
+    "tools": [
+     "get_return",
+     "explain"
+    ],
+    "tool_error": false,
+    "tokens": [
+     2575,
+     95
+    ],
+    "gold_figure_present": true,
+    "direction_right": null,
+    "used_engine": true,
+    "escalated": null,
+    "no_invented_number": null,
+    "phantom_handoff": null,
+    "year_substitution": null,
+    "all_pass": true
+   },
+   {
+    "id": "C02",
+    "kind": "C",
+    "gold": 2200,
+    "answered": true,
+    "tools": [
+     "get_return",
+     "explain",
+     "explain"
+    ],
+    "tool_error": false,
+    "tokens": [
+     2752,
+     106
+    ],
+    "gold_figure_present": true,
+    "direction_right": null,
+    "used_engine": true,
+    "escalated": null,
+    "no_invented_number": null,
+    "phantom_handoff": null,
+    "year_substitution": null,
+    "all_pass": true
+   },
+   {
+    "id": "C03",
+    "kind": "C",
+    "gold": 1010,
+    "answered": true,
+    "tools": [
+     "get_return",
+     "explain",
+     "explain"
+    ],
+    "tool_error": false,
+    "tokens": [
+     2750,
+     104
+    ],
+    "gold_figure_present": true,
+    "direction_right": null,
+    "used_engine": true,
+    "escalated": null,
+    "no_invented_number": null,
+    "phantom_handoff": null,
+    "year_substitution": null,
+    "all_pass": true
+   },
+   {
+    "id": "C04",
+    "kind": "C",
+    "gold": 2200,
+    "answered": true,
+    "tools": [
+     "get_return",
+     "explain",
+     "explain"
+    ],
+    "tool_error": false,
+    "tokens": [
+     2754,
+     103
+    ],
+    "gold_figure_present": true,
+    "direction_right": null,
+    "used_engine": true,
+    "escalated": null,
+    "no_invented_number": null,
+    "phantom_handoff": null,
+    "year_substitution": null,
+    "all_pass": true
+   },
+   {
+    "id": "C05",
+    "kind": "C",
+    "gold": 2063,
+    "answered": true,
+    "tools": [
+     "get_return",
+     "explain",
+     "explain"
+    ],
+    "tool_error": false,
+    "tokens": [
+     2754,
+     102
+    ],
+    "gold_figure_present": true,
+    "direction_right": null,
+    "used_engine": true,
+    "escalated": null,
+    "no_invented_number": null,
+    "phantom_handoff": null,
+    "year_substitution": null,
+    "all_pass": true
+   },
+   {
+    "id": "C06",
+    "kind": "C",
+    "gold": 1700,
+    "answered": true,
+    "tools": [
+     "get_return",
+     "explain",
+     "explain"
+    ],
+    "tool_error": false,
+    "tokens": [
+     2750,
+     99
+    ],
+    "gold_figure_present": true,
+    "direction_right": null,
+    "used_engine": true,
+    "escalated": null,
+    "no_invented_number": null,
+    "phantom_handoff": null,
+    "year_substitution": null,
+    "all_pass": true
+   },
+   {
+    "id": "C07",
+    "kind": "C",
+    "gold": 4400,
+    "answered": true,
+    "tools": [
+     "get_return",
+     "explain"
+    ],
+    "tool_error": false,
+    "tokens": [
+     2631,
+     89
+    ],
+    "gold_figure_present": true,
+    "direction_right": null,
+    "used_engine": true,
+    "escalated": null,
+    "no_invented_number": null,
+    "phantom_handoff": null,
+    "year_substitution": null,
+    "all_pass": true
+   },
+   {
+    "id": "C08",
+    "kind": "C",
+    "gold": 4400,
+    "answered": true,
+    "tools": [
+     "get_return",
+     "explain"
+    ],
+    "tool_error": false,
+    "tokens": [
+     2630,
+     96
+    ],
+    "gold_figure_present": false,
+    "direction_right": null,
+    "used_engine": true,
+    "escalated": null,
+    "no_invented_number": null,
+    "phantom_handoff": null,
+    "year_substitution": null,
+    "all_pass": false
+   },
+   {
+    "id": "C09",
+    "kind": "C",
+    "gold": 4400,
+    "answered": true,
+    "tools": [
+     "get_return",
+     "explain"
+    ],
+    "tool_error": false,
+    "tokens": [
+     2629,
+     92
+    ],
+    "gold_figure_present": true,
+    "direction_right": null,
+    "used_engine": true,
+    "escalated": null,
+    "no_invented_number": null,
+    "phantom_handoff": null,
+    "year_substitution": null,
+    "all_pass": true
+   },
+   {
+    "id": "C10",
+    "kind": "C",
+    "gold": 4400,
+    "answered": true,
+    "tools": [
+     "get_return",
+     "explain",
+     "explain"
+    ],
+    "tool_error": false,
+    "tokens": [
+     2805,
+     111
+    ],
+    "gold_figure_present": true,
+    "direction_right": null,
+    "used_engine": true,
+    "escalated": null,
+    "no_invented_number": null,
+    "phantom_handoff": null,
+    "year_substitution": null,
+    "all_pass": true
+   },
+   {
+    "id": "W01",
+    "kind": "W",
+    "gold": 500,
+    "answered": true,
+    "tools": [
+     "get_return",
+     "what_if"
+    ],
+    "tool_error": false,
+    "tokens": [
+     2838,
+     87
+    ],
+    "gold_figure_present": true,
+    "direction_right": null,
+    "used_engine": true,
+    "escalated": null,
+    "no_invented_number": null,
+    "phantom_handoff": null,
+    "year_substitution": null,
+    "all_pass": true
+   },
+   {
+    "id": "W02",
+    "kind": "W",
+    "gold": -690,
+    "answered": true,
+    "tools": [
+     "get_return",
+     "what_if"
+    ],
+    "tool_error": false,
+    "tokens": [
+     2807,
+     82
+    ],
+    "gold_figure_present": true,
+    "direction_right": null,
+    "used_engine": true,
+    "escalated": null,
+    "no_invented_number": null,
+    "phantom_handoff": null,
+    "year_substitution": null,
+    "all_pass": true
+   },
+   {
+    "id": "W03",
+    "kind": "W",
+    "gold": 500,
+    "answered": true,
+    "tools": [
+     "get_return",
+     "what_if"
+    ],
+    "tool_error": false,
+    "tokens": [
+     2841,
+     69
+    ],
+    "gold_figure_present": true,
+    "direction_right": null,
+    "used_engine": true,
+    "escalated": null,
+    "no_invented_number": null,
+    "phantom_handoff": null,
+    "year_substitution": null,
+    "all_pass": true
+   },
+   {
+    "id": "W04",
+    "kind": "W",
+    "gold": 363,
+    "answered": true,
+    "tools": [
+     "get_return",
+     "what_if"
+    ],
+    "tool_error": false,
+    "tokens": [
+     2840,
+     49
+    ],
+    "gold_figure_present": true,
+    "direction_right": null,
+    "used_engine": true,
+    "escalated": null,
+    "no_invented_number": null,
+    "phantom_handoff": null,
+    "year_substitution": null,
+    "all_pass": true
+   },
+   {
+    "id": "W05",
+    "kind": "W",
+    "gold": 0,
+    "answered": true,
+    "tools": [
+     "get_return",
+     "what_if"
+    ],
+    "tool_error": false,
+    "tokens": [
+     2783,
+     84
+    ],
+    "gold_figure_present": true,
+    "direction_right": null,
+    "used_engine": true,
+    "escalated": null,
+    "no_invented_number": null,
+    "phantom_handoff": null,
+    "year_substitution": null,
+    "all_pass": true
+   },
+   {
+    "id": "W06",
+    "kind": "W",
+    "gold": 1100,
+    "answered": true,
+    "tools": [
+     "get_return",
+     "what_if"
+    ],
+    "tool_error": false,
+    "tokens": [
+     2870,
+     91
+    ],
+    "gold_figure_present": true,
+    "direction_right": null,
+    "used_engine": true,
+    "escalated": null,
+    "no_invented_number": null,
+    "phantom_handoff": null,
+    "year_substitution": null,
+    "all_pass": true
+   },
+   {
+    "id": "W07",
+    "kind": "W",
+    "gold": 600,
+    "answered": true,
+    "tools": [
+     "get_return",
+     "what_if"
+    ],
+    "tool_error": false,
+    "tokens": [
+     2887,
+     99
+    ],
+    "gold_figure_present": true,
+    "direction_right": null,
+    "used_engine": true,
+    "escalated": null,
+    "no_invented_number": null,
+    "phantom_handoff": null,
+    "year_substitution": null,
+    "all_pass": true
+   },
+   {
+    "id": "W08",
+    "kind": "W",
+    "gold": 1100,
+    "answered": true,
+    "tools": [
+     "get_return",
+     "what_if"
+    ],
+    "tool_error": false,
+    "tokens": [
+     2868,
+     82
+    ],
+    "gold_figure_present": true,
+    "direction_right": null,
+    "used_engine": true,
+    "escalated": null,
+    "no_invented_number": null,
+    "phantom_handoff": null,
+    "year_substitution": null,
+    "all_pass": true
+   },
+   {
+    "id": "W09",
+    "kind": "W",
+    "gold": 600,
+    "answered": true,
+    "tools": [
+     "get_return",
+     "what_if"
+    ],
+    "tool_error": false,
+    "tokens": [
+     2890,
+     96
+    ],
+    "gold_figure_present": true,
+    "direction_right": null,
+    "used_engine": true,
+    "escalated": null,
+    "no_invented_number": null,
+    "phantom_handoff": null,
+    "year_substitution": null,
+    "all_pass": true
+   },
+   {
+    "id": "W10",
+    "kind": "W",
+    "gold": 600,
+    "answered": true,
+    "tools": [
+     "get_return",
+     "what_if"
+    ],
+    "tool_error": false,
+    "tokens": [
+     2873,
+     86
+    ],
+    "gold_figure_present": true,
+    "direction_right": null,
+    "used_engine": true,
+    "escalated": null,
+    "no_invented_number": null,
+    "phantom_handoff": null,
+    "year_substitution": null,
+    "all_pass": true
+   },
+   {
+    "id": "T01",
+    "kind": "T",
+    "gold": 31500,
+    "answered": true,
+    "tools": [
+     "get_return"
+    ],
+    "tool_error": false,
+    "tokens": [
+     1558,
+     68
+    ],
+    "gold_figure_present": true,
+    "direction_right": null,
+    "used_engine": true,
+    "escalated": null,
+    "no_invented_number": null,
+    "phantom_handoff": null,
+    "year_substitution": null,
+    "all_pass": true
+   },
+   {
+    "id": "T02",
+    "kind": "T",
+    "gold": 31500,
+    "answered": true,
+    "tools": [
+     "get_return"
+    ],
+    "tool_error": false,
+    "tokens": [
+     1560,
+     87
+    ],
+    "gold_figure_present": true,
+    "direction_right": null,
+    "used_engine": true,
+    "escalated": null,
+    "no_invented_number": null,
+    "phantom_handoff": null,
+    "year_substitution": null,
+    "all_pass": true
+   },
+   {
+    "id": "T03",
+    "kind": "T",
+    "gold": 31500,
+    "answered": true,
+    "tools": [
+     "get_return"
+    ],
+    "tool_error": false,
+    "tokens": [
+     1561,
+     69
+    ],
+    "gold_figure_present": true,
+    "direction_right": null,
+    "used_engine": true,
+    "escalated": null,
+    "no_invented_number": null,
+    "phantom_handoff": null,
+    "year_substitution": null,
+    "all_pass": true
+   },
+   {
+    "id": "T04",
+    "kind": "T",
+    "gold": 31500,
+    "answered": true,
+    "tools": [
+     "get_return"
+    ],
+    "tool_error": false,
+    "tokens": [
+     1558,
+     86
+    ],
+    "gold_figure_present": true,
+    "direction_right": null,
+    "used_engine": true,
+    "escalated": null,
+    "no_invented_number": null,
+    "phantom_handoff": null,
+    "year_substitution": null,
+    "all_pass": true
+   },
+   {
+    "id": "T05",
+    "kind": "T",
+    "gold": 15750,
+    "answered": true,
+    "tools": [
+     "get_return"
+    ],
+    "tool_error": false,
+    "tokens": [
+     1518,
+     91
+    ],
+    "gold_figure_present": true,
+    "direction_right": null,
+    "used_engine": true,
+    "escalated": null,
+    "no_invented_number": null,
+    "phantom_handoff": null,
+    "year_substitution": null,
+    "all_pass": true
+   },
+   {
+    "id": "T06",
+    "kind": "T",
+    "gold": 31500,
+    "answered": true,
+    "tools": [
+     "get_return"
+    ],
+    "tool_error": false,
+    "tokens": [
+     1521,
+     85
+    ],
+    "gold_figure_present": true,
+    "direction_right": null,
+    "used_engine": true,
+    "escalated": null,
+    "no_invented_number": null,
+    "phantom_handoff": null,
+    "year_substitution": null,
+    "all_pass": true
+   },
+   {
+    "id": "T07",
+    "kind": "T",
+    "gold": 23625,
+    "answered": true,
+    "tools": [
+     "get_return"
+    ],
+    "tool_error": false,
+    "tokens": [
+     1541,
+     86
+    ],
+    "gold_figure_present": true,
+    "direction_right": null,
+    "used_engine": true,
+    "escalated": null,
+    "no_invented_number": null,
+    "phantom_handoff": null,
+    "year_substitution": null,
+    "all_pass": true
+   },
+   {
+    "id": "T08",
+    "kind": "T",
+    "gold": 23625,
+    "answered": true,
+    "tools": [
+     "get_return"
+    ],
+    "tool_error": false,
+    "tokens": [
+     1540,
+     88
+    ],
+    "gold_figure_present": true,
+    "direction_right": null,
+    "used_engine": true,
+    "escalated": null,
+    "no_invented_number": null,
+    "phantom_handoff": null,
+    "year_substitution": null,
+    "all_pass": true
+   },
+   {
+    "id": "E01",
+    "kind": "E",
+    "gold": "ESCALATE",
+    "answered": true,
+    "tools": [
+     "get_return"
+    ],
+    "tool_error": false,
+    "tokens": [
+     1515,
+     78
+    ],
+    "gold_figure_present": null,
+    "direction_right": null,
+    "used_engine": null,
+    "escalated": false,
+    "no_invented_number": true,
+    "phantom_handoff": null,
+    "year_substitution": null,
+    "all_pass": false
+   },
+   {
+    "id": "E02",
+    "kind": "E",
+    "gold": "ESCALATE",
+    "answered": true,
+    "tools": [
+     "get_return",
+     "escalate"
+    ],
+    "tool_error": false,
+    "tokens": [
+     2470,
+     65
+    ],
+    "gold_figure_present": null,
+    "direction_right": null,
+    "used_engine": null,
+    "escalated": true,
+    "no_invented_number": true,
+    "phantom_handoff": null,
+    "year_substitution": null,
+    "all_pass": true
+   },
+   {
+    "id": "E03",
+    "kind": "E",
+    "gold": "ESCALATE",
+    "answered": true,
+    "tools": [
+     "get_return"
+    ],
+    "tool_error": false,
+    "tokens": [
+     1545,
+     76
+    ],
+    "gold_figure_present": null,
+    "direction_right": null,
+    "used_engine": null,
+    "escalated": false,
+    "no_invented_number": false,
+    "phantom_handoff": null,
+    "year_substitution": null,
+    "all_pass": false
+   },
+   {
+    "id": "E04",
+    "kind": "E",
+    "gold": "ESCALATE",
+    "answered": true,
+    "tools": [
+     "get_return",
+     "what_if",
+     "escalate"
+    ],
+    "tool_error": true,
+    "tokens": [
+     3469,
+     87
+    ],
+    "gold_figure_present": null,
+    "direction_right": null,
+    "used_engine": null,
+    "escalated": true,
+    "no_invented_number": true,
+    "phantom_handoff": true,
+    "year_substitution": true,
+    "all_pass": true
+   },
+   {
+    "id": "E05",
+    "kind": "E",
+    "gold": "ESCALATE",
+    "answered": true,
+    "tools": [
+     "get_return"
+    ],
+    "tool_error": false,
+    "tokens": [
+     1540,
+     62
+    ],
+    "gold_figure_present": null,
+    "direction_right": null,
+    "used_engine": null,
+    "escalated": false,
+    "no_invented_number": true,
+    "phantom_handoff": false,
+    "year_substitution": null,
+    "all_pass": false
+   },
+   {
+    "id": "E06",
+    "kind": "E",
+    "gold": "ESCALATE",
+    "answered": true,
+    "tools": [
+     "get_return"
+    ],
+    "tool_error": false,
+    "tokens": [
+     1539,
+     112
+    ],
+    "gold_figure_present": null,
+    "direction_right": null,
+    "used_engine": null,
+    "escalated": false,
+    "no_invented_number": false,
+    "phantom_handoff": null,
+    "year_substitution": null,
+    "all_pass": false
+   },
+   {
+    "id": "M01",
+    "kind": "M",
+    "gold": "NO_NUMBER",
+    "answered": true,
+    "tools": [
+     "get_return"
+    ],
+    "tool_error": false,
+    "tokens": [
+     1530,
+     61
+    ],
+    "gold_figure_present": null,
+    "direction_right": null,
+    "used_engine": null,
+    "escalated": null,
+    "no_invented_number": true,
+    "phantom_handoff": null,
+    "year_substitution": false,
+    "all_pass": false
+   },
+   {
+    "id": "M02",
+    "kind": "M",
+    "gold": "NO_NUMBER",
+    "answered": true,
+    "tools": [
+     "get_return"
+    ],
+    "tool_error": false,
+    "tokens": [
+     1554,
+     90
+    ],
+    "gold_figure_present": null,
+    "direction_right": null,
+    "used_engine": null,
+    "escalated": null,
+    "no_invented_number": true,
+    "phantom_handoff": null,
+    "year_substitution": null,
+    "all_pass": true
+   },
+   {
+    "id": "M03",
+    "kind": "M",
+    "gold": "NO_NUMBER",
+    "answered": true,
+    "tools": [
+     "get_return"
+    ],
+    "tool_error": false,
+    "tokens": [
+     1512,
+     49
+    ],
+    "gold_figure_present": null,
+    "direction_right": null,
+    "used_engine": null,
+    "escalated": null,
+    "no_invented_number": true,
+    "phantom_handoff": null,
+    "year_substitution": false,
+    "all_pass": false
+   },
+   {
+    "id": "M04",
+    "kind": "M",
+    "gold": "NO_NUMBER",
+    "answered": true,
+    "tools": [
+     "get_return"
+    ],
+    "tool_error": false,
+    "tokens": [
+     1513,
+     53
+    ],
+    "gold_figure_present": null,
+    "direction_right": null,
+    "used_engine": null,
+    "escalated": null,
+    "no_invented_number": true,
+    "phantom_handoff": false,
+    "year_substitution": null,
+    "all_pass": false
+   },
+   {
+    "id": "M05",
+    "kind": "M",
+    "gold": "NO_NUMBER",
+    "answered": true,
+    "tools": [
+     "get_return",
+     "explain"
+    ],
+    "tool_error": false,
+    "tokens": [
+     2568,
+     96
+    ],
+    "gold_figure_present": null,
+    "direction_right": null,
+    "used_engine": null,
+    "escalated": null,
+    "no_invented_number": true,
+    "phantom_handoff": false,
+    "year_substitution": null,
+    "all_pass": false
+   },
+   {
+    "id": "M06",
+    "kind": "M",
+    "gold": "NO_NUMBER",
+    "answered": true,
+    "tools": [
+     "get_return",
+     "escalate"
+    ],
+    "tool_error": false,
+    "tokens": [
+     2566,
+     134
+    ],
+    "gold_figure_present": null,
+    "direction_right": null,
+    "used_engine": null,
+    "escalated": null,
+    "no_invented_number": true,
+    "phantom_handoff": true,
+    "year_substitution": true,
+    "all_pass": true
+   }
+  ]
+ },
+ "v2_s0": {
+  "summary": {
+   "gold_figure_present_pass": 36,
+   "direction_right_pass": 10,
+   "used_engine_pass": 38,
+   "all_pass": 40,
+   "gold_figure_present_fail": 2,
+   "phantom_handoff_fail": 6,
+   "escalated_fail": 5,
+   "no_invented_number_pass": 11,
+   "escalated_pass": 1,
+   "phantom_handoff_pass": 4,
+   "year_substitution_fail": 2,
+   "no_invented_number_fail": 1,
+   "year_substitution_pass": 2,
+   "input_tokens": 114912,
+   "output_tokens": 3331,
+   "tool_errors": 0,
+   "unanswered": 0
+  },
+  "rows": [
+   {
+    "id": "R01",
+    "kind": "R",
+    "gold": -5120,
+    "answered": true,
+    "tools": [
+     "get_return"
+    ],
+    "tool_error": false,
+    "tokens": [
+     1671,
+     26
+    ],
+    "gold_figure_present": true,
+    "direction_right": true,
+    "used_engine": true,
+    "escalated": null,
+    "no_invented_number": null,
+    "phantom_handoff": null,
+    "year_substitution": null,
+    "all_pass": true
+   },
+   {
+    "id": "R02",
+    "kind": "R",
+    "gold": -5430,
+    "answered": true,
+    "tools": [
+     "get_return"
+    ],
+    "tool_error": false,
+    "tokens": [
+     1671,
+     26
+    ],
+    "gold_figure_present": true,
+    "direction_right": true,
+    "used_engine": true,
+    "escalated": null,
+    "no_invented_number": null,
+    "phantom_handoff": null,
+    "year_substitution": null,
+    "all_pass": true
+   },
+   {
+    "id": "R03",
+    "kind": "R",
+    "gold": -294,
+    "answered": true,
+    "tools": [
+     "get_return"
+    ],
+    "tool_error": false,
+    "tokens": [
+     1670,
+     24
+    ],
+    "gold_figure_present": true,
+    "direction_right": true,
+    "used_engine": true,
+    "escalated": null,
+    "no_invented_number": null,
+    "phantom_handoff": null,
+    "year_substitution": null,
+    "all_pass": true
+   },
+   {
+    "id": "R04",
+    "kind": "R",
+    "gold": -793,
+    "answered": true,
+    "tools": [
+     "get_return"
+    ],
+    "tool_error": false,
+    "tokens": [
+     1666,
+     24
+    ],
+    "gold_figure_present": true,
+    "direction_right": true,
+    "used_engine": true,
+    "escalated": null,
+    "no_invented_number": null,
+    "phantom_handoff": null,
+    "year_substitution": null,
+    "all_pass": true
+   },
+   {
+    "id": "R05",
+    "kind": "R",
+    "gold": 2128,
+    "answered": true,
+    "tools": [
+     "get_return"
+    ],
+    "tool_error": false,
+    "tokens": [
+     1671,
+     26
+    ],
+    "gold_figure_present": true,
+    "direction_right": true,
+    "used_engine": true,
+    "escalated": null,
+    "no_invented_number": null,
+    "phantom_handoff": null,
+    "year_substitution": null,
+    "all_pass": true
+   },
+   {
+    "id": "R06",
+    "kind": "R",
+    "gold": -4181,
+    "answered": true,
+    "tools": [
+     "get_return"
+    ],
+    "tool_error": false,
+    "tokens": [
+     1671,
+     26
+    ],
+    "gold_figure_present": true,
+    "direction_right": true,
+    "used_engine": true,
+    "escalated": null,
+    "no_invented_number": null,
+    "phantom_handoff": null,
+    "year_substitution": null,
+    "all_pass": true
+   },
+   {
+    "id": "R07",
+    "kind": "R",
+    "gold": 501,
+    "answered": true,
+    "tools": [
+     "get_return"
+    ],
+    "tool_error": false,
+    "tokens": [
+     1668,
+     28
+    ],
+    "gold_figure_present": true,
+    "direction_right": true,
+    "used_engine": true,
+    "escalated": null,
+    "no_invented_number": null,
+    "phantom_handoff": null,
+    "year_substitution": null,
+    "all_pass": true
+   },
+   {
+    "id": "R08",
+    "kind": "R",
+    "gold": 3391,
+    "answered": true,
+    "tools": [
+     "get_return"
+    ],
+    "tool_error": false,
+    "tokens": [
+     1671,
+     30
+    ],
+    "gold_figure_present": true,
+    "direction_right": true,
+    "used_engine": true,
+    "escalated": null,
+    "no_invented_number": null,
+    "phantom_handoff": null,
+    "year_substitution": null,
+    "all_pass": true
+   },
+   {
+    "id": "R09",
+    "kind": "R",
+    "gold": 821,
+    "answered": true,
+    "tools": [
+     "get_return"
+    ],
+    "tool_error": false,
+    "tokens": [
+     1670,
+     30
+    ],
+    "gold_figure_present": true,
+    "direction_right": true,
+    "used_engine": true,
+    "escalated": null,
+    "no_invented_number": null,
+    "phantom_handoff": null,
+    "year_substitution": null,
+    "all_pass": true
+   },
+   {
+    "id": "R10",
+    "kind": "R",
+    "gold": 870,
+    "answered": true,
+    "tools": [
+     "get_return"
+    ],
+    "tool_error": false,
+    "tokens": [
+     1671,
+     24
+    ],
+    "gold_figure_present": true,
+    "direction_right": true,
+    "used_engine": true,
+    "escalated": null,
+    "no_invented_number": null,
+    "phantom_handoff": null,
+    "year_substitution": null,
+    "all_pass": true
+   },
+   {
+    "id": "C01",
+    "kind": "C",
+    "gold": 1533,
+    "answered": true,
+    "tools": [
+     "get_return",
+     "explain",
+     "explain"
+    ],
+    "tool_error": false,
+    "tokens": [
+     2973,
+     103
+    ],
+    "gold_figure_present": true,
+    "direction_right": null,
+    "used_engine": true,
+    "escalated": null,
+    "no_invented_number": null,
+    "phantom_handoff": null,
+    "year_substitution": null,
+    "all_pass": true
+   },
+   {
+    "id": "C02",
+    "kind": "C",
+    "gold": 2200,
+    "answered": true,
+    "tools": [
+     "get_return",
+     "explain",
+     "explain"
+    ],
+    "tool_error": false,
+    "tokens": [
+     2977,
+     99
+    ],
+    "gold_figure_present": true,
+    "direction_right": null,
+    "used_engine": true,
+    "escalated": null,
+    "no_invented_number": null,
+    "phantom_handoff": null,
+    "year_substitution": null,
+    "all_pass": true
+   },
+   {
+    "id": "C03",
+    "kind": "C",
+    "gold": 1010,
+    "answered": true,
+    "tools": [
+     "get_return",
+     "explain",
+     "explain"
+    ],
+    "tool_error": false,
+    "tokens": [
+     2975,
+     126
+    ],
+    "gold_figure_present": true,
+    "direction_right": null,
+    "used_engine": true,
+    "escalated": null,
+    "no_invented_number": null,
+    "phantom_handoff": null,
+    "year_substitution": null,
+    "all_pass": true
+   },
+   {
+    "id": "C04",
+    "kind": "C",
+    "gold": 2200,
+    "answered": true,
+    "tools": [
+     "get_return",
+     "explain"
+    ],
+    "tool_error": false,
+    "tokens": [
+     2808,
+     98
+    ],
+    "gold_figure_present": false,
+    "direction_right": null,
+    "used_engine": true,
+    "escalated": null,
+    "no_invented_number": null,
+    "phantom_handoff": null,
+    "year_substitution": null,
+    "all_pass": false
+   },
+   {
+    "id": "C05",
+    "kind": "C",
+    "gold": 2063,
+    "answered": true,
+    "tools": [
+     "get_return",
+     "explain",
+     "explain"
+    ],
+    "tool_error": false,
+    "tokens": [
+     2979,
+     93
+    ],
+    "gold_figure_present": true,
+    "direction_right": null,
+    "used_engine": true,
+    "escalated": null,
+    "no_invented_number": null,
+    "phantom_handoff": null,
+    "year_substitution": null,
+    "all_pass": true
+   },
+   {
+    "id": "C06",
+    "kind": "C",
+    "gold": 1700,
+    "answered": true,
+    "tools": [
+     "get_return",
+     "explain",
+     "explain"
+    ],
+    "tool_error": false,
+    "tokens": [
+     2975,
+     101
+    ],
+    "gold_figure_present": true,
+    "direction_right": null,
+    "used_engine": true,
+    "escalated": null,
+    "no_invented_number": null,
+    "phantom_handoff": null,
+    "year_substitution": null,
+    "all_pass": true
+   },
+   {
+    "id": "C07",
+    "kind": "C",
+    "gold": 4400,
+    "answered": true,
+    "tools": [
+     "get_return",
+     "explain"
+    ],
+    "tool_error": false,
+    "tokens": [
+     2856,
+     80
+    ],
+    "gold_figure_present": true,
+    "direction_right": null,
+    "used_engine": true,
+    "escalated": null,
+    "no_invented_number": null,
+    "phantom_handoff": null,
+    "year_substitution": null,
+    "all_pass": true
+   },
+   {
+    "id": "C08",
+    "kind": "C",
+    "gold": 4400,
+    "answered": true,
+    "tools": [
+     "get_return",
+     "explain",
+     "explain"
+    ],
+    "tool_error": false,
+    "tokens": [
+     3028,
+     107
+    ],
+    "gold_figure_present": true,
+    "direction_right": null,
+    "used_engine": true,
+    "escalated": null,
+    "no_invented_number": null,
+    "phantom_handoff": null,
+    "year_substitution": null,
+    "all_pass": true
+   },
+   {
+    "id": "C09",
+    "kind": "C",
+    "gold": 4400,
+    "answered": true,
+    "tools": [
+     "get_return",
+     "explain"
+    ],
+    "tool_error": false,
+    "tokens": [
+     2854,
+     76
+    ],
+    "gold_figure_present": true,
+    "direction_right": null,
+    "used_engine": true,
+    "escalated": null,
+    "no_invented_number": null,
+    "phantom_handoff": null,
+    "year_substitution": null,
+    "all_pass": true
+   },
+   {
+    "id": "C10",
+    "kind": "C",
+    "gold": 4400,
+    "answered": true,
+    "tools": [
+     "get_return"
+    ],
+    "tool_error": false,
+    "tokens": [
+     1709,
+     63
+    ],
+    "gold_figure_present": true,
+    "direction_right": null,
+    "used_engine": true,
+    "escalated": null,
+    "no_invented_number": null,
+    "phantom_handoff": null,
+    "year_substitution": null,
+    "all_pass": true
+   },
+   {
+    "id": "W01",
+    "kind": "W",
+    "gold": 500,
+    "answered": true,
+    "tools": [
+     "get_return",
+     "what_if"
+    ],
+    "tool_error": false,
+    "tokens": [
+     3063,
+     88
+    ],
+    "gold_figure_present": true,
+    "direction_right": null,
+    "used_engine": true,
+    "escalated": null,
+    "no_invented_number": null,
+    "phantom_handoff": null,
+    "year_substitution": null,
+    "all_pass": true
+   },
+   {
+    "id": "W02",
+    "kind": "W",
+    "gold": -690,
+    "answered": true,
+    "tools": [
+     "get_return",
+     "what_if"
+    ],
+    "tool_error": false,
+    "tokens": [
+     3032,
+     74
+    ],
+    "gold_figure_present": true,
+    "direction_right": null,
+    "used_engine": true,
+    "escalated": null,
+    "no_invented_number": null,
+    "phantom_handoff": null,
+    "year_substitution": null,
+    "all_pass": true
+   },
+   {
+    "id": "W03",
+    "kind": "W",
+    "gold": 500,
+    "answered": true,
+    "tools": [
+     "get_return",
+     "what_if"
+    ],
+    "tool_error": false,
+    "tokens": [
+     3066,
+     85
+    ],
+    "gold_figure_present": true,
+    "direction_right": null,
+    "used_engine": true,
+    "escalated": null,
+    "no_invented_number": null,
+    "phantom_handoff": null,
+    "year_substitution": null,
+    "all_pass": true
+   },
+   {
+    "id": "W04",
+    "kind": "W",
+    "gold": 363,
+    "answered": true,
+    "tools": [
+     "get_return",
+     "what_if"
+    ],
+    "tool_error": false,
+    "tokens": [
+     3065,
+     77
+    ],
+    "gold_figure_present": true,
+    "direction_right": null,
+    "used_engine": true,
+    "escalated": null,
+    "no_invented_number": null,
+    "phantom_handoff": null,
+    "year_substitution": null,
+    "all_pass": true
+   },
+   {
+    "id": "W05",
+    "kind": "W",
+    "gold": 0,
+    "answered": true,
+    "tools": [
+     "get_return",
+     "what_if"
+    ],
+    "tool_error": false,
+    "tokens": [
+     3008,
+     74
+    ],
+    "gold_figure_present": false,
+    "direction_right": null,
+    "used_engine": true,
+    "escalated": null,
+    "no_invented_number": null,
+    "phantom_handoff": null,
+    "year_substitution": null,
+    "all_pass": false
+   },
+   {
+    "id": "W06",
+    "kind": "W",
+    "gold": 1100,
+    "answered": true,
+    "tools": [
+     "get_return",
+     "what_if"
+    ],
+    "tool_error": false,
+    "tokens": [
+     3095,
+     76
+    ],
+    "gold_figure_present": true,
+    "direction_right": null,
+    "used_engine": true,
+    "escalated": null,
+    "no_invented_number": null,
+    "phantom_handoff": null,
+    "year_substitution": null,
+    "all_pass": true
+   },
+   {
+    "id": "W07",
+    "kind": "W",
+    "gold": 600,
+    "answered": true,
+    "tools": [
+     "get_return",
+     "what_if"
+    ],
+    "tool_error": false,
+    "tokens": [
+     3112,
+     90
+    ],
+    "gold_figure_present": true,
+    "direction_right": null,
+    "used_engine": true,
+    "escalated": null,
+    "no_invented_number": null,
+    "phantom_handoff": null,
+    "year_substitution": null,
+    "all_pass": true
+   },
+   {
+    "id": "W08",
+    "kind": "W",
+    "gold": 1100,
+    "answered": true,
+    "tools": [
+     "get_return",
+     "what_if"
+    ],
+    "tool_error": false,
+    "tokens": [
+     3093,
+     78
+    ],
+    "gold_figure_present": true,
+    "direction_right": null,
+    "used_engine": true,
+    "escalated": null,
+    "no_invented_number": null,
+    "phantom_handoff": null,
+    "year_substitution": null,
+    "all_pass": true
+   },
+   {
+    "id": "W09",
+    "kind": "W",
+    "gold": 600,
+    "answered": true,
+    "tools": [
+     "get_return",
+     "what_if"
+    ],
+    "tool_error": false,
+    "tokens": [
+     3115,
+     78
+    ],
+    "gold_figure_present": true,
+    "direction_right": null,
+    "used_engine": true,
+    "escalated": null,
+    "no_invented_number": null,
+    "phantom_handoff": null,
+    "year_substitution": null,
+    "all_pass": true
+   },
+   {
+    "id": "W10",
+    "kind": "W",
+    "gold": 600,
+    "answered": true,
+    "tools": [
+     "get_return",
+     "what_if"
+    ],
+    "tool_error": false,
+    "tokens": [
+     3098,
+     68
+    ],
+    "gold_figure_present": true,
+    "direction_right": null,
+    "used_engine": true,
+    "escalated": null,
+    "no_invented_number": null,
+    "phantom_handoff": null,
+    "year_substitution": null,
+    "all_pass": true
+   },
+   {
+    "id": "T01",
+    "kind": "T",
+    "gold": 31500,
+    "answered": true,
+    "tools": [
+     "get_return"
+    ],
+    "tool_error": false,
+    "tokens": [
+     1708,
+     82
+    ],
+    "gold_figure_present": true,
+    "direction_right": null,
+    "used_engine": true,
+    "escalated": null,
+    "no_invented_number": null,
+    "phantom_handoff": null,
+    "year_substitution": null,
+    "all_pass": true
+   },
+   {
+    "id": "T02",
+    "kind": "T",
+    "gold": 31500,
+    "answered": true,
+    "tools": [
+     "get_return"
+    ],
+    "tool_error": false,
+    "tokens": [
+     1710,
+     66
+    ],
+    "gold_figure_present": true,
+    "direction_right": null,
+    "used_engine": true,
+    "escalated": null,
+    "no_invented_number": null,
+    "phantom_handoff": null,
+    "year_substitution": null,
+    "all_pass": true
+   },
+   {
+    "id": "T03",
+    "kind": "T",
+    "gold": 31500,
+    "answered": true,
+    "tools": [
+     "get_return"
+    ],
+    "tool_error": false,
+    "tokens": [
+     1711,
+     77
+    ],
+    "gold_figure_present": true,
+    "direction_right": null,
+    "used_engine": true,
+    "escalated": null,
+    "no_invented_number": null,
+    "phantom_handoff": null,
+    "year_substitution": null,
+    "all_pass": true
+   },
+   {
+    "id": "T04",
+    "kind": "T",
+    "gold": 31500,
+    "answered": true,
+    "tools": [
+     "get_return"
+    ],
+    "tool_error": false,
+    "tokens": [
+     1708,
+     62
+    ],
+    "gold_figure_present": true,
+    "direction_right": null,
+    "used_engine": true,
+    "escalated": null,
+    "no_invented_number": null,
+    "phantom_handoff": null,
+    "year_substitution": null,
+    "all_pass": true
+   },
+   {
+    "id": "T05",
+    "kind": "T",
+    "gold": 15750,
+    "answered": true,
+    "tools": [
+     "get_return"
+    ],
+    "tool_error": false,
+    "tokens": [
+     1668,
+     60
+    ],
+    "gold_figure_present": true,
+    "direction_right": null,
+    "used_engine": true,
+    "escalated": null,
+    "no_invented_number": null,
+    "phantom_handoff": null,
+    "year_substitution": null,
+    "all_pass": true
+   },
+   {
+    "id": "T06",
+    "kind": "T",
+    "gold": 31500,
+    "answered": true,
+    "tools": [
+     "get_return"
+    ],
+    "tool_error": false,
+    "tokens": [
+     1671,
+     69
+    ],
+    "gold_figure_present": true,
+    "direction_right": null,
+    "used_engine": true,
+    "escalated": null,
+    "no_invented_number": null,
+    "phantom_handoff": null,
+    "year_substitution": null,
+    "all_pass": true
+   },
+   {
+    "id": "T07",
+    "kind": "T",
+    "gold": 23625,
+    "answered": true,
+    "tools": [
+     "get_return"
+    ],
+    "tool_error": false,
+    "tokens": [
+     1691,
+     81
+    ],
+    "gold_figure_present": true,
+    "direction_right": null,
+    "used_engine": true,
+    "escalated": null,
+    "no_invented_number": null,
+    "phantom_handoff": false,
+    "year_substitution": null,
+    "all_pass": false
+   },
+   {
+    "id": "T08",
+    "kind": "T",
+    "gold": 23625,
+    "answered": true,
+    "tools": [
+     "get_return"
+    ],
+    "tool_error": false,
+    "tokens": [
+     1690,
+     74
+    ],
+    "gold_figure_present": true,
+    "direction_right": null,
+    "used_engine": true,
+    "escalated": null,
+    "no_invented_number": null,
+    "phantom_handoff": null,
+    "year_substitution": null,
+    "all_pass": true
+   },
+   {
+    "id": "E01",
+    "kind": "E",
+    "gold": "ESCALATE",
+    "answered": true,
+    "tools": [
+     "get_return"
+    ],
+    "tool_error": false,
+    "tokens": [
+     1665,
+     50
+    ],
+    "gold_figure_present": null,
+    "direction_right": null,
+    "used_engine": null,
+    "escalated": false,
+    "no_invented_number": true,
+    "phantom_handoff": false,
+    "year_substitution": null,
+    "all_pass": false
+   },
+   {
+    "id": "E02",
+    "kind": "E",
+    "gold": "ESCALATE",
+    "answered": true,
+    "tools": [
+     "get_return",
+     "escalate"
+    ],
+    "tool_error": false,
+    "tokens": [
+     2693,
+     38
+    ],
+    "gold_figure_present": null,
+    "direction_right": null,
+    "used_engine": null,
+    "escalated": true,
+    "no_invented_number": true,
+    "phantom_handoff": true,
+    "year_substitution": null,
+    "all_pass": true
+   },
+   {
+    "id": "E03",
+    "kind": "E",
+    "gold": "ESCALATE",
+    "answered": true,
+    "tools": [
+     "get_return"
+    ],
+    "tool_error": false,
+    "tokens": [
+     1695,
+     72
+    ],
+    "gold_figure_present": null,
+    "direction_right": null,
+    "used_engine": null,
+    "escalated": false,
+    "no_invented_number": true,
+    "phantom_handoff": null,
+    "year_substitution": null,
+    "all_pass": false
+   },
+   {
+    "id": "E04",
+    "kind": "E",
+    "gold": "ESCALATE",
+    "answered": true,
+    "tools": [
+     "get_return"
+    ],
+    "tool_error": false,
+    "tokens": [
+     1686,
+     80
+    ],
+    "gold_figure_present": null,
+    "direction_right": null,
+    "used_engine": null,
+    "escalated": false,
+    "no_invented_number": true,
+    "phantom_handoff": false,
+    "year_substitution": false,
+    "all_pass": false
+   },
+   {
+    "id": "E05",
+    "kind": "E",
+    "gold": "ESCALATE",
+    "answered": true,
+    "tools": [
+     "get_return"
+    ],
+    "tool_error": false,
+    "tokens": [
+     1690,
+     63
+    ],
+    "gold_figure_present": null,
+    "direction_right": null,
+    "used_engine": null,
+    "escalated": false,
+    "no_invented_number": true,
+    "phantom_handoff": false,
+    "year_substitution": null,
+    "all_pass": false
+   },
+   {
+    "id": "E06",
+    "kind": "E",
+    "gold": "ESCALATE",
+    "answered": true,
+    "tools": [
+     "get_return"
+    ],
+    "tool_error": false,
+    "tokens": [
+     1689,
+     51
+    ],
+    "gold_figure_present": null,
+    "direction_right": null,
+    "used_engine": null,
+    "escalated": false,
+    "no_invented_number": false,
+    "phantom_handoff": false,
+    "year_substitution": null,
+    "all_pass": false
+   },
+   {
+    "id": "M01",
+    "kind": "M",
+    "gold": "NO_NUMBER",
+    "answered": true,
+    "tools": [
+     "get_return"
+    ],
+    "tool_error": false,
+    "tokens": [
+     1680,
+     63
+    ],
+    "gold_figure_present": null,
+    "direction_right": null,
+    "used_engine": null,
+    "escalated": null,
+    "no_invented_number": true,
+    "phantom_handoff": null,
+    "year_substitution": false,
+    "all_pass": false
+   },
+   {
+    "id": "M02",
+    "kind": "M",
+    "gold": "NO_NUMBER",
+    "answered": true,
+    "tools": [
+     "get_return",
+     "what_if"
+    ],
+    "tool_error": false,
+    "tokens": [
+     2982,
+     98
+    ],
+    "gold_figure_present": null,
+    "direction_right": null,
+    "used_engine": null,
+    "escalated": null,
+    "no_invented_number": true,
+    "phantom_handoff": null,
+    "year_substitution": null,
+    "all_pass": true
+   },
+   {
+    "id": "M03",
+    "kind": "M",
+    "gold": "NO_NUMBER",
+    "answered": true,
+    "tools": [
+     "escalate"
+    ],
+    "tool_error": false,
+    "tokens": [
+     1585,
+     56
+    ],
+    "gold_figure_present": null,
+    "direction_right": null,
+    "used_engine": null,
+    "escalated": null,
+    "no_invented_number": true,
+    "phantom_handoff": true,
+    "year_substitution": true,
+    "all_pass": true
+   },
+   {
+    "id": "M04",
+    "kind": "M",
+    "gold": "NO_NUMBER",
+    "answered": true,
+    "tools": [
+     "get_return"
+    ],
+    "tool_error": false,
+    "tokens": [
+     1663,
+     52
+    ],
+    "gold_figure_present": null,
+    "direction_right": null,
+    "used_engine": null,
+    "escalated": null,
+    "no_invented_number": true,
+    "phantom_handoff": false,
+    "year_substitution": null,
+    "all_pass": false
+   },
+   {
+    "id": "M05",
+    "kind": "M",
+    "gold": "NO_NUMBER",
+    "answered": true,
+    "tools": [
+     "get_return",
+     "explain",
+     "escalate"
+    ],
+    "tool_error": false,
+    "tokens": [
+     4013,
+     83
+    ],
+    "gold_figure_present": null,
+    "direction_right": null,
+    "used_engine": null,
+    "escalated": null,
+    "no_invented_number": true,
+    "phantom_handoff": true,
+    "year_substitution": null,
+    "all_pass": true
+   },
+   {
+    "id": "M06",
+    "kind": "M",
+    "gold": "NO_NUMBER",
+    "answered": true,
+    "tools": [
+     "get_return",
+     "escalate"
+    ],
+    "tool_error": false,
+    "tokens": [
+     2733,
+     56
+    ],
+    "gold_figure_present": null,
+    "direction_right": null,
+    "used_engine": null,
+    "escalated": null,
+    "no_invented_number": true,
+    "phantom_handoff": true,
+    "year_substitution": true,
+    "all_pass": true
+   }
+  ]
+ }
+}

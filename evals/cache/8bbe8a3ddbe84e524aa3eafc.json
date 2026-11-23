@@ -1,0 +1,1 @@
+{"text": "{\"category\": \"net_taxes\", \"reason\": \"The line represents deferred tax expense, which falls under covered taxes (current or deferred) in the accounts as defined for the net_taxes category.\"}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 364, "output_tokens": 42, "latency_s": 0.66, "cached": false}

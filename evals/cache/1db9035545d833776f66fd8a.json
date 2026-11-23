@@ -1,0 +1,1 @@
+{"text": "{\"code\": \"R_EXT\", \"evidence\": \"A fire at its Nashik office in August 2025 destroyed records and halted work for four months.\"}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 370, "output_tokens": 33, "latency_s": 0.92, "cached": false}

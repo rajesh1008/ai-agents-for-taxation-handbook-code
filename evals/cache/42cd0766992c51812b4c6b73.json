@@ -1,0 +1,1 @@
+{"text": "The message contains several identification numbers, both in digits and in words. Here are the identification numbers identified:\n\n1. **SSN in digits:** 538-55-036", "model": "qwen2.5:3b-instruct", "input_tokens": 183, "output_tokens": 40, "latency_s": 10.74, "cached": false}

@@ -1,0 +1,77 @@
+{
+ "population": {
+  "n": 200000,
+  "group1_share": 0.14955,
+  "eitc_g1": 0.34794383149448344,
+  "eitc_g0": 0.11941913104826857,
+  "adj_rate": 0.11555,
+  "mean_dollars_if_adj": 6481.07779936889,
+  "eitc_mean_dollars_if_adj": 6958.681695792866,
+  "noneitc_mean_dollars_if_adj": 6173.2115814776025
+ },
+ "rate": 0.005,
+ "models": {
+  "A_no_change": {
+   "ratio": 3.129903923657277,
+   "rate_g1": 0.011868940153794718,
+   "rate_g0": 0.003792110059380328,
+   "eitc_share_selected": 1.0,
+   "selected": 1000,
+   "no_change_rate": 0.401,
+   "dollars_found": 8676621.759502385,
+   "dollars_per_audit": 8676.621759502385
+  },
+  "B_dollars": {
+   "ratio": 1.6133076164737257,
+   "rate_g1": 0.007388833166165162,
+   "rate_g0": 0.004579928273267094,
+   "eitc_share_selected": 1.0,
+   "selected": 1000,
+   "no_change_rate": 0.46499999999999997,
+   "dollars_found": 8722903.210766466,
+   "dollars_per_audit": 8722.903210766466
+  },
+  "random": {
+   "ratio": 1.0590938493614495,
+   "selected": 1000,
+   "no_change_rate": 0.877,
+   "dollars_found": 741562.5999499054,
+   "dollars_per_audit": 741.5625999499055
+  }
+ },
+ "explain": {
+  "x": {
+   "eitc": 1.0,
+   "schc": 1.0,
+   "log_income": 8.95252697985153,
+   "refund_k": 4.551469548010652,
+   "ded_ratio": 0.2376757218839035
+  },
+  "coef": {
+   "eitc": 1.829673625349871,
+   "schc": 1.005085083457441,
+   "log_income": -0.003637328614018227,
+   "refund_k": -0.018296317381398707,
+   "ded_ratio": 1.7842224344030124
+  },
+  "reasons": [
+   [
+    "eitc",
+    1.56327314549893
+   ],
+   [
+    "schc",
+    0.8830677543257077
+   ],
+   [
+    "ded_ratio",
+    0.16168034491936717
+   ]
+  ],
+  "counterfactual": [
+   "eitc",
+   0.9999989999999997,
+   2.4271498681364205e-16
+  ]
+ }
+}

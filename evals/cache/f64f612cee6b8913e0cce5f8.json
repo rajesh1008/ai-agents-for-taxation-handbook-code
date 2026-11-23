@@ -1,0 +1,1 @@
+{"text": "```json\n{\n  \"form\": \"1120-S\",\n  \"due\": \"2026-03-15\"\n}\n```", "model": "claude-haiku-4-5-20251001", "input_tokens": 139, "output_tokens": 35, "latency_s": 0.69, "cached": false}

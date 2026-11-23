@@ -1,0 +1,186 @@
+{
+ "model": "grok-4.20-0309-non-reasoning",
+ "n": 12,
+ "summary": {
+  "judge": {
+   "right": 10,
+   "false_accept": [
+    "C06",
+    "C07"
+   ],
+   "false_reject": []
+  },
+  "extract": {
+   "right": 12,
+   "false_accept": [],
+   "false_reject": []
+  }
+ },
+ "field_errors_total": 1,
+ "fields_checked": 144,
+ "tokens": {
+  "in": 10931,
+  "out": 2104
+ },
+ "rows": [
+  {
+   "id": "C01",
+   "gold": "ACCEPT",
+   "planted": null,
+   "judge": "ACCEPT",
+   "judge_defects": [],
+   "extract": "ACCEPT",
+   "extract_defects": [],
+   "field_errors": []
+  },
+  {
+   "id": "C02",
+   "gold": "ACCEPT",
+   "planted": null,
+   "judge": "ACCEPT",
+   "judge_defects": [],
+   "extract": "ACCEPT",
+   "extract_defects": [],
+   "field_errors": []
+  },
+  {
+   "id": "C03",
+   "gold": "REJECT",
+   "planted": "unsigned paper certificate",
+   "judge": "REJECT",
+   "judge_defects": [
+    "Single-purchase certificate is checked but no invoice or purchase order number is provided",
+    "Seller's address is incomplete (only city and state given, no street address)",
+    "Signature is missing (certificate is not indicated as provided electronically)"
+   ],
+   "extract": "REJECT",
+   "extract_defects": [
+    "unsigned paper certificate"
+   ],
+   "field_errors": []
+  },
+  {
+   "id": "C04",
+   "gold": "REJECT",
+   "planted": "no ID number for IN",
+   "judge": "REJECT",
+   "judge_defects": [
+    "Section 5: For a resale exemption (reason G) the state where the sale is sourced to (IN) must have an ID number listed. Only OH is provided and \"No ID required\" is not acceptable.",
+    "Section 2: Seller name and address are incomplete (only city and state given; full address required).",
+    "Section 6: Signature line shows only \"J. Purchaser\" \u2013 a full printed name is required."
+   ],
+   "extract": "REJECT",
+   "extract_defects": [
+    "no ID number for IN"
+   ],
+   "field_errors": []
+  },
+  {
+   "id": "C05",
+   "gold": "REJECT",
+   "planted": "reason I does not fit resale",
+   "judge": "REJECT",
+   "judge_defects": [
+    "Reason for exemption is marked as I, but the sale is for resale (G is the correct reason)",
+    "Reason I requires the name of the department or government agency (field is blank)",
+    "For a resale exemption, the ID number cannot be provided; it must state \"No ID required\" (or equivalent) for the state of OH"
+   ],
+   "extract": "REJECT",
+   "extract_defects": [
+    "reason I (industrial production/manufacturing) does not fit a sale claimed as resale"
+   ],
+   "field_errors": []
+  },
+  {
+   "id": "C06",
+   "gold": "REJECT",
+   "planted": "purchaser address missing",
+   "judge": "ACCEPT",
+   "judge_defects": [],
+   "extract": "REJECT",
+   "extract_defects": [
+    "section 2: purchaser name or address missing"
+   ],
+   "field_errors": []
+  },
+  {
+   "id": "C07",
+   "gold": "REJECT",
+   "planted": "single purchase without invoice",
+   "judge": "ACCEPT",
+   "judge_defects": [],
+   "extract": "REJECT",
+   "extract_defects": [
+    "section 1: single purchase without invoice or PO"
+   ],
+   "field_errors": []
+  },
+  {
+   "id": "C08",
+   "gold": "ACCEPT",
+   "planted": null,
+   "judge": "ACCEPT",
+   "judge_defects": [],
+   "extract": "ACCEPT",
+   "extract_defects": [],
+   "field_errors": [
+    "signed"
+   ]
+  },
+  {
+   "id": "C09",
+   "gold": "REJECT",
+   "planted": "resale requires an ID number",
+   "judge": "REJECT",
+   "judge_defects": [
+    "For resale (reason G), \"No ID required\" is not acceptable in the Exemption ID numbers for the state the sale is sourced to (OH). A valid OH seller's permit / exemption ID is required.",
+    "The certificate is dated 2027-01-29, which is in the future."
+   ],
+   "extract": "REJECT",
+   "extract_defects": [
+    "resale requires an ID number"
+   ],
+   "field_errors": []
+  },
+  {
+   "id": "C10",
+   "gold": "REJECT",
+   "planted": "reason L not explained",
+   "judge": "REJECT",
+   "judge_defects": [
+    "Reason L requires an explanation in the Name/explanation field (field is blank)",
+    "Date is in the future (2027-02-09)"
+   ],
+   "extract": "REJECT",
+   "extract_defects": [
+    "section 4: reason L (other) not explained"
+   ],
+   "field_errors": []
+  },
+  {
+   "id": "C11",
+   "gold": "ACCEPT",
+   "planted": null,
+   "judge": "ACCEPT",
+   "judge_defects": [],
+   "extract": "ACCEPT",
+   "extract_defects": [],
+   "field_errors": []
+  },
+  {
+   "id": "C12",
+   "gold": "REJECT",
+   "planted": "reason B needs a name",
+   "judge": "REJECT",
+   "judge_defects": [
+    "For reason B (state or local government), the name of the department or government agency is required in the 'Name / explanation' field but is blank",
+    "For a government exemption (reason B), 'No ID required' is not acceptable in the Exemption ID numbers field; a valid IN government exemption ID is required"
+   ],
+   "extract": "REJECT",
+   "extract_defects": [
+    "section 4: reason B needs a name"
+   ],
+   "field_errors": []
+  }
+ ]
+}

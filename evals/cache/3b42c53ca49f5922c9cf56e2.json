@@ -1,0 +1,1 @@
+{"text": "{\"tool\": \"tax_from_table\", \"args\": {\"year\": \"2027\", \"status\": \"head of household\", \"taxable_income\": \"651292\"}}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 525, "output_tokens": 35, "latency_s": 0.61, "cached": false}

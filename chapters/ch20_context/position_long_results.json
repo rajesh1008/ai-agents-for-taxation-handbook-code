@@ -1,0 +1,138 @@
+{
+ "model": "grok-4.20-0309-non-reasoning",
+ "n_per_position": 6,
+ "distractors": 480,
+ "summary": {
+  "start": 6,
+  "middle": 6,
+  "end": 6
+ },
+ "rows": [
+  {
+   "fact": 0,
+   "pos": "start",
+   "seed": 1,
+   "answer": "Hamilton County",
+   "correct": true
+  },
+  {
+   "fact": 0,
+   "pos": "middle",
+   "seed": 1,
+   "answer": "Hamilton County",
+   "correct": true
+  },
+  {
+   "fact": 0,
+   "pos": "end",
+   "seed": 1,
+   "answer": "Hamilton County",
+   "correct": true
+  },
+  {
+   "fact": 1,
+   "pos": "start",
+   "seed": 1,
+   "answer": "Brightline",
+   "correct": true
+  },
+  {
+   "fact": 1,
+   "pos": "middle",
+   "seed": 1,
+   "answer": "Brightline",
+   "correct": true
+  },
+  {
+   "fact": 1,
+   "pos": "end",
+   "seed": 1,
+   "answer": "Brightline",
+   "correct": true
+  },
+  {
+   "fact": 2,
+   "pos": "start",
+   "seed": 1,
+   "answer": "March",
+   "correct": true
+  },
+  {
+   "fact": 2,
+   "pos": "middle",
+   "seed": 1,
+   "answer": "March",
+   "correct": true
+  },
+  {
+   "fact": 2,
+   "pos": "end",
+   "seed": 1,
+   "answer": "March",
+   "correct": true
+  },
+  {
+   "fact": 3,
+   "pos": "start",
+   "seed": 1,
+   "answer": "40%",
+   "correct": true
+  },
+  {
+   "fact": 3,
+   "pos": "middle",
+   "seed": 1,
+   "answer": "40%",
+   "correct": true
+  },
+  {
+   "fact": 3,
+   "pos": "end",
+   "seed": 1,
+   "answer": "40%",
+   "correct": true
+  },
+  {
+   "fact": 4,
+   "pos": "start",
+   "seed": 1,
+   "answer": "Rebecca Lang",
+   "correct": true
+  },
+  {
+   "fact": 4,
+   "pos": "middle",
+   "seed": 1,
+   "answer": "Rebecca Lang",
+   "correct": true
+  },
+  {
+   "fact": 4,
+   "pos": "end",
+   "seed": 1,
+   "answer": "Rebecca Lang",
+   "correct": true
+  },
+  {
+   "fact": 5,
+   "pos": "start",
+   "seed": 1,
+   "answer": "$40,399",
+   "correct": true
+  },
+  {
+   "fact": 5,
+   "pos": "middle",
+   "seed": 1,
+   "answer": "$40,399",
+   "correct": true
+  },
+  {
+   "fact": 5,
+   "pos": "end",
+   "seed": 1,
+   "answer": "$40,399",
+   "correct": true
+  }
+ ]
+}

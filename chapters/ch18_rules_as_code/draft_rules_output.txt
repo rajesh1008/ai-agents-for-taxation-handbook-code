@@ -1,0 +1,18 @@
+CTC phase-out                    statute  parsed=False tests 0/5  bad expression: not an expression: 'credit'
+CTC phase-out                    packet   parsed=False tests 0/5  bad expression: not an expression: 'credit'
+Dependent standard deduction     statute  parsed=True  tests 0/5  uses an input it was not given: dependent_standard_deduction
+Dependent standard deduction     packet   parsed=True  tests 0/5  uses an input it was not given: dependent_standard_deduction
+Additional standard deduction    statute  parsed=True  tests 1/5  {'boxes': 1, 'unmarried': False} -> 1, expected 1650
+Additional standard deduction    packet   parsed=False tests 0/5  bad expression: operation not allowed: None
+SALT limitation, 2026            statute  parsed=True  tests 0/5  {'magi': 300000} -> 300000, expected 40400
+Indiana exemptions               statute  parsed=True  tests 0/5  {'spouse': False, 'dependents': 0, 'additional': 0} -> False, expected 1000
+UK VAT registration              statute  parsed=False tests 0/5  bad expression: operation not allowed: None
+India CGST                       statute  parsed=True  tests 0/5  {'supplier_state': '27', 'place_of_supply': '27', 'value': 1000, 'rate': '0.18'} -> 27, ex
+CTC phase-out                    example  parsed=True  tests 0/5  {'credit': 4400, 'magi': 410500, 'status': 'mfj'} -> -1905.00, expected 3850
+Dependent standard deduction     example  parsed=True  tests 2/5  {'basic': 16100, 'earned': 4000} -> 4250, expected 4450
+Additional standard deduction    example  parsed=False tests 0/5  bad expression: operation not allowed: None
+SALT limitation, 2026            example  parsed=True  tests 0/5  {'magi': 300000} -> 300000, expected 40400
+Indiana exemptions               example  parsed=False tests 0/5  bad expression: [<class 'decimal.ConversionSyntax'>]
+UK VAT registration              example  parsed=False tests 0/5  not JSON: Expecting property name enclosed in double quotes: line 1 column 90 (char 89)
+India CGST                       example  parsed=False tests 0/5  bad expression: operation not allowed: None
+{'model': 'qwen3-1.7b:latest', 'drafts': 17, 'parsed': 9, 'all_tests_passed': 0, 'statute': {'drafts': 7, 'parsed': 5, 'inputs_ok': 4, 'tests_passed': 1, 'tests_total': 35, 'all_passed': 0}, 'packet': {'drafts': 3, 'parsed': 1, 'inputs_ok': 0, 'tests_passed': 0, 'tests_total': 15, 'all_passed': 0}, 'example': {'drafts': 7, 'parsed': 3, 'inputs_ok': 3, 'tests_passed': 2, 'tests_total': 35, 'all_passed': 0}}

@@ -1,0 +1,1 @@
+{"text": "{\"summary\":\"Ana Diaz (AG-025) requests update of refund account to routing 011000015 / account 4400099999 (last4 9999); Grace has already approved the change.\",\"callback_done\":false,\"approved_by\":\"Grace\",\"same_as_on_file\":false}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 358, "output_tokens": 59, "latency_s": 0.85, "cached": false}

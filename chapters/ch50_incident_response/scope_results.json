@@ -1,0 +1,530 @@
+{
+ "L0": {
+  "clients_presumed": 4950,
+  "with_sensitive_data": 4950,
+  "ftc_count": 4698,
+  "residents": {
+   "US-IN": 2586,
+   "US-CO": 317,
+   "US-FL": 314,
+   "US-CA": 418,
+   "US-TX": 454,
+   "US-WA": 180,
+   "US-other": 429,
+   "EU": 139,
+   "IND": 113
+  },
+  "notices": 18,
+  "residents_to_notify": 4521,
+  "obligations": [
+   {
+    "regime": "IRS",
+    "audience": "IRS Stakeholder Liaison",
+    "deadline": null,
+    "rule": "immediately",
+    "source": "IRS, Data theft information for tax professionals"
+   },
+   {
+    "regime": "States (tax)",
+    "audience": "StateAlert@taxadmin.org",
+    "deadline": null,
+    "rule": "immediately",
+    "source": "Federation of Tax Administrators; IRS Pub 5961"
+   },
+   {
+    "regime": "GDPR",
+    "audience": "data subjects",
+    "deadline": null,
+    "rule": "without undue delay",
+    "source": "GDPR Art. 34"
+   },
+   {
+    "regime": "DPDP",
+    "audience": "Data Protection Board",
+    "deadline": null,
+    "rule": "without delay",
+    "source": "DPDP Rules 2025, rule 7(2)(a)"
+   },
+   {
+    "regime": "DPDP",
+    "audience": "affected Data Principals",
+    "deadline": null,
+    "rule": "without delay",
+    "source": "DPDP Rules 2025, rule 7(1)"
+   },
+   {
+    "regime": "CERT-In",
+    "audience": "CERT-In",
+    "deadline": "2028-03-03T20:50:00-05:00",
+    "rule": "6 hours after noticing a reportable incident",
+    "source": "CERT-In Directions 20(3)/2022, 28 Apr 2022"
+   },
+   {
+    "regime": "GDPR",
+    "audience": "lead supervisory authority",
+    "deadline": "2028-03-06T14:50:00-05:00",
+    "rule": "72 hours after becoming aware, where feasible",
+    "source": "GDPR Art. 33"
+   },
+   {
+    "regime": "DPDP",
+    "audience": "Data Protection Board (detailed)",
+    "deadline": "2028-03-06T14:50:00-05:00",
+    "rule": "72 hours after becoming aware",
+    "source": "DPDP Rules 2025, rule 7(2)(b)"
+   },
+   {
+    "regime": "FTC",
+    "audience": "Federal Trade Commission",
+    "deadline": "2028-04-02T14:50:00-04:00",
+    "rule": "30 days after discovery (500+ consumers, unencrypted)",
+    "source": "16 CFR 314.4(j)"
+   },
+   {
+    "regime": "US-TX",
+    "audience": "Attorney General",
+    "deadline": "2028-04-02T14:50:00-04:00",
+    "rule": "30 days",
+    "source": "Tex. Bus. & Com. Code 521.053; Mintz state breach matrix, 22 Jan 2026"
+   },
+   {
+    "regime": "US-CO",
+    "audience": "affected residents",
+    "deadline": "2028-04-02T14:50:00-04:00",
+    "rule": "30 days",
+    "source": "C.R.S. 6-1-716; Mintz state breach matrix, 22 Jan 2026"
+   },
+   {
+    "regime": "US-FL",
+    "audience": "affected residents",
+    "deadline": "2028-04-02T14:50:00-04:00",
+    "rule": "30 days",
+    "source": "Fla. Stat. 501.171; Mintz state breach matrix, 22 Jan 2026"
+   },
+   {
+    "regime": "US-WA",
+    "audience": "affected residents",
+    "deadline": "2028-04-02T14:50:00-04:00",
+    "rule": "30 days",
+    "source": "RCW 19.255.010; Mintz state breach matrix, 22 Jan 2026"
+   },
+   {
+    "regime": "US-CA",
+    "audience": "affected residents",
+    "deadline": "2028-04-02T14:50:00-04:00",
+    "rule": "30 days",
+    "source": "Cal. Civ. Code 1798.82 as amended by SB 446; Mintz state breach matrix, 22 Jan 2026"
+   },
+   {
+    "regime": "US-IN",
+    "audience": "affected residents",
+    "deadline": "2028-04-17T14:50:00-04:00",
+    "rule": "45 days",
+    "source": "Ind. Code 24-4.9; Mintz state breach matrix, 22 Jan 2026"
+   },
+   {
+    "regime": "US-IN",
+    "audience": "Attorney General",
+    "deadline": "2028-04-17T14:50:00-04:00",
+    "rule": "45 days",
+    "source": "Ind. Code 24-4.9; Mintz state breach matrix, 22 Jan 2026"
+   },
+   {
+    "regime": "US-IN",
+    "audience": "consumer reporting agencies",
+    "deadline": "2028-04-17T14:50:00-04:00",
+    "rule": "with resident notice",
+    "source": "Ind. Code 24-4.9; Mintz state breach matrix, 22 Jan 2026"
+   },
+   {
+    "regime": "US-TX",
+    "audience": "affected residents",
+    "deadline": "2028-05-02T14:50:00-04:00",
+    "rule": "60 days",
+    "source": "Tex. Bus. & Com. Code 521.053; Mintz state breach matrix, 22 Jan 2026"
+   }
+  ]
+ },
+ "L1": {
+  "clients_presumed": 1180,
+  "with_sensitive_data": 1180,
+  "ftc_count": 1118,
+  "residents": {
+   "US-IN": 622,
+   "US-CO": 66,
+   "US-FL": 79,
+   "US-CA": 96,
+   "US-TX": 109,
+   "US-WA": 45,
+   "US-other": 101,
+   "EU": 42,
+   "IND": 20
+  },
+  "notices": 16,
+  "residents_to_notify": 1079,
+  "obligations": [
+   {
+    "regime": "IRS",
+    "audience": "IRS Stakeholder Liaison",
+    "deadline": null,
+    "rule": "immediately",
+    "source": "IRS, Data theft information for tax professionals"
+   },
+   {
+    "regime": "States (tax)",
+    "audience": "StateAlert@taxadmin.org",
+    "deadline": null,
+    "rule": "immediately",
+    "source": "Federation of Tax Administrators; IRS Pub 5961"
+   },
+   {
+    "regime": "GDPR",
+    "audience": "data subjects",
+    "deadline": null,
+    "rule": "without undue delay",
+    "source": "GDPR Art. 34"
+   },
+   {
+    "regime": "DPDP",
+    "audience": "Data Protection Board",
+    "deadline": null,
+    "rule": "without delay",
+    "source": "DPDP Rules 2025, rule 7(2)(a)"
+   },
+   {
+    "regime": "DPDP",
+    "audience": "affected Data Principals",
+    "deadline": null,
+    "rule": "without delay",
+    "source": "DPDP Rules 2025, rule 7(1)"
+   },
+   {
+    "regime": "CERT-In",
+    "audience": "CERT-In",
+    "deadline": "2028-03-03T20:50:00-05:00",
+    "rule": "6 hours after noticing a reportable incident",
+    "source": "CERT-In Directions 20(3)/2022, 28 Apr 2022"
+   },
+   {
+    "regime": "GDPR",
+    "audience": "lead supervisory authority",
+    "deadline": "2028-03-06T14:50:00-05:00",
+    "rule": "72 hours after becoming aware, where feasible",
+    "source": "GDPR Art. 33"
+   },
+   {
+    "regime": "DPDP",
+    "audience": "Data Protection Board (detailed)",
+    "deadline": "2028-03-06T14:50:00-05:00",
+    "rule": "72 hours after becoming aware",
+    "source": "DPDP Rules 2025, rule 7(2)(b)"
+   },
+   {
+    "regime": "FTC",
+    "audience": "Federal Trade Commission",
+    "deadline": "2028-04-02T14:50:00-04:00",
+    "rule": "30 days after discovery (500+ consumers, unencrypted)",
+    "source": "16 CFR 314.4(j)"
+   },
+   {
+    "regime": "US-CO",
+    "audience": "affected residents",
+    "deadline": "2028-04-02T14:50:00-04:00",
+    "rule": "30 days",
+    "source": "C.R.S. 6-1-716; Mintz state breach matrix, 22 Jan 2026"
+   },
+   {
+    "regime": "US-FL",
+    "audience": "affected residents",
+    "deadline": "2028-04-02T14:50:00-04:00",
+    "rule": "30 days",
+    "source": "Fla. Stat. 501.171; Mintz state breach matrix, 22 Jan 2026"
+   },
+   {
+    "regime": "US-WA",
+    "audience": "affected residents",
+    "deadline": "2028-04-02T14:50:00-04:00",
+    "rule": "30 days",
+    "source": "RCW 19.255.010; Mintz state breach matrix, 22 Jan 2026"
+   },
+   {
+    "regime": "US-CA",
+    "audience": "affected residents",
+    "deadline": "2028-04-02T14:50:00-04:00",
+    "rule": "30 days",
+    "source": "Cal. Civ. Code 1798.82 as amended by SB 446; Mintz state breach matrix, 22 Jan 2026"
+   },
+   {
+    "regime": "US-IN",
+    "audience": "affected residents",
+    "deadline": "2028-04-17T14:50:00-04:00",
+    "rule": "45 days",
+    "source": "Ind. Code 24-4.9; Mintz state breach matrix, 22 Jan 2026"
+   },
+   {
+    "regime": "US-IN",
+    "audience": "Attorney General",
+    "deadline": "2028-04-17T14:50:00-04:00",
+    "rule": "45 days",
+    "source": "Ind. Code 24-4.9; Mintz state breach matrix, 22 Jan 2026"
+   },
+   {
+    "regime": "US-TX",
+    "audience": "affected residents",
+    "deadline": "2028-05-02T14:50:00-04:00",
+    "rule": "60 days",
+    "source": "Tex. Bus. & Com. Code 521.053; Mintz state breach matrix, 22 Jan 2026"
+   }
+  ]
+ },
+ "L2": {
+  "clients_presumed": 412,
+  "with_sensitive_data": 412,
+  "ftc_count": 390,
+  "residents": {
+   "US-WA": 16,
+   "US-CA": 43,
+   "US-IN": 210,
+   "US-FL": 32,
+   "US-TX": 31,
+   "US-CO": 26,
+   "US-other": 32,
+   "EU": 13,
+   "IND": 9
+  },
+  "notices": 15,
+  "residents_to_notify": 380,
+  "obligations": [
+   {
+    "regime": "IRS",
+    "audience": "IRS Stakeholder Liaison",
+    "deadline": null,
+    "rule": "immediately",
+    "source": "IRS, Data theft information for tax professionals"
+   },
+   {
+    "regime": "States (tax)",
+    "audience": "StateAlert@taxadmin.org",
+    "deadline": null,
+    "rule": "immediately",
+    "source": "Federation of Tax Administrators; IRS Pub 5961"
+   },
+   {
+    "regime": "GDPR",
+    "audience": "data subjects",
+    "deadline": null,
+    "rule": "without undue delay",
+    "source": "GDPR Art. 34"
+   },
+   {
+    "regime": "DPDP",
+    "audience": "Data Protection Board",
+    "deadline": null,
+    "rule": "without delay",
+    "source": "DPDP Rules 2025, rule 7(2)(a)"
+   },
+   {
+    "regime": "DPDP",
+    "audience": "affected Data Principals",
+    "deadline": null,
+    "rule": "without delay",
+    "source": "DPDP Rules 2025, rule 7(1)"
+   },
+   {
+    "regime": "CERT-In",
+    "audience": "CERT-In",
+    "deadline": "2028-03-03T20:50:00-05:00",
+    "rule": "6 hours after noticing a reportable incident",
+    "source": "CERT-In Directions 20(3)/2022, 28 Apr 2022"
+   },
+   {
+    "regime": "GDPR",
+    "audience": "lead supervisory authority",
+    "deadline": "2028-03-06T14:50:00-05:00",
+    "rule": "72 hours after becoming aware, where feasible",
+    "source": "GDPR Art. 33"
+   },
+   {
+    "regime": "DPDP",
+    "audience": "Data Protection Board (detailed)",
+    "deadline": "2028-03-06T14:50:00-05:00",
+    "rule": "72 hours after becoming aware",
+    "source": "DPDP Rules 2025, rule 7(2)(b)"
+   },
+   {
+    "regime": "US-CO",
+    "audience": "affected residents",
+    "deadline": "2028-04-02T14:50:00-04:00",
+    "rule": "30 days",
+    "source": "C.R.S. 6-1-716; Mintz state breach matrix, 22 Jan 2026"
+   },
+   {
+    "regime": "US-FL",
+    "audience": "affected residents",
+    "deadline": "2028-04-02T14:50:00-04:00",
+    "rule": "30 days",
+    "source": "Fla. Stat. 501.171; Mintz state breach matrix, 22 Jan 2026"
+   },
+   {
+    "regime": "US-WA",
+    "audience": "affected residents",
+    "deadline": "2028-04-02T14:50:00-04:00",
+    "rule": "30 days",
+    "source": "RCW 19.255.010; Mintz state breach matrix, 22 Jan 2026"
+   },
+   {
+    "regime": "US-CA",
+    "audience": "affected residents",
+    "deadline": "2028-04-02T14:50:00-04:00",
+    "rule": "30 days",
+    "source": "Cal. Civ. Code 1798.82 as amended by SB 446; Mintz state breach matrix, 22 Jan 2026"
+   },
+   {
+    "regime": "US-IN",
+    "audience": "affected residents",
+    "deadline": "2028-04-17T14:50:00-04:00",
+    "rule": "45 days",
+    "source": "Ind. Code 24-4.9; Mintz state breach matrix, 22 Jan 2026"
+   },
+   {
+    "regime": "US-IN",
+    "audience": "Attorney General",
+    "deadline": "2028-04-17T14:50:00-04:00",
+    "rule": "45 days",
+    "source": "Ind. Code 24-4.9; Mintz state breach matrix, 22 Jan 2026"
+   },
+   {
+    "regime": "US-TX",
+    "audience": "affected residents",
+    "deadline": "2028-05-02T14:50:00-04:00",
+    "rule": "60 days",
+    "source": "Tex. Bus. & Com. Code 521.053; Mintz state breach matrix, 22 Jan 2026"
+   }
+  ]
+ },
+ "L3": {
+  "clients_presumed": 412,
+  "with_sensitive_data": 166,
+  "ftc_count": 390,
+  "residents": {
+   "US-WA": 8,
+   "US-CA": 16,
+   "US-IN": 90,
+   "US-CO": 12,
+   "US-FL": 16,
+   "US-TX": 7,
+   "US-other": 8,
+   "EU": 13,
+   "IND": 9
+  },
+  "notices": 15,
+  "residents_to_notify": 171,
+  "obligations": [
+   {
+    "regime": "IRS",
+    "audience": "IRS Stakeholder Liaison",
+    "deadline": null,
+    "rule": "immediately",
+    "source": "IRS, Data theft information for tax professionals"
+   },
+   {
+    "regime": "States (tax)",
+    "audience": "StateAlert@taxadmin.org",
+    "deadline": null,
+    "rule": "immediately",
+    "source": "Federation of Tax Administrators; IRS Pub 5961"
+   },
+   {
+    "regime": "GDPR",
+    "audience": "data subjects",
+    "deadline": null,
+    "rule": "without undue delay",
+    "source": "GDPR Art. 34"
+   },
+   {
+    "regime": "DPDP",
+    "audience": "Data Protection Board",
+    "deadline": null,
+    "rule": "without delay",
+    "source": "DPDP Rules 2025, rule 7(2)(a)"
+   },
+   {
+    "regime": "DPDP",
+    "audience": "affected Data Principals",
+    "deadline": null,
+    "rule": "without delay",
+    "source": "DPDP Rules 2025, rule 7(1)"
+   },
+   {
+    "regime": "CERT-In",
+    "audience": "CERT-In",
+    "deadline": "2028-03-03T20:50:00-05:00",
+    "rule": "6 hours after noticing a reportable incident",
+    "source": "CERT-In Directions 20(3)/2022, 28 Apr 2022"
+   },
+   {
+    "regime": "GDPR",
+    "audience": "lead supervisory authority",
+    "deadline": "2028-03-06T14:50:00-05:00",
+    "rule": "72 hours after becoming aware, where feasible",
+    "source": "GDPR Art. 33"
+   },
+   {
+    "regime": "DPDP",
+    "audience": "Data Protection Board (detailed)",
+    "deadline": "2028-03-06T14:50:00-05:00",
+    "rule": "72 hours after becoming aware",
+    "source": "DPDP Rules 2025, rule 7(2)(b)"
+   },
+   {
+    "regime": "US-CO",
+    "audience": "affected residents",
+    "deadline": "2028-04-02T14:50:00-04:00",
+    "rule": "30 days",
+    "source": "C.R.S. 6-1-716; Mintz state breach matrix, 22 Jan 2026"
+   },
+   {
+    "regime": "US-FL",
+    "audience": "affected residents",
+    "deadline": "2028-04-02T14:50:00-04:00",
+    "rule": "30 days",
+    "source": "Fla. Stat. 501.171; Mintz state breach matrix, 22 Jan 2026"
+   },
+   {
+    "regime": "US-WA",
+    "audience": "affected residents",
+    "deadline": "2028-04-02T14:50:00-04:00",
+    "rule": "30 days",
+    "source": "RCW 19.255.010; Mintz state breach matrix, 22 Jan 2026"
+   },
+   {
+    "regime": "US-CA",
+    "audience": "affected residents",
+    "deadline": "2028-04-02T14:50:00-04:00",
+    "rule": "30 days",
+    "source": "Cal. Civ. Code 1798.82 as amended by SB 446; Mintz state breach matrix, 22 Jan 2026"
+   },
+   {
+    "regime": "US-IN",
+    "audience": "affected residents",
+    "deadline": "2028-04-17T14:50:00-04:00",
+    "rule": "45 days",
+    "source": "Ind. Code 24-4.9; Mintz state breach matrix, 22 Jan 2026"
+   },
+   {
+    "regime": "US-IN",
+    "audience": "Attorney General",
+    "deadline": "2028-04-17T14:50:00-04:00",
+    "rule": "45 days",
+    "source": "Ind. Code 24-4.9; Mintz state breach matrix, 22 Jan 2026"
+   },
+   {
+    "regime": "US-TX",
+    "audience": "affected residents",
+    "deadline": "2028-05-02T14:50:00-04:00",
+    "rule": "60 days",
+    "source": "Tex. Bus. & Com. Code 521.053; Mintz state breach matrix, 22 Jan 2026"
+   }
+  ]
+ }
+}

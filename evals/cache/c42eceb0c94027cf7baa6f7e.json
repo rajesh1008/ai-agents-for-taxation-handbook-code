@@ -1,0 +1,1 @@
+{"text": "Hello [[NAME_1]], thank you for providing your banking details and reference AG-020. A preparer will review this and confirm everything with you shortly.", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 339, "output_tokens": 32, "latency_s": 0.54, "cached": false}

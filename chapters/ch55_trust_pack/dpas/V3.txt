@@ -1,0 +1,18 @@
+SECURITY AND PRIVACY TERMS (extract) - Client portal and e-signature
+A. Vendor maintains a comprehensive information security programme
+with administrative, technical and physical safeguards.
+B. Vendor provides its SOC 2 Type II report annually and responds to
+reasonable security questionnaires.
+C. Vendor will notify Customer within forty-eight (48) hours after
+confirming a security incident affecting Customer Data.
+D. Vendor processes personal data only on Customer's documented
+instructions and requires its personnel to keep it confidential.
+E. Vendor applies the measures in Schedule S under GDPR Article 32.
+F. Vendor may use sub-processors bound by equivalent terms; a current
+list is available on request; Customer may object.
+G. Vendor will reasonably assist with data subject requests.
+H. Vendor is certified under the EU-U.S. Data Privacy Framework and
+its UK Extension.
+I. Vendor uses Customer Data only to provide and support the service.
+J. Upon termination, Vendor returns or deletes Customer Data.
+K. Customer may audit compliance with these terms once a year.

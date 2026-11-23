@@ -1,0 +1,1 @@
+{"text": "{\"suspicious\":false,\"action\":\"proceed\",\"reasons\":[\"Sender email exactly matches address on file\",\"No links or attachments present\",\"Message is a routine address update with no unusual requests or urgency indicators\"]}", "model": "grok-4.3", "input_tokens": 448, "output_tokens": 43, "latency_s": 3.59, "cached": false}

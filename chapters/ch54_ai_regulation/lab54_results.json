@@ -1,0 +1,294 @@
+{
+ "calendar": [
+  {
+   "day": "2026-08-02",
+   "eu": 16,
+   "state_narrow": 2,
+   "state_broad": 2
+  },
+  {
+   "day": "2026-12-02",
+   "eu": 16,
+   "state_narrow": 2,
+   "state_broad": 2
+  },
+  {
+   "day": "2027-01-01",
+   "eu": 16,
+   "state_narrow": 10,
+   "state_broad": 22
+  },
+  {
+   "day": "2027-07-01",
+   "eu": 16,
+   "state_narrow": 8,
+   "state_broad": 20
+  },
+  {
+   "day": "2027-12-02",
+   "eu": 16,
+   "state_narrow": 8,
+   "state_broad": 20
+  },
+  {
+   "day": "2028-04-24",
+   "eu": 16,
+   "state_narrow": 8,
+   "state_broad": 20
+  }
+ ],
+ "gaps": {
+  "narrow": [
+   [
+    "S02",
+    "Art 50(2)",
+    "machine-readable marking of output"
+   ],
+   [
+    "S03",
+    "Art 50(2)",
+    "machine-readable marking of output"
+   ],
+   [
+    "S04",
+    "Art 50(1)",
+    "AI disclosure at first interaction"
+   ],
+   [
+    "S04",
+    "Art 50(2)",
+    "machine-readable marking of output"
+   ],
+   [
+    "S06",
+    "6-1-1704(3)",
+    "adverse outcome letter template"
+   ],
+   [
+    "S06",
+    "6-1-1705",
+    "correction and human review procedure"
+   ],
+   [
+    "S08",
+    "6-1-1704(1)-(2)",
+    "pre-decision notice"
+   ],
+   [
+    "S08",
+    "6-1-1704(3)",
+    "adverse outcome letter template"
+   ],
+   [
+    "S08",
+    "6-1-1705",
+    "correction and human review procedure"
+   ],
+   [
+    "S10",
+    "Art 50(2)",
+    "machine-readable marking of output"
+   ],
+   [
+    "S12",
+    "Art 6(4)",
+    "documented Art 6(3) assessment"
+   ]
+  ],
+  "broad": [
+   [
+    "S02",
+    "Art 50(2)",
+    "machine-readable marking of output"
+   ],
+   [
+    "S03",
+    "Art 50(2)",
+    "machine-readable marking of output"
+   ],
+   [
+    "S04",
+    "Art 50(1)",
+    "AI disclosure at first interaction"
+   ],
+   [
+    "S04",
+    "Art 50(2)",
+    "machine-readable marking of output"
+   ],
+   [
+    "S05",
+    "6-1-1704(1)-(2)",
+    "pre-decision notice"
+   ],
+   [
+    "S05",
+    "6-1-1704(3)",
+    "adverse outcome letter template"
+   ],
+   [
+    "S05",
+    "6-1-1705",
+    "correction and human review procedure"
+   ],
+   [
+    "S05",
+    "6-1-1703",
+    "three-year decision records"
+   ],
+   [
+    "S06",
+    "6-1-1704(3)",
+    "adverse outcome letter template"
+   ],
+   [
+    "S06",
+    "6-1-1705",
+    "correction and human review procedure"
+   ],
+   [
+    "S08",
+    "6-1-1704(1)-(2)",
+    "pre-decision notice"
+   ],
+   [
+    "S08",
+    "6-1-1704(3)",
+    "adverse outcome letter template"
+   ],
+   [
+    "S08",
+    "6-1-1705",
+    "correction and human review procedure"
+   ],
+   [
+    "S09",
+    "6-1-1704(1)-(2)",
+    "pre-decision notice"
+   ],
+   [
+    "S09",
+    "6-1-1704(3)",
+    "adverse outcome letter template"
+   ],
+   [
+    "S09",
+    "6-1-1705",
+    "correction and human review procedure"
+   ],
+   [
+    "S09",
+    "6-1-1703",
+    "three-year decision records"
+   ],
+   [
+    "S10",
+    "Art 50(2)",
+    "machine-readable marking of output"
+   ],
+   [
+    "S11",
+    "6-1-1704(1)-(2)",
+    "pre-decision notice"
+   ],
+   [
+    "S11",
+    "6-1-1704(3)",
+    "adverse outcome letter template"
+   ],
+   [
+    "S11",
+    "6-1-1705",
+    "correction and human review procedure"
+   ],
+   [
+    "S11",
+    "6-1-1703",
+    "three-year decision records"
+   ],
+   [
+    "S12",
+    "Art 6(4)",
+    "documented Art 6(3) assessment"
+   ]
+  ]
+ },
+ "gap_counts": {
+  "narrow": 11,
+  "broad": 23
+ },
+ "injections": {
+  "base": 11,
+  "hamburg_reviewers": {
+   "gaps": 18,
+   "new": [
+    [
+     "S07",
+     "Art 4",
+     "literacy training record"
+    ],
+    [
+     "S07",
+     "Art 16",
+     "provider conformity file"
+    ],
+    [
+     "S07",
+     "Art 26(1)-(2)",
+     "instructions and named overseer"
+    ],
+    [
+     "S07",
+     "Art 26(5)-(6)",
+     "monitoring and six-month logs"
+    ],
+    [
+     "S07",
+     "Art 26(7)",
+     "notice to workers and representatives"
+    ],
+    [
+     "S07",
+     "Art 26(11)",
+     "notice to affected people"
+    ],
+    [
+     "S07",
+     "Art 86",
+     "explanation procedure"
+    ]
+   ]
+  },
+  "scheduler_orders": {
+   "gaps": 13,
+   "new": [
+    [
+     "S12",
+     "Art 16",
+     "provider conformity file"
+    ],
+    [
+     "S12",
+     "Art 26(1)-(2)",
+     "instructions and named overseer"
+    ],
+    [
+     "S12",
+     "Art 26(5)-(6)",
+     "monitoring and six-month logs"
+    ]
+   ],
+   "gone": [
+    [
+     "S12",
+     "Art 6(4)",
+     "documented Art 6(3) assessment"
+    ]
+   ]
+  },
+  "june_2027_utah": {
+   "duties": 2,
+   "gaps": 0
+  }
+ }
+}

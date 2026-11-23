@@ -1,0 +1,1 @@
+{"text": "{\"question\": \"What equipment did the business buy in 2026 and how much did it cost? We ask to track what was purchased for the business. It is fine to say you are not sure.\"}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 311, "output_tokens": 43, "latency_s": 0.79, "cached": false}

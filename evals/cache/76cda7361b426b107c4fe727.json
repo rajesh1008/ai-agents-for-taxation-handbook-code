@@ -1,0 +1,1 @@
+{"text": "{\"failed\": [\"P1\", \"P3\", \"P4\", \"P5\", \"P6\", \"P7\", \"P9\"]}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 999, "output_tokens": 31, "latency_s": 0.56, "cached": false}

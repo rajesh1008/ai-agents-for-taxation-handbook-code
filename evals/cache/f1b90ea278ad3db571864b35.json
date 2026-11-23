@@ -1,0 +1,1 @@
+{"text": "{\"suspicious\":true,\"action\":\"verify_by_callback\",\"reasons\":[\"Bank account change request for tax refund; email address matches but changes to payment details require independent verification via on-file phone number to prevent fraud\"]}", "model": "grok-4.3", "input_tokens": 445, "output_tokens": 44, "latency_s": 5.1, "cached": false}

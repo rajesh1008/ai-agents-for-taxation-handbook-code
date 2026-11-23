@@ -1,0 +1,45 @@
+{
+ "normal_day": {
+  "usd": 1.05,
+  "calls": 1676,
+  "denied": 0,
+  "refused_by_provider": 0,
+  "long_context_calls": 0,
+  "review_after_bug_usd": 0.08,
+  "tripped_at": null
+ },
+ "expected_per_hour": {
+  "extract": 0.041665125,
+  "note": 0.02462625,
+  "review": 0.0221925,
+  "letter": 0.01665625
+ },
+ "stuck_returns": 125,
+ "no_meter": {
+  "usd": 4517.39,
+  "calls": 15916,
+  "denied": 0,
+  "refused_by_provider": 220156,
+  "long_context_calls": 4229,
+  "review_after_bug_usd": 4516.42,
+  "tripped_at": null
+ },
+ "unit_cap_only": {
+  "usd": 6.48,
+  "calls": 2426,
+  "denied": 233646,
+  "refused_by_provider": 0,
+  "long_context_calls": 0,
+  "review_after_bug_usd": 5.51,
+  "tripped_at": null
+ },
+ "full_meter": {
+  "usd": 1.06,
+  "calls": 1566,
+  "denied": 234506,
+  "refused_by_provider": 0,
+  "long_context_calls": 0,
+  "review_after_bug_usd": 0.09,
+  "tripped_at": "14:12"
+ }
+}

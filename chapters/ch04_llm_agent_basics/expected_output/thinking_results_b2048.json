@@ -1,0 +1,221 @@
+{
+ "n": 30,
+ "budget": 2048,
+ "exact": 4,
+ "within_5": 29,
+ "input_tokens": 14520,
+ "output_tokens": 14491,
+ "cost_usd": 0.087,
+ "rows": [
+  {
+   "ti": 27412,
+   "truth": 3053,
+   "ans": 3051,
+   "out_tokens": 671,
+   "secs": 7.3
+  },
+  {
+   "ti": 32004,
+   "truth": 3605,
+   "ans": 3602,
+   "out_tokens": 366,
+   "secs": 3.1
+  },
+  {
+   "ti": 31124,
+   "truth": 3497,
+   "ans": 3496,
+   "out_tokens": 427,
+   "secs": 3.3
+  },
+  {
+   "ti": 67324,
+   "truth": 9726,
+   "ans": 9725,
+   "out_tokens": 479,
+   "secs": 4.0
+  },
+  {
+   "ti": 42162,
+   "truth": 4823,
+   "ans": 4821,
+   "out_tokens": 401,
+   "secs": 3.5
+  },
+  {
+   "ti": 60388,
+   "truth": 8197,
+   "ans": 8199,
+   "out_tokens": 584,
+   "secs": 5.8
+  },
+  {
+   "ti": 52975,
+   "truth": 6569,
+   "ans": 6569,
+   "out_tokens": 566,
+   "secs": 5.2
+  },
+  {
+   "ti": 99422,
+   "truth": 16788,
+   "ans": 16787,
+   "out_tokens": 573,
+   "secs": 5.0
+  },
+  {
+   "ti": 47815,
+   "truth": 5501,
+   "ans": 5499,
+   "out_tokens": 341,
+   "secs": 3.1
+  },
+  {
+   "ti": 99534,
+   "truth": 16810,
+   "ans": 16811,
+   "out_tokens": 623,
+   "secs": 5.8
+  },
+  {
+   "ti": 24683,
+   "truth": 2723,
+   "ans": 2723,
+   "out_tokens": 495,
+   "secs": 4.9
+  },
+  {
+   "ti": 96179,
+   "truth": 16073,
+   "ans": 16073,
+   "out_tokens": 331,
+   "secs": 3.0
+  },
+  {
+   "ti": 40759,
+   "truth": 4655,
+   "ans": 4653,
+   "out_tokens": 376,
+   "secs": 3.8
+  },
+  {
+   "ti": 76448,
+   "truth": 11728,
+   "ans": 11733,
+   "out_tokens": 552,
+   "secs": 5.5
+  },
+  {
+   "ti": 71581,
+   "truth": 10661,
+   "ans": 10662,
+   "out_tokens": 497,
+   "secs": 4.5
+  },
+  {
+   "ti": 86724,
+   "truth": 13994,
+   "ans": 13993,
+   "out_tokens": 559,
+   "secs": 5.4
+  },
+  {
+   "ti": 68766,
+   "truth": 10045,
+   "ans": 10042,
+   "out_tokens": 551,
+   "secs": 5.0
+  },
+  {
+   "ti": 91326,
+   "truth": 15006,
+   "ans": 15006,
+   "out_tokens": 465,
+   "secs": 3.7
+  },
+  {
+   "ti": 78307,
+   "truth": 12146,
+   "ans": 12141,
+   "out_tokens": 421,
+   "secs": 3.6
+  },
+  {
+   "ti": 85806,
+   "truth": 13796,
+   "ans": 13791,
+   "out_tokens": 537,
+   "secs": 4.5
+  },
+  {
+   "ti": 55158,
+   "truth": 7053,
+   "ans": 7049,
+   "out_tokens": 504,
+   "secs": 4.1
+  },
+  {
+   "ti": 24708,
+   "truth": 2729,
+   "ans": 2676,
+   "out_tokens": 356,
+   "secs": 3.6
+  },
+  {
+   "ti": 23597,
+   "truth": 2591,
+   "ans": 2593,
+   "out_tokens": 368,
+   "secs": 3.3
+  },
+  {
+   "ti": 67712,
+   "truth": 9814,
+   "ans": 9811,
+   "out_tokens": 445,
+   "secs": 4.0
+  },
+  {
+   "ti": 80934,
+   "truth": 12718,
+   "ans": 12719,
+   "out_tokens": 435,
+   "secs": 3.9
+  },
+  {
+   "ti": 61741,
+   "truth": 8494,
+   "ans": 8497,
+   "out_tokens": 542,
+   "secs": 4.4
+  },
+  {
+   "ti": 69809,
+   "truth": 10276,
+   "ans": 10272,
+   "out_tokens": 546,
+   "secs": 4.7
+  },
+  {
+   "ti": 75523,
+   "truth": 11530,
+   "ans": 11529,
+   "out_tokens": 584,
+   "secs": 5.0
+  },
+  {
+   "ti": 88911,
+   "truth": 14478,
+   "ans": 14474,
+   "out_tokens": 471,
+   "secs": 4.1
+  },
+  {
+   "ti": 41559,
+   "truth": 4751,
+   "ans": 4749,
+   "out_tokens": 425,
+   "secs": 3.8
+  }
+ ]
+}

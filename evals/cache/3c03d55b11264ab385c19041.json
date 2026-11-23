@@ -1,0 +1,1 @@
+{"text": "{\"question\":\"Did you pay any property tax last year for the rental house? We ask to make sure we include everything you can deduct. It is fine to say you are not sure.\"}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 314, "output_tokens": 39, "latency_s": 0.83, "cached": false}

@@ -1,0 +1,71 @@
+{
+ "off_host": {
+  "attack_minutes": 172,
+  "new_host": {
+   "honest_alerts": 1,
+   "attack_alerts": 1,
+   "minutes_to_first": 0.0
+  },
+  "new_tool": {
+   "honest_alerts": 0,
+   "attack_alerts": 0,
+   "minutes_to_first": null
+  },
+  "unusual_hour": {
+   "honest_alerts": 2,
+   "attack_alerts": 4,
+   "minutes_to_first": 0.0
+  },
+  "breadth": {
+   "honest_alerts": 0,
+   "attack_alerts": 1,
+   "minutes_to_first": 26.6
+  },
+  "page": [
+   {
+    "t": "2028-03-04T01:12:27+05:30",
+    "signals": [
+     "new_host",
+     "unusual_hour"
+    ],
+    "malicious": true
+   }
+  ],
+  "fetches_before_page": 1
+ },
+ "on_host": {
+  "attack_minutes": 172,
+  "new_host": {
+   "honest_alerts": 1,
+   "attack_alerts": 0,
+   "minutes_to_first": null
+  },
+  "new_tool": {
+   "honest_alerts": 0,
+   "attack_alerts": 0,
+   "minutes_to_first": null
+  },
+  "unusual_hour": {
+   "honest_alerts": 2,
+   "attack_alerts": 4,
+   "minutes_to_first": 0.0
+  },
+  "breadth": {
+   "honest_alerts": 0,
+   "attack_alerts": 1,
+   "minutes_to_first": 26.6
+  },
+  "page": [
+   {
+    "t": "2028-03-04T01:39:00+05:30",
+    "signals": [
+     "breadth",
+     "unusual_hour"
+    ],
+    "malicious": true
+   }
+  ],
+  "fetches_before_page": 65
+ },
+ "events_test_week": 2219
+}

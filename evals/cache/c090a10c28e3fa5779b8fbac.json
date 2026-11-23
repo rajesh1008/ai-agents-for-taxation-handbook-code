@@ -1,0 +1,1 @@
+{"text": "{\n  \"verdict\": \"supported\",\n  \"quote\": \"Form 2553 will be filed within 3 years and 75 days of the date entered on line E of Form 2553;\"\n}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 586, "output_tokens": 43, "latency_s": 0.71, "cached": false}

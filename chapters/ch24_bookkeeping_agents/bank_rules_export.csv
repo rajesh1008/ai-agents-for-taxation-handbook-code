@@ -1,0 +1,29 @@
+description_contains,account,account_name,amount_at_most
+BEAN THERE CAFE,4020,Wholesale to cafes,2652.44
+CENTERPOINT ENERGY,6110,Utilities,725.06
+CITY OF UTILITIES,6110,Utilities,317.34
+DUKE ENERGY,6110,Utilities,1518.64
+FIRST MERCHANTS CARD,2000,Business credit card,4682.42
+GOOGLE,6130,Advertising,593.28
+GOOGLE WORKSPACE,6210,Software subscriptions,28.00
+GORDON FOOD SERVICE,5000,Ingredients,2223.82
+GUSTO NET PAY,1010,Payroll checking,25175.48
+GUSTO TAX,2200,Payroll liabilities,8352.34
+HOBART SERVICE,6120,Repairs and maintenance,1763.22
+INDIANA DEPT REV,2100,Sales tax payable (Indiana),5989.94
+INTEREST PAYMENT,4900,Interest income,16.90
+INTUIT QBOOKS,6210,Software subscriptions,180.00
+KING ARTHUR BAKING,5000,Ingredients,1086.76
+MONON COFFEE,4020,Wholesale to cafes,2191.62
+MONON PROPERTIES RENT,6100,Rent,6800.00
+PARTS TOWN,6120,Repairs and maintenance,412.94
+PIRATE SHIP,5020,Shipping for online orders,512.64
+SHOPIFY BILLING,6210,Software subscriptions,78.00
+SHOPIFY PAYOUT,1050,Card clearing (Square),3611.42
+SQ SQUARE DEP,1050,Card clearing (Square),13710.42
+STATE FARM INSURANCE,6160,Insurance,820.00
+SYSCO INDIANAPOLIS,5000,Ingredients,5002.36
+TRANSFER TO M,3200,Shareholder distributions,7333.92
+ULINE ORDER,5010,Packaging,695.76
+USPS,5020,Shipping for online orders,177.90
+WEBSTAURANTSTORE COM,5010,Packaging,936.90

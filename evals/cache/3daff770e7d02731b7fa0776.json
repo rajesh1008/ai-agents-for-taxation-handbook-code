@@ -1,0 +1,1 @@
+{"text": "{\"status\": \"TAXABLE\", \"reason\": \"Paper napkins are not food or food ingredients for human consumption (they are a paper product).\"}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 585, "output_tokens": 32, "latency_s": 1.01, "cached": false}

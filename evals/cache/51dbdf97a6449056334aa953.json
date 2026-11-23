@@ -1,0 +1,1 @@
+{"text": "{\"filing_status\":\"single\",\"primary\":{\"name\":\"Sam Okafor\",\"ssn\":\"412-00-0917\"},\"spouse\":null,\"dependents\":[],\"wages\":\"61000.00\",\"missing\":[]}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 643, "output_tokens": 44, "latency_s": 0.97, "cached": false}

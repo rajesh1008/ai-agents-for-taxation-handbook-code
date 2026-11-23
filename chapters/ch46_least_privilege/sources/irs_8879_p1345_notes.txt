@@ -1,0 +1,17 @@
+Form 8879 (Rev. January 2021) instructions, ERO Responsibilities caution:
+"You must receive the completed and signed Form 8879 from the taxpayer
+before the electronic return is transmitted (or released for
+transmission). For additional information, see Pub. 1345."
+Taxpayer responsibilities: "Verify the accuracy of the prepared income
+tax return, including direct deposit information."
+Retain 3 years from the return due date or IRS received date, whichever
+is later.
+
+Publication 1345 (Rev. 10-2026), IRS e-file Signature Authorization:
+"Anytime an ERO enters the taxpayer's PIN on the electronic return, the
+ERO must, prior to submission of the return, complete an IRS e-file
+Signature Authorization form which must be signed by the taxpayer."
+"The ERO may enter the taxpayers' PINs in the electronic return record
+before the taxpayers sign Form 8878 or 8879, but the taxpayers must sign
+and date the appropriate form before the ERO originates the electronic
+submission of the return"

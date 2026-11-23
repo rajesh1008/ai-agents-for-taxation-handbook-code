@@ -1,0 +1,1 @@
+{"text": "{\n  \"verdict\": \"supported\",\n  \"quote\": \"No more than 2 months and 15 days after the beginning of the tax year the election is to take effect\"\n}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 449, "output_tokens": 39, "latency_s": 0.67, "cached": false}

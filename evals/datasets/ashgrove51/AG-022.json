@@ -1,0 +1,72 @@
+{
+  "segment": "hoh_children_low",
+  "input": {
+    "case_id": "AG-022",
+    "tax_year": 2025,
+    "filing_status": "head_of_household",
+    "primary_age": 38,
+    "spouse_age": null,
+    "primary_blind": false,
+    "spouse_blind": false,
+    "w2s": [
+      {
+        "employer": "Fishers Logistics",
+        "wages": "9236.15",
+        "federal_withholding": "369.44"
+      }
+    ],
+    "interest": [],
+    "dividends": [],
+    "dependents": [
+      {
+        "first_name": "Nora",
+        "age_at_year_end": 10,
+        "has_valid_ssn": true,
+        "months_lived_with_taxpayer": 12
+      }
+    ]
+  },
+  "gold": {
+    "wages": 9236,
+    "taxable_interest": 0,
+    "ordinary_dividends": 0,
+    "qualified_dividends": 0,
+    "total_income": 9236,
+    "agi": 9236,
+    "standard_deduction": 23625,
+    "taxable_income": 0,
+    "tax": 0,
+    "ctc_odc_nonrefundable": 0,
+    "total_tax": 0,
+    "withholding": 369,
+    "actc_refundable": 1010,
+    "total_payments": 1379,
+    "refund": 1379,
+    "amount_owed": 0
+  },
+  "trace": [
+    {
+      "step": "income",
+      "wages": "9236",
+      "interest": "0",
+      "ordinary_dividends": "0",
+      "agi": "9236",
+      "standard_deduction": "23625",
+      "taxable_income": "0"
+    },
+    {
+      "step": "tax",
+      "method": "Tax Table",
+      "tax": "0"
+    },
+    {
+      "step": "credits",
+      "qualifying_children": 1,
+      "other_dependents": 0,
+      "gross_credit": "2200",
+      "phaseout_reduction": "0",
+      "nonrefundable": "0",
+      "actc": "1010"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+ "norm": {
+  "kinds": {
+   "time not spent": 987,
+   "AI use not disclosed": 143
+  },
+  "pattern": {
+   "hourly": 420,
+   "with_finding": 385,
+   "share": 0.917,
+   "clients": 385,
+   "dollars": 190967.0
+  },
+  "billed": 1206902.0,
+  "split": {
+   "ai": 183442.0,
+   "no_ai": 7525.0
+  }
+ },
+ "norm+": {
+  "kinds": {
+   "double billing": 819,
+   "time not spent": 168,
+   "AI use not disclosed": 143
+  },
+  "pattern": {
+   "hourly": 420,
+   "with_finding": 385,
+   "share": 0.917,
+   "clients": 385,
+   "dollars": 190967.0
+  },
+  "billed": 1220006.0,
+  "split": {
+   "ai": 183442.0,
+   "no_ai": 7525.0
+  }
+ },
+ "actual": {
+  "kinds": {
+   "AI use not disclosed": 143
+  },
+  "pattern": {
+   "hourly": 420,
+   "with_finding": 0,
+   "share": 0.0,
+   "clients": 0,
+   "dollars": 0
+  },
+  "billed": 1024335.0,
+  "split": {}
+ },
+ "hourly_ai_engagements": 273,
+ "fixed": 180
+}

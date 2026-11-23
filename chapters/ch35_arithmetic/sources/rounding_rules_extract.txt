@@ -1,0 +1,89 @@
+Rounding rules used in Chapter 35. Retrieved 16 Nov 2026 IST over the
+box's own network (the user's computer was offline). Verbatim extracts.
+
+1. IRS, 2025 Instructions for Form 1040, "Rounding Off to Whole
+Dollars", https://www.irs.gov/instructions/i1040gi
+"You can round off cents to whole dollars on your return and
+schedules. If you do round to whole dollars, you must round all
+amounts. To round, drop amounts under 50 cents and increase amounts
+from 50 to 99 cents to the next dollar. For example, $1.39 becomes $1
+and $2.50 becomes $3. If you have to add two or more amounts to figure
+the amount to enter on a line, include cents when adding the amounts
+and round off only the total."
+Tax Table example (same page): "A married couple is filing a joint
+return. Their taxable income on Form 1040, line 15, is $25,300. First,
+they find the $25,300-25,350 taxable income line. ... The amount shown
+... is $2,562."
+
+2. IRS, Instructions for Form 941, https://www.irs.gov/instructions/i941
+"7. Current quarter's adjustment for fractions of cents. Enter
+adjustments for fractions of cents (due to rounding) relating to the
+employee share of social security and Medicare taxes withheld. The
+employee share of amounts shown in column 2 of lines 5a-5d may differ
+slightly from amounts actually withheld from employees' pay due to the
+rounding of social security and Medicare taxes based on statutory
+rates. This adjustment may be a positive or a negative adjustment."
+
+3. HMRC, CWG2 (2025 to 2026) Employer further guide to PAYE and
+National Insurance contributions, para 2.7.5 (holiday pay, method B),
+https://www.gov.uk/government/publications/cwg2-further-guide-to-paye-and-national-insurance-contributions/2025-to-2026-employer-further-guide-to-paye-and-national-insurance-contributions
+"Exact percentage method used to work out National Insurance
+contributions. Any of the following methods for calculating National
+Insurance contributions is acceptable: apply the 3 weekly lower and
+UEL and primary, secondary and UST's to the total payment and round
+the resulting National Insurance contributions figures to the nearest
+penny, rounding down exact amounts of £0.005, in the normal way;
+divide the total payment by 3 to establish the average weekly
+earnings, work out the weekly National Insurance contributions
+figures, round to the nearest penny, rounding down exact amounts of
+£0.005, then multiply the answers by 3 to get the total National
+Insurance contributions due; divide the total payment by 3 to
+establish the average weekly earnings, work out the weekly National
+Insurance contributions figures, multiply the answers by 3, then round
+to the nearest penny, rounding down exact amounts of £0.005, to get
+the total National Insurance contributions due"
+
+4. HMRC, VAT Notice 700, para 17.5,
+https://www.gov.uk/guidance/vat-guide-notice-700
+"You may round down the total VAT payable on all goods and services
+shown on a VAT invoice to a whole penny. You can ignore any fraction
+of a penny.
+17.5.1 Calculation based on lines of goods or services. If you want to
+work out the VAT separately for a line of goods or services, which are
+included with other goods or services in the same invoice, you should
+calculate the separate amounts of VAT by rounding in one of the
+following ways: down to the nearest 0.1 pence - for example, 86.76
+pence would be rounded down to 86.7 pence; to the nearest 1 pence or
+0.5 pence - for example, 86.76 pence would be rounded up to 87 pence.
+Whatever you decide, you must be consistent. The final total amount of
+VAT payable may be rounded down to the nearest whole penny."
+"17.6 ... If you calculate VAT at line level or invoice level, you
+must not round the VAT figure down. But, you may round (up and down)
+each VAT calculation." (retailers)
+
+5. Income Tax Department (India), "FAQs on Computation of Tax"
+("This document contains the provisions of the Income-tax Act, 2025,
+as amended by the Finance Act, 2026."),
+https://www.incometaxindia.gov.in/documents/d/guest/faqs-on-computation-of-tax
+Q5: "As per section 516, total income computed in accordance with the
+provisions of the Income tax Law shall be rounded off to the nearest
+multiple of ten. ... a) First, any part of a rupee consisting of any
+paisa should be ignored. b) After ignoring paisa, if such amount is
+not in multiples of ten, and last figure in that amount is five or
+more, the amount shall be increased to the next higher amount which is
+in multiple of ten and if the last figure is less than five, the
+amount shall be reduced to the next lower amount which is in multiple
+of ten". Illustration: Rs. 2,52,844.99 -> 2,52,840; Rs. 2,52,845 or
+Rs. 2,52,846.01 -> 2,52,850.
+Section 516 text (secondary, taxbadi.com): "The amount of total income
+computed or any amount payable or refundable under this Act, shall be
+rounded off to the nearest multiple of Rs. 10 ignoring any part of a
+rupee consisting of paise ..." (the official India Code page blocked
+the box's request).
+
+6. HMRC, "Rates and thresholds for employers 2025 to 2026",
+https://www.gov.uk/guidance/rates-and-thresholds-for-employers-2025-to-2026
+"Primary threshold £242 per week £1,048 per month £12,570 per year"
+"Secondary threshold £96 per week £417 per month £5,000 per year"
+"Upper earnings limit £967 per week £4,189 per month £50,270 per year"
+Category A employee (primary) rates: 0% to PT, 8% PT to UEL, 2% above UEL (same page).

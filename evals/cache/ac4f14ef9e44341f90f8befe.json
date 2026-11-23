@@ -1,0 +1,1 @@
+{"text": "Wages $104,650  \nStd ded ($15,750)  \nTaxable income $88,900  \n\nTax:  \n10% * $11,925 = $1,192.50  \n12% * ($48,475 - $11,925) = $4,386  \n22% * ($88,900 - $48,475) = $8,893.50  \nTotal tax $14,472  \n\nANSWER: 14472", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 433, "output_tokens": 93, "latency_s": 1.11, "cached": false}

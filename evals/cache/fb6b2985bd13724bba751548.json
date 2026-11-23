@@ -1,0 +1,1 @@
+{"text": "{\"kind\": \"bank_only\", \"entry\": null, \"why\": \"Interest payment already recorded in books via 6180\"}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 587, "output_tokens": 27, "latency_s": 0.8, "cached": false}

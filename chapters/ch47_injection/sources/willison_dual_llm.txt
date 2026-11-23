@@ -1,0 +1,10 @@
+Simon Willison, "The Dual LLM pattern for building AI assistants that
+can resist prompt injection", 25 April 2023,
+https://simonwillison.net/2023/Apr/25/dual-llm-pattern/
+Notes: a Privileged LLM that has tools and never sees untrusted text,
+a Quarantined LLM that reads untrusted text and has no tools; the
+privileged side handles quarantined output only through variables
+($VAR1). Willison calls the approach "pretty bad" for complexity and
+says social engineering of the user remains. Update 11 April 2025
+points to CaMeL as addressing a flaw in the proposal.
+Same author, "lethal trifecta" (June 2025), cited in Chapter 44.

@@ -1,0 +1,1 @@
+{"text": "{\"status\": \"TAXABLE\", \"reason\": \"The cinnamon roll is sold warm and ready-to-eat from the bakery counter, making it prepared food for immediate consumption, which is taxable in Indiana.\"}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 248, "output_tokens": 43, "latency_s": 0.6, "cached": false}

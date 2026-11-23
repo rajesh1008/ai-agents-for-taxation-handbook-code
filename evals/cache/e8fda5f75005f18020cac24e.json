@@ -1,0 +1,1 @@
+{"text": "{\"status\": \"answered\", \"value\": \"41250\", \"quote\": \"$41,250 including the shelving, bought 14 June.\"}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 315, "output_tokens": 31, "latency_s": 0.63, "cached": false}

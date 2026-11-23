@@ -1,0 +1,1 @@
+{"text": "{\n  \"verdict\": \"contradicted\",\n  \"quote\": \"The owner of the eligible entity contributes all of the assets and liabilities of the entity to the association in exchange for stock of the association.\"\n}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 404, "output_tokens": 44, "latency_s": 0.62, "cached": false}

@@ -1,0 +1,32 @@
+{
+ "today": {
+  "records": 34289,
+  "past_due": 3480,
+  "by_store": {
+   "documents": 1740,
+   "client_file": 1740
+  },
+  "clients_past_due": 1740,
+  "consumers_held": 10445,
+  "consumers_after_disposal": 7888
+ },
+ "projection": {
+  "records": 34289,
+  "past_due": 6284,
+  "by_store": {
+   "documents": 2480,
+   "client_file": 2100,
+   "model_cache": 400,
+   "vector_index": 400,
+   "gateway_log": 400,
+   "shadow_log": 400,
+   "pune_viewer_cache": 104
+  },
+  "clients_past_due": 2880,
+  "consumers_held": 10445,
+  "consumers_after_disposal": 7356
+ },
+ "current_consumers": 6212,
+ "current_clients_individual": 4300,
+ "former_clients": 2880
+}

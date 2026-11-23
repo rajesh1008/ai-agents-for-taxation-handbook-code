@@ -1,0 +1,43 @@
+Chapter 67 sources (verified 2026-11-23 unless noted)
+
+German Works Constitution Act (Betriebsverfassungsgesetz)
+- s.87(1) no.6, co-determination on technical systems designed to
+  monitor behaviour or performance:
+  https://www.gesetze-im-internet.de/betrvg/__87.html
+- s.90(1) no.3, information on planned work processes including the
+  use of artificial intelligence:
+  https://www.gesetze-im-internet.de/betrvg/__90.html
+- s.80(3), expert deemed necessary when the council must assess the
+  introduction or use of artificial intelligence:
+  https://www.gesetze-im-internet.de/betrvg/__80.html
+  (all three verified for Chapter 66/67 on gesetze-im-internet.de)
+
+GDPR
+- Article 35, data protection impact assessment, Regulation (EU)
+  2016/679: https://eur-lex.europa.eu/eli/reg/2016/679/oj
+
+Book-internal evidence reused (not external sources)
+- Chapter 5 Opportunity scoring: chapters/ch05_work_map/score.py
+- Chapter 56 planning figures, Table 56.7: preparer minutes 95 to 38,
+  reviewer 30 to 24 (planning figures, not measurements)
+- Chapter 65 Indian form restatement (Forms 138, 140, 48 under the
+  Income-tax Act, 2025): chapters/ch65_workshop_multinational
+
+Experiment
+- discovery_exp.py: xAI grok-4.20-0309-non-reasoning and grok-4.7
+  (reasoning effort low), 3 samples each, temperature 0.7, cost
+  USD 0.0586 (discovery_results.json). Hand adjudication in
+  adjudicate.py.
+- pilot_exp.py and case_exp.py: no model calls; all scores, hours,
+  rates and fees are illustrative workshop estimates.
+
+Recent research
+- Challapally, Pease, Raskar, Chari, "The GenAI Divide: State of AI in
+  Business 2025", MIT NANDA, July 2025 (preliminary findings): 300+
+  public initiatives, 52 organisation interviews, 153 survey responses;
+  60% of organisations evaluated task-specific tools, 20% reached pilot,
+  5% production; "most implementations don't drive headcount
+  reduction"; external partnerships about twice the success rate of
+  internal builds. PDF copy:
+  https://www.artificialintelligence-news.com/wp-content/uploads/2025/08/ai%5Freport%5F2025.pdf
+  The funnel figures are shares of all organisations, not of pilots.

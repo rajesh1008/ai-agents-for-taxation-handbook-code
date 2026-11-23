@@ -1,0 +1,36 @@
+{
+ "people": 79,
+ "grants": 420,
+ "agent_grants": 21,
+ "exceptions": 21,
+ "by_kind": {
+  "no MFA": 8,
+  "leaver still active": 1,
+  "revoked late": 5,
+  "grant for unknown person": 1,
+  "agent without current owner": 4,
+  "agent without approved equivalent": 2
+ },
+ "grants_with_exception": 21,
+ "late_days": [
+  3,
+  9,
+  13,
+  16,
+  19
+ ],
+ "still_active_days": [
+  321
+ ],
+ "sample25": {
+  "any": 0.7362,
+  "by_kind": {
+   "agent without approved equivalent": 0.1141,
+   "agent without current owner": 0.2227,
+   "grant for unknown person": 0.0592,
+   "leaver still active": 0.0577,
+   "no MFA": 0.388,
+   "revoked late": 0.2713
+  }
+ }
+}

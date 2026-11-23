@@ -1,0 +1,1 @@
+{"text": "{\"category\": \"excluded_equity\", \"reason\": \"This is a gain from the disposal of an ownership interest (25% holding) that is not a portfolio shareholding (portfolio requires <10%). It matches the definition of 'excluded equity gain or loss'.\"}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 837, "output_tokens": 55, "latency_s": 0.81, "cached": false}

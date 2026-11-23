@@ -1,0 +1,1 @@
+{"text": "{\"status\": \"EXEMPT\", \"reason\": \"Bakery item (croissants) sold unheated without seller-provided utensils qualifies as exempt food under IC 6-2.5-5-20 and DOR Bulletin 29.\"}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 596, "output_tokens": 49, "latency_s": 0.69, "cached": false}

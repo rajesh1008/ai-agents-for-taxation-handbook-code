@@ -1,0 +1,1 @@
+{"text": "{\"status\": \"EXEMPT\", \"reason\": \"Unsweetened trail mix consisting of nuts, seeds, and dried fruit is considered a grocery food item and is exempt from Indiana sales tax.\"}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 249, "output_tokens": 40, "latency_s": 0.64, "cached": false}

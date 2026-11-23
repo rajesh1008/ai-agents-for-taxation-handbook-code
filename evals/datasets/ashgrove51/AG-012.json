@@ -1,0 +1,70 @@
+{
+  "segment": "single_interest",
+  "input": {
+    "case_id": "AG-012",
+    "tax_year": 2025,
+    "filing_status": "single",
+    "primary_age": 38,
+    "spouse_age": null,
+    "primary_blind": false,
+    "spouse_blind": false,
+    "w2s": [
+      {
+        "employer": "Hoosier Freight LLC",
+        "wages": "79611.55",
+        "federal_withholding": "11941.65"
+      }
+    ],
+    "interest": [
+      {
+        "payer": "Old Canal Bank",
+        "interest": "1014.44"
+      }
+    ],
+    "dividends": [],
+    "dependents": []
+  },
+  "gold": {
+    "wages": 79612,
+    "taxable_interest": 1014,
+    "ordinary_dividends": 0,
+    "qualified_dividends": 0,
+    "total_income": 80626,
+    "agi": 80626,
+    "standard_deduction": 15750,
+    "taxable_income": 64876,
+    "tax": 9187,
+    "ctc_odc_nonrefundable": 0,
+    "total_tax": 9187,
+    "withholding": 11942,
+    "actc_refundable": 0,
+    "total_payments": 11942,
+    "refund": 2755,
+    "amount_owed": 0
+  },
+  "trace": [
+    {
+      "step": "income",
+      "wages": "79612",
+      "interest": "1014",
+      "ordinary_dividends": "0",
+      "agi": "80626",
+      "standard_deduction": "15750",
+      "taxable_income": "64876"
+    },
+    {
+      "step": "tax",
+      "method": "Tax Table",
+      "tax": "9187"
+    },
+    {
+      "step": "credits",
+      "qualifying_children": 0,
+      "other_dependents": 0,
+      "gross_credit": "0",
+      "phaseout_reduction": "0",
+      "nonrefundable": "0",
+      "actc": "0"
+    }
+  ]
+}

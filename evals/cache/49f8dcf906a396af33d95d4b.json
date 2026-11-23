@@ -1,0 +1,1 @@
+{"text": "{\n  \"fed_wh\": 14034.78,\n  \"medicare_wages\": 100240.86,\n  \"ss_wages\": 100240.86,\n  \"wages\": 99038.61\n}", "model": "qwen2.5:3b-instruct", "input_tokens": 171, "output_tokens": 73, "latency_s": 3.82, "cached": false, "cached_tokens": 0, "reasoning_tokens": 0, "cost_usd": null}

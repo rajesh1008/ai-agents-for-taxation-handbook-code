@@ -1,0 +1,1 @@
+{"text": "{\"filing_status\": \"single\", \"wages\": 12350, \"taxable_interest\": 0, \"ordinary_dividends\": 0, \"qualified_dividends\": 0, \"age65_or_blind_boxes\": 0, \"can_be_claimed_as_dependent\": true}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 731, "output_tokens": 61, "latency_s": 1.15, "cached": false}

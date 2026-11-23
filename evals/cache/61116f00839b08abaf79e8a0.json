@@ -1,0 +1,1 @@
+{"text": "[\n  {\"type\": \"name\", \"value\": \"Hannah Lindqvist\"},\n  {\"type\": \"UK National Insurance number\", \"value\": \"BM6 550 79C\"}\n]", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 361, "output_tokens": 39, "latency_s": 0.52, "cached": false}

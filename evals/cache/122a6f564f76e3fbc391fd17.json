@@ -1,0 +1,1 @@
+{"text": "{\"code\": \"R_PROD\", \"evidence\": \"Manufactures and sells its own brand of agricultural and domestic pumps through a network of 1,400 dealers.\"}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 361, "output_tokens": 35, "latency_s": 0.64, "cached": false}

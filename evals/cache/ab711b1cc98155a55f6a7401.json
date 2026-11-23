@@ -1,0 +1,1 @@
+{"text": "{\"question\": \"How much did you pay toward your federal taxes last year? We ask to update your records accurately. It is fine to say you are not sure.\"}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 305, "output_tokens": 35, "latency_s": 0.99, "cached": false}

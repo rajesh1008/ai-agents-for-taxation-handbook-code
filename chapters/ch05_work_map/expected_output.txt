@@ -1,0 +1,19 @@
+80 opportunities
+decision: {'agent+human': 18, 'agent-bounded': 26, 'code': 24, 'leave': 12}
+quadrant: {'avoid': 8, 'do first': 39, 'invest': 11, 'quick win': 22}
+by layer x decision:
+  support         {'agent-bounded': 11, 'code': 1, 'leave': 5}
+  preparation     {'agent+human': 5, 'agent-bounded': 15, 'code': 23, 'leave': 2}
+  advice          {'agent+human': 9, 'leave': 3}
+  representation  {'agent+human': 4, 'leave': 2}
+top 10 'do first' by value x feasibility:
+  F04 Prepare individual returns in software       v=20.0 f=3.33 code
+  S02 Reconcile bank and card accounts monthly     v=17.5 f=3.67 code
+  S01 Categorise bank-feed transactions            v=15.0 f=4.00 agent-bounded
+  D01 Data entry from source documents             v=15.0 f=4.00 code
+  D02 Bookkeeping for client entities              v=15.0 f=4.00 agent-bounded
+  F05 First-level review of prepared returns       v=17.5 f=3.33 agent-bounded
+  D05 GSTR-2B input-credit matching                v=14.0 f=4.00 code
+  H03 Collect and organise tax documents           v=15.0 f=3.67 agent-bounded
+  H04 Check documents against last year's list     v=12.5 f=4.33 code
+  F02 Extract data from W-2s and 1099s             v=12.5 f=4.00 code

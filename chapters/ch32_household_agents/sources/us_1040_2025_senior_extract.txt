@@ -1,0 +1,114 @@
+2025 Instructions for Form 1040, https://www.irs.gov/pub/irs-pdf/i1040gi.pdf, retrieved 16 Nov 2026 IST via curl; pdftotext -layout. Extracts:
+Standard Deduction Chart for People Who Were Born Before January 2, 1961, or Were Blind
+Don’t use this chart if someone can claim you, or your spouse if filing jointly, as a dependent. Instead, use the worksheet above.
+
+      You were born before January 2, 1961.                                        You are blind.
+      Spouse was born before January 2, 1961.                                      Spouse is blind.
+
+
+Enter the total number of boxes checked . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                 ▶
+
+IF your filing                                                                        AND the number in                                                            THEN your standard
+status is . . .                                                                       the box above is . . .                                                         deduction is . . .
+                                                                                                    1                                                                  $17,750
+Single
+                                                                                                    2                                                                   19,750
+                                                                                                    1                                                                  $33,100
+                                                                                                    2                                                                   34,700
+Married filing jointly
+                                                                                                    3                                                                   36,300
+                                                                                                    4                                                                   37,900
+                                                                                                    1                                                                  $33,100
+Qualifying surviving spouse
+                                                                                                    2                                                                   34,700
+                                                                                                    1                                                                  $17,350
+                                                                                                    2                                                                   18,950
+Married filing separately*
+                                                                                                    3                                                                   20,550
+                                                                                                    4                                                                   22,150
+
+Schedule 1-A instructions, Enhanced Deduction for Seniors (layout columns interleaved):
+return instead of on Schedule 1-A. If         Enhanced Deduction                           65 at the time of death and would quali-
+                                                                                           fy for the enhanced deduction for se-
+some or all of the QPVLI qualifies to be
+deducted in more than one place on your       for Seniors                                  niors. However, if your spouse died on
+return, you may choose where to report                                                     February 12, 2025, your spouse isn’t
+                                              You may be able to claim the enhanced        considered age 65 and wouldn’t qualify
+the deduction, but you cannot deduct the      deduction for seniors. You can claim this    for the enhanced deduction for seniors.
+same amount more than once. For exam-         deduction whether you claim the stand-
+ple, if you deducted some or all of the                                                    Maximum amount of deduction. The
+                                              ard deduction or itemize deductions on
+interest that you paid or accrued on your                                                  maximum amount of the enhanced de-
+                                              Schedule A or Schedule A (Form
+loan as interest on Schedule C, Sched-                                                     duction for seniors is $6,000 per person.
+                                              1040-NR).
+ule E, or Schedule F, then you can’t de-                                                   If you are married filing jointly, and
+duct that same interest as QPVLI on                   If you are married, you must         both you and your spouse were born be-
+Schedule 1-A.                                    !    file a joint return with your
+                                              CAUTION spouse to claim this deduction.
+                                                                                           fore January 2, 1961, and you both have
+Line 22. Enter the VIN(s) of the                                                           a valid SSN, the maximum amount of
+APV(s) on line 22, column (i). If you                                                      the enhanced deduction for seniors is
+                                                       The special rules that apply to     $12,000. The $6,000 per person amount
+need to report more than two VINs, at-
+tach a statement to your return showing          !     U.S. nationals; residents of
+                                               CAUTION Canada, Mexico, and South
+                                                                                           is reduced if your MAGI is more than
+the information required on line 22.                                                       the amount shown next for your filing
+                                              Korea; and residents of India who were       status.
+    Next, for each entered VIN, enter the     students or business apprentices don't
+QPVLI paid or accrued on the loan ori-        apply to the enhanced deduction for se-         • Married filing jointly—$150,000.
+ginated for the purchase of that APV. On      niors. See Pub. 519 for more informa-           • Single, Head of household, or
+line 22, column (ii), enter the amount of                                                  Qualifying surviving spouse—$75,000.
+                                              tion.
+the QPVLI, if any, that was deducted                                                          Your MAGI is the amount on line 3
+elsewhere on your return (for example,           Fill out Schedule 1-A, Part V, only if:   on Part I of Schedule 1-A.
+on Schedule C, Schedule E, or Sched-
+ule F). On line 22, column (iii), enter the
+                                                 • You (and/or your spouse if filing a     Valid SSN. You and/or your spouse
+                                              joint return) were born before January 2,    must have a valid SSN to take this de-
+total amount of the QPVLI paid or ac-         1961.                                        duction. A valid SSN for purposes of the
+crued on the loan during the taxable year
+minus the amount on line 22, column
+                                                 • You have a valid social security        enhanced deduction for seniors is one
+                                              number (SSN). If you are married filing      that is valid for employment and that is
+(ii).                                         jointly, the spouse who is claiming the      issued by the SSA before the due date of
+Line 24. The amount on line 24 cannot         enhanced deduction for seniors must          your 2025 return (including extensions).
+be more than $10,000, the maximum             have a valid SSN.                            For more information, see Valid SSN for
+amount of the QPVLI deduction.                Death of a taxpayer in 2025. If a tax-       No Tax on Tips, earlier.
+Line 27. If the amount on line 27 is          payer was born before January 2, 1961,
+zero or less, the amount of your QPVLI        but died in 2025 before reaching age 65,
+reported on line 24 is not reduced. Skip      then the taxpayer doesn’t qualify for the
+lines 28 and 29 and enter the amount          enhanced deduction for seniors. A per-
+from Schedule 1-A, line 24, on Schedule       son is considered to reach age 65 on the
+1-A, line 30.                                 day before the person’s 65th birthday.
+
+
+
+
+110
+Instructions for Schedule 2
+Additional Taxes
+                                              Form 1095-A for the coverage. You may           If you completed more than one
+
+General Instructions
+                                              also have to repay excess advance pay-       Schedule A (Form 8936), Part IV, and
+                                              ments of the premium tax credit if you       you need to report an amount from more
+
+2025 Schedule 1-A (Form 1040), https://www.irs.gov/pub/irs-pdf/f1040s1a.pdf, Part V:
+  Part V         Enhanced Deduction for Seniors
+Caution: You and/or your spouse must have a valid social security number. If married, you must file jointly to claim this deduction.
+See instructions.
+ 31    Enter the amount from line 3 . . . . . . . . . . . . . . . . . . . . . . . .                                31
+ 32    Enter $75,000 ($150,000 if married filing jointly) . . . . . . . . . . . . . . . . . .                      32
+ 33    Subtract line 32 from line 31. If zero or less, enter $6,000 on line 35  . . . . . . . . . . .              33
+ 34    Multiply line 33 by 6% (0.06) . . . . . . . . . . . . . . . . . . . . . . . .                               34
+ 35    Subtract line 34 from $6,000. If zero or less, enter -0- . . . . . . . . . . . . . . . .                    35
+ 36a If you have a valid social security number (see instructions) and were born before January 2, 1961,
+       enter the amount from line 35 . . . . . . . . . . . . . . . . . . . . . . . .                              36a
+    b If you are married filing jointly, your spouse has a valid social security number (see instructions), and
+       your spouse was born before January 2, 1961, enter the amount from line 35 . . . . . . . .                 36b
+ 37    Enhanced deduction for seniors. Add lines 36a and 36b . . . . . . . . . . . . . . .                         37
+ Part VI         Total Additional Deductions
+ 38     Add lines 13, 21, 30, and 37. Enter here and on Form 1040 or 1040-SR, line 13b, or on Form 1040-NR,
+        line 13c . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                         38

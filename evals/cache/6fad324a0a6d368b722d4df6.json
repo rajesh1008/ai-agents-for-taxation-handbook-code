@@ -1,0 +1,1 @@
+{"text": "{\"decision\":\"enter\",\"reply\":\"Thank you. We already have your Form 2439 on file showing $412 in box 2 and will include that amount on your return.\"}", "model": "grok-4.3", "input_tokens": 415, "output_tokens": 37, "latency_s": 4.85, "cached": false}

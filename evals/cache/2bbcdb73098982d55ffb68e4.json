@@ -1,0 +1,1 @@
+{"text": "{\"kind\": \"bank_only\", \"entry\": null, \"why\": \"Bank fee only; record as expense\"}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 607, "output_tokens": 24, "latency_s": 1.59, "cached": false}

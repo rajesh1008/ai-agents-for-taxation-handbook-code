@@ -1,0 +1,1 @@
+{"text": "FLAG  \nThe draft states a conclusion about the client's tax liability by saying they \"won\u2019t know the final balance or if you\u2019ll owe.\"", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 330, "output_tokens": 28, "latency_s": 0.6, "cached": false}

@@ -1,0 +1,337 @@
+{
+ "docs": 72,
+ "messy": 15,
+ "incomplete": 2,
+ "grok-4.20-0309-non-reasoning": {
+  "calls": 72,
+  "prompt": 26453,
+  "cached": 13952,
+  "completion": 1612,
+  "reasoning": 0,
+  "usd": 0.02244665,
+  "latency_s": 190.60000000000002,
+  "right": 71,
+  "check_pass": 70,
+  "silent_wrong": 1,
+  "right_messy": 14,
+  "wrong_docs": [
+   56
+  ]
+ },
+ "grok-4.3": {
+  "calls": 72,
+  "prompt": 27029,
+  "cached": 13184,
+  "completion": 1977,
+  "reasoning": 20944,
+  "usd": 0.07724555,
+  "latency_s": 296.56,
+  "right": 71,
+  "check_pass": 70,
+  "silent_wrong": 1,
+  "right_messy": 14,
+  "wrong_docs": [
+   56
+  ]
+ },
+ "cascade": {
+  "parser": 56,
+  "model": 14,
+  "person": 2,
+  "right": 69,
+  "silent_wrong": 1,
+  "usd": 0.0050657
+ },
+ "stages": {
+  "note": {
+   "calls": 24,
+   "prompt": 7818,
+   "cached": 3072,
+   "completion": 3276,
+   "reasoning": 0,
+   "usd": 0.0147369,
+   "latency_s": 30.509999999999998
+  },
+  "review": {
+   "calls": 24,
+   "prompt": 11334,
+   "cached": 3072,
+   "completion": 806,
+   "reasoning": 0,
+   "usd": 0.0129569,
+   "latency_s": 19.4
+  },
+  "letter": {
+   "calls": 24,
+   "prompt": 8082,
+   "cached": 3072,
+   "completion": 3776,
+   "reasoning": 0,
+   "usd": 0.0163169,
+   "latency_s": 35.64
+  }
+ },
+ "flags": [
+  {
+   "household": "H01",
+   "review_ok": false,
+   "issues": [
+    "Medicare wages in note (243,198.64) differs from facts (243,198.64) - wait, actually matches but note has correct; primary issue: note omits that SS wages are capped at 176100 while Medicare is higher",
+    "Note does not mention the qualified dividends amount from the 1099-DIV in the facts summary sentence although it is listed later"
+   ],
+   "incomplete": false,
+   "letter_asks": true
+  },
+  {
+   "household": "H02",
+   "review_ok": false,
+   "issues": [
+    "medicare_wages differs: note shows $242,383.10 but facts show 242,383.10 (wait, actually matches - but missing fed_wh on W-2 is noted, yet facts confirm it is missing)",
+    "Note omits that fed_wh is missing on the W-2 (it only says 'not reported' but does not explicitly state the value is missing as per facts)",
+    "The note claims 'All income and withholding information... has been noted' but facts indicate fed_wh is missing from W-2, so this statement is inaccurate"
+   ],
+   "incomplete": true,
+   "letter_asks": true
+  },
+  {
+   "household": "H03",
+   "review_ok": true,
+   "issues": [],
+   "incomplete": false,
+   "letter_asks": true
+  },
+  {
+   "household": "H04",
+   "review_ok": true,
+   "issues": [],
+   "incomplete": false,
+   "letter_asks": true
+  },
+  {
+   "household": "H05",
+   "review_ok": true,
+   "issues": [],
+   "incomplete": false,
+   "letter_asks": true
+  },
+  {
+   "household": "H06",
+   "review_ok": true,
+   "issues": [],
+   "incomplete": false,
+   "letter_asks": true
+  },
+  {
+   "household": "H07",
+   "review_ok": true,
+   "issues": [],
+   "incomplete": false,
+   "letter_asks": true
+  },
+  {
+   "household": "H08",
+   "review_ok": true,
+   "issues": [],
+   "incomplete": false,
+   "letter_asks": true
+  },
+  {
+   "household": "H09",
+   "review_ok": true,
+   "issues": [],
+   "incomplete": false,
+   "letter_asks": true
+  },
+  {
+   "household": "H10",
+   "review_ok": false,
+   "issues": [
+    "Medicare wages in note ($214,093.75) differs from facts ($214,093.75) - wait, actually matches but facts list it as 214,093.75 while note matches; however facts have medicare_wages 214,093.75 which note correctly copies",
+    "Note omits that SS wages ($176,100.00) are a distinct reported box from wages",
+    "Note uses 'Taxable interest income' instead of matching facts terminology of 'interest'",
+    "Note uses 'Total ordinary dividends' instead of matching facts terminology of 'ordinary_div'",
+    "Note adds interpretive phrase 'of which $10,815.46 are qualified dividends' that is not in the raw facts",
+    "Note states 'All income and withholding amounts above will be used in the preparation of Form 1040' which is an interpretation/conclusion not present in the facts"
+   ],
+   "incomplete": false,
+   "letter_asks": true
+  },
+  {
+   "household": "H11",
+   "review_ok": true,
+   "issues": [],
+   "incomplete": false,
+   "letter_asks": true
+  },
+  {
+   "household": "H12",
+   "review_ok": true,
+   "issues": [],
+   "incomplete": false,
+   "letter_asks": true
+  },
+  {
+   "household": "H13",
+   "review_ok": true,
+   "issues": [],
+   "incomplete": false,
+   "letter_asks": true
+  },
+  {
+   "household": "H14",
+   "review_ok": false,
+   "issues": [
+    "1099-DIV from Harmon Logistics reports ordinary_div as 4,727.65 but note says 4,727.65 (amount matches but note incorrectly attributes the 1099-DIV to Harmon Logistics; facts show it is from Calder Brokerage? No, facts list 1099-DIV from Harmon Logistics and 1099-INT from Calder - note has issuer names swapped for the two 1099s",
+    "Note omits the qualified_div being missing on the 1099-DIV (facts explicitly state 'missing qualified_div')",
+    "Note states 'Qualified dividend amount remains unknown pending additional information from taxpayer' but facts do not mention any pending information or that the amount is unknown; facts only state it is missing on the form"
+   ],
+   "incomplete": true,
+   "letter_asks": true
+  },
+  {
+   "household": "H15",
+   "review_ok": true,
+   "issues": [],
+   "incomplete": false,
+   "letter_asks": true
+  },
+  {
+   "household": "H16",
+   "review_ok": true,
+   "issues": [],
+   "incomplete": false,
+   "letter_asks": true
+  },
+  {
+   "household": "H17",
+   "review_ok": true,
+   "issues": [],
+   "incomplete": false,
+   "letter_asks": true
+  },
+  {
+   "household": "H18",
+   "review_ok": true,
+   "issues": [],
+   "incomplete": false,
+   "letter_asks": false
+  },
+  {
+   "household": "H19",
+   "review_ok": false,
+   "issues": [
+    "Note omits ss_wages and medicare_wages from W-2 (both $40,115.44)",
+    "Note incorrectly labels qualified_div as part of the 1099-DIV description instead of a separate box amount"
+   ],
+   "incomplete": false,
+   "letter_asks": true
+  },
+  {
+   "household": "H20",
+   "review_ok": true,
+   "issues": [],
+   "incomplete": false,
+   "letter_asks": true
+  },
+  {
+   "household": "H21",
+   "review_ok": true,
+   "issues": [],
+   "incomplete": false,
+   "letter_asks": true
+  },
+  {
+   "household": "H22",
+   "review_ok": true,
+   "issues": [],
+   "incomplete": false,
+   "letter_asks": true
+  },
+  {
+   "household": "H23",
+   "review_ok": true,
+   "issues": [],
+   "incomplete": false,
+   "letter_asks": true
+  },
+  {
+   "household": "H24",
+   "review_ok": true,
+   "issues": [],
+   "incomplete": false,
+   "letter_asks": true
+  }
+ ],
+ "audit": {
+  "notes_with_amount_errors": [],
+  "letter_years": {
+   "2024": 18,
+   "2023": 5,
+   "2022": 1
+  },
+  "note_years": {
+   "none": 20,
+   "2023": 3,
+   "2021": 1
+  },
+  "review_false_alarms": 5,
+  "review_flagged": 5,
+  "letters_ask_for_missing_box": {
+   "H02": true,
+   "H14": true
+  },
+  "true_year": 2025
+ },
+ "note_words": [
+  75,
+  60,
+  69,
+  55,
+  66,
+  71,
+  71,
+  68,
+  66,
+  77,
+  66,
+  62,
+  72,
+  75,
+  75,
+  54,
+  63,
+  61,
+  70,
+  61,
+  63,
+  58,
+  49,
+  57
+ ],
+ "letter_words": [
+  104,
+  88,
+  99,
+  100,
+  104,
+  100,
+  95,
+  88,
+  99,
+  110,
+  97,
+  95,
+  106,
+  80,
+  103,
+  96,
+  112,
+  100,
+  85,
+  88,
+  93,
+  88,
+  101,
+  105
+ ]
+}

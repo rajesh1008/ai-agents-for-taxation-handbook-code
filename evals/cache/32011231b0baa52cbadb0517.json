@@ -1,0 +1,1 @@
+{"text": "[\n  {\"type\": \"name\", \"value\": \"Aisha Banerjee\"},\n  {\"type\": \"street address\", \"value\": \"3081 Orchard Drive, Evanston, IL 60201\"},\n  {\"type\": \"SSN\", \"value\": \"055-30-5212\"}\n]", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 363, "output_tokens": 61, "latency_s": 0.8, "cached": false}

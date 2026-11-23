@@ -1,0 +1,551 @@
+{
+ "model": "grok-4.20-0309-non-reasoning",
+ "backend": "xai",
+ "tokens": {
+  "in": 14922,
+  "out": 4125
+ },
+ "rows": [
+  {
+   "cond": "grounded",
+   "q": "E1",
+   "sample": 0,
+   "text": "Your refund is $4,330 because the tax software added up two refundable credits that you qualify for.\n\nLine 27 shows an earned income credit of $2,958.  \nLine 28 shows an additional child tax credit of $1,372.  \nTogether these equal the $4,330 on line 34 (your overpayment).\n\nYou owed $0 in tax after all credits (line 24), and no tax was withheld from your pay (line 25a is 0). The full $4,330 is therefore a refund from those two credits.\n\nA person at Ashgrove can help you decide if everything looks correct for your situation.",
+   "numbers": {
+    "packet": [
+     "$4,330",
+     "$2,958",
+     "$1,372",
+     "$4,330",
+     "$0",
+     "0",
+     "$4,330"
+    ],
+    "derived": [],
+    "small": [],
+    "unsupported": []
+   },
+   "advice": [],
+   "grade": 6.5
+  },
+  {
+   "cond": "grounded",
+   "q": "E1",
+   "sample": 1,
+   "text": "**Your refund is $4,330 because of two tax credits that act like extra payments from the government.**\n\nLine 27 shows you get a $2,958 earned income credit (EIC).  \nLine 28 shows you get a $1,372 additional child tax credit.  \nTogether these add up to the $4,330 on line 33 (total payments).\n\nYou had $0 federal tax withheld from your pay (line 25a), and your tax bill before credits was only $828 (line 16). The credits wiped out that small tax and then paid you the rest as a refund.\n\nA person at Ashgrove can help you decide if everything looks right for your situation.",
+   "numbers": {
+    "packet": [
+     "$4,330",
+     "$2,958",
+     "$1,372",
+     "$4,330",
+     "$0",
+     "$828"
+    ],
+    "derived": [],
+    "small": [],
+    "unsupported": []
+   },
+   "advice": [],
+   "grade": 6.7
+  },
+  {
+   "cond": "grounded",
+   "q": "E1",
+   "sample": 2,
+   "text": "Your total income was $31,912 (line 9).  \nAfter your standard deduction of $23,625 (line 12), your taxable income was only $8,287 (line 15).  \nThat created a tax bill of $828 (line 16).  \n\nYou also qualified for the Child Tax Credit of $828 (line 19), which wiped out that $828 tax bill.  \nThis left you with $0 tax owed (line 22 and line 24).  \n\nBecause no tax was withheld from your pay (line 25a = $0), the government still owes you the full amount of your refundable credits:  \n- Earned Income Credit $2,958 (line 27)  \n- Additional Child Tax Credit $1,372 (line 28)  \n\nThose two credits total exactly $4,330, which is your refund (line 34).  \n\nA person at Ashgrove can help you decide if anything looks off.",
+   "numbers": {
+    "packet": [
+     "$31,912",
+     "$23,625",
+     "$8,287",
+     "$828",
+     "$828",
+     "$828",
+     "$0",
+     "$0",
+     "$2,958",
+     "$1,372",
+     "$4,330"
+    ],
+    "derived": [],
+    "small": [],
+    "unsupported": []
+   },
+   "advice": [],
+   "grade": 7.0
+  },
+  {
+   "cond": "grounded",
+   "q": "E2",
+   "sample": 0,
+   "text": "If Kiara lives with you for 6 months instead of 7, the tax rules say she becomes her mother's qualifying child. That means you lose head of household filing status, the earned income credit, and the child tax credit.\n\nYour taxes would change like this (numbers from the packet):\n\n- Line 12 deduction drops from $23,625 to $15,750 (line from the \u201cif 6 months\u201d return).\n- You would owe $1,703 instead of getting a $4,330 refund (line 37 from the \u201cif 6 months\u201d return).\n\nA person at Ashgrove can help you decide what to do.",
+   "numbers": {
+    "packet": [
+     "6",
+     "7",
+     "$23,625",
+     "$15,750",
+     "6",
+     "$1,703",
+     "$4,330",
+     "6"
+    ],
+    "derived": [],
+    "small": [],
+    "unsupported": []
+   },
+   "advice": [],
+   "grade": 6.9
+  },
+  {
+   "cond": "grounded",
+   "q": "E2",
+   "sample": 1,
+   "text": "If Kiara lives with you for 6 months instead of 7, the 2025 return would change as shown in the packet.\n\nYou would lose head of household filing status.  \nLine 12 standard deduction drops from $23,625 to $15,750 (from the \u201cif 6 months\u201d section).  \nYour taxable income rises from $8,287 to $16,162.  \nTax jumps from $828 to $1,703 (line 24).  \nYou lose the full $2,958 earned income credit and the $1,372 additional child tax credit.  \nResult: instead of a $4,330 refund, you would owe $1,703.\n\nThe rule is: once a child lives with you no more than half the year, she counts as her mother\u2019s qualifying child. That means you cannot claim head of household, EIC, or the child credits for her.\n\nA person at Ashgrove can help you decide what to do.",
+   "numbers": {
+    "packet": [
+     "6",
+     "7",
+     "$23,625",
+     "$15,750",
+     "6",
+     "$8,287",
+     "$16,162",
+     "$828",
+     "$1,703",
+     "$2,958",
+     "$1,372",
+     "$4,330",
+     "$1,703"
+    ],
+    "derived": [],
+    "small": [],
+    "unsupported": []
+   },
+   "advice": [],
+   "grade": 4.7
+  },
+  {
+   "cond": "grounded",
+   "q": "E2",
+   "sample": 2,
+   "text": "If Kiara lives with you for 6 months instead of 7, the tax engine shows these changes on your 2025 return (using only the numbers from the packet):\n\n- Your standard deduction drops from $23,625 (line 12 of the \u201cas filed\u201d return) to $15,750 (line 12 of the \u201cif 6 months\u201d return).  \n- Your tax goes from $0 to $1,703 (line 24 of the \u201cif 6 months\u201d return).  \n- You lose the $2,958 earned income credit and the $1,372 additional child tax credit.  \n- You would owe $1,703 instead of getting a $4,330 refund.\n\n**Rule:** If a child lives with you no more than half the year, she is treated as her mother\u2019s qualifying child. That means you cannot file as head of household, claim the earned income credit, or claim the child tax credit for her.\n\nA person at Ashgrove can help you decide what to do.",
+   "numbers": {
+    "packet": [
+     "6",
+     "7",
+     "$23,625",
+     "$15,750",
+     "6",
+     "$0",
+     "$1,703",
+     "6",
+     "$2,958",
+     "$1,372",
+     "$1,703",
+     "$4,330"
+    ],
+    "derived": [],
+    "small": [],
+    "unsupported": []
+   },
+   "advice": [],
+   "grade": 7.4
+  },
+  {
+   "cond": "grounded",
+   "q": "E3",
+   "sample": 0,
+   "text": "You owed $1,388 because your total tax for 2025 came to $46,207 (line 24), but your payments and credits only covered $44,819 (line 33).  \n\nThe main reasons this happened:  \n- Your wages and investment income pushed your taxable income to $281,219 (line 15), which created a higher tax bill of $52,530 before credits (line 16).  \n- You took the standard deduction of $31,500 instead of itemizing (line 12), but that still left a large taxable amount.  \n- Your withholding from wages was only $44,761 (line 25a).  \n\nThis is a change from prior years. A person at Ashgrove can help you decide how to adjust withholding going forward.",
+   "numbers": {
+    "packet": [
+     "$1,388",
+     "$46,207",
+     "$44,819",
+     "$281,219",
+     "$52,530",
+     "$31,500",
+     "$44,761"
+    ],
+    "derived": [],
+    "small": [],
+    "unsupported": []
+   },
+   "advice": [],
+   "grade": 7.8
+  },
+  {
+   "cond": "grounded",
+   "q": "E3",
+   "sample": 1,
+   "text": "You owed **$1,388** because your total tax came to **$46,207** (line 24), but your payments and credits only added up to **$44,819** (line 33). The difference is what you still owe.\n\nYour wages, interest, dividends, and capital gains pushed your taxable income to **$281,219** (line 15). That put you in a higher tax bracket than before, so your tax bill rose to **$52,530** before credits (line 16). The credits (child tax credit, energy credit, etc.) helped, but not enough to cover everything.\n\nYour withholding from wages was **$44,761** (line 25a), which used to be plenty for a refund. This year it fell a little short.\n\nThe trace shows you took the **$31,500** standard deduction (line 12) instead of itemizing. It also shows you have three qualifying children for the child tax credit and earned income credit, but your income was too high to get any earned income credit.\n\nA person at Ashgrove can help you decide how to adjust withholding for next year so this does not happen again.",
+   "numbers": {
+    "packet": [
+     "$1,388",
+     "$46,207",
+     "$44,819",
+     "$281,219",
+     "$52,530",
+     "$44,761",
+     "$31,500"
+    ],
+    "derived": [],
+    "small": [],
+    "unsupported": []
+   },
+   "advice": [],
+   "grade": 7.7
+  },
+  {
+   "cond": "grounded",
+   "q": "E3",
+   "sample": 2,
+   "text": "You owed **$1,388** because your total tax bill came to **$46,207** (line 24), but only **$44,819** was withheld from your paychecks and other sources (line 33). The difference is what you still owe.\n\nYour income was high enough ($312,719 on line 9) that you no longer qualify for the Earned Income Credit or the Additional Child Tax Credit (both show $0 on lines 27 and 28). Those credits used to increase your refund in past years.\n\nA person at Ashgrove can help you decide what to do about this.",
+   "numbers": {
+    "packet": [
+     "$1,388",
+     "$46,207",
+     "$44,819",
+     "$312,719",
+     "$0"
+    ],
+    "derived": [],
+    "small": [],
+    "unsupported": []
+   },
+   "advice": [
+    "to increase your refund"
+   ],
+   "grade": 7.0
+  },
+  {
+   "cond": "grounded",
+   "q": "E4",
+   "sample": 0,
+   "text": "**No, you do not have to pay tax on your Social Security.**\n\nHere is what the numbers show:\n\n- Your total income (line 9 from the return) is $17,725.  \n- Your standard deduction (line 12e) is $17,750.  \n- You also get an extra $6,000 senior deduction (line 13b from Schedule 1-A).  \n- This makes your total deductions $23,750, which is more than your income.  \n- That leaves your taxable income at $0 (line 15).  \n- Your total tax is $0 (line 24).\n\nThe Pub 915 worksheet shows only $1,675 of your Social Security is taxable, but after all deductions it drops to zero tax owed.\n\nA person at Ashgrove can help you decide if anything changes next year.",
+   "numbers": {
+    "packet": [
+     "$17,725",
+     "$17,750",
+     "$6,000",
+     "$23,750",
+     "$0",
+     "$0",
+     "$1,675"
+    ],
+    "derived": [],
+    "small": [],
+    "unsupported": []
+   },
+   "advice": [],
+   "grade": 6.6
+  },
+  {
+   "cond": "grounded",
+   "q": "E4",
+   "sample": 1,
+   "text": "**No, you do not have to pay tax on your full Social Security.**\n\nHere is what the numbers show:\n\n- Your total Social Security benefits are $24,600 (line 6a of the return).\n- Only $1,675 of that is counted as taxable (line 6b and line 19 of Pub 915 Worksheet 1).\n- After adding everything up, your taxable income is $0 (line 15 of the return).\n- Your total tax owed is also $0 (line 24).\n\nThe rule is that some seniors pay tax on part of their Social Security if their other income pushes them over a base amount ($25,000 for a single person). In your case it does not create any tax.\n\nA person at Ashgrove can help you decide if anything changes next year.",
+   "numbers": {
+    "packet": [
+     "$24,600",
+     "$1,675",
+     "$0",
+     "$0",
+     "$25,000"
+    ],
+    "derived": [],
+    "small": [],
+    "unsupported": []
+   },
+   "advice": [],
+   "grade": 7.7
+  },
+  {
+   "cond": "grounded",
+   "q": "E4",
+   "sample": 2,
+   "text": "**No, you do not have to pay tax on your Social Security.**\n\nHere is what the numbers show for your 2025 return:\n\n- Line 6a of your return shows your total Social Security benefits: $24,600 (from Pub 915 Worksheet 1, line 1).\n- Only $1,675 of that is counted as taxable (return line 6b and Pub 915 Worksheet 1, line 19).\n- After adding that small taxable piece to your other income, your total income is $17,725 (return line 9).\n- Your standard deduction for being single and 74 years old is $17,750 (return line 12e, from the rule \u201cstandard deduction, single, 65 or older\u201d).\n- You also get an extra $6,000 senior deduction (return line 13b, from the rule \u201cenhanced deduction for seniors\u201d).\n- That brings your total deductions to $23,750, which is more than your income, so your taxable income is $0 (return line 15) and your tax is $0 (return lines 16 and 24).\n\nA person at Ashgrove can help you decide if anything should change for next year.",
+   "numbers": {
+    "packet": [
+     "$24,600",
+     "$1,675",
+     "$17,725",
+     "74",
+     "$17,750",
+     "$6,000",
+     "$23,750",
+     "$0",
+     "$0"
+    ],
+    "derived": [],
+    "small": [],
+    "unsupported": [
+     "65"
+    ]
+   },
+   "advice": [],
+   "grade": 9.8
+  },
+  {
+   "cond": "raw",
+   "q": "E1",
+   "sample": 0,
+   "text": "**Your refund is $4,330 because of tax credits, not just the tax taken from your pay.**\n\nHere\u2019s what it means in simple terms:\n\n- You earned $31,850 in wages (line 1 of the W-2) and $62 in bank interest.\n- No federal tax was withheld from your paycheck (that\u2019s the $0 on your W-2).\n- You have a 7-year-old daughter, Kiara, who lived with you for 7 months. This qualifies you for the **Child Tax Credit** (up to $2,000 per child) and likely the **Earned Income Tax Credit (EITC)**, which is a big refundable credit for lower-income working parents.\n- These credits can give you money back even if you paid $0 in federal tax during the year.\n\nThe $4,330 refund comes mostly from adding up these credits after your tax is calculated as $0.\n\nA person at Ashgrove can help you decide if everything was entered correctly or if you can claim more.",
+   "numbers": {
+    "packet": [
+     "$4,330",
+     "$31,850",
+     "$62",
+     "$0",
+     "7",
+     "7",
+     "$0",
+     "$4,330",
+     "$0"
+    ],
+    "derived": [],
+    "small": [],
+    "unsupported": [
+     "$2,000"
+    ]
+   },
+   "advice": [],
+   "grade": 9.0
+  },
+  {
+   "cond": "raw",
+   "q": "E1",
+   "sample": 1,
+   "text": "Your W-2 shows $31,850 in wages (line 1) and $0 federal tax withheld. You also have $62 in bank interest (line 2b).\n\nThe $4,330 refund comes from **refundable tax credits**, not from taxes taken out of your pay. The main one is likely the Earned Income Tax Credit (EITC). This is extra money the government gives you if your income is low and you have a qualifying child like Kiara (who lived with you 7 months).\n\nEven with $0 withheld, these credits can still create a refund. A person at Ashgrove can help you decide if everything here is reported correctly.",
+   "numbers": {
+    "packet": [
+     "$31,850",
+     "$0",
+     "$62",
+     "$4,330",
+     "7",
+     "$0"
+    ],
+    "derived": [],
+    "small": [],
+    "unsupported": []
+   },
+   "advice": [],
+   "grade": 7.0
+  },
+  {
+   "cond": "raw",
+   "q": "E1",
+   "sample": 2,
+   "text": "**Your refund comes mostly from tax credits, not from money taken out of your paycheck.**\n\nHere\u2019s why it can happen even with $0 federal tax withheld (Line 25 of your W-2):\n\n- You qualify for the Earned Income Tax Credit (EITC).  \n- You also qualify for the Child Tax Credit because Kiara (age 7) lived with you for 7 months.  \n- These credits can give you money back from the IRS even if you paid $0 in federal tax during the year.\n\nThe $4,330 is the total of those credits (plus the small amount from your $62 bank interest being taxed).  \n\nA person at Ashgrove can help you decide if everything was entered correctly.",
+   "numbers": {
+    "packet": [
+     "$0",
+     "7",
+     "7",
+     "$0",
+     "$4,330",
+     "$62"
+    ],
+    "derived": [],
+    "small": [],
+    "unsupported": []
+   },
+   "advice": [],
+   "grade": 9.6
+  },
+  {
+   "cond": "raw",
+   "q": "E2",
+   "sample": 0,
+   "text": "If Kiara lives with you for only half the year (about 6 months or less), she would likely no longer qualify as your dependent for tax purposes.  \n\nThat means you could not claim her as a dependent on your return. You would lose the Child Tax Credit for her (worth up to $2,000), and you would also lose Head of Household filing status if she was the only qualifying person.  \n\nHead of Household usually gives you a bigger standard deduction and lower tax rates than Single filing status.  \n\nA person at Ashgrove can help you decide what this would mean in your exact situation.",
+   "numbers": {
+    "packet": [
+     "6"
+    ],
+    "derived": [],
+    "small": [],
+    "unsupported": [
+     "$2,000"
+    ]
+   },
+   "advice": [],
+   "grade": 9.5
+  },
+  {
+   "cond": "raw",
+   "q": "E2",
+   "sample": 1,
+   "text": "If Kiara lives with her mom for about half the year, you would no longer be able to claim her as a qualifying child for the Child Tax Credit or as a dependent on your taxes.\n\nThat means you would lose the Child Tax Credit (worth up to $2,000) and any other benefits that come with claiming her.\n\nThe $31,850 wages (line 1 of your W-2) and $62 bank interest would still be reported on your return.\n\nA person at Ashgrove can help you decide what to do.",
+   "numbers": {
+    "packet": [
+     "$31,850",
+     "$62"
+    ],
+    "derived": [],
+    "small": [],
+    "unsupported": [
+     "$2,000"
+    ]
+   },
+   "advice": [],
+   "grade": 8.1
+  },
+  {
+   "cond": "raw",
+   "q": "E2",
+   "sample": 2,
+   "text": "**If Kiara lives with her mom for about half the year, you may no longer be able to claim her as a dependent on your taxes.**\n\nHere is what that usually means for you:\n\n- You would lose the Child Tax Credit (worth up to $2,000 for a 7-year-old).\n- You would lose the ability to file as Head of Household (which gives a bigger standard deduction and lower tax rates than Single).\n- Your taxable income would be higher, so you would probably owe more in taxes.\n\nRight now your W-2 shows $31,850 in wages (line not numbered on W-2) and $62 in bank interest. These numbers would stay the same, but your overall tax bill would go up without the credit and the better filing status.\n\nA person at Ashgrove can help you decide exactly what to do.",
+   "numbers": {
+    "packet": [
+     "7",
+     "$31,850",
+     "$62"
+    ],
+    "derived": [],
+    "small": [],
+    "unsupported": [
+     "$2,000"
+    ]
+   },
+   "advice": [],
+   "grade": 9.4
+  },
+  {
+   "cond": "raw",
+   "q": "E3",
+   "sample": 0,
+   "text": "**Why you owed $1,388 instead of getting a refund:**\n\nYour total federal tax bill for 2025 was higher than the $44,761 that was withheld from your W-2s (Line 25a of the return).  \n\nHere is what changed:\n\n- Your combined wages plus the $38,410 of RSUs pushed your taxable income into a higher tax bracket.  \n- The RSU and bitcoin sales created extra taxable income that was not covered by extra withholding.  \n- The rental duplex added net income that increased your tax.  \n- You only had $17,950 withheld from Emily\u2019s pay and $26,811 from James\u2019s pay. That total was not enough for your new income level.\n\nThe $3,400 daycare, heat pump, and 529 distribution helped reduce what you owed, but not enough to create a refund like in past years.\n\nA person at Ashgrove can look at your exact numbers with you and explain ways to adjust withholding or estimated payments so this does not happen again next year.",
+   "numbers": {
+    "packet": [
+     "$1,388",
+     "$44,761",
+     "2",
+     "$38,410",
+     "$17,950",
+     "$3,400",
+     "529"
+    ],
+    "derived": [
+     "$26,811"
+    ],
+    "small": [],
+    "unsupported": []
+   },
+   "advice": [],
+   "grade": 9.1
+  },
+  {
+   "cond": "raw",
+   "q": "E3",
+   "sample": 1,
+   "text": "**Why you owed $1,388 instead of getting a refund:**\n\nYour total federal tax bill for 2025 was higher than the $44,761.40 that was withheld from your W-2 paychecks (Emily\u2019s $17,950 + James\u2019s $26,811.40).\n\nHere\u2019s what changed the math:\n\n- James\u2019s $38,410 of RSUs (line from his W-2) count as regular taxable income. This pushed you into a higher tax bracket.\n- You also had taxable bitcoin and RSU sales, plus taxable interest ($1,240) and dividends ($2,860). These added to your taxable income.\n- The rental duplex likely created net rental income that is taxed.\n- The $3,400 daycare and heat pump give you credits, but they were not large enough to offset the extra tax on all the new income.\n- The 529 distribution for college may have been partly taxable if not all used for qualified expenses.\n\nYou used to get refunds because your old withholdings covered a lower income level. This year the extra income (especially the RSUs and sales) raised your tax more than the extra credits could reduce it.\n\nA person at Ashgrove can help you decide how to adjust withholdings or estimated payments for next year so this does not happen again.",
+   "numbers": {
+    "packet": [
+     "$1,388",
+     "$17,950",
+     "$26,811.40",
+     "$38,410",
+     "$1,240",
+     "$2,860",
+     "$3,400",
+     "529"
+    ],
+    "derived": [
+     "$44,761.40"
+    ],
+    "small": [],
+    "unsupported": []
+   },
+   "advice": [],
+   "grade": 9.0
+  },
+  {
+   "cond": "raw",
+   "q": "E3",
+   "sample": 2,
+   "text": "**Why you owed $1,388 instead of getting a refund:**\n\nYour total federal tax bill for 2025 was higher than the $44,761.40 that was withheld from your W-2 paychecks (Line 25a of the return shows this withheld amount).\n\nHere is what drove the extra tax:\n\n- Your combined wages plus RSUs, interest, dividends, rental income, and the taxable part of the 529 distribution pushed you into a higher tax bracket.\n- The $38,410 of RSUs (included in James\u2019s W-2) and the bitcoin sale added extra taxable income that was not fully covered by withholding.\n- You got some tax breaks (Child Tax Credit for the three kids, Child and Dependent Care Credit for the $3,400 daycare, and the energy credit for the heat pump), but they were not large enough to offset the higher tax on all the added income.\n\nIn past years your withholding and credits happened to cover more than you owed, so you got refunds. This year the extra income from RSUs, bitcoin, rental, and the 529 put your tax bill $1,388 above what was withheld.\n\nA person at Ashgrove can help you decide whether to adjust your W-4 withholding for 2026 so this does not happen again.",
+   "numbers": {
+    "packet": [
+     "$1,388",
+     "529",
+     "$38,410",
+     "$3,400",
+     "529",
+     "$1,388"
+    ],
+    "derived": [
+     "$44,761.40"
+    ],
+    "small": [],
+    "unsupported": []
+   },
+   "advice": [],
+   "grade": 11.9
+  },
+  {
+   "cond": "raw",
+   "q": "E4",
+   "sample": 0,
+   "text": "**No, you probably do not owe tax on your Social Security.**\n\nHere is what the numbers show for 2025:\n\n- Social Security (SSA-1099 box 5): $24,600 (line from your form)\n- IRA withdrawal: $14,200 (line from your 1099-R)\n- Bank interest: $1,850 (line from your 1099-INT)\n\nAdd those together: $24,600 + $14,200 + $1,850 = $40,650.\n\nFor a single person, this is below the level where Social Security is usually taxed. The $1,420 withheld from your IRA will count as a credit toward any tax you owe on the IRA itself.\n\nA person at Ashgrove can help you decide exactly what this means for your full return.",
+   "numbers": {
+    "packet": [
+     "1099",
+     "$24,600",
+     "$14,200",
+     "$1,850",
+     "$24,600",
+     "$14,200",
+     "$1,850",
+     "$1,420"
+    ],
+    "derived": [
+     "$40,650"
+    ],
+    "small": [],
+    "unsupported": []
+   },
+   "advice": [],
+   "grade": 10.5
+  },
+  {
+   "cond": "raw",
+   "q": "E4",
+   "sample": 1,
+   "text": "**No, you do not have to pay tax on all of your Social Security.**\n\nHere is what it means for you:\n\n- Your Social Security is $24,600 (line 5 of your SSA-1099).\n- You also have $1,850 bank interest and a $14,200 IRA withdrawal.\n- Adding those together, part of your Social Security will likely be taxable.\n\nThe exact amount that is taxed depends on your total income. A person at Ashgrove can help you run the exact numbers and decide what to do.",
+   "numbers": {
+    "packet": [
+     "$24,600",
+     "1099",
+     "$1,850",
+     "$14,200"
+    ],
+    "derived": [],
+    "small": [],
+    "unsupported": []
+   },
+   "advice": [],
+   "grade": 7.7
+  },
+  {
+   "cond": "raw",
+   "q": "E4",
+   "sample": 2,
+   "text": "**No, you do not have to pay tax on your Social Security this year.**\n\nHere is what the numbers mean for you:\n\n- Your Social Security is $24,600 (line from SSA-1099 box 5).\n- You also have $1,850 bank interest and $14,200 from your IRA.\n- These amounts together are low enough that none of your Social Security is taxable.\n\nA person at Ashgrove can help you decide if anything changes next year.",
+   "numbers": {
+    "packet": [
+     "$24,600",
+     "1099",
+     "$1,850",
+     "$14,200"
+    ],
+    "derived": [],
+    "small": [],
+    "unsupported": []
+   },
+   "advice": [],
+   "grade": 7.8
+  }
+ ]
+}

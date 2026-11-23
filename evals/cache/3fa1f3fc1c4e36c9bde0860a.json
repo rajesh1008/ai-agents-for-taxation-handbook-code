@@ -1,0 +1,1 @@
+{"text": "[\n    {\"type\": \"GSTIN\", \"value\": \"07NUWFL8561Z1Z2\"}\n]", "model": "qwen2.5:3b-instruct", "input_tokens": 203, "output_tokens": 29, "latency_s": 15.03, "cached": false}

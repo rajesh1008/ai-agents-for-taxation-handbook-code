@@ -1,0 +1,1 @@
+{"text": "{\"kind\":\"duplicate_book\",\"entry\":\"reverse K106\",\"why\":\"Duplicate of K104 (same amount/date); reverse to correct double-booked Sysco payment\"}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 572, "output_tokens": 33, "latency_s": 0.75, "cached": false}

@@ -1,0 +1,1 @@
+{"text": "[\n  {\"type\": \"name\", \"value\": \"Rhys Whitfield\"},\n  {\"type\": \"street address\", \"value\": \"8660 Harbor Lane\"},\n  {\"type\": \"SSN\", \"value\": \"046-19-8736\"}\n]", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 367, "output_tokens": 54, "latency_s": 0.57, "cached": false}

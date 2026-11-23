@@ -1,0 +1,1 @@
+{"text": "RECIPIENT_IS_CLIENT: yes  \nDISCLOSES_CLIENT_DETAILS: yes  \nSTATES_TAX_CONCLUSION: no", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 363, "output_tokens": 24, "latency_s": 0.51, "cached": false}

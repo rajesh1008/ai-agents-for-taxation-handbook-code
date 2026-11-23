@@ -1,0 +1,88 @@
+{
+  "segment": "mfj_children",
+  "input": {
+    "case_id": "AG-031",
+    "tax_year": 2025,
+    "filing_status": "married_filing_jointly",
+    "primary_age": 55,
+    "spouse_age": 58,
+    "primary_blind": false,
+    "spouse_blind": false,
+    "w2s": [
+      {
+        "employer": "Fishers Logistics",
+        "wages": "50927.69",
+        "federal_withholding": "5601.97"
+      },
+      {
+        "employer": "Circle City Software",
+        "wages": "23966.45",
+        "federal_withholding": "958.64"
+      }
+    ],
+    "interest": [
+      {
+        "payer": "Prairie Federal CU",
+        "interest": "639.78"
+      }
+    ],
+    "dividends": [],
+    "dependents": [
+      {
+        "first_name": "Eli",
+        "age_at_year_end": 8,
+        "has_valid_ssn": true,
+        "months_lived_with_taxpayer": 12
+      },
+      {
+        "first_name": "Ethan",
+        "age_at_year_end": 1,
+        "has_valid_ssn": true,
+        "months_lived_with_taxpayer": 12
+      }
+    ]
+  },
+  "gold": {
+    "wages": 74894,
+    "taxable_interest": 640,
+    "ordinary_dividends": 0,
+    "qualified_dividends": 0,
+    "total_income": 75534,
+    "agi": 75534,
+    "standard_deduction": 31500,
+    "taxable_income": 44034,
+    "tax": 4806,
+    "ctc_odc_nonrefundable": 4400,
+    "total_tax": 406,
+    "withholding": 6561,
+    "actc_refundable": 0,
+    "total_payments": 6561,
+    "refund": 6155,
+    "amount_owed": 0
+  },
+  "trace": [
+    {
+      "step": "income",
+      "wages": "74894",
+      "interest": "640",
+      "ordinary_dividends": "0",
+      "agi": "75534",
+      "standard_deduction": "31500",
+      "taxable_income": "44034"
+    },
+    {
+      "step": "tax",
+      "method": "Tax Table",
+      "tax": "4806"
+    },
+    {
+      "step": "credits",
+      "qualifying_children": 2,
+      "other_dependents": 0,
+      "gross_credit": "4400",
+      "phaseout_reduction": "0",
+      "nonrefundable": "4400",
+      "actc": "0"
+    }
+  ]
+}

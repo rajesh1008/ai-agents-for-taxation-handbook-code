@@ -1,0 +1,1 @@
+{"text": "{\"kind\": \"bank_only\", \"entry\": [[\"6145 Bank charges\", \"12.00\", \"0.00\"]], \"why\": \"Fee is bank-only; record it to match statement\"}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 580, "output_tokens": 41, "latency_s": 0.94, "cached": false}

@@ -1,0 +1,66 @@
+Chapter 39 sources (checked 22 Nov 2026)
+
+TaxLab / TaxBench, Columbia DAPLab, project page dated 1 July 2026,
+https://daplab.cs.columbia.edu/projects/taxbench/ : 3,142 rules over 63
+issues, each rule linked to an official source and validated by a CPA;
+55 synthetic TY2025 scenarios (10 CPA seed cases, LLM-generated facts
+chosen to exercise rules, gold returns from the rule system, CPA
+review of all 55); hold-back facts via simulated taxpayer over MCP;
+metrics FRA, CFA, PFA; best PFA 64.0%; IRS documents +7.3 points PFA for
+one model; release pending ("paper is under review").
+
+LE-BTL, SSRN 5941734 (Jain, Wadhwa, Goyal, Ghosh et al., written 19 Nov
+2025): 12 LLMs, IRAC+ (issue, rule, application, conclusion,
+interpretation, justification), 100+ expert-validated questions with
+CA-drafted reference answers, GPT-4o judge scored 1-5 per dimension,
+rankings correlated 0.97 with human experts; top models ~70-73%.
+
+TaxCalcBench, arXiv 2507.16126; repo github.com/column-tax/tax-calc-bench
+(MIT) at commit fdfe0db992ae9033f5b8b942633181a3596da64c
+(17 Nov 2026). TY2025 v2: 50 cases, 10 each us/ca/il/ny/va, PDF inputs
+plus remaining_data.json. Notice: "TAXCALCBENCH: EVALUATION ONLY. DO
+NOT USE FOR MODEL TRAINING." Leaderboard 22 Nov 2026: top TY25 strict
+86% (with web search), lenient 88%.
+
+SARA, arXiv 2005.05257 (Holzenberger, Blair-Stanek, Van Durme 2020):
+9 edited IRC sections, 376 cases, 100 numeric.
+DeonticBench, arXiv 2604.04443: 6,232 tasks incl. SARA/US tax.
+CA-Ben, arXiv 2506.21031: ICAI Chartered Accountant exam questions.
+TaxPraBen, arXiv 2604.08948: Chinese tax practice, about 7.3K instances.
+
+PolicyEngine-US 2.152.15 (pip, open source), variables used:
+adjusted_gross_income, standard_deduction, taxable_income,
+income_tax_before_credits, non_refundable_ctc (documented as the
+entitlement BEFORE the section 26(a) tax-liability limit),
+income_tax_capped_non_refundable_credits, refundable_ctc, ctc, eitc.
+
+Cohen, J. (1960). A coefficient of agreement for nominal scales.
+Educational and Psychological Measurement 20(1), 37-46.
+McKeeman, W. M. (1998). Differential testing for software. Digital
+Technical Journal 10(1), 100-107.
+DeMillo, Lipton, Sayward (1978). Hints on test data selection: help for
+the practicing programmer. IEEE Computer 11(4), 34-41.
+Pre-OBBBA 2025 amounts used in mutants: Rev. Proc. 2024-40 standard
+deduction $15,000 / $30,000 / $22,500; CTC $2,000 before Pub. L. 119-21.
+
+TaxCalcBench README at commit fdfe0db (read 22 Nov 2026):
+- strict: every evaluated line matches exactly; lenient: every line
+  within +/- $5; README: lenient gap "mostly due to the tax calculation,
+  which in reality relies on a large lookup table, but models are often
+  using bracket-based percentage calculations instead".
+- TY25 leaderboard top row: 86.00% strict, 88.00% lenient, 92.93% by
+  line (with web search). Rows normally take the thinking level with
+  the best strict accuracy; one run per case.
+- Inputs for ty25-ca-007, ca-008, va-003, va-004, va-007, va-009 changed
+  to remove amounts behind a "no" answer that the expected output
+  leaves out; expected outputs unchanged; leaderboard rows re-run on
+  those cases (and va-005, va-006).
+- Known issues: three TY24 cases answer "no" to educator expenses and
+  estimated payments but include amounts that the expected output
+  counts (issue #161); TY25 ty25-ny-003 answers "no" to student loan
+  interest but $98 is included and counted in the expected output. A
+  return that follows the "no" answers is scored incorrect.
+- ty25-va-002, va-003, va-007: prompt adds "For Virginia, use the
+  Virginia Tax Table in every place where it applies"; table and rate
+  schedule differ by $1 on these cases; expected output uses the table
+  (issue #154).

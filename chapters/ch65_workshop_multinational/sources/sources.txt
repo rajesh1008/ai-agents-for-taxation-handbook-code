@@ -1,0 +1,40 @@
+Chapter 65 sources (checked 23 November 2026)
+
+Income Tax Department (India), FAQs and Guidance Notes on Forms as per
+Income-tax Rules, 2026:
+https://www.incometaxindia.gov.in/faqs-and-guidance-notes-on-forms-as-per-income-tax-rules-2026
+  - Form No. 48 (IT Rules 2026) replaces Form No. 3CEB (IT Rules 1962):
+    report from an accountant under section 172 on international and
+    specified domestic transactions.
+Income Tax Department, Guidance note on Form No. 48:
+https://www.incometaxindia.gov.in/documents/d/guest/fn-48
+  - filed at least one month before the return due date under section
+    263(1)(c); Rule 85 of the Income-tax Rules, 2026 (formerly rule 10E).
+Earlier chapters' saved sources, reused here:
+  - Chapter 8 and 31: Form 138 (salary TDS statement, formerly 24Q),
+    Form 140 (non-salary, formerly 26Q), Forms 130 and 131 (certificates).
+  - Chapter 12: India-Germany treaty and section 159 with Form 41; US-
+    Germany treaty Article 12; Rule 10CA range (35th to 65th percentile).
+  - Chapter 11 and 27: EU VAT Directive articles 44, 45, 58, 138, 146,
+    196; VIES; OSS; UK nine-box return and postponed VAT accounting.
+  - Chapter 53: EU SCCs (Implementing Decision (EU) 2021/914), UK IDTA.
+  - Chapter 57: gateway policy and the xAI endpoint facts.
+US: Form 8858 (foreign branches), Form 5471, Form 8992, Form 1118, Form
+  1042 and 1042-S, FinCEN Form 114 (FBAR) instructions (irs.gov, fincen.gov).
+
+Added while writing the chapter:
+- 26 CFR 1.1441-1(e)(4)(ii): a withholding certificate (Form W-8BEN-E)
+  generally remains valid until the last day of the third calendar year
+  after signature, absent a change in circumstances.
+- OECD GloBE Model Rules (2021), Article 9.1: transition rules; deferred
+  tax assets and liabilities in the accounts for the transition year are
+  taken into account, recast at the minimum rate.
+- CJEU C-409/04 Teleos (2007): good-faith supplier keeps the intra-
+  Community exemption where it took every reasonable step.
+- Council Directive (EU) 2025/516 of 11 March 2025 (ViDA), EUR-Lex
+  eli/dir/2025/516/oj; Commission news 11 March 2025: digital reporting
+  for intra-EU B2B from 1 July 2030.
+- BMF FAQ E-Rechnung (updated 29.10.2026); Grant Thornton DE 2026 Q&A:
+  receive since 1 Jan 2025; issue from 1 Jan 2027 if prior-year turnover
+  > EUR 800,000; all businesses from 1 Jan 2028.
+- 26 USC 6038(b): Form 5471 penalty per failure, independent of tax due.

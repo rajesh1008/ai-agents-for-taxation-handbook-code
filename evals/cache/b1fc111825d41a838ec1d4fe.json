@@ -1,0 +1,1 @@
+{"text": "```json\n[\n  \"After a coffee break, Anika took over from Pune. \\\"In my office,\\\" she said, \\\"the first question about any number is not **what** but **when**.\\\"\"\n]\n```", "model": "claude-haiku-4-5-20251001", "input_tokens": 205, "output_tokens": 55, "latency_s": 0.61, "cached": false}

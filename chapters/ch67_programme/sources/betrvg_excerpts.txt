@@ -1,0 +1,11 @@
+BetrVG s.87 fetched 2026-11-23
+BetrVG s.90 fetched 2026-11-23
+BetrVG s.80 fetched 2026-11-23
+s.87(1) no.6: "Einführung und Anwendung von technischen Einrichtungen,
+die dazu bestimmt sind, das Verhalten oder die Leistung der
+Arbeitnehmer zu überwachen"
+s.90(1) no.3: "von Arbeitsverfahren und Arbeitsabläufen einschließlich
+des Einsatzes von Künstlicher Intelligenz"
+s.80(3): "Muss der Betriebsrat zur Durchführung seiner Aufgaben die
+Einführung oder Anwendung von Künstlicher Intelligenz beurteilen, gilt
+insoweit die Hinzuziehung eines Sachverständigen als erforderlich."

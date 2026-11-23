@@ -1,0 +1,22 @@
+DATA PROCESSING ADDENDUM (extract) - Model provider
+1. Processor shall process Customer Personal Data only on Customer's
+documented instructions, including with regard to transfers.
+2. Processor ensures persons authorised to process are bound by
+confidentiality.
+3. Processor implements the technical and organisational measures in
+Annex 2, consistent with Article 32 GDPR, and a written information
+security programme appropriate to customer information.
+4. Customer may assess Processor's safeguards annually through the
+reports in Annex 3 or an audit on 30 days' notice.
+5. Processor shall notify Customer of a Personal Data Breach without
+undue delay and in any event within seventy-two (72) hours.
+6. Processor engages sub-processors listed at its trust page and
+gives 30 days' notice of changes, with a right to object.
+7. Processor assists Customer with data subject requests.
+8. Inputs and outputs are not used to train or improve models.
+API inputs and outputs are deleted after thirty (30) days unless
+retained to comply with law.
+9. Customer Data is used only to provide the Services.
+10. Transfers from the EEA and UK rely on the Standard Contractual
+Clauses (Module 2 and 3) and the UK Addendum.
+11. On termination, Processor deletes Customer Data within 30 days.

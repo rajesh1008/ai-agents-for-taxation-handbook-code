@@ -1,0 +1,135 @@
+{
+ "exam_rate": 0.00219,
+ "holds": 124,
+ "bytes_per_return": {
+  "ledger_row": 1733,
+  "prompt_text": 8132,
+  "trace_ops": 2811,
+  "lineage": 22801,
+  "review_record": 720,
+  "form_8879": 0
+ },
+ "years": {
+  "2028": {
+   "policy_mb": 155.6,
+   "keep_all_mb": 155.6,
+   "returns_with_text_policy": 4300,
+   "returns_with_text_keep_all": 4300,
+   "records_on_hold_past_period": 0,
+   "texts_redacted": 0,
+   "records_deleted": 0
+  },
+  "2029": {
+   "policy_mb": 299.2,
+   "keep_all_mb": 311.3,
+   "returns_with_text_policy": 8600,
+   "returns_with_text_keep_all": 8600,
+   "records_on_hold_past_period": 13,
+   "texts_redacted": 0,
+   "records_deleted": 4287
+  },
+  "2030": {
+   "policy_mb": 442.8,
+   "keep_all_mb": 466.9,
+   "returns_with_text_policy": 12900,
+   "returns_with_text_keep_all": 12900,
+   "records_on_hold_past_period": 28,
+   "texts_redacted": 0,
+   "records_deleted": 8572
+  },
+  "2031": {
+   "policy_mb": 551.4,
+   "keep_all_mb": 622.6,
+   "returns_with_text_policy": 12900,
+   "returns_with_text_keep_all": 17200,
+   "records_on_hold_past_period": 22,
+   "texts_redacted": 4300,
+   "records_deleted": 17178
+  },
+  "2032": {
+   "policy_mb": 660.0,
+   "keep_all_mb": 778.2,
+   "returns_with_text_policy": 12900,
+   "returns_with_text_keep_all": 21500,
+   "records_on_hold_past_period": 16,
+   "texts_redacted": 8600,
+   "records_deleted": 25784
+  },
+  "2033": {
+   "policy_mb": 768.6,
+   "keep_all_mb": 933.9,
+   "returns_with_text_policy": 12900,
+   "returns_with_text_keep_all": 25800,
+   "records_on_hold_past_period": 19,
+   "texts_redacted": 12900,
+   "records_deleted": 34381
+  },
+  "2034": {
+   "policy_mb": 877.2,
+   "keep_all_mb": 1089.5,
+   "returns_with_text_policy": 12900,
+   "returns_with_text_keep_all": 30100,
+   "records_on_hold_past_period": 17,
+   "texts_redacted": 17200,
+   "records_deleted": 42983
+  },
+  "2035": {
+   "policy_mb": 877.2,
+   "keep_all_mb": 1245.2,
+   "returns_with_text_policy": 12900,
+   "returns_with_text_keep_all": 34400,
+   "records_on_hold_past_period": 13,
+   "texts_redacted": 21500,
+   "records_deleted": 64487
+  },
+  "2036": {
+   "policy_mb": 877.2,
+   "keep_all_mb": 1400.8,
+   "returns_with_text_policy": 12900,
+   "returns_with_text_keep_all": 38700,
+   "records_on_hold_past_period": 22,
+   "texts_redacted": 25800,
+   "records_deleted": 85978
+  },
+  "2037": {
+   "policy_mb": 877.2,
+   "keep_all_mb": 1556.4,
+   "returns_with_text_policy": 12900,
+   "returns_with_text_keep_all": 43000,
+   "records_on_hold_past_period": 28,
+   "texts_redacted": 30100,
+   "records_deleted": 107472
+  },
+  "2038": {
+   "policy_mb": 877.2,
+   "keep_all_mb": 1712.1,
+   "returns_with_text_policy": 12900,
+   "returns_with_text_keep_all": 47300,
+   "records_on_hold_past_period": 25,
+   "texts_redacted": 34400,
+   "records_deleted": 128975
+  },
+  "2039": {
+   "policy_mb": 877.2,
+   "keep_all_mb": 1867.7,
+   "returns_with_text_policy": 12900,
+   "returns_with_text_keep_all": 51600,
+   "records_on_hold_past_period": 22,
+   "texts_redacted": 38700,
+   "records_deleted": 150478
+  },
+  "2040": {
+   "policy_mb": 721.5,
+   "keep_all_mb": 1867.7,
+   "returns_with_text_policy": 8600,
+   "returns_with_text_keep_all": 51600,
+   "records_on_hold_past_period": 16,
+   "texts_redacted": 43000,
+   "records_deleted": 171984
+  }
+ },
+ "erasure_record_outcomes": {
+  "restrict": 910,
+  "erase": 706
+ }
+}

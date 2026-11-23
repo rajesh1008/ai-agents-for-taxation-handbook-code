@@ -1,0 +1,70 @@
+{
+ "unfixed|strict": {
+  "findings": 4411,
+  "by_source_rule": {
+   "agent|firm policy, Chapter 23": 2829,
+   "marketing|use other than preparation: 301.7216-3": 538,
+   "pune_viewer|301.7216-3(b)(4)": 799,
+   "pune_viewer|outside the US: -2(c)(2), -2(d)": 245
+  },
+  "clients_by_source": {
+   "marketing": 538,
+   "agent": 1330,
+   "pune_viewer": 835
+  }
+ },
+ "unfixed|ch23": {
+  "findings": 2137,
+  "by_source_rule": {
+   "agent|firm policy, Chapter 23": 555,
+   "marketing|use other than preparation: 301.7216-3": 538,
+   "pune_viewer|301.7216-3(b)(4)": 799,
+   "pune_viewer|outside the US: -2(c)(2), -2(d)": 245
+  },
+  "clients_by_source": {
+   "marketing": 538,
+   "pune_viewer": 835,
+   "agent": 267
+  }
+ },
+ "fixed|strict": {
+  "findings": 538,
+  "by_source_rule": {
+   "marketing|use other than preparation: 301.7216-3": 538
+  },
+  "clients_by_source": {
+   "marketing": 538
+  }
+ },
+ "fixed|ch23": {
+  "findings": 538,
+  "by_source_rule": {
+   "marketing|use other than preparation: 301.7216-3": 538
+  },
+  "clients_by_source": {
+   "marketing": 538
+  }
+ },
+ "hold_only|strict": {
+  "findings": 1337,
+  "by_source_rule": {
+   "marketing|use other than preparation: 301.7216-3": 538,
+   "pune_viewer|301.7216-3(b)(4)": 799
+  },
+  "clients_by_source": {
+   "marketing": 538,
+   "pune_viewer": 799
+  }
+ },
+ "hold_only|ch23": {
+  "findings": 1337,
+  "by_source_rule": {
+   "marketing|use other than preparation: 301.7216-3": 538,
+   "pune_viewer|301.7216-3(b)(4)": 799
+  },
+  "clients_by_source": {
+   "marketing": 538,
+   "pune_viewer": 799
+  }
+ }
+}

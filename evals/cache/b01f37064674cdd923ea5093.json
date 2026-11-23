@@ -1,0 +1,1 @@
+{"text": "{\n  \"verdict\": \"contradicted\",\n  \"quote\": \"The corporation (entity) should generally receive a determination on its election within 60 days after it has filed Form 2553.\"\n}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 518, "output_tokens": 43, "latency_s": 0.59, "cached": false}

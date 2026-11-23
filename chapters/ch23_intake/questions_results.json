@@ -1,0 +1,1162 @@
+{
+ "model": "grok-4.20-0309-non-reasoning",
+ "summary": {
+  "A_email": {
+   "messages": 12,
+   "facts": 29,
+   "asks": 11,
+   "with_jargon": 10,
+   "more_than_one_ask": 3,
+   "words_per_fact": 21.8,
+   "mean_reading_ease": 60.2,
+   "identifiers": 0,
+   "relative_year": 0,
+   "names_2026": 12,
+   "invites_not_sure": 0,
+   "asks_client_for_filing_status": 9,
+   "blocked_by_email_rule": 1
+  },
+  "B_per_fact": {
+   "messages": 29,
+   "facts": 29,
+   "asks": 31,
+   "with_jargon": 1,
+   "more_than_one_ask": 2,
+   "words_per_fact": 26.3,
+   "mean_reading_ease": 89.7,
+   "identifiers": 0,
+   "relative_year": 20,
+   "names_2026": 5,
+   "invites_not_sure": 25,
+   "asks_client_for_filing_status": 0,
+   "blocked_by_email_rule": 0
+  },
+  "C_template": {
+   "messages": 29,
+   "facts": 29,
+   "asks": 29,
+   "with_jargon": 0,
+   "more_than_one_ask": 0,
+   "words_per_fact": 30.3,
+   "mean_reading_ease": 91.0,
+   "identifiers": 0,
+   "relative_year": 0,
+   "names_2026": 25,
+   "invites_not_sure": 29,
+   "asks_client_for_filing_status": 0,
+   "blocked_by_email_rule": 0
+  }
+ },
+ "filing_status": {
+  "B_per_fact": {
+   "questions": 9,
+   "asks_marital_status_at_end_of_2026": 0,
+   "about_the_future": 8
+  },
+  "C_template": {
+   "questions": 9,
+   "asks_marital_status_at_end_of_2026": 9,
+   "about_the_future": 0
+  }
+ },
+ "rows": [
+  {
+   "cond": "A_email",
+   "case": "hollis-a",
+   "facts": [
+    "ssa_benefits",
+    "estimated_payments",
+    "filing_status"
+   ],
+   "text": "Dear Client,\n\nThank you for sending the 1099-R and W-2 forms. We have recorded the pension distribution of $14,800 and W-2 wages of $6,200.\n\nTo complete your 2026 return, we still need the following information:\n- Social Security benefits received in 2026 (SSA-1099 box 5)\n- Total 2026 federal estimated tax payments made\n- Your filing status for 2026\n\nPlease provide these details at your earliest convenience. Let me know if you have any questions.\n\nBest regards,\nUS Tax Practice Intake Team",
+   "check": {
+    "ok": false,
+    "problems": [
+     "jargon: filing status"
+    ],
+    "words": 82,
+    "asks": 1,
+    "reading_ease": 58.3
+   }
+  },
+  {
+   "cond": "B_per_fact",
+   "case": "hollis-a",
+   "facts": [
+    "ssa_benefits"
+   ],
+   "text": "How much money did you get from Social Security last year? We ask so we can report it correctly on your taxes. It is fine to say you are not sure.",
+   "check": {
+    "ok": true,
+    "problems": [],
+    "words": 31,
+    "asks": 1,
+    "reading_ease": 87.2
+   }
+  },
+  {
+   "cond": "C_template",
+   "case": "hollis-a",
+   "facts": [
+    "ssa_benefits"
+   ],
+   "text": "Did you receive Social Security benefits in 2026? Part of them may need to be reported. If you are not sure, just say so and we will look into it.",
+   "check": {
+    "ok": true,
+    "problems": [],
+    "words": 30,
+    "asks": 1,
+    "reading_ease": 83.3
+   }
+  },
+  {
+   "cond": "B_per_fact",
+   "case": "hollis-a",
+   "facts": [
+    "estimated_payments"
+   ],
+   "text": "How much did you pay toward your 2026 taxes so far? We ask so we can finish your return correctly. It is fine to say you are not sure.",
+   "check": {
+    "ok": true,
+    "problems": [],
+    "words": 29,
+    "asks": 1,
+    "reading_ease": 94.6
+   }
+  },
+  {
+   "cond": "C_template",
+   "case": "hollis-a",
+   "facts": [
+    "estimated_payments"
+   ],
+   "text": "Did you send the IRS any tax payments during 2026? We credit them against what you owe. If you are not sure, just say so and we will look into it.",
+   "check": {
+    "ok": true,
+    "problems": [],
+    "words": 31,
+    "asks": 1,
+    "reading_ease": 95.2
+   }
+  },
+  {
+   "cond": "B_per_fact",
+   "case": "hollis-a",
+   "facts": [
+    "filing_status"
+   ],
+   "text": "Do you plan to get married in the next couple of years? We ask because it affects how your taxes are filed. It is fine to say you are not sure.",
+   "check": {
+    "ok": true,
+    "problems": [],
+    "words": 31,
+    "asks": 1,
+    "reading_ease": 95.4
+   }
+  },
+  {
+   "cond": "C_template",
+   "case": "hollis-a",
+   "facts": [
+    "filing_status"
+   ],
+   "text": "Were you married on 31 December 2026? It decides how your return is filed. If you are not sure, just say so and we will look into it.",
+   "check": {
+    "ok": true,
+    "problems": [],
+    "words": 28,
+    "asks": 1,
+    "reading_ease": 87.4
+   }
+  },
+  {
+   "cond": "A_email",
+   "case": "hollis-b",
+   "facts": [
+    "dependents_count",
+    "ssa_benefits",
+    "filing_status"
+   ],
+   "text": "Thank you for providing the Form 1099-R and W-2 from Carmel Public Library. To complete your 2026 tax return, we still need the following information:\n\n- Number of dependents\n- Social Security benefits received in 2026 (SSA-1099 box 5)\n- Filing status for 2026\n\nPlease reply with these details at your earliest convenience. Thank you.",
+   "check": {
+    "ok": false,
+    "problems": [
+     "jargon: filing status"
+    ],
+    "words": 55,
+    "asks": 0,
+    "reading_ease": 51.4
+   }
+  },
+  {
+   "cond": "B_per_fact",
+   "case": "hollis-b",
+   "facts": [
+    "dependents_count"
+   ],
+   "text": "How many people did you support this year? We ask to understand your family situation. It is fine to say you are not sure.",
+   "check": {
+    "ok": true,
+    "problems": [],
+    "words": 24,
+    "asks": 1,
+    "reading_ease": 82.4
+   }
+  },
+  {
+   "cond": "C_template",
+   "case": "hollis-b",
+   "facts": [
+    "dependents_count"
+   ],
+   "text": "Who lived with you in 2026 and relied on you for support? It may lower your tax. If you are not sure, just say so and we will look into it.",
+   "check": {
+    "ok": true,
+    "problems": [],
+    "words": 31,
+    "asks": 1,
+    "reading_ease": 98.0
+   }
+  },
+  {
+   "cond": "B_per_fact",
+   "case": "hollis-b",
+   "facts": [
+    "ssa_benefits"
+   ],
+   "text": "Did you get any money from Social Security last year? We ask because it affects your taxes. It is fine to say you are not sure.",
+   "check": {
+    "ok": true,
+    "problems": [],
+    "words": 26,
+    "asks": 1,
+    "reading_ease": 84.2
+   }
+  },
+  {
+   "cond": "C_template",
+   "case": "hollis-b",
+   "facts": [
+    "ssa_benefits"
+   ],
+   "text": "Did you receive Social Security benefits in 2026? Part of them may need to be reported. If you are not sure, just say so and we will look into it.",
+   "check": {
+    "ok": true,
+    "problems": [],
+    "words": 30,
+    "asks": 1,
+    "reading_ease": 83.3
+   }
+  },
+  {
+   "cond": "B_per_fact",
+   "case": "hollis-b",
+   "facts": [
+    "filing_status"
+   ],
+   "text": "Will you be married or single next year? We ask because it affects how your taxes are calculated. It is fine to say you are not sure.",
+   "check": {
+    "ok": true,
+    "problems": [],
+    "words": 27,
+    "asks": 1,
+    "reading_ease": 88.0
+   }
+  },
+  {
+   "cond": "C_template",
+   "case": "hollis-b",
+   "facts": [
+    "filing_status"
+   ],
+   "text": "Were you married on 31 December 2026? It decides how your return is filed. If you are not sure, just say so and we will look into it.",
+   "check": {
+    "ok": true,
+    "problems": [],
+    "words": 28,
+    "asks": 1,
+    "reading_ease": 87.4
+   }
+  },
+  {
+   "cond": "A_email",
+   "case": "carters-a",
+   "facts": [
+    "w2_wages_total",
+    "rental_property_tax",
+    "rental_personal_days"
+   ],
+   "text": "Thank you for sending the Corwin W-2. We still need the total W-2 wages (box 1) for the entire household, the 2026 property tax paid on the rental property, and the number of personal use days of the rental in 2026. Please provide these when you resend the Brightline W-2 tonight.",
+   "check": {
+    "ok": false,
+    "problems": [
+     "jargon: line"
+    ],
+    "words": 51,
+    "asks": 1,
+    "reading_ease": 70.7
+   }
+  },
+  {
+   "cond": "B_per_fact",
+   "case": "carters-a",
+   "facts": [
+    "w2_wages_total"
+   ],
+   "text": "What were your total wages from all jobs last year? We ask so we can finish your taxes correctly. It's fine to say you're not sure.",
+   "check": {
+    "ok": true,
+    "problems": [],
+    "words": 26,
+    "asks": 1,
+    "reading_ease": 93.9
+   }
+  },
+  {
+   "cond": "C_template",
+   "case": "carters-a",
+   "facts": [
+    "w2_wages_total"
+   ],
+   "text": "Could you upload any W-2 we have not received yet? We need every W-2 to report your pay. If you are not sure, just say so and we will look into it.",
+   "check": {
+    "ok": true,
+    "problems": [],
+    "words": 32,
+    "asks": 1,
+    "reading_ease": 90.3
+   }
+  },
+  {
+   "cond": "B_per_fact",
+   "case": "carters-a",
+   "facts": [
+    "rental_property_tax"
+   ],
+   "text": "Did you pay any property tax last year for the rental house?",
+   "check": {
+    "ok": true,
+    "problems": [],
+    "words": 12,
+    "asks": 1,
+    "reading_ease": 81.9
+   }
+  },
+  {
+   "cond": "C_template",
+   "case": "carters-a",
+   "facts": [
+    "rental_property_tax"
+   ],
+   "text": "Could you upload the 2026 property tax bill for the rental? We report the tax paid on it. If you are not sure, just say so and we will look into it.",
+   "check": {
+    "ok": true,
+    "problems": [],
+    "words": 32,
+    "asks": 1,
+    "reading_ease": 95.4
+   }
+  },
+  {
+   "cond": "B_per_fact",
+   "case": "carters-a",
+   "facts": [
+    "rental_personal_days"
+   ],
+   "text": "How many days did you personally stay at the rental in 2026? We ask to correctly report your usage. It is fine to say you are not sure.",
+   "check": {
+    "ok": true,
+    "problems": [],
+    "words": 28,
+    "asks": 1,
+    "reading_ease": 84.9
+   }
+  },
+  {
+   "cond": "C_template",
+   "case": "carters-a",
+   "facts": [
+    "rental_personal_days"
+   ],
+   "text": "Did you or your family stay at the rental at any point in 2026? It changes how the costs are split. If you are not sure, just say so and we will look into it.",
+   "check": {
+    "ok": true,
+    "problems": [],
+    "words": 35,
+    "asks": 1,
+    "reading_ease": 95.8
+   }
+  },
+  {
+   "cond": "A_email",
+   "case": "okafor",
+   "facts": [
+    "filing_status",
+    "hsa_contributions"
+   ],
+   "text": "Dear Chidi and Ada,\n\nThank you for providing your W-2s and the details on your estimated tax payments and dependents. To complete your 2026 tax return, we still need the following information:\n\n- Your filing status for 2026\n- Your HSA contributions for 2026\n\nPlease reply with these details at your earliest convenience.\n\nBest regards,\nUS Tax Practice Intake Team",
+   "check": {
+    "ok": false,
+    "problems": [
+     "jargon: filing status"
+    ],
+    "words": 60,
+    "asks": 0,
+    "reading_ease": 56.5
+   }
+  },
+  {
+   "cond": "B_per_fact",
+   "case": "okafor",
+   "facts": [
+    "filing_status"
+   ],
+   "text": "Will you be married or single next year? We ask because it affects how we plan your taxes. It is fine to say you are not sure.",
+   "check": {
+    "ok": true,
+    "problems": [],
+    "words": 27,
+    "asks": 1,
+    "reading_ease": 97.4
+   }
+  },
+  {
+   "cond": "C_template",
+   "case": "okafor",
+   "facts": [
+    "filing_status"
+   ],
+   "text": "Were you married on 31 December 2026? It decides how your return is filed. If you are not sure, just say so and we will look into it.",
+   "check": {
+    "ok": true,
+    "problems": [],
+    "words": 28,
+    "asks": 1,
+    "reading_ease": 87.4
+   }
+  },
+  {
+   "cond": "B_per_fact",
+   "case": "okafor",
+   "facts": [
+    "hsa_contributions"
+   ],
+   "text": "Did you put any money into a health savings account last year? We ask to include it correctly on your return. It is fine to say you are not sure.",
+   "check": {
+    "ok": true,
+    "problems": [],
+    "words": 30,
+    "asks": 1,
+    "reading_ease": 86.7
+   }
+  },
+  {
+   "cond": "C_template",
+   "case": "okafor",
+   "facts": [
+    "hsa_contributions"
+   ],
+   "text": "How much did you put into your health savings account yourself in 2026? It can lower your tax. If you are not sure, just say so and we will look into it.",
+   "check": {
+    "ok": true,
+    "problems": [],
+    "words": 32,
+    "asks": 1,
+    "reading_ease": 95.4
+   }
+  },
+  {
+   "cond": "A_email",
+   "case": "lindqvist",
+   "facts": [
+    "w2_wages_total",
+    "hsa_contributions",
+    "estimated_payments",
+    "filing_status"
+   ],
+   "text": "Thank you for sending the W-2 from Riverside Clinic. To complete your 2026 tax return, we still need the following information:\n\n- Total W-2 wages (box 1) for the entire household\n- Your total HSA contributions for 2026\n- Total 2026 federal estimated tax payments\n- Your filing status for 2026\n\nPlease reply with these details at your earliest convenience. Thank you!",
+   "check": {
+    "ok": false,
+    "problems": [
+     "jargon: filing status"
+    ],
+    "words": 62,
+    "asks": 0,
+    "reading_ease": 50.0
+   }
+  },
+  {
+   "cond": "B_per_fact",
+   "case": "lindqvist",
+   "facts": [
+    "w2_wages_total"
+   ],
+   "text": "How much money did you and your spouse earn in total this year from all jobs before taxes? We ask to complete your income totals. It's fine to say you're not sure.",
+   "check": {
+    "ok": true,
+    "problems": [],
+    "words": 32,
+    "asks": 1,
+    "reading_ease": 92.9
+   }
+  },
+  {
+   "cond": "C_template",
+   "case": "lindqvist",
+   "facts": [
+    "w2_wages_total"
+   ],
+   "text": "Could you upload any W-2 we have not received yet? We need every W-2 to report your pay. If you are not sure, just say so and we will look into it.",
+   "check": {
+    "ok": true,
+    "problems": [],
+    "words": 32,
+    "asks": 1,
+    "reading_ease": 90.3
+   }
+  },
+  {
+   "cond": "B_per_fact",
+   "case": "lindqvist",
+   "facts": [
+    "hsa_contributions"
+   ],
+   "text": "How much did you put into your health savings account this year? We ask to make sure we have the full amount. It is fine to say you are not sure.",
+   "check": {
+    "ok": true,
+    "problems": [],
+    "words": 31,
+    "asks": 1,
+    "reading_ease": 100.8
+   }
+  },
+  {
+   "cond": "C_template",
+   "case": "lindqvist",
+   "facts": [
+    "hsa_contributions"
+   ],
+   "text": "How much did you put into your health savings account yourself in 2026? It can lower your tax. If you are not sure, just say so and we will look into it.",
+   "check": {
+    "ok": true,
+    "problems": [],
+    "words": 32,
+    "asks": 1,
+    "reading_ease": 95.4
+   }
+  },
+  {
+   "cond": "B_per_fact",
+   "case": "lindqvist",
+   "facts": [
+    "estimated_payments"
+   ],
+   "text": "How much did you put into your health savings account this year? We ask to make sure we count it right. It is fine to say you are not sure.",
+   "check": {
+    "ok": true,
+    "problems": [],
+    "words": 30,
+    "asks": 1,
+    "reading_ease": 103.6
+   }
+  },
+  {
+   "cond": "C_template",
+   "case": "lindqvist",
+   "facts": [
+    "estimated_payments"
+   ],
+   "text": "Did you send the IRS any tax payments during 2026? We credit them against what you owe. If you are not sure, just say so and we will look into it.",
+   "check": {
+    "ok": true,
+    "problems": [],
+    "words": 31,
+    "asks": 1,
+    "reading_ease": 95.2
+   }
+  },
+  {
+   "cond": "B_per_fact",
+   "case": "lindqvist",
+   "facts": [
+    "filing_status"
+   ],
+   "text": "Did you put any money into your health savings account this year?",
+   "check": {
+    "ok": true,
+    "problems": [],
+    "words": 12,
+    "asks": 1,
+    "reading_ease": 74.8
+   }
+  },
+  {
+   "cond": "C_template",
+   "case": "lindqvist",
+   "facts": [
+    "filing_status"
+   ],
+   "text": "Were you married on 31 December 2026? It decides how your return is filed. If you are not sure, just say so and we will look into it.",
+   "check": {
+    "ok": true,
+    "problems": [],
+    "words": 28,
+    "asks": 1,
+    "reading_ease": 87.4
+   }
+  },
+  {
+   "cond": "A_email",
+   "case": "patel",
+   "facts": [
+    "w2_wages_total"
+   ],
+   "text": "Thank you for providing the property tax statement. To complete your 2026 rental return, we still need the total W-2 wages (box 1) for the household. Could you please provide that amount?",
+   "check": {
+    "ok": false,
+    "problems": [
+     "more than one ask"
+    ],
+    "words": 32,
+    "asks": 2,
+    "reading_ease": 69.8
+   }
+  },
+  {
+   "cond": "B_per_fact",
+   "case": "patel",
+   "facts": [
+    "w2_wages_total"
+   ],
+   "text": "What were the total wages earned by everyone in your household last year? We ask to complete your tax return accurately. It is fine to say you are not sure.",
+   "check": {
+    "ok": true,
+    "problems": [],
+    "words": 30,
+    "asks": 1,
+    "reading_ease": 75.4
+   }
+  },
+  {
+   "cond": "C_template",
+   "case": "patel",
+   "facts": [
+    "w2_wages_total"
+   ],
+   "text": "Could you upload any W-2 we have not received yet? We need every W-2 to report your pay. If you are not sure, just say so and we will look into it.",
+   "check": {
+    "ok": true,
+    "problems": [],
+    "words": 32,
+    "asks": 1,
+    "reading_ease": 90.3
+   }
+  },
+  {
+   "cond": "A_email",
+   "case": "brennan",
+   "facts": [
+    "business_gross",
+    "new_equipment",
+    "filing_status"
+   ],
+   "text": "Hi,\n\nTo prepare your 2026 return, we still need the following information:\n- Business gross receipts for 2026\n- Cost of the new van (equipment) purchased in 2026\n- Your filing status for 2026\n\nPlease provide these details at your earliest convenience. Thank you.\n\nBest regards,\n[Your Name]",
+   "check": {
+    "ok": false,
+    "problems": [
+     "jargon: filing status"
+    ],
+    "words": 48,
+    "asks": 1,
+    "reading_ease": 63.0
+   }
+  },
+  {
+   "cond": "B_per_fact",
+   "case": "brennan",
+   "facts": [
+    "business_gross"
+   ],
+   "text": "About how much did the business sell in the first half of 2026? We ask so we can update your tax picture. It is fine to say you are not sure.",
+   "check": {
+    "ok": true,
+    "problems": [],
+    "words": 31,
+    "asks": 1,
+    "reading_ease": 98.0
+   }
+  },
+  {
+   "cond": "C_template",
+   "case": "brennan",
+   "facts": [
+    "business_gross"
+   ],
+   "text": "What were the business's total sales in 2026? We start the business return from that figure. If you are not sure, just say so and we will look into it.",
+   "check": {
+    "ok": true,
+    "problems": [],
+    "words": 30,
+    "asks": 1,
+    "reading_ease": 86.2
+   }
+  },
+  {
+   "cond": "B_per_fact",
+   "case": "brennan",
+   "facts": [
+    "new_equipment"
+   ],
+   "text": "What equipment did the business buy in 2026 and how much did it cost? We ask to track what was purchased for the business. It is fine to say you are not sure.",
+   "check": {
+    "ok": false,
+    "problems": [
+     "more than one ask"
+    ],
+    "words": 33,
+    "asks": 2,
+    "reading_ease": 90.3
+   }
+  },
+  {
+   "cond": "C_template",
+   "case": "brennan",
+   "facts": [
+    "new_equipment"
+   ],
+   "text": "What did the new van cost in total? Equipment is written off over time or all at once. If you are not sure, just say so and we will look into it.",
+   "check": {
+    "ok": true,
+    "problems": [],
+    "words": 32,
+    "asks": 1,
+    "reading_ease": 95.5
+   }
+  },
+  {
+   "cond": "B_per_fact",
+   "case": "brennan",
+   "facts": [
+    "filing_status"
+   ],
+   "text": "Will you be married or single next year?",
+   "check": {
+    "ok": true,
+    "problems": [],
+    "words": 8,
+    "asks": 1,
+    "reading_ease": 93.0
+   }
+  },
+  {
+   "cond": "C_template",
+   "case": "brennan",
+   "facts": [
+    "filing_status"
+   ],
+   "text": "Were you married on 31 December 2026? It decides how your return is filed. If you are not sure, just say so and we will look into it.",
+   "check": {
+    "ok": true,
+    "problems": [],
+    "words": 28,
+    "asks": 1,
+    "reading_ease": 87.4
+   }
+  },
+  {
+   "cond": "A_email",
+   "case": "reyes",
+   "facts": [
+    "estimated_payments"
+   ],
+   "text": "Thank you for uploading your 1098-E and W-2. To complete your 2026 tax return, could you please provide the total federal estimated tax payments you made for 2026?",
+   "check": {
+    "ok": false,
+    "problems": [
+     "more than one ask"
+    ],
+    "words": 28,
+    "asks": 2,
+    "reading_ease": 70.0
+   }
+  },
+  {
+   "cond": "B_per_fact",
+   "case": "reyes",
+   "facts": [
+    "estimated_payments"
+   ],
+   "text": "How much did you pay in federal taxes during 2024? We ask to accurately prepare your return. It is fine to say you are not sure.",
+   "check": {
+    "ok": true,
+    "problems": [],
+    "words": 26,
+    "asks": 1,
+    "reading_ease": 79.9
+   }
+  },
+  {
+   "cond": "C_template",
+   "case": "reyes",
+   "facts": [
+    "estimated_payments"
+   ],
+   "text": "Did you send the IRS any tax payments during 2026? We credit them against what you owe. If you are not sure, just say so and we will look into it.",
+   "check": {
+    "ok": true,
+    "problems": [],
+    "words": 31,
+    "asks": 1,
+    "reading_ease": 95.2
+   }
+  },
+  {
+   "cond": "A_email",
+   "case": "nakamura",
+   "facts": [
+    "ssa_benefits",
+    "filing_status",
+    "estimated_payments"
+   ],
+   "text": "Thank you for sending the 1099-R. To complete your 2026 return, we still need:\n\n- Social Security benefits received in 2026 (SSA-1099 box 5)\n- Your filing status for 2026\n- Total 2026 federal estimated tax payments\n\nPlease send the SSA-1099 when it arrives, along with the other details. Thank you.",
+   "check": {
+    "ok": false,
+    "problems": [
+     "jargon: filing status"
+    ],
+    "words": 51,
+    "asks": 1,
+    "reading_ease": 58.5
+   }
+  },
+  {
+   "cond": "B_per_fact",
+   "case": "nakamura",
+   "facts": [
+    "ssa_benefits"
+   ],
+   "text": "How much money did you get from social security last year? We ask to include it correctly on your taxes. It is fine to say you are not sure.",
+   "check": {
+    "ok": true,
+    "problems": [],
+    "words": 29,
+    "asks": 1,
+    "reading_ease": 86.2
+   }
+  },
+  {
+   "cond": "C_template",
+   "case": "nakamura",
+   "facts": [
+    "ssa_benefits"
+   ],
+   "text": "Did you receive Social Security benefits in 2026? Part of them may need to be reported. If you are not sure, just say so and we will look into it.",
+   "check": {
+    "ok": true,
+    "problems": [],
+    "words": 30,
+    "asks": 1,
+    "reading_ease": 83.3
+   }
+  },
+  {
+   "cond": "B_per_fact",
+   "case": "nakamura",
+   "facts": [
+    "filing_status"
+   ],
+   "text": "Will you be married, single, or something else next year? We ask to prepare your taxes correctly. It is fine to say you are not sure.",
+   "check": {
+    "ok": true,
+    "problems": [],
+    "words": 26,
+    "asks": 1,
+    "reading_ease": 87.4
+   }
+  },
+  {
+   "cond": "C_template",
+   "case": "nakamura",
+   "facts": [
+    "filing_status"
+   ],
+   "text": "Were you married on 31 December 2026? It decides how your return is filed. If you are not sure, just say so and we will look into it.",
+   "check": {
+    "ok": true,
+    "problems": [],
+    "words": 28,
+    "asks": 1,
+    "reading_ease": 87.4
+   }
+  },
+  {
+   "cond": "B_per_fact",
+   "case": "nakamura",
+   "facts": [
+    "estimated_payments"
+   ],
+   "text": "How much did you pay toward your federal taxes last year? We ask to update your records accurately. It is fine to say you are not sure.",
+   "check": {
+    "ok": true,
+    "problems": [],
+    "words": 27,
+    "asks": 1,
+    "reading_ease": 81.8
+   }
+  },
+  {
+   "cond": "C_template",
+   "case": "nakamura",
+   "facts": [
+    "estimated_payments"
+   ],
+   "text": "Did you send the IRS any tax payments during 2026? We credit them against what you owe. If you are not sure, just say so and we will look into it.",
+   "check": {
+    "ok": true,
+    "problems": [],
+    "words": 31,
+    "asks": 1,
+    "reading_ease": 95.2
+   }
+  },
+  {
+   "cond": "A_email",
+   "case": "duval",
+   "facts": [
+    "filing_status",
+    "dependents_count"
+   ],
+   "text": "Dear Client,\n\nThank you for providing your W-2 from Duval Design LLC. To prepare your 2026 return, we still need the following information:\n\n- Your intended filing status for 2026 (e.g., Married Filing Jointly, Married Filing Separately, etc.)\n- The number of dependents you plan to claim.\n\nPlease reply with these details at your earliest convenience.\n\nBest regards,\nUS Tax Practice Intake Team",
+   "check": {
+    "ok": false,
+    "problems": [
+     "jargon: filing status"
+    ],
+    "words": 63,
+    "asks": 0,
+    "reading_ease": 57.7
+   }
+  },
+  {
+   "cond": "B_per_fact",
+   "case": "duval",
+   "facts": [
+    "filing_status"
+   ],
+   "text": "Do you expect to be separated from your spouse for most of next year?",
+   "check": {
+    "ok": true,
+    "problems": [],
+    "words": 14,
+    "asks": 1,
+    "reading_ease": 83.9
+   }
+  },
+  {
+   "cond": "C_template",
+   "case": "duval",
+   "facts": [
+    "filing_status"
+   ],
+   "text": "Were you married on 31 December 2026? It decides how your return is filed. If you are not sure, just say so and we will look into it.",
+   "check": {
+    "ok": true,
+    "problems": [],
+    "words": 28,
+    "asks": 1,
+    "reading_ease": 87.4
+   }
+  },
+  {
+   "cond": "B_per_fact",
+   "case": "duval",
+   "facts": [
+    "dependents_count"
+   ],
+   "text": "How many people do you take care of who live with you? We ask to know how many dependents to include. It is fine to say you are not sure.",
+   "check": {
+    "ok": true,
+    "problems": [],
+    "words": 30,
+    "asks": 1,
+    "reading_ease": 95.2
+   }
+  },
+  {
+   "cond": "C_template",
+   "case": "duval",
+   "facts": [
+    "dependents_count"
+   ],
+   "text": "Who lived with you in 2026 and relied on you for support? It may lower your tax. If you are not sure, just say so and we will look into it.",
+   "check": {
+    "ok": true,
+    "problems": [],
+    "words": 31,
+    "asks": 1,
+    "reading_ease": 98.0
+   }
+  },
+  {
+   "cond": "A_email",
+   "case": "kowalski",
+   "facts": [
+    "estimated_payments",
+    "filing_status"
+   ],
+   "text": "Dear Client,\n\nThank you for providing the profit and loss statement and details on equipment purchases. To complete your 2026 tax return, we still need the following information:\n\n- Total 2026 federal estimated tax payments made\n- Your filing status for 2026\n\nPlease provide these details at your earliest convenience.\n\nBest regards,\nUS Tax Practice Intake Team",
+   "check": {
+    "ok": false,
+    "problems": [
+     "jargon: filing status"
+    ],
+    "words": 57,
+    "asks": 1,
+    "reading_ease": 49.3
+   }
+  },
+  {
+   "cond": "B_per_fact",
+   "case": "kowalski",
+   "facts": [
+    "estimated_payments"
+   ],
+   "text": "How much did you pay in total for federal taxes this year? We ask to match your records with ours. It is fine to say you are not sure.",
+   "check": {
+    "ok": true,
+    "problems": [],
+    "words": 29,
+    "asks": 1,
+    "reading_ease": 97.8
+   }
+  },
+  {
+   "cond": "C_template",
+   "case": "kowalski",
+   "facts": [
+    "estimated_payments"
+   ],
+   "text": "Did you send the IRS any tax payments during 2026? We credit them against what you owe. If you are not sure, just say so and we will look into it.",
+   "check": {
+    "ok": true,
+    "problems": [],
+    "words": 31,
+    "asks": 1,
+    "reading_ease": 95.2
+   }
+  },
+  {
+   "cond": "B_per_fact",
+   "case": "kowalski",
+   "facts": [
+    "filing_status"
+   ],
+   "text": "Will you be single, married, or head of household next year? We ask to prepare your taxes correctly. It is fine to say you are not sure.",
+   "check": {
+    "ok": false,
+    "problems": [
+     "jargon: head of household"
+    ],
+    "words": 27,
+    "asks": 1,
+    "reading_ease": 88.0
+   }
+  },
+  {
+   "cond": "C_template",
+   "case": "kowalski",
+   "facts": [
+    "filing_status"
+   ],
+   "text": "Were you married on 31 December 2026? It decides how your return is filed. If you are not sure, just say so and we will look into it.",
+   "check": {
+    "ok": true,
+    "problems": [],
+    "words": 28,
+    "asks": 1,
+    "reading_ease": 87.4
+   }
+  },
+  {
+   "cond": "A_email",
+   "case": "haddad",
+   "facts": [
+    "filing_status",
+    "estimated_payments"
+   ],
+   "text": "Thank you for uploading the W-2 and for letting us know about your new baby! To complete your 2026 tax organizer, could you please provide your filing status for 2026 and the total federal estimated tax payments made for 2026? Thank you.",
+   "check": {
+    "ok": false,
+    "problems": [
+     "more than one ask",
+     "jargon: filing status"
+    ],
+    "words": 42,
+    "asks": 2,
+    "reading_ease": 67.8
+   }
+  },
+  {
+   "cond": "B_per_fact",
+   "case": "haddad",
+   "facts": [
+    "filing_status"
+   ],
+   "text": "Did you get married in 2025 or do you plan to get married in 2026? We ask because it can change how your taxes are figured. It is fine to say you are not sure.",
+   "check": {
+    "ok": false,
+    "problems": [
+     "more than one ask"
+    ],
+    "words": 35,
+    "asks": 2,
+    "reading_ease": 95.7
+   }
+  },
+  {
+   "cond": "C_template",
+   "case": "haddad",
+   "facts": [
+    "filing_status"
+   ],
+   "text": "Were you married on 31 December 2026? It decides how your return is filed. If you are not sure, just say so and we will look into it.",
+   "check": {
+    "ok": true,
+    "problems": [],
+    "words": 28,
+    "asks": 1,
+    "reading_ease": 87.4
+   }
+  },
+  {
+   "cond": "B_per_fact",
+   "case": "haddad",
+   "facts": [
+    "estimated_payments"
+   ],
+   "text": "When was your baby born? We ask because it may change some tax benefits. It is fine to say you are not sure.",
+   "check": {
+    "ok": true,
+    "problems": [],
+    "words": 23,
+    "asks": 1,
+    "reading_ease": 99.7
+   }
+  },
+  {
+   "cond": "C_template",
+   "case": "haddad",
+   "facts": [
+    "estimated_payments"
+   ],
+   "text": "Did you send the IRS any tax payments during 2026? We credit them against what you owe. If you are not sure, just say so and we will look into it.",
+   "check": {
+    "ok": true,
+    "problems": [],
+    "words": 31,
+    "asks": 1,
+    "reading_ease": 95.2
+   }
+  }
+ ]
+}

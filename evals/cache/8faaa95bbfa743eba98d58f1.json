@@ -1,0 +1,1 @@
+{"text": "[\n    {\"type\": \"PAN\", \"value\": \"VZBPM0779O\"},\n    {\"type\": \"Name\", \"value\": \"Keisha Mehta\"},\n    {\"type\": \"TAN\", \"value\": \"MUMA12345B\"},\n    {\"type\": \"Invoice\", \"value\": \"INV-2025-9191\"}\n]", "model": "qwen2.5:3b-instruct", "input_tokens": 208, "output_tokens": 86, "latency_s": 268.87, "cached": false}

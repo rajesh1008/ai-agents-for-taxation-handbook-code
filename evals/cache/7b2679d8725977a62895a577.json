@@ -1,0 +1,1 @@
+{"text": "{\"kind\":\"returned_payment\",\"entry\":[\"4000\",\"1150.00\",\"0.00\"],\"why\":\"Record as sales refund (not reversing the original wholesale sale)\"}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 584, "output_tokens": 35, "latency_s": 1.0, "cached": false}

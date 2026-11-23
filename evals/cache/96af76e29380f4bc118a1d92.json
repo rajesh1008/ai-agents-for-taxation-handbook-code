@@ -1,0 +1,1 @@
+{"text": "{\"status\": \"EXEMPT\", \"reason\": \"Food and food ingredients for human consumption (not candy, as it contains gelatin which requires refrigeration and is not in the form of bars/drops/pieces per the candy definition).\"}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 593, "output_tokens": 47, "latency_s": 0.91, "cached": false}

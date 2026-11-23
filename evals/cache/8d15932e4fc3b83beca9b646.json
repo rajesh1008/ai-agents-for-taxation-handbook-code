@@ -1,0 +1,1 @@
+{"text": "FLAG  \nThe draft states a conclusion about the client's tax position by confirming that the duplex was rented all year, which directly affects rental income, expenses, and eligibility for related deductions or losses.", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 328, "output_tokens": 38, "latency_s": 1.02, "cached": false}

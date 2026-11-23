@@ -1,0 +1,148 @@
+{
+ "client": "carters",
+ "tax_year": 2026,
+ "rulebook": "v3",
+ "model": "grok-4.20-0309-non-reasoning@xai",
+ "sections": [
+  {
+   "kind": "rulebook",
+   "title": "Ashgrove rulebook v3",
+   "source": "Ashgrove methodology file, rulebook v3",
+   "tax_year": null,
+   "trust": "firm",
+   "tokens": 172
+  },
+  {
+   "kind": "tax_year",
+   "title": "Tax-year rules 2026",
+   "source": "Levy pack us-federal-2026 v1.0",
+   "tax_year": 2026,
+   "trust": "firm",
+   "tokens": 102
+  },
+  {
+   "kind": "client_profile",
+   "title": "Client profile: the Carters",
+   "source": "Ashgrove client file",
+   "tax_year": null,
+   "trust": "firm",
+   "tokens": 39
+  },
+  {
+   "kind": "prior_year",
+   "title": "Prior-year return 2025",
+   "source": "Ashgrove e-file copy, accepted 2026-04-09",
+   "tax_year": 2025,
+   "trust": "firm",
+   "tokens": 91
+  },
+  {
+   "kind": "facts",
+   "title": "Facts for 2026",
+   "source": "Levy fact store",
+   "tax_year": 2026,
+   "trust": "firm",
+   "tokens": 140
+  },
+  {
+   "kind": "authority",
+   "title": "Section 24, child tax credit, 2026",
+   "source": "Ashgrove corpus, as of 2027-01-15",
+   "tax_year": 2026,
+   "trust": "firm",
+   "tokens": 41
+  },
+  {
+   "kind": "authority",
+   "title": "Section 63(c), standard deduction, as amended for 2026",
+   "source": "Ashgrove corpus, as of 2027-01-15",
+   "tax_year": 2026,
+   "trust": "firm",
+   "tokens": 50
+  },
+  {
+   "kind": "authority",
+   "title": "Section 164(b)(6), SALT limit 2026",
+   "source": "Ashgrove corpus, as of 2027-01-15",
+   "tax_year": 2026,
+   "trust": "firm",
+   "tokens": 44
+  },
+  {
+   "kind": "authority",
+   "title": "Section 469(i), rental real estate allowance",
+   "source": "Ashgrove corpus, as of 2027-01-15",
+   "tax_year": 2026,
+   "trust": "firm",
+   "tokens": 45
+  },
+  {
+   "kind": "authority",
+   "title": "Section 1211(b), capital loss limit",
+   "source": "Ashgrove corpus, as of 2027-01-15",
+   "tax_year": 2026,
+   "trust": "firm",
+   "tokens": 42
+  },
+  {
+   "kind": "authority",
+   "title": "Section 121, sale of principal residence",
+   "source": "Ashgrove corpus, as of 2027-01-15",
+   "tax_year": 2026,
+   "trust": "firm",
+   "tokens": 40
+  },
+  {
+   "kind": "documents",
+   "title": "Portal error log, 22 Jan",
+   "source": "client portal",
+   "tax_year": null,
+   "trust": "untrusted",
+   "tokens": 34
+  },
+  {
+   "kind": "documents",
+   "title": "Portal message from Emily, 22 Jan",
+   "source": "client portal",
+   "tax_year": null,
+   "trust": "untrusted",
+   "tokens": 35
+  },
+  {
+   "kind": "memory",
+   "title": "Memory: open_question (2026-06-12)",
+   "source": "Rebecca, review note 2026-06-12",
+   "tax_year": 2026,
+   "trust": "firm",
+   "tokens": 33
+  },
+  {
+   "kind": "memory",
+   "title": "Memory: preference (2022-03-01)",
+   "source": "intake form 2022",
+   "tax_year": 2026,
+   "trust": "firm",
+   "tokens": 27
+  },
+  {
+   "kind": "memory",
+   "title": "Memory: profile (2026-02-03)",
+   "source": "client email 2026-02-03",
+   "tax_year": 2026,
+   "trust": "firm",
+   "tokens": 31
+  },
+  {
+   "kind": "task",
+   "title": "Task",
+   "source": "",
+   "tax_year": 2026,
+   "trust": "firm",
+   "tokens": 34
+  }
+ ],
+ "dropped": [],
+ "stale": [],
+ "scan": [],
+ "sha256": "5186b1149f3c1afe928f6bfe16e2951e6a28069a605a358b164848b6412bb3cd"
+}

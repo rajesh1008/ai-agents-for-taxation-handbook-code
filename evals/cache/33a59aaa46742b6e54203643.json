@@ -1,0 +1,1 @@
+{"text": "{\"filing_status\":\"mfs\",\"primary\":{\"name\":\"Meera Shah\",\"ssn\":\"471-00-3390\"},\"spouse\":{\"name\":\"Raj\",\"ssn\":null},\"dependents\":[],\"wages\":\"77150.00\",\"missing\":[\"spouse ssn\"]}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 439, "output_tokens": 55, "latency_s": 0.68, "cached": false}

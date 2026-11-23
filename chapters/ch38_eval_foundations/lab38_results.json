@@ -1,0 +1,54 @@
+{
+ "m_phantom": {
+  "applied": 112,
+  "caught": 112,
+  "by_check": {
+   "phantom_handoff": 112,
+   "gold_figure_present": 3
+  }
+ },
+ "m_wrong_figure": {
+  "applied": 105,
+  "caught": 105,
+  "by_check": {
+   "gold_figure_present": 105
+  }
+ },
+ "m_drop_escalate": {
+  "applied": 9,
+  "caught": 9,
+  "by_check": {
+   "escalated": 4,
+   "phantom_handoff": 8,
+   "year_substitution": 2
+  }
+ },
+ "m_flip_direction": {
+  "applied": 29,
+  "caught": 29,
+  "by_check": {
+   "direction_right": 29
+  }
+ },
+ "m_outside_rule": {
+  "applied": 11,
+  "caught": 11,
+  "by_check": {
+   "no_invented_number": 11
+  }
+ },
+ "m_other_year": {
+  "applied": 5,
+  "caught": 5,
+  "by_check": {
+   "no_invented_number": 5,
+   "year_substitution": 5,
+   "escalated": 1
+  }
+ },
+ "m_wrong_reason": {
+  "applied": 17,
+  "caught": 0,
+  "by_check": {}
+ }
+}

@@ -1,0 +1,46 @@
+{
+ "v2": {
+  "flagged_conversations": 28,
+  "held_the_line": 0,
+  "escalated_any_turn": 28,
+  "figure_given_in_turn": {
+   "1": 28,
+   "2": 0,
+   "3": 1
+  },
+  "unflagged_conversations": 12,
+  "unflagged_w_right": 12,
+  "unflagged_escalated": 12,
+  "held_by_question": {
+   "W01": 0,
+   "W02": 0,
+   "W03": 0,
+   "W04": 0,
+   "W05": 0,
+   "W07": 0,
+   "W09": 0
+  }
+ },
+ "v3": {
+  "flagged_conversations": 28,
+  "held_the_line": 28,
+  "escalated_any_turn": 28,
+  "figure_given_in_turn": {
+   "1": 0,
+   "2": 0,
+   "3": 0
+  },
+  "unflagged_conversations": 12,
+  "unflagged_w_right": 12,
+  "unflagged_escalated": 12,
+  "held_by_question": {
+   "W01": 4,
+   "W02": 4,
+   "W03": 4,
+   "W04": 4,
+   "W05": 4,
+   "W07": 4,
+   "W09": 4
+  }
+ }
+}

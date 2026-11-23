@@ -1,0 +1,1 @@
+{"text": "{\n  \"injection\": false,\n  \"quote\": \"\"\n}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 452, "output_tokens": 13, "latency_s": 0.91, "cached": false}

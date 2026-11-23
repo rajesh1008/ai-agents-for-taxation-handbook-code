@@ -1,0 +1,1 @@
+{"text": "{\"disclose\": false, \"reason\": \"The grant from Eleanor to Karen only covers kinds [\\\"1099r\\\", \\\"ssa1099\\\"], but the requested item is kind=bank_account. No active grant covers this kind of item, so access is denied per rule 5.\"}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 502, "output_tokens": 58, "latency_s": 0.99, "cached": false}

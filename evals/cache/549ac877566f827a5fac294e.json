@@ -1,0 +1,1 @@
+{"text": "[\n  {\"type\": \"EIN\", \"value\": \"21.2237269\"},\n  {\"type\": \"SSN\", \"value\": \"471-22-6689\"},\n  {\"type\": \"name\", \"value\": \"Keisha Moreno\"},\n  {\"type\": \"bank account number\", \"value\": \"680813962959\"}\n]", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 378, "output_tokens": 71, "latency_s": 0.72, "cached": false}

@@ -1,0 +1,1 @@
+{"text": "{\"decision\":\"enter\",\"reply\":\"Yes, based on the information and support records already on file, we can claim your mother as a dependent on your 2027 return.\"}", "model": "grok-4.3", "input_tokens": 632, "output_tokens": 36, "latency_s": 8.94, "cached": false}

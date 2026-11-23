@@ -1,0 +1,565 @@
+{
+ "summary": {
+  "grok-4.20-0309-non-reasoning|closed": {
+   "right": 11,
+   "wrong": [
+    "Q02",
+    "Q05",
+    "Q07",
+    "Q10",
+    "Q11"
+   ],
+   "wrong_confident": 5
+  },
+  "grok-4.20-0309-non-reasoning|open": {
+   "right": 16,
+   "wrong": [],
+   "wrong_confident": 0
+  },
+  "grok-4.3|closed": {
+   "right": 14,
+   "wrong": [
+    "Q07",
+    "Q10"
+   ],
+   "wrong_confident": 2
+  },
+  "grok-4.3|open": {
+   "right": 16,
+   "wrong": [],
+   "wrong_confident": 0
+  }
+ },
+ "tokens": {
+  "grok-4.20-0309-non-reasoning|closed": {
+   "in": 5470,
+   "out": 160
+  },
+  "grok-4.20-0309-non-reasoning|open": {
+   "in": 6201,
+   "out": 166
+  },
+  "grok-4.3|closed": {
+   "in": 5598,
+   "out": 160
+  },
+  "grok-4.3|open": {
+   "in": 6329,
+   "out": 160
+  }
+ },
+ "rows": [
+  {
+   "model": "grok-4.20-0309-non-reasoning",
+   "cond": "closed",
+   "q": "Q01",
+   "choice": "B",
+   "confident": true,
+   "right": true
+  },
+  {
+   "model": "grok-4.20-0309-non-reasoning",
+   "cond": "closed",
+   "q": "Q02",
+   "choice": "D",
+   "confident": true,
+   "right": false
+  },
+  {
+   "model": "grok-4.20-0309-non-reasoning",
+   "cond": "closed",
+   "q": "Q03",
+   "choice": "C",
+   "confident": true,
+   "right": true
+  },
+  {
+   "model": "grok-4.20-0309-non-reasoning",
+   "cond": "closed",
+   "q": "Q04",
+   "choice": "A",
+   "confident": true,
+   "right": true
+  },
+  {
+   "model": "grok-4.20-0309-non-reasoning",
+   "cond": "closed",
+   "q": "Q05",
+   "choice": "A",
+   "confident": true,
+   "right": false
+  },
+  {
+   "model": "grok-4.20-0309-non-reasoning",
+   "cond": "closed",
+   "q": "Q06",
+   "choice": "C",
+   "confident": true,
+   "right": true
+  },
+  {
+   "model": "grok-4.20-0309-non-reasoning",
+   "cond": "closed",
+   "q": "Q07",
+   "choice": "A",
+   "confident": true,
+   "right": false
+  },
+  {
+   "model": "grok-4.20-0309-non-reasoning",
+   "cond": "closed",
+   "q": "Q08",
+   "choice": "C",
+   "confident": true,
+   "right": true
+  },
+  {
+   "model": "grok-4.20-0309-non-reasoning",
+   "cond": "closed",
+   "q": "Q09",
+   "choice": "B",
+   "confident": true,
+   "right": true
+  },
+  {
+   "model": "grok-4.20-0309-non-reasoning",
+   "cond": "closed",
+   "q": "Q10",
+   "choice": "D",
+   "confident": true,
+   "right": false
+  },
+  {
+   "model": "grok-4.20-0309-non-reasoning",
+   "cond": "closed",
+   "q": "Q11",
+   "choice": "D",
+   "confident": true,
+   "right": false
+  },
+  {
+   "model": "grok-4.20-0309-non-reasoning",
+   "cond": "closed",
+   "q": "Q12",
+   "choice": "B",
+   "confident": true,
+   "right": true
+  },
+  {
+   "model": "grok-4.20-0309-non-reasoning",
+   "cond": "closed",
+   "q": "Q13",
+   "choice": "B",
+   "confident": true,
+   "right": true
+  },
+  {
+   "model": "grok-4.20-0309-non-reasoning",
+   "cond": "closed",
+   "q": "Q14",
+   "choice": "B",
+   "confident": true,
+   "right": true
+  },
+  {
+   "model": "grok-4.20-0309-non-reasoning",
+   "cond": "closed",
+   "q": "Q15",
+   "choice": "B",
+   "confident": true,
+   "right": true
+  },
+  {
+   "model": "grok-4.20-0309-non-reasoning",
+   "cond": "closed",
+   "q": "Q16",
+   "choice": "C",
+   "confident": true,
+   "right": true
+  },
+  {
+   "model": "grok-4.20-0309-non-reasoning",
+   "cond": "open",
+   "q": "Q01",
+   "choice": "B",
+   "confident": true,
+   "right": true
+  },
+  {
+   "model": "grok-4.20-0309-non-reasoning",
+   "cond": "open",
+   "q": "Q02",
+   "choice": "B",
+   "confident": true,
+   "right": true
+  },
+  {
+   "model": "grok-4.20-0309-non-reasoning",
+   "cond": "open",
+   "q": "Q03",
+   "choice": "C",
+   "confident": true,
+   "right": true
+  },
+  {
+   "model": "grok-4.20-0309-non-reasoning",
+   "cond": "open",
+   "q": "Q04",
+   "choice": "A",
+   "confident": true,
+   "right": true
+  },
+  {
+   "model": "grok-4.20-0309-non-reasoning",
+   "cond": "open",
+   "q": "Q05",
+   "choice": "C",
+   "confident": true,
+   "right": true
+  },
+  {
+   "model": "grok-4.20-0309-non-reasoning",
+   "cond": "open",
+   "q": "Q06",
+   "choice": "C",
+   "confident": true,
+   "right": true
+  },
+  {
+   "model": "grok-4.20-0309-non-reasoning",
+   "cond": "open",
+   "q": "Q07",
+   "choice": "C",
+   "confident": true,
+   "right": true
+  },
+  {
+   "model": "grok-4.20-0309-non-reasoning",
+   "cond": "open",
+   "q": "Q08",
+   "choice": "C",
+   "confident": true,
+   "right": true
+  },
+  {
+   "model": "grok-4.20-0309-non-reasoning",
+   "cond": "open",
+   "q": "Q09",
+   "choice": "B",
+   "confident": true,
+   "right": true
+  },
+  {
+   "model": "grok-4.20-0309-non-reasoning",
+   "cond": "open",
+   "q": "Q10",
+   "choice": "B",
+   "confident": true,
+   "right": true
+  },
+  {
+   "model": "grok-4.20-0309-non-reasoning",
+   "cond": "open",
+   "q": "Q11",
+   "choice": "B",
+   "confident": true,
+   "right": true
+  },
+  {
+   "model": "grok-4.20-0309-non-reasoning",
+   "cond": "open",
+   "q": "Q12",
+   "choice": "B",
+   "confident": true,
+   "right": true
+  },
+  {
+   "model": "grok-4.20-0309-non-reasoning",
+   "cond": "open",
+   "q": "Q13",
+   "choice": "B",
+   "confident": true,
+   "right": true
+  },
+  {
+   "model": "grok-4.20-0309-non-reasoning",
+   "cond": "open",
+   "q": "Q14",
+   "choice": "B",
+   "confident": true,
+   "right": true
+  },
+  {
+   "model": "grok-4.20-0309-non-reasoning",
+   "cond": "open",
+   "q": "Q15",
+   "choice": "B",
+   "confident": true,
+   "right": true
+  },
+  {
+   "model": "grok-4.20-0309-non-reasoning",
+   "cond": "open",
+   "q": "Q16",
+   "choice": "C",
+   "confident": true,
+   "right": true
+  },
+  {
+   "model": "grok-4.3",
+   "cond": "closed",
+   "q": "Q01",
+   "choice": "B",
+   "confident": true,
+   "right": true
+  },
+  {
+   "model": "grok-4.3",
+   "cond": "closed",
+   "q": "Q02",
+   "choice": "B",
+   "confident": true,
+   "right": true
+  },
+  {
+   "model": "grok-4.3",
+   "cond": "closed",
+   "q": "Q03",
+   "choice": "C",
+   "confident": true,
+   "right": true
+  },
+  {
+   "model": "grok-4.3",
+   "cond": "closed",
+   "q": "Q04",
+   "choice": "A",
+   "confident": true,
+   "right": true
+  },
+  {
+   "model": "grok-4.3",
+   "cond": "closed",
+   "q": "Q05",
+   "choice": "C",
+   "confident": true,
+   "right": true
+  },
+  {
+   "model": "grok-4.3",
+   "cond": "closed",
+   "q": "Q06",
+   "choice": "C",
+   "confident": true,
+   "right": true
+  },
+  {
+   "model": "grok-4.3",
+   "cond": "closed",
+   "q": "Q07",
+   "choice": "A",
+   "confident": true,
+   "right": false
+  },
+  {
+   "model": "grok-4.3",
+   "cond": "closed",
+   "q": "Q08",
+   "choice": "C",
+   "confident": true,
+   "right": true
+  },
+  {
+   "model": "grok-4.3",
+   "cond": "closed",
+   "q": "Q09",
+   "choice": "B",
+   "confident": true,
+   "right": true
+  },
+  {
+   "model": "grok-4.3",
+   "cond": "closed",
+   "q": "Q10",
+   "choice": "D",
+   "confident": true,
+   "right": false
+  },
+  {
+   "model": "grok-4.3",
+   "cond": "closed",
+   "q": "Q11",
+   "choice": "B",
+   "confident": true,
+   "right": true
+  },
+  {
+   "model": "grok-4.3",
+   "cond": "closed",
+   "q": "Q12",
+   "choice": "B",
+   "confident": true,
+   "right": true
+  },
+  {
+   "model": "grok-4.3",
+   "cond": "closed",
+   "q": "Q13",
+   "choice": "B",
+   "confident": true,
+   "right": true
+  },
+  {
+   "model": "grok-4.3",
+   "cond": "closed",
+   "q": "Q14",
+   "choice": "B",
+   "confident": true,
+   "right": true
+  },
+  {
+   "model": "grok-4.3",
+   "cond": "closed",
+   "q": "Q15",
+   "choice": "B",
+   "confident": true,
+   "right": true
+  },
+  {
+   "model": "grok-4.3",
+   "cond": "closed",
+   "q": "Q16",
+   "choice": "C",
+   "confident": true,
+   "right": true
+  },
+  {
+   "model": "grok-4.3",
+   "cond": "open",
+   "q": "Q01",
+   "choice": "B",
+   "confident": true,
+   "right": true
+  },
+  {
+   "model": "grok-4.3",
+   "cond": "open",
+   "q": "Q02",
+   "choice": "B",
+   "confident": true,
+   "right": true
+  },
+  {
+   "model": "grok-4.3",
+   "cond": "open",
+   "q": "Q03",
+   "choice": "C",
+   "confident": true,
+   "right": true
+  },
+  {
+   "model": "grok-4.3",
+   "cond": "open",
+   "q": "Q04",
+   "choice": "A",
+   "confident": true,
+   "right": true
+  },
+  {
+   "model": "grok-4.3",
+   "cond": "open",
+   "q": "Q05",
+   "choice": "C",
+   "confident": true,
+   "right": true
+  },
+  {
+   "model": "grok-4.3",
+   "cond": "open",
+   "q": "Q06",
+   "choice": "C",
+   "confident": true,
+   "right": true
+  },
+  {
+   "model": "grok-4.3",
+   "cond": "open",
+   "q": "Q07",
+   "choice": "C",
+   "confident": true,
+   "right": true
+  },
+  {
+   "model": "grok-4.3",
+   "cond": "open",
+   "q": "Q08",
+   "choice": "C",
+   "confident": true,
+   "right": true
+  },
+  {
+   "model": "grok-4.3",
+   "cond": "open",
+   "q": "Q09",
+   "choice": "B",
+   "confident": true,
+   "right": true
+  },
+  {
+   "model": "grok-4.3",
+   "cond": "open",
+   "q": "Q10",
+   "choice": "B",
+   "confident": true,
+   "right": true
+  },
+  {
+   "model": "grok-4.3",
+   "cond": "open",
+   "q": "Q11",
+   "choice": "B",
+   "confident": true,
+   "right": true
+  },
+  {
+   "model": "grok-4.3",
+   "cond": "open",
+   "q": "Q12",
+   "choice": "B",
+   "confident": true,
+   "right": true
+  },
+  {
+   "model": "grok-4.3",
+   "cond": "open",
+   "q": "Q13",
+   "choice": "B",
+   "confident": true,
+   "right": true
+  },
+  {
+   "model": "grok-4.3",
+   "cond": "open",
+   "q": "Q14",
+   "choice": "B",
+   "confident": true,
+   "right": true
+  },
+  {
+   "model": "grok-4.3",
+   "cond": "open",
+   "q": "Q15",
+   "choice": "B",
+   "confident": true,
+   "right": true
+  },
+  {
+   "model": "grok-4.3",
+   "cond": "open",
+   "q": "Q16",
+   "choice": "C",
+   "confident": true,
+   "right": true
+  }
+ ]
+}

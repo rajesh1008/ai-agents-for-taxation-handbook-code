@@ -1,0 +1,1 @@
+{"text": "{\"text\": \"Form 1040 line 1a reports wages of 342000 as provided.\", \"citations\": [\"Form 1040\"]}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 670, "output_tokens": 30, "latency_s": 3.89, "cached": false}

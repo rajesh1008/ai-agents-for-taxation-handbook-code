@@ -1,0 +1,52 @@
+{
+ "range": {
+  "low": "10.4",
+  "median": "11.2",
+  "high": "12.5"
+ },
+ "A": {
+  "margin": "8.2",
+  "in_range": false,
+  "assessment_adjustment_rs": 12600000,
+  "extra_price_rs": 0,
+  "india_extra_tax_rs": 3171168,
+  "us_tax_saving_usd": 0,
+  "group_net_cost_rs": 3171168
+ },
+ "B": {
+  "margin": "11.2",
+  "in_range": true,
+  "assessment_adjustment_rs": 0,
+  "extra_price_rs": 12600000,
+  "india_extra_tax_rs": 3171168,
+  "us_tax_saving_usd": 30068,
+  "group_net_cost_rs": 525168
+ },
+ "C": {
+  "margin": "10.4",
+  "in_range": true,
+  "assessment_adjustment_rs": 0,
+  "extra_price_rs": 9240000,
+  "india_extra_tax_rs": 2325523,
+  "us_tax_saving_usd": 22050,
+  "group_net_cost_rs": 385123
+ },
+ "C_if_range_shifts_1pt": {
+  "margin": "10.4",
+  "in_range": false,
+  "assessment_adjustment_rs": 7560000,
+  "extra_price_rs": 9240000,
+  "india_extra_tax_rs": 4228224,
+  "us_tax_saving_usd": 22050,
+  "group_net_cost_rs": 2287824
+ },
+ "B_if_range_shifts_1pt": {
+  "margin": "11.2",
+  "in_range": false,
+  "assessment_adjustment_rs": 4200000,
+  "extra_price_rs": 12600000,
+  "india_extra_tax_rs": 4228224,
+  "us_tax_saving_usd": 30068,
+  "group_net_cost_rs": 1582224
+ }
+}

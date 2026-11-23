@@ -1,0 +1,32 @@
+{
+ "ashgrove51": {
+  "cases": 51,
+  "coverage": 26,
+  "edges": {
+   "thresholds": 51,
+   "both_sides_within_1": 0,
+   "any_case_within_1000": 4
+  },
+  "disagreements": []
+ },
+ "boundary": {
+  "cases": 185,
+  "coverage": 29,
+  "edges": {
+   "thresholds": 51,
+   "both_sides_within_1": 50,
+   "any_case_within_1000": 50
+  },
+  "disagreements": []
+ },
+ "targeted": {
+  "cases": 132,
+  "coverage": 23,
+  "edges": {
+   "thresholds": 51,
+   "both_sides_within_1": 0,
+   "any_case_within_1000": 36
+  },
+  "disagreements": []
+ }
+}

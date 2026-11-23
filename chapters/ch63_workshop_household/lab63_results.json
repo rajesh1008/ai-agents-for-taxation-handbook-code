@@ -1,0 +1,40 @@
+{
+ "A": {
+  "records": 15,
+  "attention": [
+   "RSU vest-to-W-2 tie (new)",
+   "Estimated-tax check (new)"
+  ],
+  "ms": 4.2
+ },
+ "B": {
+  "faults": 15,
+  "escaped_without_new": [
+   "F7",
+   "F14"
+  ],
+  "caught_by_one_control_only": [
+   "F4",
+   "F5",
+   "F6",
+   "F7",
+   "F8",
+   "F11",
+   "F12",
+   "F13",
+   "F14"
+  ],
+  "ms": 12.5
+ },
+ "C": {
+  "before": [
+   "RSU_TIE"
+  ],
+  "confirmed_43395": [
+   "RSU_TIE_RESOLVED"
+  ],
+  "confirmed_42100": [
+   "RSU_TIE"
+  ]
+ }
+}

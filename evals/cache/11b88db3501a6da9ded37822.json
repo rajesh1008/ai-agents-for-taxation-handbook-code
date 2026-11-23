@@ -1,0 +1,1 @@
+{"text": "{\"tool\": \"tax_from_table\", \"args\": {\"year\": \"2027\", \"status\": \"married filing jointly\", \"taxable_income\": \"45957\"}}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 525, "output_tokens": 35, "latency_s": 0.59, "cached": false}

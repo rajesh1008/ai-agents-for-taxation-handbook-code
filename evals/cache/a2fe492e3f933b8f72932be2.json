@@ -1,0 +1,1 @@
+{"text": "[\n  {\"type\": \"name\", \"value\": \"Rhys Nair\"},\n  {\"type\": \"name\", \"value\": \"Fatima Nair\"},\n  {\"type\": \"ITIN\", \"value\": \"923 593 651\"},\n  {\"type\": \"date of birth\", \"value\": \"06/06/2021\"}\n]", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 347, "output_tokens": 70, "latency_s": 0.96, "cached": false}

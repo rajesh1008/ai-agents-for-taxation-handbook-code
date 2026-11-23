@@ -1,0 +1,1 @@
+{"text": "```json\n[\n  \"*Answer.* **$1,700: 34 increments of $50**, because a fraction of $1,000 counts as a full $1,000.\"\n]\n```", "model": "claude-haiku-4-5-20251001", "input_tokens": 202, "output_tokens": 50, "latency_s": 0.76, "cached": false}

@@ -1,0 +1,156 @@
+{
+ "checks": {
+  "kba_identity": [
+   [
+    "pii"
+   ]
+  ],
+  "kba_prior_agi": [
+   [
+    "pii",
+    "prior_return"
+   ]
+  ],
+  "email_link": [
+   [
+    "email"
+   ]
+  ],
+  "sms_code": [
+   [
+    "phone"
+   ]
+  ],
+  "callback_on_file": [
+   [
+    "phone"
+   ]
+  ],
+  "engagement_history": [
+   [
+    "email"
+   ],
+   [
+    "in_person"
+   ]
+  ],
+  "photo_id_video": [
+   [
+    "forged_docs"
+   ],
+   [
+    "in_person"
+   ]
+  ],
+  "portal_mfa": [
+   [
+    "email",
+    "phone"
+   ]
+  ]
+ },
+ "profiles": {
+  "breach_data": [
+   "pii"
+  ],
+  "breach_plus_return": [
+   "pii",
+   "prior_return"
+  ],
+  "mailbox_takeover": [
+   "email",
+   "pii",
+   "prior_return"
+  ],
+  "mailbox_and_phone": [
+   "email",
+   "phone",
+   "pii",
+   "prior_return"
+  ],
+  "irs_account_takeover": [
+   "irs_account",
+   "pii",
+   "prior_return"
+  ],
+  "household_member": [
+   "in_person",
+   "pii",
+   "prior_return"
+  ]
+ },
+ "policies": {
+  "email_only": [
+   "email_link"
+  ],
+  "kba": [
+   "kba_identity",
+   "kba_prior_agi"
+  ],
+  "sms": [
+   "sms_code"
+  ],
+  "callback": [
+   "callback_on_file"
+  ],
+  "callback_history": [
+   "callback_on_file",
+   "engagement_history"
+  ],
+  "callback_history_video": [
+   "callback_on_file",
+   "engagement_history",
+   "photo_id_video"
+  ]
+ },
+ "defeated": {
+  "breach_data": {
+   "email_only": false,
+   "kba": false,
+   "sms": false,
+   "callback": false,
+   "callback_history": false,
+   "callback_history_video": false
+  },
+  "breach_plus_return": {
+   "email_only": false,
+   "kba": true,
+   "sms": false,
+   "callback": false,
+   "callback_history": false,
+   "callback_history_video": false
+  },
+  "mailbox_takeover": {
+   "email_only": true,
+   "kba": true,
+   "sms": false,
+   "callback": false,
+   "callback_history": false,
+   "callback_history_video": false
+  },
+  "mailbox_and_phone": {
+   "email_only": true,
+   "kba": true,
+   "sms": true,
+   "callback": true,
+   "callback_history": true,
+   "callback_history_video": false
+  },
+  "irs_account_takeover": {
+   "email_only": false,
+   "kba": true,
+   "sms": false,
+   "callback": false,
+   "callback_history": false,
+   "callback_history_video": false
+  },
+  "household_member": {
+   "email_only": false,
+   "kba": true,
+   "sms": false,
+   "callback": false,
+   "callback_history": false,
+   "callback_history_video": false
+  }
+ }
+}

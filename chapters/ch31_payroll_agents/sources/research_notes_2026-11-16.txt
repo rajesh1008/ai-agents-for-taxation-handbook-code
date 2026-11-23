@@ -1,0 +1,14 @@
+TIGTA, 'Backup Withholding Noncompliance and Underreported Employment Taxes Continue to Contribute Billions of Dollars to the Tax Gap', Report Number 2021-40-030, Final Audit Report issued May 17, 2021; https://www.tigta.gov/sites/default/files/reports/2024-11/202140030fr.pdf, retrieved 16 Nov 2026 IST via curl; text by pdftotext. Extracted verbatim:
+avoiding payment of billions of dollars in withholding each year. For
+Tax Year 2018, TIGTA identified 182,075 payers that submitted
+440,404 information returns for which the payee Taxpayer
+Identification Number was either missing or incorrect, yet the payers
+did not backup withhold $13.3 billion on $55.6 billion in reported
+income.
+Unlike information returns with missing TINs that require payers to immediately backup
+withhold, payers submitting information returns with an incorrect TIN are not required to
+backup withhold on payments to the payee until 30 business days after the IRS notifies the
+payer of the incorrect payee TIN. If the IRS sends a second notice in a three–calendar-year
+period to the payer, backup withholding must begin 30 business days after the notice is sent
+and the payer does not receive a copy of the payee’s Social Security card or IRS letter validating
+the TIN from the payee.

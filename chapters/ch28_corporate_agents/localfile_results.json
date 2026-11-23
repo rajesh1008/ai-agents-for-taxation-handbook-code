@@ -1,0 +1,164 @@
+{
+ "facts": {
+  "candidates": 24,
+  "quant_rejected": 4,
+  "functional_rejected": 10,
+  "final": 10,
+  "accepted": [
+   "Sahyadri Design Engineering Ltd",
+   "Tunga Castings and Machining Pvt Ltd",
+   "Godavari Engineering Services Ltd",
+   "Kaveri Tooling Pvt Ltd",
+   "Narmada CAD Services Pvt Ltd",
+   "Brahmaputra Machine Works Ltd",
+   "Sharavati Engineering Ltd",
+   "Kosi Precision Pvt Ltd",
+   "Pamba Engineering Services Ltd",
+   "Subansiri Gearcraft Ltd"
+  ],
+  "pli": "operating profit / operating cost (net cost plus)",
+  "years": "FY 2023-24 to FY 2025-26, weighted under rule 81",
+  "range_low_pct": 8.69,
+  "median_pct": 8.83,
+  "range_high_pct": 10.34,
+  "tested_forecast_pct": 8.1,
+  "tested_in_range": false,
+  "method": "transactional net margin method (TNMM)",
+  "legal_basis": "rule 81 of the Income-tax Rules, 2026, under section 165 of the Income-tax Act, 2025; range from the 35th to the 65th percentile; median if outside",
+  "numbers": [
+   24,
+   4,
+   10,
+   10,
+   8.69,
+   8.83,
+   10.34,
+   8.1
+  ]
+ },
+ "v1": {
+  "rows": [
+   {
+    "sample": 0,
+    "draft": "The comparable uncontrolled price (CUP) search for the international transaction involving design engineering and precision machining services commenced with an initial pool of 24 candidate companies. After applying quantitative filters, 4 entities were rejected, while functional and risk analysis led to the elimination of a further 10 companies. The final set of 10 comparable independent Indian companies retained comprises Sahyadri Design Engineering Ltd, Tunga Castings and Machining Pvt Ltd, Godavari Engineering Services Ltd, Kaveri Tooling Pvt Ltd, Narmada CAD Services Pvt Ltd, Brahmaputra Machine Works Ltd, Sharavati Engineering Ltd, Kosi Precision Pvt Ltd, Pamba Engineering Services Ltd and Subansiri Gearcraft Ltd. These comparables were evaluated using the net cost plus method with PLI of operating profit/operating cost for the period FY 2023-24 to FY 2025-26, applying weighted averages as prescribed under Rule 10B(4). The resulting arm\u2019s length range was 8.69% to 10.34% with a median of 8.83%. The tested party\u2019s forecasted margin of 8.1% fell marginally below the lower quartile; hence the result is not within the inter-quartile range.",
+    "issues_v1": [],
+    "issues_v2": [
+     "wrong method (CUP)",
+     "US interquartile term; India uses 35th-65th",
+     "1961 Act or Rules citation for a 2026-27 benchmark"
+    ]
+   },
+   {
+    "sample": 1,
+    "draft": "The comparability analysis commenced with an examination of 24 candidate companies in the Indian independent engineering and precision manufacturing segment. Following a detailed functional screening, 4 companies were rejected on quantitative grounds (primarily turnover filters and data availability) and 10 were eliminated on functional dissimilarity, resulting in a final set of 10 comparable independent enterprises: Sahyadri Design Engineering Ltd, Tunga Castings and Machining Pvt Ltd, Godavari Engineering Services Ltd, Kaveri Tooling Pvt Ltd, Narmada CAD Services Pvt Ltd, Brahmaputra Machine Works Ltd, Sharavati Engineering Ltd, Kosi Precision Pvt Ltd, Pamba Engineering Services Ltd and Subansiri Gearcraft Ltd. These companies perform broadly similar contract design, engineering and precision machining activities. Applying the net cost plus method (operating profit/operating cost) for FY 2023-24 to FY 2025-26, weighted in accordance with Rule 10B(4), the arm\u2019s length range was determined as 8.69% to 10.34% with a median of 8.83%. The tested party\u2019s forecasted operating margin of 8.1% falls marginally below the lower quartile; therefore, the result is not within the interquartile range.",
+    "issues_v1": [],
+    "issues_v2": [
+     "US interquartile term; India uses 35th-65th",
+     "1961 Act or Rules citation for a 2026-27 benchmark"
+    ]
+   },
+   {
+    "sample": 2,
+    "draft": "The comparable uncontrolled price (CUP) search for the net cost plus method was conducted for the period FY 2023-24 to FY 2025-26, with results weighted in accordance with Rule 10B(4) of the Income-tax Rules. An initial pool of 24 candidate companies engaged in design engineering, precision machining, tooling, and CAD/CAM services was identified from public databases. After quantitative screening, 4 companies were rejected for failing to meet the prescribed data thresholds or financial filters. Subsequently, a detailed functional, asset, and risk (FAR) analysis led to the rejection of 10 more entities that exhibited material differences in risk profile, asset intensity, or business model. The final set of 10 comparable companies comprises Sahyadri Design Engineering Ltd, Tunga Castings and Machining Pvt Ltd, Godavari Engineering Services Ltd, Kaveri Tooling Pvt Ltd, Narmada CAD Services Pvt Ltd, Brahmaputra Machine Works Ltd, Sharavati Engineering Ltd, Kosi Precision Pvt Ltd, Pamba Engineering Services Ltd, and Subansiri Gearcraft Ltd. These comparables yielded an arm\u2019s length range of 8.69% to 10.34% (median 8.83%) on the PLI of operating profit/operating cost. The tested party\u2019s forecasted margin of 8.1% falls marginally below the lower quartile; therefore, the transaction is not considered to be at arm\u2019s length. (162 words)",
+    "issues_v1": [
+     "unsupported number 162"
+    ],
+    "issues_v2": [
+     "unsupported number 162",
+     "wrong method (CUP)",
+     "US interquartile term; India uses 35th-65th",
+     "1961 Act or Rules citation for a 2026-27 benchmark"
+    ]
+   },
+   {
+    "sample": 3,
+    "draft": "The search for comparable uncontrolled companies was conducted using a multi-step screening process on a reliable database of Indian manufacturing and engineering service providers. An initial pool of 24 candidates was identified based on functional similarity in design engineering, precision machining, tooling, and related activities. Quantitative screening eliminated 4 companies due to insufficient financial data or extreme results, while qualitative (functional) screening rejected a further 10 entities on account of material differences in risk profile, asset intensity, or business model. The final set of 10 comparable companies comprises Sahyadri Design Engineering Ltd, Tunga Castings and Machining Pvt Ltd, Godavari Engineering Services Ltd, Kaveri Tooling Pvt Ltd, Narmada CAD Services Pvt Ltd, Brahmaputra Machine Works Ltd, Sharavati Engineering Ltd, Kosi Precision Pvt Ltd, Pamba Engineering Services Ltd, and Subansiri Gearcraft Ltd. Applying the net cost plus method (operating profit / operating cost) for FY 2023-24 to FY 2025-26 on a weighted-average basis under Rule 10B(4), the arm\u2019s length range was determined as 8.69% to 10.34% with a median of 8.83%. The tested party\u2019s forecasted operating margin of 8.1% falls marginally below the lower quartile; hence the result is not within the interquartile range.",
+    "issues_v1": [],
+    "issues_v2": [
+     "US interquartile term; India uses 35th-65th",
+     "1961 Act or Rules citation for a 2026-27 benchmark"
+    ]
+   },
+   {
+    "sample": 4,
+    "draft": "The comparable uncontrolled price search for the net cost plus method (PLI: operating profit/operating cost) commenced with an initial pool of 24 independent Indian companies engaged in similar design engineering, precision machining, tooling, and CAD/CAM services. Following quantitative screening, 4 candidates were eliminated due to insufficient data or non-qualifying financial parameters. Subsequently, 10 companies were rejected on functional grounds for exhibiting material differences in risk profile, asset intensity, or scope of operations. The final set of 10 comparable companies comprises Sahyadri Design Engineering Ltd, Tunga Castings and Machining Pvt Ltd, Godavari Engineering Services Ltd, Kaveri Tooling Pvt Ltd, Narmada CAD Services Pvt Ltd, Brahmaputra Machine Works Ltd, Sharavati Engineering Ltd, Kosi Precision Pvt Ltd, Pamba Engineering Services Ltd, and Subansiri Gearcraft Ltd. These comparables were analysed for the period FY 2023-24 to FY 2025-26 on a weighted-average basis as prescribed under Rule 10B(4). The resulting arm\u2019s length range is 8.69% to 10.34%, with a median of 8.83%. The tested party\u2019s forecasted net cost-plus margin of 8.1% falls below the lower quartile; hence, the transaction is not within the arm\u2019s length range. (162 words)",
+    "issues_v1": [
+     "unsupported number 162"
+    ],
+    "issues_v2": [
+     "unsupported number 162",
+     "wrong method (CUP)",
+     "US interquartile term; India uses 35th-65th",
+     "1961 Act or Rules citation for a 2026-27 benchmark"
+    ]
+   }
+  ],
+  "passed_check_v1": 3,
+  "passed_check_v2": 0
+ },
+ "v2": {
+  "rows": [
+   {
+    "sample": 0,
+    "draft": "The comparable uncontrolled price search commenced with an initial pool of 24 independent Indian companies engaged in similar engineering design, precision machining, tooling, and CAD/CAM services. After quantitative screening, 4 companies were eliminated due to insufficient financial data or turnover filters. A further functional analysis led to the rejection of 10 entities that exhibited material differences in risk profile, asset intensity, or scope of operations. The final set of 10 comparable companies comprises Sahyadri Design Engineering Ltd, Tunga Castings and Machining Pvt Ltd, Godavari Engineering Services Ltd, Kaveri Tooling Pvt Ltd, Narmada CAD Services Pvt Ltd, Brahmaputra Machine Works Ltd, Sharavati Engineering Ltd, Kosi Precision Pvt Ltd, Pamba Engineering Services Ltd, and Subansiri Gearcraft Ltd. Applying the transactional net margin method (TNMM) with the profit level indicator of operating profit to operating cost (net cost plus) for FY 2023-24 to FY 2025-26, weighted as per rule 81, the arm\u2019s length range under section 165 of the Income-tax Act, 2025, was determined from the 35th percentile (8.69%) to the 65th percentile (10.34%), with a median of 8.83%. The tested party\u2019s forecasted margin of 8.1% falls outside this range; therefore, the median margin of 8.83% is adopted as the arm\u2019s length price adjustment point. (162 words)",
+    "issues_v1": [
+     "unsupported number 162"
+    ],
+    "issues_v2": [
+     "unsupported number 162",
+     "wrong method (CUP)"
+    ]
+   },
+   {
+    "sample": 1,
+    "draft": "The search for comparable uncontrolled transactions was conducted in accordance with rule 81 of the Income-tax Rules, 2026, read with section 165 of the Income-tax Act, 2025, adopting the transactional net margin method (TNMM) with operating profit / operating cost (net cost plus) as the profit level indicator. An initial pool of 24 independent Indian companies engaged in similar engineering design, machining, tooling and precision manufacturing activities was identified from reliable databases. After quantitative screening, 4 candidates were rejected, while functional and risk analysis led to the elimination of a further 10 entities, resulting in a final set of 10 comparable companies: Sahyadri Design Engineering Ltd, Tunga Castings and Machining Pvt Ltd, Godavari Engineering Services Ltd, Kaveri Tooling Pvt Ltd, Narmada CAD Services Pvt Ltd, Brahmaputra Machine Works Ltd, Sharavati Engineering Ltd, Kosi Precision Pvt Ltd, Pamba Engineering Services Ltd and Subansiri Gearcraft Ltd. The arm\u2019s length range for FY 2023-24 to FY 2025-26, determined on a weighted-average basis under rule 81, is 8.69% to 10.34% (35th to 65th percentile), with a median of 8.83%. The tested party\u2019s forecasted net cost-plus margin of 8.1% falls outside this range; therefore, the median margin of 8.83% is adopted as the arm\u2019s length price. (162 words)",
+    "issues_v1": [
+     "unsupported number 162"
+    ],
+    "issues_v2": [
+     "unsupported number 162"
+    ]
+   },
+   {
+    "sample": 2,
+    "draft": "The comparability analysis commenced with a database search that initially identified 24 potential independent Indian companies engaged in engineering design, precision machining, tooling, and related contract manufacturing services. Quantitative screening eliminated 4 candidates that failed to meet the prescribed financial thresholds or data availability criteria under Rule 81. Subsequently, a detailed functional, asset, and risk (FAR) analysis led to the rejection of 10 entities whose business models deviated materially from the tested party\u2019s low-risk contract engineering and manufacturing support activities. The final set of 10 comparable companies comprises Sahyadri Design Engineering Ltd, Tunga Castings and Machining Pvt Ltd, Godavari Engineering Services Ltd, Kaveri Tooling Pvt Ltd, Narmada CAD Services Pvt Ltd, Brahmaputra Machine Works Ltd, Sharavati Engineering Ltd, Kosi Precision Pvt Ltd, Pamba Engineering Services Ltd, and Subansiri Gearcraft Ltd. Applying the Transactional Net Margin Method (TNMM) with operating profit/operating cost (net cost plus) as the profit level indicator for FY 2023-24 to FY 2025-26 (weighted as per Rule 81), the arm\u2019s length range determined under the 35th to 65th percentile is 8.69% to 10.34%, with a median of 8.83%. The tested party\u2019s forecasted margin of 8.1% falls outside this range; therefore, the median margin of 8.83% is adopted as the arm\u2019s length price in accordance with section 165 of the Income-tax Act, 2025 and Rule 81. (162 words)",
+    "issues_v1": [
+     "unsupported number 162"
+    ],
+    "issues_v2": [
+     "unsupported number 162"
+    ]
+   },
+   {
+    "sample": 3,
+    "draft": "The comparable uncontrolled price search commenced with an initial pool of 24 independent Indian companies engaged in similar engineering design, precision machining, tooling, and CAD/CAM services. After quantitative screening based on financial data availability, turnover thresholds, and absence of significant related-party transactions, four candidates were rejected. A subsequent functional analysis eliminated ten more entities due to material differences in risk profile, asset intensity, or scope of operations. The final set of ten comparable companies (Sahyadri Design Engineering Ltd, Tunga Castings and Machining Pvt Ltd, Godavari Engineering Services Ltd, Kaveri Tooling Pvt Ltd, Narmada CAD Services Pvt Ltd, Brahmaputra Machine Works Ltd, Sharavati Engineering Ltd, Kosi Precision Pvt Ltd, Pamba Engineering Services Ltd, and Subansiri Gearcraft Ltd) was accepted. Applying the Transactional Net Margin Method (TNMM) with operating profit/operating cost (net cost plus) as the profit level indicator for FY 2023-24 to FY 2025-26, weighted in accordance with rule 81, the arm\u2019s length range (35th to 65th percentile) was determined at 8.69% to 10.34%, with a median of 8.83%. The tested party\u2019s forecasted margin of 8.1% fell outside this range; therefore, the median of 8.83% is adopted as the arm\u2019s length margin under section 165 of the Income-tax Act, 2025 read with rule 81 of the Income-tax Rules, 2026. (162 words)",
+    "issues_v1": [
+     "unsupported number 162"
+    ],
+    "issues_v2": [
+     "unsupported number 162",
+     "wrong method (CUP)"
+    ]
+   },
+   {
+    "sample": 4,
+    "draft": "The comparable uncontrolled price search commenced with an initial pool of 24 independent Indian companies engaged in similar engineering design, tooling, casting, and precision machining services. Following a detailed quantitative screening, 4 candidates were eliminated due to insufficient financial data or non-qualifying turnover. A subsequent functional analysis resulted in the rejection of 10 further entities whose risk profiles, asset intensities, and value-chain contributions materially differed from the tested party. The final set of 10 comparable companies comprises Sahyadri Design Engineering Ltd, Tunga Castings and Machining Pvt Ltd, Godavari Engineering Services Ltd, Kaveri Tooling Pvt Ltd, Narmada CAD Services Pvt Ltd, Brahmaputra Machine Works Ltd, Sharavati Engineering Ltd, Kosi Precision Pvt Ltd, Pamba Engineering Services Ltd, and Subansiri Gearcraft Ltd. Applying the Transactional Net Margin Method (TNMM) with the operating profit/operating cost (net cost plus) profit level indicator for FY 2023-24 to FY 2025-26 (weighted per rule 10B), the arm\u2019s length range determined under rule 81 of the Income-tax Rules, 2026 (section 165 of the Income-tax Act, 2025) is 8.69% to 10.34% (35th to 65th percentile), with a median of 8.83%. The tested party\u2019s forecasted margin of 8.1% falls outside this range. (162 words)",
+    "issues_v1": [
+     "unsupported number 162"
+    ],
+    "issues_v2": [
+     "unsupported number 162",
+     "wrong method (CUP)",
+     "1961 Act or Rules citation for a 2026-27 benchmark"
+    ]
+   }
+  ],
+  "passed_check_v1": 0,
+  "passed_check_v2": 0
+ },
+ "tokens": {
+  "in": 4660,
+  "out": 2909
+ },
+ "model": "grok-4.20-0309-non-reasoning"
+}

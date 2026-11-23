@@ -1,0 +1,17 @@
+Chapter 66 sources
+
+- Christopher Alexander, Sara Ishikawa, Murray Silverstein, A Pattern
+  Language (Oxford University Press, 1977).
+- Gamma, Helm, Johnson, Vlissides, Design Patterns: Elements of Reusable
+  Object-Oriented Software (Addison-Wesley, 1994).
+- DeMillo, Lipton, Sayward, "Hints on Test Data Selection: Help for the
+  Practicing Programmer", IEEE Computer 11(4), 1978 (as in Ch39, Ch41).
+- Beurer-Kellner et al., "Design Patterns for Securing LLM Agents
+  against Prompt Injections", arXiv 2506.08837 (10 Jun 2025); six
+  patterns read on arxiv.org/abs/2506.08837.
+- Debenedetti et al., "Defeating Prompt Injections by Design" (CaMeL),
+  arXiv 2503.18813, 2025 (figures as reported in Ch47).
+- OWASP GenAI Security Project, Top 10 for Agentic Applications (Dec
+  2025, labelled 2026), as mapped in Ch44.
+- Every failure figure in catalogue.py is from the chapter it names;
+  see those chapters' sources and results files.

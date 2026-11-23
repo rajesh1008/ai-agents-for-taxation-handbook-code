@@ -1,0 +1,1 @@
+{"text": "{\n  \"approve\": true,\n  \"values\": {\n    \"wages\": 171428.82,\n    \"fed_wh\": 21488.24,\n    \"ss_wages\": 176100,\n    \"medicare_wages\": 177807.51\n  }\n}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 483, "output_tokens": 60, "latency_s": 0.97, "cached": false, "cached_tokens": 256, "reasoning_tokens": 0, "cost_usd": 0.00048495}

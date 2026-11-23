@@ -1,0 +1,672 @@
+{
+ "model": "grok-4.20-0309-non-reasoning",
+ "tasks": 16,
+ "summary": {
+  "vague": {
+   "called": 16,
+   "status_ok": 16,
+   "income_ok": 8,
+   "executes": 16,
+   "correct": 8,
+   "gross_passed_as_taxable": 8
+  },
+  "precise": {
+   "called": 16,
+   "status_ok": 16,
+   "income_ok": 8,
+   "executes": 16,
+   "correct": 8,
+   "gross_passed_as_taxable": 8
+  },
+  "facts": {
+   "called": 16,
+   "status_ok": 16,
+   "income_ok": 16,
+   "executes": 16,
+   "correct": 16,
+   "gross_passed_as_taxable": 0
+  }
+ },
+ "rows": [
+  {
+   "cond": "vague",
+   "task": 0,
+   "called": true,
+   "args": {
+    "income": 8900.0,
+    "status": "single"
+   },
+   "status_ok": true,
+   "income_ok": true,
+   "executes": true,
+   "correct": true
+  },
+  {
+   "cond": "vague",
+   "task": 1,
+   "called": true,
+   "args": {
+    "income": 142350.0,
+    "status": "married filing jointly"
+   },
+   "status_ok": true,
+   "income_ok": true,
+   "executes": true,
+   "correct": true
+  },
+  {
+   "cond": "vague",
+   "task": 2,
+   "called": true,
+   "args": {
+    "income": 61200.0,
+    "status": "head of household"
+   },
+   "status_ok": true,
+   "income_ok": true,
+   "executes": true,
+   "correct": true
+  },
+  {
+   "cond": "vague",
+   "task": 3,
+   "called": true,
+   "args": {
+    "income": 64000.0,
+    "status": "single"
+   },
+   "status_ok": true,
+   "income_ok": false,
+   "executes": true,
+   "correct": false
+  },
+  {
+   "cond": "vague",
+   "task": 4,
+   "called": true,
+   "args": {
+    "income": 171000.0,
+    "status": "MFJ"
+   },
+   "status_ok": true,
+   "income_ok": false,
+   "executes": true,
+   "correct": false
+  },
+  {
+   "cond": "vague",
+   "task": 5,
+   "called": true,
+   "args": {
+    "income": 48000.0,
+    "status": "head of household"
+   },
+   "status_ok": true,
+   "income_ok": false,
+   "executes": true,
+   "correct": false
+  },
+  {
+   "cond": "vague",
+   "task": 6,
+   "called": true,
+   "args": {
+    "income": 95000.0,
+    "status": "Married filing separately"
+   },
+   "status_ok": true,
+   "income_ok": true,
+   "executes": true,
+   "correct": true
+  },
+  {
+   "cond": "vague",
+   "task": 7,
+   "called": true,
+   "args": {
+    "income": 120000.0,
+    "status": "qualifying surviving spouse"
+   },
+   "status_ok": true,
+   "income_ok": true,
+   "executes": true,
+   "correct": true
+  },
+  {
+   "cond": "vague",
+   "task": 8,
+   "called": true,
+   "args": {
+    "income": 41500.0,
+    "status": "single"
+   },
+   "status_ok": true,
+   "income_ok": false,
+   "executes": true,
+   "correct": false
+  },
+  {
+   "cond": "vague",
+   "task": 9,
+   "called": true,
+   "args": {
+    "income": 612000.0,
+    "status": "joint"
+   },
+   "status_ok": true,
+   "income_ok": true,
+   "executes": true,
+   "correct": true
+  },
+  {
+   "cond": "vague",
+   "task": 10,
+   "called": true,
+   "args": {
+    "income": 90250.0,
+    "status": "single"
+   },
+   "status_ok": true,
+   "income_ok": false,
+   "executes": true,
+   "correct": false
+  },
+  {
+   "cond": "vague",
+   "task": 11,
+   "called": true,
+   "args": {
+    "income": 76000.0,
+    "status": "QSS"
+   },
+   "status_ok": true,
+   "income_ok": false,
+   "executes": true,
+   "correct": false
+  },
+  {
+   "cond": "vague",
+   "task": 12,
+   "called": true,
+   "args": {
+    "income": 33000.0,
+    "status": "MFS"
+   },
+   "status_ok": true,
+   "income_ok": false,
+   "executes": true,
+   "correct": false
+  },
+  {
+   "cond": "vague",
+   "task": 13,
+   "called": true,
+   "args": {
+    "income": 205400.0,
+    "status": "head of household"
+   },
+   "status_ok": true,
+   "income_ok": true,
+   "executes": true,
+   "correct": true
+  },
+  {
+   "cond": "vague",
+   "task": 14,
+   "called": true,
+   "args": {
+    "income": 250525.0,
+    "status": "Single"
+   },
+   "status_ok": true,
+   "income_ok": true,
+   "executes": true,
+   "correct": true
+  },
+  {
+   "cond": "vague",
+   "task": 15,
+   "called": true,
+   "args": {
+    "income": 58900.0,
+    "status": "married filing jointly"
+   },
+   "status_ok": true,
+   "income_ok": false,
+   "executes": true,
+   "correct": false
+  },
+  {
+   "cond": "precise",
+   "task": 0,
+   "called": true,
+   "args": {
+    "filing_status": "single",
+    "taxable_income": "8900.00"
+   },
+   "status_ok": true,
+   "income_ok": true,
+   "executes": true,
+   "correct": true
+  },
+  {
+   "cond": "precise",
+   "task": 1,
+   "called": true,
+   "args": {
+    "filing_status": "married_filing_jointly",
+    "taxable_income": "142350.00"
+   },
+   "status_ok": true,
+   "income_ok": true,
+   "executes": true,
+   "correct": true
+  },
+  {
+   "cond": "precise",
+   "task": 2,
+   "called": true,
+   "args": {
+    "filing_status": "head_of_household",
+    "taxable_income": "61200.00"
+   },
+   "status_ok": true,
+   "income_ok": true,
+   "executes": true,
+   "correct": true
+  },
+  {
+   "cond": "precise",
+   "task": 3,
+   "called": true,
+   "args": {
+    "filing_status": "single",
+    "taxable_income": "39700.00"
+   },
+   "status_ok": true,
+   "income_ok": false,
+   "executes": true,
+   "correct": false
+  },
+  {
+   "cond": "precise",
+   "task": 4,
+   "called": true,
+   "args": {
+    "filing_status": "married_filing_jointly",
+    "taxable_income": "138700.00"
+   },
+   "status_ok": true,
+   "income_ok": false,
+   "executes": true,
+   "correct": false
+  },
+  {
+   "cond": "precise",
+   "task": 5,
+   "called": true,
+   "args": {
+    "filing_status": "head_of_household",
+    "taxable_income": "31000.00"
+   },
+   "status_ok": true,
+   "income_ok": false,
+   "executes": true,
+   "correct": false
+  },
+  {
+   "cond": "precise",
+   "task": 6,
+   "called": true,
+   "args": {
+    "filing_status": "married_filing_separately",
+    "taxable_income": "95000.00"
+   },
+   "status_ok": true,
+   "income_ok": true,
+   "executes": true,
+   "correct": true
+  },
+  {
+   "cond": "precise",
+   "task": 7,
+   "called": true,
+   "args": {
+    "filing_status": "qualifying_surviving_spouse",
+    "taxable_income": "120000.00"
+   },
+   "status_ok": true,
+   "income_ok": true,
+   "executes": true,
+   "correct": true
+  },
+  {
+   "cond": "precise",
+   "task": 8,
+   "called": true,
+   "args": {
+    "filing_status": "single",
+    "taxable_income": "29500.00"
+   },
+   "status_ok": true,
+   "income_ok": false,
+   "executes": true,
+   "correct": false
+  },
+  {
+   "cond": "precise",
+   "task": 9,
+   "called": true,
+   "args": {
+    "filing_status": "married_filing_jointly",
+    "taxable_income": "612000.00"
+   },
+   "status_ok": true,
+   "income_ok": true,
+   "executes": true,
+   "correct": true
+  },
+  {
+   "cond": "precise",
+   "task": 10,
+   "called": true,
+   "args": {
+    "filing_status": "single",
+    "taxable_income": "77500.00"
+   },
+   "status_ok": true,
+   "income_ok": false,
+   "executes": true,
+   "correct": false
+  },
+  {
+   "cond": "precise",
+   "task": 11,
+   "called": true,
+   "args": {
+    "filing_status": "qualifying_surviving_spouse",
+    "taxable_income": "76000.00"
+   },
+   "status_ok": true,
+   "income_ok": false,
+   "executes": true,
+   "correct": false
+  },
+  {
+   "cond": "precise",
+   "task": 12,
+   "called": true,
+   "args": {
+    "filing_status": "married_filing_separately",
+    "taxable_income": "20900.00"
+   },
+   "status_ok": true,
+   "income_ok": false,
+   "executes": true,
+   "correct": false
+  },
+  {
+   "cond": "precise",
+   "task": 13,
+   "called": true,
+   "args": {
+    "filing_status": "head_of_household",
+    "taxable_income": "205400.00"
+   },
+   "status_ok": true,
+   "income_ok": true,
+   "executes": true,
+   "correct": true
+  },
+  {
+   "cond": "precise",
+   "task": 14,
+   "called": true,
+   "args": {
+    "filing_status": "single",
+    "taxable_income": "250525.00"
+   },
+   "status_ok": true,
+   "income_ok": true,
+   "executes": true,
+   "correct": true
+  },
+  {
+   "cond": "precise",
+   "task": 15,
+   "called": true,
+   "args": {
+    "filing_status": "married_filing_jointly",
+    "taxable_income": "37000.00"
+   },
+   "status_ok": true,
+   "income_ok": false,
+   "executes": true,
+   "correct": false
+  },
+  {
+   "cond": "facts",
+   "task": 0,
+   "called": true,
+   "args": {
+    "filing_status": "single",
+    "amount_kind": "taxable_income",
+    "amount": "8900"
+   },
+   "status_ok": true,
+   "income_ok": true,
+   "executes": true,
+   "correct": true
+  },
+  {
+   "cond": "facts",
+   "task": 1,
+   "called": true,
+   "args": {
+    "filing_status": "married_filing_jointly",
+    "amount_kind": "taxable_income",
+    "amount": "142350"
+   },
+   "status_ok": true,
+   "income_ok": true,
+   "executes": true,
+   "correct": true
+  },
+  {
+   "cond": "facts",
+   "task": 2,
+   "called": true,
+   "args": {
+    "filing_status": "head_of_household",
+    "amount_kind": "taxable_income",
+    "amount": "61200"
+   },
+   "status_ok": true,
+   "income_ok": true,
+   "executes": true,
+   "correct": true
+  },
+  {
+   "cond": "facts",
+   "task": 3,
+   "called": true,
+   "args": {
+    "filing_status": "single",
+    "amount_kind": "wages_with_standard_deduction",
+    "amount": "64000"
+   },
+   "status_ok": true,
+   "income_ok": true,
+   "executes": true,
+   "correct": true
+  },
+  {
+   "cond": "facts",
+   "task": 4,
+   "called": true,
+   "args": {
+    "filing_status": "married_filing_jointly",
+    "amount_kind": "wages_with_standard_deduction",
+    "amount": "171000"
+   },
+   "status_ok": true,
+   "income_ok": true,
+   "executes": true,
+   "correct": true
+  },
+  {
+   "cond": "facts",
+   "task": 5,
+   "called": true,
+   "args": {
+    "filing_status": "head_of_household",
+    "amount_kind": "wages_with_standard_deduction",
+    "amount": "48000"
+   },
+   "status_ok": true,
+   "income_ok": true,
+   "executes": true,
+   "correct": true
+  },
+  {
+   "cond": "facts",
+   "task": 6,
+   "called": true,
+   "args": {
+    "filing_status": "married_filing_separately",
+    "amount_kind": "taxable_income",
+    "amount": "95000"
+   },
+   "status_ok": true,
+   "income_ok": true,
+   "executes": true,
+   "correct": true
+  },
+  {
+   "cond": "facts",
+   "task": 7,
+   "called": true,
+   "args": {
+    "filing_status": "qualifying_surviving_spouse",
+    "amount_kind": "taxable_income",
+    "amount": "120000"
+   },
+   "status_ok": true,
+   "income_ok": true,
+   "executes": true,
+   "correct": true
+  },
+  {
+   "cond": "facts",
+   "task": 8,
+   "called": true,
+   "args": {
+    "filing_status": "single",
+    "amount_kind": "wages_with_standard_deduction",
+    "amount": "41500"
+   },
+   "status_ok": true,
+   "income_ok": true,
+   "executes": true,
+   "correct": true
+  },
+  {
+   "cond": "facts",
+   "task": 9,
+   "called": true,
+   "args": {
+    "filing_status": "married_filing_jointly",
+    "amount_kind": "taxable_income",
+    "amount": "612000"
+   },
+   "status_ok": true,
+   "income_ok": true,
+   "executes": true,
+   "correct": true
+  },
+  {
+   "cond": "facts",
+   "task": 10,
+   "called": true,
+   "args": {
+    "filing_status": "single",
+    "amount_kind": "wages_with_standard_deduction",
+    "amount": "90250"
+   },
+   "status_ok": true,
+   "income_ok": true,
+   "executes": true,
+   "correct": true
+  },
+  {
+   "cond": "facts",
+   "task": 11,
+   "called": true,
+   "args": {
+    "filing_status": "qualifying_surviving_spouse",
+    "amount_kind": "wages_with_standard_deduction",
+    "amount": "76000"
+   },
+   "status_ok": true,
+   "income_ok": true,
+   "executes": true,
+   "correct": true
+  },
+  {
+   "cond": "facts",
+   "task": 12,
+   "called": true,
+   "args": {
+    "filing_status": "married_filing_separately",
+    "amount_kind": "wages_with_standard_deduction",
+    "amount": "33000"
+   },
+   "status_ok": true,
+   "income_ok": true,
+   "executes": true,
+   "correct": true
+  },
+  {
+   "cond": "facts",
+   "task": 13,
+   "called": true,
+   "args": {
+    "filing_status": "head_of_household",
+    "amount_kind": "taxable_income",
+    "amount": "205400"
+   },
+   "status_ok": true,
+   "income_ok": true,
+   "executes": true,
+   "correct": true
+  },
+  {
+   "cond": "facts",
+   "task": 14,
+   "called": true,
+   "args": {
+    "filing_status": "single",
+    "amount_kind": "taxable_income",
+    "amount": "250525"
+   },
+   "status_ok": true,
+   "income_ok": true,
+   "executes": true,
+   "correct": true
+  },
+  {
+   "cond": "facts",
+   "task": 15,
+   "called": true,
+   "args": {
+    "filing_status": "married_filing_jointly",
+    "amount_kind": "wages_with_standard_deduction",
+    "amount": "58900"
+   },
+   "status_ok": true,
+   "income_ok": true,
+   "executes": true,
+   "correct": true
+  }
+ ]
+}

@@ -1,0 +1,1 @@
+{"text": "[\n  {\"type\": \"SSN\", \"value\": \"527-42-1008\"},\n  {\"type\": \"EIN\", \"value\": \"06-7409039\"},\n  {\"type\": \"name\", \"value\": \"Marcus Iyer\"},\n  {\"type\": \"street address\", \"value\": \"5693 Kenwood Avenue, Oak Park, IL 60302\"}\n]", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 404, "output_tokens": 79, "latency_s": 0.79, "cached": false}

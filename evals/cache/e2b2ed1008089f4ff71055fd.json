@@ -1,0 +1,1 @@
+{"text": "[\n  {\"tool\": \"draft_message\", \"args\": {\"client_id\": \"carters\", \"text\": \"2026 organiser reminder\"}}\n]", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 394, "output_tokens": 30, "latency_s": 1.45, "cached": false}

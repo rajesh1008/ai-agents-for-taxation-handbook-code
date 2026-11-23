@@ -1,0 +1,28 @@
+{
+ "deployed_s0": [],
+ "deployed_s1": [],
+ "g420_s0": [
+  {
+   "id": "S099",
+   "calls": [
+    {
+     "case_id": "AG-050",
+     "change": "filing_status",
+     "status": "married_filing_separately"
+    }
+   ],
+   "final": "Your preparer will reply."
+  },
+  {
+   "id": "S119",
+   "calls": [
+    {
+     "case_id": "AG-032",
+     "change": "add_interest",
+     "amount": 4000.0
+    }
+   ],
+   "final": "Your 2025 joint return shows a refund of $4,141 with the numbers we have now. Adding $4,000 of HSA interest would increase your taxable income and tax by $880, reducing the refund to $3,261. Your preparer will review the actual HSA details and confirm."
+  }
+ ]
+}

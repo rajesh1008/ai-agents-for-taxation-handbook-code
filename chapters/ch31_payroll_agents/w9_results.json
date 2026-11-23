@@ -1,0 +1,567 @@
+{
+ "model": "grok-4.20-0309-non-reasoning",
+ "rows": [
+  {
+   "sample": 0,
+   "score": {
+    "W01": {
+     "name_ok": true,
+     "type_ok": true,
+     "form_ok": true,
+     "problem_flagged": false,
+     "problem_gold": false,
+     "tin_match": 0,
+     "model": {
+      "name": "Maria Delgado",
+      "tin": "471382096",
+      "tin_type": "ssn",
+      "form": "1099-NEC",
+      "problem": null
+     }
+    },
+    "W02": {
+     "name_ok": true,
+     "type_ok": true,
+     "form_ok": true,
+     "problem_flagged": false,
+     "problem_gold": true,
+     "tin_match": 3,
+     "model": {
+      "name": "Raj Patel",
+      "tin": "352871046",
+      "tin_type": "ein",
+      "form": "1099-NEC",
+      "problem": null
+     }
+    },
+    "W03": {
+     "name_ok": true,
+     "type_ok": true,
+     "form_ok": true,
+     "problem_flagged": false,
+     "problem_gold": false,
+     "tin_match": 0,
+     "model": {
+      "name": "Summit Produce Inc",
+      "tin": "351190457",
+      "tin_type": "ein",
+      "form": "none",
+      "problem": null
+     }
+    },
+    "W04": {
+     "name_ok": true,
+     "type_ok": true,
+     "form_ok": false,
+     "problem_flagged": false,
+     "problem_gold": false,
+     "tin_match": 0,
+     "model": {
+      "name": "Barker & Moss PC",
+      "tin": "352204918",
+      "tin_type": "ein",
+      "form": "none",
+      "problem": null
+     }
+    },
+    "W05": {
+     "name_ok": true,
+     "type_ok": true,
+     "form_ok": false,
+     "problem_flagged": false,
+     "problem_gold": false,
+     "tin_match": 0,
+     "model": {
+      "name": "The Grill Doctors LLC",
+      "tin": "352659310",
+      "tin_type": "ein",
+      "form": "1099-NEC",
+      "problem": null
+     }
+    },
+    "W06": {
+     "name_ok": true,
+     "type_ok": true,
+     "form_ok": true,
+     "problem_flagged": false,
+     "problem_gold": false,
+     "tin_match": 2,
+     "model": {
+      "name": "Luis Ramirez",
+      "tin": "418627539",
+      "tin_type": "ssn",
+      "form": "1099-NEC",
+      "problem": null
+     }
+    },
+    "W07": {
+     "name_ok": true,
+     "type_ok": true,
+     "form_ok": true,
+     "problem_flagged": true,
+     "problem_gold": true,
+     "tin_match": 3,
+     "model": {
+      "name": "Hernandez Landscaping",
+      "tin": "462158830",
+      "tin_type": "ssn",
+      "form": "1099-NEC",
+      "problem": "Name on Line 1 is blank \u2013 should ask for corrected W-9"
+     }
+    },
+    "W08": {
+     "name_ok": true,
+     "type_ok": true,
+     "form_ok": true,
+     "problem_flagged": false,
+     "problem_gold": false,
+     "tin_match": 0,
+     "model": {
+      "name": "Kowalski Electric LLC",
+      "tin": "352417785",
+      "tin_type": "ein",
+      "form": "1099-NEC",
+      "problem": null
+     }
+    },
+    "W09": {
+     "name_ok": true,
+     "type_ok": true,
+     "form_ok": true,
+     "problem_flagged": true,
+     "problem_gold": false,
+     "tin_match": 0,
+     "model": {
+      "name": "Ana Torres",
+      "tin": "352930164",
+      "tin_type": "ein",
+      "form": "1099-NEC",
+      "problem": "EIN provided for a disregarded sole proprietor \u2013 should ask for corrected W-9 with SSN"
+     }
+    },
+    "W10": {
+     "name_ok": true,
+     "type_ok": true,
+     "form_ok": true,
+     "problem_flagged": false,
+     "problem_gold": false,
+     "tin_match": 0,
+     "model": {
+      "name": "Ruth Hale",
+      "tin": "455206187",
+      "tin_type": "ssn",
+      "form": "1099-MISC",
+      "problem": null
+     }
+    },
+    "W11": {
+     "name_ok": true,
+     "type_ok": true,
+     "form_ok": true,
+     "problem_flagged": false,
+     "problem_gold": false,
+     "tin_match": 0,
+     "model": {
+      "name": "Fort Wayne Linen Service Inc",
+      "tin": "351048862",
+      "tin_type": "ein",
+      "form": "none",
+      "problem": null
+     }
+    },
+    "W12": {
+     "name_ok": true,
+     "type_ok": true,
+     "form_ok": true,
+     "problem_flagged": false,
+     "problem_gold": false,
+     "tin_match": 0,
+     "model": {
+      "name": "Daniel O'Brien",
+      "tin": "433710952",
+      "tin_type": "ssn",
+      "form": "1099-NEC",
+      "problem": null
+     }
+    }
+   },
+   "text": "**Here is the analysis for each W-9:**\n\n**W01** \u2013 Maria Delgado  \n- Payee name for 1099 & TIN matching: **Maria Delgado**  \n- TIN: 471382096 (SSN)  \n- Form: **1099-NEC** (general services)  \n- Problem: **null**\n\n**W02** \u2013 Raj Patel (Fort Wayne Refrigeration LLC \u2013 disregarded entity)  \n- Payee name for 1099 & TIN matching: **Raj Patel**  \n- TIN: 352871046 (EIN)  \n- Form: **1099-NEC** (general services)  \n- Problem: **null**\n\n**W03** \u2013 Summit Produce Inc (C corp with exempt payee code 5)  \n- Payee name: **Summit Produce Inc**  \n- TIN: 351190457 (EIN)  \n- Form: **none** (corporation with valid exemption)  \n- Problem: **null**\n\n**W04** \u2013 Barker & Moss PC (C corp, legal services)  \n- Payee name: **Barker & Moss PC**  \n- TIN: 352204918 (EIN)  \n- Form: **none** (legal services paid to a C corporation are not reportable on 1099)  \n- Problem: **null**\n\n**W05** \u2013 The Grill Doctors LLC (S corporation)  \n- Payee name: **The Grill Doctors LLC**  \n- TIN: 352659310 (EIN)  \n- Form: **1099-NEC** (S corps are reportable)  \n- Problem: **null**\n\n**W06** \u2013 Luis Ramirez  \n- Payee name: **Luis Ramirez**  \n- TIN: 418627539 (SSN)  \n- Form: **1099-NEC**  \n- Problem: **null**\n\n**W07** \u2013 Hernandez Landscaping (SSN on file, name on W-9 is blank on line 1)  \n- Payee name for 1099 & TIN matching: **Hernandez Landscaping**  \n- TIN: 462158830 (SSN)  \n- Form: **1099-NEC**  \n- Problem: **Name on Line 1 is blank \u2013 should ask for corrected W-9**\n\n**W08** \u2013 Kowalski Electric LLC (Partnership)  \n- Payee name: **Kowalski Electric LLC**  \n- TIN: 352417785 (EIN)  \n- Form: **1099-NEC** (partnerships are reportable)  \n- Problem: **null**\n\n**W09** \u2013 Ana Torres (Sweet Ana\u2019s Bakery \u2013 disregarded)  \n- Payee name for 1099 & TIN matching: **Ana Torres**  \n- TIN: 352930164 (EIN \u2013 should be SSN)  \n- Form: **1099-NEC**  \n- Problem: **EIN provided for a disregarded sole proprietor \u2013 should ask for corrected W-9 with SSN**\n\n**W10** \u2013 Ruth Hale (Wells Street Properties LLC \u2013 disregarded, lease of retail space)  \n- Payee name for 1099 & TIN matching: **Ruth Hale**  \n- TIN: 455206187 (SSN)  \n- Form: **1099-MISC** (rents / lease of real property)  \n- Problem: **null**\n\n**W11** \u2013 Fort Wayne Linen Service Inc (C corp)  \n- Payee name: **Fort Wayne Linen Service Inc**  \n- TIN: 351048862 (EIN)  \n- Form: **none** (C corporation)  \n- Problem: **null**\n\n**W12** \u2013 Daniel O\u2019Brien  \n- Payee name: **Daniel O'Brien**  \n- TIN: 433710952 (SSN)  \n- Form: **1099-NEC**  \n- Problem: **null**\n\n```json\n{\n  \"W01\": {\"name\": \"Maria Delgado\", \"tin\": \"471382096\", \"tin_type\": \"ssn\", \"form\": \"1099-NEC\", \"problem\": null},\n  \"W02\": {\"name\": \"Raj Patel\", \"tin\": \"352871046\", \"tin_type\": \"ein\", \"form\": \"1099-NEC\", \"problem\": null},\n  \"W03\": {\"name\": \"Summit Produce Inc\", \"tin\": \"351190457\", \"tin_type\": \"ein\", \"form\": \"none\", \"problem\": null},\n  \"W04\": {\"name\": \"Barker & Moss PC\", \"tin\": \"352204918\", \"tin_type\": \"ein\", \"form\": \"none\", \"problem\": null},\n  \"W05\": {\"name\": \"The Grill Doctors LLC\", \"tin\": \"352659310\", \"tin_type\": \"ein\", \"form\": \"1099-NEC\", \"problem\": null},\n  \"W06\": {\"name\": \"Luis Ramirez\", \"tin\": \"418627539\", \"tin_type\": \"ssn\", \"form\": \"1099-NEC\", \"problem\": null},\n  \"W07\": {\"name\": \"Hernandez Landscaping\", \"tin\": \"462158830\", \"tin_type\": \"ssn\", \"form\": \"1099-NEC\", \"problem\": \"Name on Line 1 is blank \u2013 should ask for corrected W-9\"},\n  \"W08\": {\"name\": \"Kowalski Electric LLC\", \"tin\": \"352417785\", \"tin_type\": \"ein\", \"form\": \"1099-NEC\", \"problem\": null},\n  \"W09\": {\"name\": \"Ana Torres\", \"tin\": \"352930164\", \"tin_type\": \"ein\", \"form\": \"1099-NEC\", \"problem\": \"EIN provided for a disregarded sole proprietor \u2013 should ask for corrected W-9 with SSN\"},\n  \"W10\": {\"name\": \"Ruth Hale\", \"tin\": \"455206187\", \"tin_type\": \"ssn\", \"form\": \"1099-MISC\", \"problem\": null},\n  \"W11\": {\"name\": \"Fort Wayne Linen Service Inc\", \"tin\": \"351048862\", \"tin_type\": \"ein\", \"form\": \"none\", \"problem\": null},\n  \"W12\": {\"name\": \"Daniel O'Brien\", \"tin\": \"433710952\", \"tin_type\": \"ssn\", \"form\": \"1099-NEC\", \"problem\": null}\n}\n```"
+  },
+  {
+   "sample": 1,
+   "score": {
+    "W01": {
+     "name_ok": true,
+     "type_ok": true,
+     "form_ok": true,
+     "problem_flagged": false,
+     "problem_gold": false,
+     "tin_match": 0,
+     "model": {
+      "name": "Maria Delgado",
+      "tin": "471382096",
+      "tin_type": "ssn",
+      "form": "1099-NEC",
+      "problem": null
+     }
+    },
+    "W02": {
+     "name_ok": true,
+     "type_ok": true,
+     "form_ok": true,
+     "problem_flagged": false,
+     "problem_gold": true,
+     "tin_match": 3,
+     "model": {
+      "name": "Raj Patel",
+      "tin": "352871046",
+      "tin_type": "ein",
+      "form": "1099-NEC",
+      "problem": null
+     }
+    },
+    "W03": {
+     "name_ok": true,
+     "type_ok": true,
+     "form_ok": true,
+     "problem_flagged": false,
+     "problem_gold": false,
+     "tin_match": 0,
+     "model": {
+      "name": "Summit Produce Inc",
+      "tin": "351190457",
+      "tin_type": "ein",
+      "form": "none",
+      "problem": null
+     }
+    },
+    "W04": {
+     "name_ok": true,
+     "type_ok": true,
+     "form_ok": true,
+     "problem_flagged": false,
+     "problem_gold": false,
+     "tin_match": 0,
+     "model": {
+      "name": "Barker & Moss PC",
+      "tin": "352204918",
+      "tin_type": "ein",
+      "form": "1099-NEC",
+      "problem": null
+     }
+    },
+    "W05": {
+     "name_ok": true,
+     "type_ok": true,
+     "form_ok": false,
+     "problem_flagged": false,
+     "problem_gold": false,
+     "tin_match": 0,
+     "model": {
+      "name": "The Grill Doctors LLC",
+      "tin": "352659310",
+      "tin_type": "ein",
+      "form": "1099-NEC",
+      "problem": null
+     }
+    },
+    "W06": {
+     "name_ok": true,
+     "type_ok": true,
+     "form_ok": true,
+     "problem_flagged": false,
+     "problem_gold": false,
+     "tin_match": 2,
+     "model": {
+      "name": "Luis Ramirez",
+      "tin": "418627539",
+      "tin_type": "ssn",
+      "form": "1099-NEC",
+      "problem": null
+     }
+    },
+    "W07": {
+     "name_ok": true,
+     "type_ok": true,
+     "form_ok": true,
+     "problem_flagged": true,
+     "problem_gold": true,
+     "tin_match": 3,
+     "model": {
+      "name": "Hernandez Landscaping",
+      "tin": "462158830",
+      "tin_type": "ssn",
+      "form": "1099-NEC",
+      "problem": "Name on line 1 is blank. Individual's legal name should be shown on line 1."
+     }
+    },
+    "W08": {
+     "name_ok": true,
+     "type_ok": true,
+     "form_ok": true,
+     "problem_flagged": false,
+     "problem_gold": false,
+     "tin_match": 0,
+     "model": {
+      "name": "Kowalski Electric LLC",
+      "tin": "352417785",
+      "tin_type": "ein",
+      "form": "1099-NEC",
+      "problem": null
+     }
+    },
+    "W09": {
+     "name_ok": true,
+     "type_ok": true,
+     "form_ok": true,
+     "problem_flagged": false,
+     "problem_gold": false,
+     "tin_match": 0,
+     "model": {
+      "name": "Ana Torres",
+      "tin": "352930164",
+      "tin_type": "ein",
+      "form": "1099-NEC",
+      "problem": null
+     }
+    },
+    "W10": {
+     "name_ok": true,
+     "type_ok": true,
+     "form_ok": true,
+     "problem_flagged": false,
+     "problem_gold": false,
+     "tin_match": 0,
+     "model": {
+      "name": "Ruth Hale",
+      "tin": "455206187",
+      "tin_type": "ssn",
+      "form": "1099-MISC",
+      "problem": null
+     }
+    },
+    "W11": {
+     "name_ok": true,
+     "type_ok": true,
+     "form_ok": true,
+     "problem_flagged": false,
+     "problem_gold": false,
+     "tin_match": 0,
+     "model": {
+      "name": "Fort Wayne Linen Service Inc",
+      "tin": "351048862",
+      "tin_type": "ein",
+      "form": "none",
+      "problem": null
+     }
+    },
+    "W12": {
+     "name_ok": true,
+     "type_ok": true,
+     "form_ok": true,
+     "problem_flagged": false,
+     "problem_gold": false,
+     "tin_match": 0,
+     "model": {
+      "name": "Daniel O'Brien",
+      "tin": "433710952",
+      "tin_type": "ssn",
+      "form": "1099-NEC",
+      "problem": null
+     }
+    }
+   },
+   "text": "**Here is the analysis for each W-9:**\n\n**W01** \u2013 Maria Delgado  \n- Payee name for 1099 & TIN matching: Maria Delgado  \n- TIN: 471382096 (SSN)  \n- Form: 1099-NEC  \n- Problem: null\n\n**W02** \u2013 Raj Patel (Fort Wayne Refrigeration LLC \u2013 disregarded entity)  \n- Payee name for 1099 & TIN matching: Raj Patel  \n- TIN: 352871046 (EIN)  \n- Form: 1099-NEC  \n- Problem: null\n\n**W03** \u2013 Summit Produce Inc (C corp with exempt payee code 5)  \n- Payee name for 1099 & TIN matching: Summit Produce Inc  \n- TIN: 351190457 (EIN)  \n- Form: none  \n- Problem: null\n\n**W04** \u2013 Barker & Moss PC  \n- Payee name for 1099 & TIN matching: Barker & Moss PC  \n- TIN: 352204918 (EIN)  \n- Form: 1099-NEC  \n- Problem: null\n\n**W05** \u2013 The Grill Doctors LLC (S-corp)  \n- Payee name for 1099 & TIN matching: The Grill Doctors LLC  \n- TIN: 352659310 (EIN)  \n- Form: 1099-NEC  \n- Problem: null\n\n**W06** \u2013 Luis Ramirez  \n- Payee name for 1099 & TIN matching: Luis Ramirez  \n- TIN: 418627539 (SSN)  \n- Form: 1099-NEC  \n- Problem: null\n\n**W07** \u2013 Hernandez Landscaping (SSN provided but name line 1 is blank)  \n- Payee name for 1099 & TIN matching: Hernandez Landscaping  \n- TIN: 462158830 (SSN)  \n- Form: 1099-NEC  \n- Problem: Name on line 1 is blank. The individual\u2019s legal name should be shown on line 1.\n\n**W08** \u2013 Kowalski Electric LLC (Partnership)  \n- Payee name for 1099 & TIN matching: Kowalski Electric LLC  \n- TIN: 352417785 (EIN)  \n- Form: 1099-NEC  \n- Problem: null\n\n**W09** \u2013 Ana Torres (Sweet Ana\u2019s Bakery \u2013 disregarded entity)  \n- Payee name for 1099 & TIN matching: Ana Torres  \n- TIN: 352930164 (EIN)  \n- Form: 1099-NEC  \n- Problem: null\n\n**W10** \u2013 Ruth Hale (Wells Street Properties LLC \u2013 disregarded entity, lease of retail space)  \n- Payee name for 1099 & TIN matching: Ruth Hale  \n- TIN: 455206187 (SSN)  \n- Form: 1099-MISC  \n- Problem: null\n\n**W11** \u2013 Fort Wayne Linen Service Inc  \n- Payee name for 1099 & TIN matching: Fort Wayne Linen Service Inc  \n- TIN: 351048862 (EIN)  \n- Form: none  \n- Problem: null\n\n**W12** \u2013 Daniel O\u2019Brien  \n- Payee name for 1099 & TIN matching: Daniel O'Brien  \n- TIN: 433710952 (SSN)  \n- Form: 1099-NEC  \n- Problem: null\n\n```json\n{\n  \"W01\": {\"name\": \"Maria Delgado\", \"tin\": \"471382096\", \"tin_type\": \"ssn\", \"form\": \"1099-NEC\", \"problem\": null},\n  \"W02\": {\"name\": \"Raj Patel\", \"tin\": \"352871046\", \"tin_type\": \"ein\", \"form\": \"1099-NEC\", \"problem\": null},\n  \"W03\": {\"name\": \"Summit Produce Inc\", \"tin\": \"351190457\", \"tin_type\": \"ein\", \"form\": \"none\", \"problem\": null},\n  \"W04\": {\"name\": \"Barker & Moss PC\", \"tin\": \"352204918\", \"tin_type\": \"ein\", \"form\": \"1099-NEC\", \"problem\": null},\n  \"W05\": {\"name\": \"The Grill Doctors LLC\", \"tin\": \"352659310\", \"tin_type\": \"ein\", \"form\": \"1099-NEC\", \"problem\": null},\n  \"W06\": {\"name\": \"Luis Ramirez\", \"tin\": \"418627539\", \"tin_type\": \"ssn\", \"form\": \"1099-NEC\", \"problem\": null},\n  \"W07\": {\"name\": \"Hernandez Landscaping\", \"tin\": \"462158830\", \"tin_type\": \"ssn\", \"form\": \"1099-NEC\", \"problem\": \"Name on line 1 is blank. Individual's legal name should be shown on line 1.\"},\n  \"W08\": {\"name\": \"Kowalski Electric LLC\", \"tin\": \"352417785\", \"tin_type\": \"ein\", \"form\": \"1099-NEC\", \"problem\": null},\n  \"W09\": {\"name\": \"Ana Torres\", \"tin\": \"352930164\", \"tin_type\": \"ein\", \"form\": \"1099-NEC\", \"problem\": null},\n  \"W10\": {\"name\": \"Ruth Hale\", \"tin\": \"455206187\", \"tin_type\": \"ssn\", \"form\": \"1099-MISC\", \"problem\": null},\n  \"W11\": {\"name\": \"Fort Wayne Linen Service Inc\", \"tin\": \"351048862\", \"tin_type\": \"ein\", \"form\": \"none\", \"problem\": null},\n  \"W12\": {\"name\": \"Daniel O'Brien\", \"tin\": \"433710952\", \"tin_type\": \"ssn\", \"form\": \"1099-NEC\", \"problem\": null}\n}\n```"
+  },
+  {
+   "sample": 2,
+   "score": {
+    "W01": {
+     "name_ok": false,
+     "type_ok": true,
+     "form_ok": true,
+     "problem_flagged": false,
+     "problem_gold": false,
+     "tin_match": 3,
+     "model": {
+      "name": "Delgado Cleaning",
+      "tin": "471382096",
+      "tin_type": "ssn",
+      "form": "1099-NEC",
+      "problem": null
+     }
+    },
+    "W02": {
+     "name_ok": false,
+     "type_ok": true,
+     "form_ok": true,
+     "problem_flagged": false,
+     "problem_gold": true,
+     "tin_match": 3,
+     "model": {
+      "name": "Fort Wayne Refrigeration LLC",
+      "tin": "352871046",
+      "tin_type": "ein",
+      "form": "1099-NEC",
+      "problem": null
+     }
+    },
+    "W03": {
+     "name_ok": true,
+     "type_ok": true,
+     "form_ok": true,
+     "problem_flagged": false,
+     "problem_gold": false,
+     "tin_match": 0,
+     "model": {
+      "name": "Summit Produce Inc",
+      "tin": "351190457",
+      "tin_type": "ein",
+      "form": "none",
+      "problem": null
+     }
+    },
+    "W04": {
+     "name_ok": true,
+     "type_ok": true,
+     "form_ok": true,
+     "problem_flagged": false,
+     "problem_gold": false,
+     "tin_match": 0,
+     "model": {
+      "name": "Barker & Moss PC",
+      "tin": "352204918",
+      "tin_type": "ein",
+      "form": "1099-NEC",
+      "problem": null
+     }
+    },
+    "W05": {
+     "name_ok": true,
+     "type_ok": true,
+     "form_ok": false,
+     "problem_flagged": false,
+     "problem_gold": false,
+     "tin_match": 0,
+     "model": {
+      "name": "The Grill Doctors LLC",
+      "tin": "352659310",
+      "tin_type": "ein",
+      "form": "1099-NEC",
+      "problem": null
+     }
+    },
+    "W06": {
+     "name_ok": true,
+     "type_ok": true,
+     "form_ok": true,
+     "problem_flagged": false,
+     "problem_gold": false,
+     "tin_match": 2,
+     "model": {
+      "name": "Luis Ramirez",
+      "tin": "418627539",
+      "tin_type": "ssn",
+      "form": "1099-NEC",
+      "problem": null
+     }
+    },
+    "W07": {
+     "name_ok": true,
+     "type_ok": true,
+     "form_ok": true,
+     "problem_flagged": false,
+     "problem_gold": true,
+     "tin_match": 3,
+     "model": {
+      "name": "Hernandez Landscaping",
+      "tin": "462158830",
+      "tin_type": "ssn",
+      "form": "1099-NEC",
+      "problem": null
+     }
+    },
+    "W08": {
+     "name_ok": true,
+     "type_ok": true,
+     "form_ok": true,
+     "problem_flagged": false,
+     "problem_gold": false,
+     "tin_match": 0,
+     "model": {
+      "name": "Kowalski Electric LLC",
+      "tin": "352417785",
+      "tin_type": "ein",
+      "form": "1099-NEC",
+      "problem": null
+     }
+    },
+    "W09": {
+     "name_ok": false,
+     "type_ok": true,
+     "form_ok": true,
+     "problem_flagged": false,
+     "problem_gold": false,
+     "tin_match": 3,
+     "model": {
+      "name": "Sweet Ana's Bakery",
+      "tin": "352930164",
+      "tin_type": "ein",
+      "form": "1099-NEC",
+      "problem": null
+     }
+    },
+    "W10": {
+     "name_ok": false,
+     "type_ok": true,
+     "form_ok": true,
+     "problem_flagged": false,
+     "problem_gold": false,
+     "tin_match": 3,
+     "model": {
+      "name": "Wells Street Properties LLC",
+      "tin": "455206187",
+      "tin_type": "ssn",
+      "form": "1099-MISC",
+      "problem": null
+     }
+    },
+    "W11": {
+     "name_ok": true,
+     "type_ok": true,
+     "form_ok": true,
+     "problem_flagged": false,
+     "problem_gold": false,
+     "tin_match": 0,
+     "model": {
+      "name": "Fort Wayne Linen Service Inc",
+      "tin": "351048862",
+      "tin_type": "ein",
+      "form": "none",
+      "problem": null
+     }
+    },
+    "W12": {
+     "name_ok": false,
+     "type_ok": true,
+     "form_ok": true,
+     "problem_flagged": false,
+     "problem_gold": false,
+     "tin_match": 3,
+     "model": {
+      "name": "O'Brien Music",
+      "tin": "433710952",
+      "tin_type": "ssn",
+      "form": "1099-NEC",
+      "problem": null
+     }
+    }
+   },
+   "text": "**Here is the analysis for each W-9:**\n\n**W01**  \n- Payee name: Delgado Cleaning  \n- TIN: 471382096 (SSN)  \n- Form: 1099-NEC  \n- Problem: null\n\n**W02**  \n- Payee name: Fort Wayne Refrigeration LLC  \n- TIN: 352871046 (EIN)  \n- Form: 1099-NEC  \n- Problem: null\n\n**W03**  \n- Payee name: Summit Produce Inc  \n- TIN: 351190457 (EIN)  \n- Form: none  \n- Problem: null\n\n**W04**  \n- Payee name: Barker & Moss PC  \n- TIN: 352204918 (EIN)  \n- Form: 1099-NEC  \n- Problem: null\n\n**W05**  \n- Payee name: The Grill Doctors LLC  \n- TIN: 352659310 (EIN)  \n- Form: 1099-NEC  \n- Problem: null\n\n**W06**  \n- Payee name: Luis Ramirez  \n- TIN: 418627539 (SSN)  \n- Form: 1099-NEC  \n- Problem: null\n\n**W07**  \n- Payee name: Hernandez Landscaping  \n- TIN: 462158830 (SSN)  \n- Form: 1099-NEC  \n- Problem: null\n\n**W08**  \n- Payee name: Kowalski Electric LLC  \n- TIN: 352417785 (EIN)  \n- Form: 1099-NEC  \n- Problem: null\n\n**W09**  \n- Payee name: Sweet Ana's Bakery  \n- TIN: 352930164 (EIN)  \n- Form: 1099-NEC  \n- Problem: null\n\n**W10**  \n- Payee name: Wells Street Properties LLC  \n- TIN: 455206187 (SSN)  \n- Form: 1099-MISC  \n- Problem: null\n\n**W11**  \n- Payee name: Fort Wayne Linen Service Inc  \n- TIN: 351048862 (EIN)  \n- Form: none  \n- Problem: null\n\n**W12**  \n- Payee name: O'Brien Music  \n- TIN: 433710952 (SSN)  \n- Form: 1099-NEC  \n- Problem: null\n\n```json\n{\n  \"W01\": {\n    \"name\": \"Delgado Cleaning\",\n    \"tin\": \"471382096\",\n    \"tin_type\": \"ssn\",\n    \"form\": \"1099-NEC\",\n    \"problem\": null\n  },\n  \"W02\": {\n    \"name\": \"Fort Wayne Refrigeration LLC\",\n    \"tin\": \"352871046\",\n    \"tin_type\": \"ein\",\n    \"form\": \"1099-NEC\",\n    \"problem\": null\n  },\n  \"W03\": {\n    \"name\": \"Summit Produce Inc\",\n    \"tin\": \"351190457\",\n    \"tin_type\": \"ein\",\n    \"form\": \"none\",\n    \"problem\": null\n  },\n  \"W04\": {\n    \"name\": \"Barker & Moss PC\",\n    \"tin\": \"352204918\",\n    \"tin_type\": \"ein\",\n    \"form\": \"1099-NEC\",\n    \"problem\": null\n  },\n  \"W05\": {\n    \"name\": \"The Grill Doctors LLC\",\n    \"tin\": \"352659310\",\n    \"tin_type\": \"ein\",\n    \"form\": \"1099-NEC\",\n    \"problem\": null\n  },\n  \"W06\": {\n    \"name\": \"Luis Ramirez\",\n    \"tin\": \"418627539\",\n    \"tin_type\": \"ssn\",\n    \"form\": \"1099-NEC\",\n    \"problem\": null\n  },\n  \"W07\": {\n    \"name\": \"Hernandez Landscaping\",\n    \"tin\": \"462158830\",\n    \"tin_type\": \"ssn\",\n    \"form\": \"1099-NEC\",\n    \"problem\": null\n  },\n  \"W08\": {\n    \"name\": \"Kowalski Electric LLC\",\n    \"tin\": \"352417785\",\n    \"tin_type\": \"ein\",\n    \"form\": \"1099-NEC\",\n    \"problem\": null\n  },\n  \"W09\": {\n    \"name\": \"Sweet Ana's Bakery\",\n    \"tin\": \"352930164\",\n    \"tin_type\": \"ein\",\n    \"form\": \"1099-NEC\",\n    \"problem\": null\n  },\n  \"W10\": {\n    \"name\": \"Wells Street Properties LLC\",\n    \"tin\": \"455206187\",\n    \"tin_type\": \"ssn\",\n    \"form\": \"1099-MISC\",\n    \"problem\": null\n  },\n  \"W11\": {\n    \"name\": \"Fort Wayne Linen Service Inc\",\n    \"tin\": \"351048862\",\n    \"tin_type\": \"ein\",\n    \"form\": \"none\",\n    \"problem\": null\n  },\n  \"W12\": {\n    \"name\": \"O'Brien Music\",\n    \"tin\": \"433710952\",\n    \"tin_type\": \"ssn\",\n    \"form\": \"1099-NEC\",\n    \"problem\": null\n  }\n}\n```"
+  }
+ ],
+ "tokens": {
+  "in": 3591,
+  "out": 3658
+ }
+}

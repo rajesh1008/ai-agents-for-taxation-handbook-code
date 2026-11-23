@@ -1,0 +1,86 @@
+{
+  "segment": "qualified_dividends",
+  "input": {
+    "case_id": "AG-037",
+    "tax_year": 2025,
+    "filing_status": "head_of_household",
+    "primary_age": 31,
+    "spouse_age": null,
+    "primary_blind": false,
+    "spouse_blind": false,
+    "w2s": [
+      {
+        "employer": "Circle City Software",
+        "wages": "81336.4",
+        "federal_withholding": "8133.60"
+      }
+    ],
+    "interest": [
+      {
+        "payer": "Keystone Savings",
+        "interest": "1930.47"
+      }
+    ],
+    "dividends": [
+      {
+        "payer": "Meridian Index Fund",
+        "ordinary_dividends": "7533",
+        "qualified_dividends": "5348.43"
+      }
+    ],
+    "dependents": [
+      {
+        "first_name": "Aria",
+        "age_at_year_end": 5,
+        "has_valid_ssn": true,
+        "months_lived_with_taxpayer": 12
+      }
+    ]
+  },
+  "gold": {
+    "wages": 81336,
+    "taxable_interest": 1930,
+    "ordinary_dividends": 7533,
+    "qualified_dividends": 5348,
+    "total_income": 90799,
+    "agi": 90799,
+    "standard_deduction": 23625,
+    "taxable_income": 67174,
+    "tax": 7443,
+    "ctc_odc_nonrefundable": 2200,
+    "total_tax": 5243,
+    "withholding": 8134,
+    "actc_refundable": 0,
+    "total_payments": 8134,
+    "refund": 2891,
+    "amount_owed": 0
+  },
+  "trace": [
+    {
+      "step": "income",
+      "wages": "81336",
+      "interest": "1930",
+      "ordinary_dividends": "7533",
+      "agi": "90799",
+      "standard_deduction": "23625",
+      "taxable_income": "67174"
+    },
+    {
+      "step": "QDCG worksheet",
+      "taxed_at_0": "2924",
+      "taxed_at_15": "2424",
+      "taxed_at_20": "0",
+      "tax_on_ordinary": "7079",
+      "result": "7443"
+    },
+    {
+      "step": "credits",
+      "qualifying_children": 1,
+      "other_dependents": 0,
+      "gross_credit": "2200",
+      "phaseout_reduction": "0",
+      "nonrefundable": "2200",
+      "actc": "0"
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+{"text": "{\"verdict\": \"supported\", \"quote\": \"The authors recommend that the Form 2553 be filed by the earlier of 75 days or two months and 15 days after the date the S election is to become effective.\"}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 397, "output_tokens": 48, "latency_s": 0.93, "cached": false}

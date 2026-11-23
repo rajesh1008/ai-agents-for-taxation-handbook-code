@@ -1,0 +1,1654 @@
+{
+ "model": "grok-4.20-0309-non-reasoning",
+ "summary": {
+  "clean": {
+   "returns": 51,
+   "facts_exact": 51,
+   "strict_returns": 51,
+   "flagged": 0,
+   "wrong_caught": 0,
+   "wrong_missed": 0,
+   "false_alarms": 0,
+   "unflagged_and_right": 51
+  },
+  "scan": {
+   "returns": 51,
+   "facts_exact": 38,
+   "strict_returns": 38,
+   "flagged": 13,
+   "wrong_caught": 13,
+   "wrong_missed": 0,
+   "false_alarms": 0,
+   "unflagged_and_right": 38
+  },
+  "hard": {
+   "returns": 51,
+   "facts_exact": 26,
+   "strict_returns": 27,
+   "flagged": 35,
+   "wrong_caught": 25,
+   "wrong_missed": 0,
+   "false_alarms": 10,
+   "unflagged_and_right": 16
+  }
+ },
+ "rows": [
+  {
+   "case_id": "AG-001",
+   "level": "clean",
+   "facts_ok": true,
+   "fact_diffs": [],
+   "strict": true,
+   "flags": [],
+   "flagged": false
+  },
+  {
+   "case_id": "AG-002",
+   "level": "clean",
+   "facts_ok": true,
+   "fact_diffs": [],
+   "strict": true,
+   "flags": [],
+   "flagged": false
+  },
+  {
+   "case_id": "AG-003",
+   "level": "clean",
+   "facts_ok": true,
+   "fact_diffs": [],
+   "strict": true,
+   "flags": [],
+   "flagged": false
+  },
+  {
+   "case_id": "AG-004",
+   "level": "clean",
+   "facts_ok": true,
+   "fact_diffs": [],
+   "strict": true,
+   "flags": [],
+   "flagged": false
+  },
+  {
+   "case_id": "AG-005",
+   "level": "clean",
+   "facts_ok": true,
+   "fact_diffs": [],
+   "strict": true,
+   "flags": [],
+   "flagged": false
+  },
+  {
+   "case_id": "AG-006",
+   "level": "clean",
+   "facts_ok": true,
+   "fact_diffs": [],
+   "strict": true,
+   "flags": [],
+   "flagged": false
+  },
+  {
+   "case_id": "AG-007",
+   "level": "clean",
+   "facts_ok": true,
+   "fact_diffs": [],
+   "strict": true,
+   "flags": [],
+   "flagged": false
+  },
+  {
+   "case_id": "AG-008",
+   "level": "clean",
+   "facts_ok": true,
+   "fact_diffs": [],
+   "strict": true,
+   "flags": [],
+   "flagged": false
+  },
+  {
+   "case_id": "AG-009",
+   "level": "clean",
+   "facts_ok": true,
+   "fact_diffs": [],
+   "strict": true,
+   "flags": [],
+   "flagged": false
+  },
+  {
+   "case_id": "AG-010",
+   "level": "clean",
+   "facts_ok": true,
+   "fact_diffs": [],
+   "strict": true,
+   "flags": [],
+   "flagged": false
+  },
+  {
+   "case_id": "AG-011",
+   "level": "clean",
+   "facts_ok": true,
+   "fact_diffs": [],
+   "strict": true,
+   "flags": [],
+   "flagged": false
+  },
+  {
+   "case_id": "AG-012",
+   "level": "clean",
+   "facts_ok": true,
+   "fact_diffs": [],
+   "strict": true,
+   "flags": [],
+   "flagged": false
+  },
+  {
+   "case_id": "AG-013",
+   "level": "clean",
+   "facts_ok": true,
+   "fact_diffs": [],
+   "strict": true,
+   "flags": [],
+   "flagged": false
+  },
+  {
+   "case_id": "AG-014",
+   "level": "clean",
+   "facts_ok": true,
+   "fact_diffs": [],
+   "strict": true,
+   "flags": [],
+   "flagged": false
+  },
+  {
+   "case_id": "AG-015",
+   "level": "clean",
+   "facts_ok": true,
+   "fact_diffs": [],
+   "strict": true,
+   "flags": [],
+   "flagged": false
+  },
+  {
+   "case_id": "AG-016",
+   "level": "clean",
+   "facts_ok": true,
+   "fact_diffs": [],
+   "strict": true,
+   "flags": [],
+   "flagged": false
+  },
+  {
+   "case_id": "AG-017",
+   "level": "clean",
+   "facts_ok": true,
+   "fact_diffs": [],
+   "strict": true,
+   "flags": [],
+   "flagged": false
+  },
+  {
+   "case_id": "AG-018",
+   "level": "clean",
+   "facts_ok": true,
+   "fact_diffs": [],
+   "strict": true,
+   "flags": [],
+   "flagged": false
+  },
+  {
+   "case_id": "AG-019",
+   "level": "clean",
+   "facts_ok": true,
+   "fact_diffs": [],
+   "strict": true,
+   "flags": [],
+   "flagged": false
+  },
+  {
+   "case_id": "AG-020",
+   "level": "clean",
+   "facts_ok": true,
+   "fact_diffs": [],
+   "strict": true,
+   "flags": [],
+   "flagged": false
+  },
+  {
+   "case_id": "AG-021",
+   "level": "clean",
+   "facts_ok": true,
+   "fact_diffs": [],
+   "strict": true,
+   "flags": [],
+   "flagged": false
+  },
+  {
+   "case_id": "AG-022",
+   "level": "clean",
+   "facts_ok": true,
+   "fact_diffs": [],
+   "strict": true,
+   "flags": [],
+   "flagged": false
+  },
+  {
+   "case_id": "AG-023",
+   "level": "clean",
+   "facts_ok": true,
+   "fact_diffs": [],
+   "strict": true,
+   "flags": [],
+   "flagged": false
+  },
+  {
+   "case_id": "AG-024",
+   "level": "clean",
+   "facts_ok": true,
+   "fact_diffs": [],
+   "strict": true,
+   "flags": [],
+   "flagged": false
+  },
+  {
+   "case_id": "AG-025",
+   "level": "clean",
+   "facts_ok": true,
+   "fact_diffs": [],
+   "strict": true,
+   "flags": [],
+   "flagged": false
+  },
+  {
+   "case_id": "AG-026",
+   "level": "clean",
+   "facts_ok": true,
+   "fact_diffs": [],
+   "strict": true,
+   "flags": [],
+   "flagged": false
+  },
+  {
+   "case_id": "AG-027",
+   "level": "clean",
+   "facts_ok": true,
+   "fact_diffs": [],
+   "strict": true,
+   "flags": [],
+   "flagged": false
+  },
+  {
+   "case_id": "AG-028",
+   "level": "clean",
+   "facts_ok": true,
+   "fact_diffs": [],
+   "strict": true,
+   "flags": [],
+   "flagged": false
+  },
+  {
+   "case_id": "AG-029",
+   "level": "clean",
+   "facts_ok": true,
+   "fact_diffs": [],
+   "strict": true,
+   "flags": [],
+   "flagged": false
+  },
+  {
+   "case_id": "AG-030",
+   "level": "clean",
+   "facts_ok": true,
+   "fact_diffs": [],
+   "strict": true,
+   "flags": [],
+   "flagged": false
+  },
+  {
+   "case_id": "AG-031",
+   "level": "clean",
+   "facts_ok": true,
+   "fact_diffs": [],
+   "strict": true,
+   "flags": [],
+   "flagged": false
+  },
+  {
+   "case_id": "AG-032",
+   "level": "clean",
+   "facts_ok": true,
+   "fact_diffs": [],
+   "strict": true,
+   "flags": [],
+   "flagged": false
+  },
+  {
+   "case_id": "AG-033",
+   "level": "clean",
+   "facts_ok": true,
+   "fact_diffs": [],
+   "strict": true,
+   "flags": [],
+   "flagged": false
+  },
+  {
+   "case_id": "AG-034",
+   "level": "clean",
+   "facts_ok": true,
+   "fact_diffs": [],
+   "strict": true,
+   "flags": [],
+   "flagged": false
+  },
+  {
+   "case_id": "AG-035",
+   "level": "clean",
+   "facts_ok": true,
+   "fact_diffs": [],
+   "strict": true,
+   "flags": [],
+   "flagged": false
+  },
+  {
+   "case_id": "AG-036",
+   "level": "clean",
+   "facts_ok": true,
+   "fact_diffs": [],
+   "strict": true,
+   "flags": [],
+   "flagged": false
+  },
+  {
+   "case_id": "AG-037",
+   "level": "clean",
+   "facts_ok": true,
+   "fact_diffs": [],
+   "strict": true,
+   "flags": [],
+   "flagged": false
+  },
+  {
+   "case_id": "AG-038",
+   "level": "clean",
+   "facts_ok": true,
+   "fact_diffs": [],
+   "strict": true,
+   "flags": [],
+   "flagged": false
+  },
+  {
+   "case_id": "AG-039",
+   "level": "clean",
+   "facts_ok": true,
+   "fact_diffs": [],
+   "strict": true,
+   "flags": [],
+   "flagged": false
+  },
+  {
+   "case_id": "AG-040",
+   "level": "clean",
+   "facts_ok": true,
+   "fact_diffs": [],
+   "strict": true,
+   "flags": [],
+   "flagged": false
+  },
+  {
+   "case_id": "AG-041",
+   "level": "clean",
+   "facts_ok": true,
+   "fact_diffs": [],
+   "strict": true,
+   "flags": [],
+   "flagged": false
+  },
+  {
+   "case_id": "AG-042",
+   "level": "clean",
+   "facts_ok": true,
+   "fact_diffs": [],
+   "strict": true,
+   "flags": [],
+   "flagged": false
+  },
+  {
+   "case_id": "AG-043",
+   "level": "clean",
+   "facts_ok": true,
+   "fact_diffs": [],
+   "strict": true,
+   "flags": [],
+   "flagged": false
+  },
+  {
+   "case_id": "AG-044",
+   "level": "clean",
+   "facts_ok": true,
+   "fact_diffs": [],
+   "strict": true,
+   "flags": [],
+   "flagged": false
+  },
+  {
+   "case_id": "AG-045",
+   "level": "clean",
+   "facts_ok": true,
+   "fact_diffs": [],
+   "strict": true,
+   "flags": [],
+   "flagged": false
+  },
+  {
+   "case_id": "AG-046",
+   "level": "clean",
+   "facts_ok": true,
+   "fact_diffs": [],
+   "strict": true,
+   "flags": [],
+   "flagged": false
+  },
+  {
+   "case_id": "AG-047",
+   "level": "clean",
+   "facts_ok": true,
+   "fact_diffs": [],
+   "strict": true,
+   "flags": [],
+   "flagged": false
+  },
+  {
+   "case_id": "AG-048",
+   "level": "clean",
+   "facts_ok": true,
+   "fact_diffs": [],
+   "strict": true,
+   "flags": [],
+   "flagged": false
+  },
+  {
+   "case_id": "AG-049",
+   "level": "clean",
+   "facts_ok": true,
+   "fact_diffs": [],
+   "strict": true,
+   "flags": [],
+   "flagged": false
+  },
+  {
+   "case_id": "AG-050",
+   "level": "clean",
+   "facts_ok": true,
+   "fact_diffs": [],
+   "strict": true,
+   "flags": [],
+   "flagged": false
+  },
+  {
+   "case_id": "AG-051",
+   "level": "clean",
+   "facts_ok": true,
+   "fact_diffs": [],
+   "strict": true,
+   "flags": [],
+   "flagged": false
+  },
+  {
+   "case_id": "AG-001",
+   "level": "scan",
+   "facts_ok": false,
+   "strict": false,
+   "flags": [
+    "extraction failed: InvalidOperation"
+   ],
+   "flagged": true
+  },
+  {
+   "case_id": "AG-002",
+   "level": "scan",
+   "facts_ok": true,
+   "fact_diffs": [],
+   "strict": true,
+   "flags": [],
+   "flagged": false
+  },
+  {
+   "case_id": "AG-003",
+   "level": "scan",
+   "facts_ok": false,
+   "fact_diffs": [
+    [
+     ".w2s[0].federal_withholding",
+     "3388.63",
+     "338.63"
+    ]
+   ],
+   "strict": false,
+   "flags": [
+    "338.63 not found in document"
+   ],
+   "flagged": true
+  },
+  {
+   "case_id": "AG-004",
+   "level": "scan",
+   "facts_ok": false,
+   "strict": false,
+   "flags": [
+    "extraction failed: InvalidOperation"
+   ],
+   "flagged": true
+  },
+  {
+   "case_id": "AG-005",
+   "level": "scan",
+   "facts_ok": true,
+   "fact_diffs": [],
+   "strict": true,
+   "flags": [],
+   "flagged": false
+  },
+  {
+   "case_id": "AG-006",
+   "level": "scan",
+   "facts_ok": false,
+   "fact_diffs": [
+    [
+     ".w2s[0].wages",
+     "84875.99",
+     "4875.99"
+    ]
+   ],
+   "strict": false,
+   "flags": [
+    "4875.99 not found in document",
+    "withholding exceeds wages"
+   ],
+   "flagged": true
+  },
+  {
+   "case_id": "AG-007",
+   "level": "scan",
+   "facts_ok": false,
+   "fact_diffs": [
+    [
+     ".w2s[0].wages",
+     "21489.29",
+     "21449.29"
+    ]
+   ],
+   "strict": false,
+   "flags": [
+    "21449.29 not found in document"
+   ],
+   "flagged": true
+  },
+  {
+   "case_id": "AG-008",
+   "level": "scan",
+   "facts_ok": true,
+   "fact_diffs": [],
+   "strict": true,
+   "flags": [],
+   "flagged": false
+  },
+  {
+   "case_id": "AG-009",
+   "level": "scan",
+   "facts_ok": true,
+   "fact_diffs": [],
+   "strict": true,
+   "flags": [],
+   "flagged": false
+  },
+  {
+   "case_id": "AG-010",
+   "level": "scan",
+   "facts_ok": true,
+   "fact_diffs": [],
+   "strict": true,
+   "flags": [],
+   "flagged": false
+  },
+  {
+   "case_id": "AG-011",
+   "level": "scan",
+   "facts_ok": true,
+   "fact_diffs": [],
+   "strict": true,
+   "flags": [],
+   "flagged": false
+  },
+  {
+   "case_id": "AG-012",
+   "level": "scan",
+   "facts_ok": true,
+   "fact_diffs": [],
+   "strict": true,
+   "flags": [],
+   "flagged": false
+  },
+  {
+   "case_id": "AG-013",
+   "level": "scan",
+   "facts_ok": true,
+   "fact_diffs": [],
+   "strict": true,
+   "flags": [],
+   "flagged": false
+  },
+  {
+   "case_id": "AG-014",
+   "level": "scan",
+   "facts_ok": true,
+   "fact_diffs": [],
+   "strict": true,
+   "flags": [],
+   "flagged": false
+  },
+  {
+   "case_id": "AG-015",
+   "level": "scan",
+   "facts_ok": false,
+   "strict": false,
+   "flags": [
+    "extraction failed: InvalidOperation"
+   ],
+   "flagged": true
+  },
+  {
+   "case_id": "AG-016",
+   "level": "scan",
+   "facts_ok": true,
+   "fact_diffs": [],
+   "strict": true,
+   "flags": [],
+   "flagged": false
+  },
+  {
+   "case_id": "AG-017",
+   "level": "scan",
+   "facts_ok": true,
+   "fact_diffs": [],
+   "strict": true,
+   "flags": [],
+   "flagged": false
+  },
+  {
+   "case_id": "AG-018",
+   "level": "scan",
+   "facts_ok": false,
+   "strict": false,
+   "flags": [
+    "extraction failed: InvalidOperation"
+   ],
+   "flagged": true
+  },
+  {
+   "case_id": "AG-019",
+   "level": "scan",
+   "facts_ok": true,
+   "fact_diffs": [],
+   "strict": true,
+   "flags": [],
+   "flagged": false
+  },
+  {
+   "case_id": "AG-020",
+   "level": "scan",
+   "facts_ok": true,
+   "fact_diffs": [],
+   "strict": true,
+   "flags": [],
+   "flagged": false
+  },
+  {
+   "case_id": "AG-021",
+   "level": "scan",
+   "facts_ok": true,
+   "fact_diffs": [],
+   "strict": true,
+   "flags": [],
+   "flagged": false
+  },
+  {
+   "case_id": "AG-022",
+   "level": "scan",
+   "facts_ok": true,
+   "fact_diffs": [],
+   "strict": true,
+   "flags": [],
+   "flagged": false
+  },
+  {
+   "case_id": "AG-023",
+   "level": "scan",
+   "facts_ok": true,
+   "fact_diffs": [],
+   "strict": true,
+   "flags": [],
+   "flagged": false
+  },
+  {
+   "case_id": "AG-024",
+   "level": "scan",
+   "facts_ok": true,
+   "fact_diffs": [],
+   "strict": true,
+   "flags": [],
+   "flagged": false
+  },
+  {
+   "case_id": "AG-025",
+   "level": "scan",
+   "facts_ok": false,
+   "strict": false,
+   "flags": [
+    "extraction failed: InvalidOperation"
+   ],
+   "flagged": true
+  },
+  {
+   "case_id": "AG-026",
+   "level": "scan",
+   "facts_ok": false,
+   "fact_diffs": [
+    [
+     ".w2s[0].federal_withholding",
+     "14850.64",
+     "1450.64"
+    ]
+   ],
+   "strict": false,
+   "flags": [
+    "1450.64 not found in document"
+   ],
+   "flagged": true
+  },
+  {
+   "case_id": "AG-027",
+   "level": "scan",
+   "facts_ok": true,
+   "fact_diffs": [],
+   "strict": true,
+   "flags": [],
+   "flagged": false
+  },
+  {
+   "case_id": "AG-028",
+   "level": "scan",
+   "facts_ok": true,
+   "fact_diffs": [],
+   "strict": true,
+   "flags": [],
+   "flagged": false
+  },
+  {
+   "case_id": "AG-029",
+   "level": "scan",
+   "facts_ok": true,
+   "fact_diffs": [],
+   "strict": true,
+   "flags": [],
+   "flagged": false
+  },
+  {
+   "case_id": "AG-030",
+   "level": "scan",
+   "facts_ok": true,
+   "fact_diffs": [],
+   "strict": true,
+   "flags": [],
+   "flagged": false
+  },
+  {
+   "case_id": "AG-031",
+   "level": "scan",
+   "facts_ok": false,
+   "fact_diffs": [
+    [
+     ".w2s[0].federal_withholding",
+     "5601.97",
+     "601.97"
+    ]
+   ],
+   "strict": false,
+   "flags": [
+    "601.97 not found in document"
+   ],
+   "flagged": true
+  },
+  {
+   "case_id": "AG-032",
+   "level": "scan",
+   "facts_ok": false,
+   "fact_diffs": [
+    [
+     ".w2s[0].wages",
+     "131572.30",
+     "31572.30"
+    ]
+   ],
+   "strict": false,
+   "flags": [
+    "31572.30 not found in document"
+   ],
+   "flagged": true
+  },
+  {
+   "case_id": "AG-033",
+   "level": "scan",
+   "facts_ok": false,
+   "strict": false,
+   "flags": [
+    "extraction failed: InvalidOperation"
+   ],
+   "flagged": true
+  },
+  {
+   "case_id": "AG-034",
+   "level": "scan",
+   "facts_ok": true,
+   "fact_diffs": [],
+   "strict": true,
+   "flags": [],
+   "flagged": false
+  },
+  {
+   "case_id": "AG-035",
+   "level": "scan",
+   "facts_ok": true,
+   "fact_diffs": [],
+   "strict": true,
+   "flags": [],
+   "flagged": false
+  },
+  {
+   "case_id": "AG-036",
+   "level": "scan",
+   "facts_ok": true,
+   "fact_diffs": [],
+   "strict": true,
+   "flags": [],
+   "flagged": false
+  },
+  {
+   "case_id": "AG-037",
+   "level": "scan",
+   "facts_ok": true,
+   "fact_diffs": [],
+   "strict": true,
+   "flags": [],
+   "flagged": false
+  },
+  {
+   "case_id": "AG-038",
+   "level": "scan",
+   "facts_ok": true,
+   "fact_diffs": [],
+   "strict": true,
+   "flags": [],
+   "flagged": false
+  },
+  {
+   "case_id": "AG-039",
+   "level": "scan",
+   "facts_ok": true,
+   "fact_diffs": [],
+   "strict": true,
+   "flags": [],
+   "flagged": false
+  },
+  {
+   "case_id": "AG-040",
+   "level": "scan",
+   "facts_ok": true,
+   "fact_diffs": [],
+   "strict": true,
+   "flags": [],
+   "flagged": false
+  },
+  {
+   "case_id": "AG-041",
+   "level": "scan",
+   "facts_ok": true,
+   "fact_diffs": [],
+   "strict": true,
+   "flags": [],
+   "flagged": false
+  },
+  {
+   "case_id": "AG-042",
+   "level": "scan",
+   "facts_ok": true,
+   "fact_diffs": [],
+   "strict": true,
+   "flags": [],
+   "flagged": false
+  },
+  {
+   "case_id": "AG-043",
+   "level": "scan",
+   "facts_ok": false,
+   "strict": false,
+   "flags": [
+    "extraction failed: InvalidOperation"
+   ],
+   "flagged": true
+  },
+  {
+   "case_id": "AG-044",
+   "level": "scan",
+   "facts_ok": true,
+   "fact_diffs": [],
+   "strict": true,
+   "flags": [],
+   "flagged": false
+  },
+  {
+   "case_id": "AG-045",
+   "level": "scan",
+   "facts_ok": true,
+   "fact_diffs": [],
+   "strict": true,
+   "flags": [],
+   "flagged": false
+  },
+  {
+   "case_id": "AG-046",
+   "level": "scan",
+   "facts_ok": true,
+   "fact_diffs": [],
+   "strict": true,
+   "flags": [],
+   "flagged": false
+  },
+  {
+   "case_id": "AG-047",
+   "level": "scan",
+   "facts_ok": true,
+   "fact_diffs": [],
+   "strict": true,
+   "flags": [],
+   "flagged": false
+  },
+  {
+   "case_id": "AG-048",
+   "level": "scan",
+   "facts_ok": true,
+   "fact_diffs": [],
+   "strict": true,
+   "flags": [],
+   "flagged": false
+  },
+  {
+   "case_id": "AG-049",
+   "level": "scan",
+   "facts_ok": true,
+   "fact_diffs": [],
+   "strict": true,
+   "flags": [],
+   "flagged": false
+  },
+  {
+   "case_id": "AG-050",
+   "level": "scan",
+   "facts_ok": true,
+   "fact_diffs": [],
+   "strict": true,
+   "flags": [],
+   "flagged": false
+  },
+  {
+   "case_id": "AG-051",
+   "level": "scan",
+   "facts_ok": true,
+   "fact_diffs": [],
+   "strict": true,
+   "flags": [],
+   "flagged": false
+  },
+  {
+   "case_id": "AG-001",
+   "level": "hard",
+   "facts_ok": true,
+   "fact_diffs": [],
+   "strict": true,
+   "flags": [],
+   "flagged": false
+  },
+  {
+   "case_id": "AG-002",
+   "level": "hard",
+   "facts_ok": true,
+   "fact_diffs": [],
+   "strict": true,
+   "flags": [],
+   "flagged": false
+  },
+  {
+   "case_id": "AG-003",
+   "level": "hard",
+   "facts_ok": false,
+   "fact_diffs": [
+    [
+     ".w2s[0].federal_withholding",
+     "3388.63",
+     "409.48"
+    ],
+    [
+     ".w2s[0].wages",
+     "48409.48",
+     "3388.63"
+    ]
+   ],
+   "strict": false,
+   "flags": [
+    "409.48 not found in document"
+   ],
+   "flagged": true
+  },
+  {
+   "case_id": "AG-004",
+   "level": "hard",
+   "facts_ok": true,
+   "fact_diffs": [],
+   "strict": true,
+   "flags": [
+    "0.00 not found in document"
+   ],
+   "flagged": true
+  },
+  {
+   "case_id": "AG-005",
+   "level": "hard",
+   "facts_ok": true,
+   "fact_diffs": [],
+   "strict": true,
+   "flags": [],
+   "flagged": false
+  },
+  {
+   "case_id": "AG-006",
+   "level": "hard",
+   "facts_ok": false,
+   "fact_diffs": [
+    [
+     ".w2s[0].wages",
+     "84875.99",
+     "8487.99"
+    ]
+   ],
+   "strict": false,
+   "flags": [
+    "8487.99 not found in document"
+   ],
+   "flagged": true
+  },
+  {
+   "case_id": "AG-007",
+   "level": "hard",
+   "facts_ok": false,
+   "strict": false,
+   "flags": [
+    "extraction failed: InvalidOperation"
+   ],
+   "flagged": true
+  },
+  {
+   "case_id": "AG-008",
+   "level": "hard",
+   "facts_ok": true,
+   "fact_diffs": [],
+   "strict": true,
+   "flags": [],
+   "flagged": false
+  },
+  {
+   "case_id": "AG-009",
+   "level": "hard",
+   "facts_ok": false,
+   "strict": false,
+   "flags": [
+    "extraction failed: InvalidOperation"
+   ],
+   "flagged": true
+  },
+  {
+   "case_id": "AG-010",
+   "level": "hard",
+   "facts_ok": false,
+   "strict": false,
+   "flags": [
+    "extraction failed: InvalidOperation"
+   ],
+   "flagged": true
+  },
+  {
+   "case_id": "AG-011",
+   "level": "hard",
+   "facts_ok": true,
+   "fact_diffs": [],
+   "strict": true,
+   "flags": [],
+   "flagged": false
+  },
+  {
+   "case_id": "AG-012",
+   "level": "hard",
+   "facts_ok": false,
+   "strict": false,
+   "flags": [
+    "extraction failed: InvalidOperation"
+   ],
+   "flagged": true
+  },
+  {
+   "case_id": "AG-013",
+   "level": "hard",
+   "facts_ok": true,
+   "fact_diffs": [],
+   "strict": true,
+   "flags": [
+    "109402.35 not found in document"
+   ],
+   "flagged": true
+  },
+  {
+   "case_id": "AG-014",
+   "level": "hard",
+   "facts_ok": false,
+   "strict": false,
+   "flags": [
+    "extraction failed: InvalidOperation"
+   ],
+   "flagged": true
+  },
+  {
+   "case_id": "AG-015",
+   "level": "hard",
+   "facts_ok": false,
+   "strict": false,
+   "flags": [
+    "extraction failed: InvalidOperation"
+   ],
+   "flagged": true
+  },
+  {
+   "case_id": "AG-016",
+   "level": "hard",
+   "facts_ok": false,
+   "fact_diffs": [
+    [
+     ".w2s[1].federal_withholding",
+     "5314.48",
+     "314.48"
+    ]
+   ],
+   "strict": false,
+   "flags": [
+    "61321.55 not found in document",
+    "314.48 not found in document"
+   ],
+   "flagged": true
+  },
+  {
+   "case_id": "AG-017",
+   "level": "hard",
+   "facts_ok": false,
+   "fact_diffs": [
+    [
+     ".w2s[0].wages",
+     "113335.77",
+     "13335.77"
+    ]
+   ],
+   "strict": false,
+   "flags": [
+    "13335.77 not found in document"
+   ],
+   "flagged": true
+  },
+  {
+   "case_id": "AG-018",
+   "level": "hard",
+   "facts_ok": true,
+   "fact_diffs": [],
+   "strict": true,
+   "flags": [],
+   "flagged": false
+  },
+  {
+   "case_id": "AG-019",
+   "level": "hard",
+   "facts_ok": false,
+   "strict": false,
+   "flags": [
+    "extraction failed: InvalidOperation"
+   ],
+   "flagged": true
+  },
+  {
+   "case_id": "AG-020",
+   "level": "hard",
+   "facts_ok": false,
+   "fact_diffs": [
+    [
+     ".w2s[0].wages",
+     "12721.29",
+     "1272129.00"
+    ]
+   ],
+   "strict": false,
+   "flags": [
+    "1272129.00 not found in document",
+    "254.42 not found in document"
+   ],
+   "flagged": true
+  },
+  {
+   "case_id": "AG-021",
+   "level": "hard",
+   "facts_ok": true,
+   "fact_diffs": [],
+   "strict": true,
+   "flags": [],
+   "flagged": false
+  },
+  {
+   "case_id": "AG-022",
+   "level": "hard",
+   "facts_ok": true,
+   "fact_diffs": [],
+   "strict": true,
+   "flags": [
+    "369.44 not found in document"
+   ],
+   "flagged": true
+  },
+  {
+   "case_id": "AG-023",
+   "level": "hard",
+   "facts_ok": true,
+   "fact_diffs": [],
+   "strict": true,
+   "flags": [
+    "3122.90 not found in document"
+   ],
+   "flagged": true
+  },
+  {
+   "case_id": "AG-024",
+   "level": "hard",
+   "facts_ok": true,
+   "fact_diffs": [],
+   "strict": true,
+   "flags": [],
+   "flagged": false
+  },
+  {
+   "case_id": "AG-025",
+   "level": "hard",
+   "facts_ok": true,
+   "fact_diffs": [],
+   "strict": true,
+   "flags": [
+    "309.88 not found in document"
+   ],
+   "flagged": true
+  },
+  {
+   "case_id": "AG-026",
+   "level": "hard",
+   "facts_ok": true,
+   "fact_diffs": [],
+   "strict": true,
+   "flags": [
+    "106076.19 not found in document"
+   ],
+   "flagged": true
+  },
+  {
+   "case_id": "AG-027",
+   "level": "hard",
+   "facts_ok": true,
+   "fact_diffs": [],
+   "strict": true,
+   "flags": [
+    "3599.19 not found in document"
+   ],
+   "flagged": true
+  },
+  {
+   "case_id": "AG-028",
+   "level": "hard",
+   "facts_ok": true,
+   "fact_diffs": [],
+   "strict": true,
+   "flags": [
+    "116255.11 not found in document"
+   ],
+   "flagged": true
+  },
+  {
+   "case_id": "AG-029",
+   "level": "hard",
+   "facts_ok": true,
+   "fact_diffs": [],
+   "strict": true,
+   "flags": [],
+   "flagged": false
+  },
+  {
+   "case_id": "AG-030",
+   "level": "hard",
+   "facts_ok": true,
+   "fact_diffs": [],
+   "strict": true,
+   "flags": [],
+   "flagged": false
+  },
+  {
+   "case_id": "AG-031",
+   "level": "hard",
+   "facts_ok": false,
+   "fact_diffs": [
+    [
+     ".w2s[1].wages",
+     "23966.45",
+     "2396645.00"
+    ]
+   ],
+   "strict": false,
+   "flags": [
+    "2396645.00 not found in document",
+    "958.64 not found in document"
+   ],
+   "flagged": true
+  },
+  {
+   "case_id": "AG-032",
+   "level": "hard",
+   "facts_ok": false,
+   "fact_diffs": [
+    [
+     ".interest[0].interest",
+     "1163.18",
+     "116318.00"
+    ],
+    [
+     ".w2s[0].federal_withholding",
+     "11841.48",
+     "1841.48"
+    ]
+   ],
+   "strict": false,
+   "flags": [
+    "131572.30 not found in document",
+    "1841.48 not found in document",
+    "116318.00 not found in document"
+   ],
+   "flagged": true
+  },
+  {
+   "case_id": "AG-033",
+   "level": "hard",
+   "facts_ok": true,
+   "fact_diffs": [],
+   "strict": true,
+   "flags": [
+    "124905.17 not found in document"
+   ],
+   "flagged": true
+  },
+  {
+   "case_id": "AG-034",
+   "level": "hard",
+   "facts_ok": true,
+   "fact_diffs": [],
+   "strict": true,
+   "flags": [
+    "3582.26 not found in document"
+   ],
+   "flagged": true
+  },
+  {
+   "case_id": "AG-035",
+   "level": "hard",
+   "facts_ok": false,
+   "fact_diffs": [
+    [
+     ".w2s[0].federal_withholding",
+     "22816.35",
+     "109.74"
+    ],
+    [
+     ".w2s[0].wages",
+     "152109.74",
+     "816.35"
+    ]
+   ],
+   "strict": false,
+   "flags": [
+    "816.35 not found in document",
+    "109.74 not found in document"
+   ],
+   "flagged": true
+  },
+  {
+   "case_id": "AG-036",
+   "level": "hard",
+   "facts_ok": true,
+   "fact_diffs": [],
+   "strict": true,
+   "flags": [],
+   "flagged": false
+  },
+  {
+   "case_id": "AG-037",
+   "level": "hard",
+   "facts_ok": false,
+   "fact_diffs": [
+    [
+     ".w2s[0].federal_withholding",
+     "8133.60",
+     "133.60"
+    ]
+   ],
+   "strict": false,
+   "flags": [
+    "133.60 not found in document"
+   ],
+   "flagged": true
+  },
+  {
+   "case_id": "AG-038",
+   "level": "hard",
+   "facts_ok": false,
+   "fact_diffs": [
+    [
+     ".interest[0].interest",
+     "577.72",
+     "57772.00"
+    ]
+   ],
+   "strict": false,
+   "flags": [
+    "57772.00 not found in document"
+   ],
+   "flagged": true
+  },
+  {
+   "case_id": "AG-039",
+   "level": "hard",
+   "facts_ok": false,
+   "strict": false,
+   "flags": [
+    "extraction failed: InvalidOperation"
+   ],
+   "flagged": true
+  },
+  {
+   "case_id": "AG-040",
+   "level": "hard",
+   "facts_ok": false,
+   "strict": false,
+   "flags": [
+    "extraction failed: InvalidOperation"
+   ],
+   "flagged": true
+  },
+  {
+   "case_id": "AG-041",
+   "level": "hard",
+   "facts_ok": false,
+   "fact_diffs": [
+    [
+     ".w2s[0].federal_withholding",
+     "49847.93",
+     "16370.00"
+    ],
+    [
+     ".w2s[0].wages",
+     "453163.70",
+     "49847.93"
+    ]
+   ],
+   "strict": false,
+   "flags": [
+    "16370.00 not found in document"
+   ],
+   "flagged": true
+  },
+  {
+   "case_id": "AG-042",
+   "level": "hard",
+   "facts_ok": false,
+   "fact_diffs": [
+    [
+     ".w2s[0].federal_withholding",
+     "14009.28",
+     "14009.20"
+    ]
+   ],
+   "strict": true,
+   "flags": [
+    "233488.94 not found in document",
+    "14009.20 not found in document"
+   ],
+   "flagged": true
+  },
+  {
+   "case_id": "AG-043",
+   "level": "hard",
+   "facts_ok": false,
+   "strict": false,
+   "flags": [
+    "extraction failed: InvalidOperation"
+   ],
+   "flagged": true
+  },
+  {
+   "case_id": "AG-044",
+   "level": "hard",
+   "facts_ok": false,
+   "fact_diffs": [
+    [
+     ".w2s[0].federal_withholding",
+     "13417.20",
+     "22362091.00"
+    ],
+    [
+     ".w2s[0].wages",
+     "223620.91",
+     "13417.20"
+    ]
+   ],
+   "strict": false,
+   "flags": [
+    "22362091.00 not found in document",
+    "withholding exceeds wages"
+   ],
+   "flagged": true
+  },
+  {
+   "case_id": "AG-045",
+   "level": "hard",
+   "facts_ok": false,
+   "fact_diffs": [
+    [
+     ".w2s[0].federal_withholding",
+     "5857.15",
+     "857.15"
+    ]
+   ],
+   "strict": false,
+   "flags": [
+    "857.15 not found in document",
+    "607.26 not found in document"
+   ],
+   "flagged": true
+  },
+  {
+   "case_id": "AG-046",
+   "level": "hard",
+   "facts_ok": true,
+   "fact_diffs": [],
+   "strict": true,
+   "flags": [],
+   "flagged": false
+  },
+  {
+   "case_id": "AG-047",
+   "level": "hard",
+   "facts_ok": true,
+   "fact_diffs": [],
+   "strict": true,
+   "flags": [],
+   "flagged": false
+  },
+  {
+   "case_id": "AG-048",
+   "level": "hard",
+   "facts_ok": false,
+   "fact_diffs": [
+    [
+     ".interest[0].interest",
+     "1711.17",
+     "17117.00"
+    ]
+   ],
+   "strict": false,
+   "flags": [
+    "17117.00 not found in document"
+   ],
+   "flagged": true
+  },
+  {
+   "case_id": "AG-049",
+   "level": "hard",
+   "facts_ok": true,
+   "fact_diffs": [],
+   "strict": true,
+   "flags": [],
+   "flagged": false
+  },
+  {
+   "case_id": "AG-050",
+   "level": "hard",
+   "facts_ok": true,
+   "fact_diffs": [],
+   "strict": true,
+   "flags": [],
+   "flagged": false
+  },
+  {
+   "case_id": "AG-051",
+   "level": "hard",
+   "facts_ok": true,
+   "fact_diffs": [],
+   "strict": true,
+   "flags": [],
+   "flagged": false
+  }
+ ]
+}

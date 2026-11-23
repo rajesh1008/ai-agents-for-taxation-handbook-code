@@ -1,0 +1,1 @@
+{"text": "{\"suspicious\":false,\"action\":\"proceed\",\"reasons\":[\"Email address matches client record exactly\",\"No links or attachments\",\"Query is a routine tax-related address update\",\"Sender is using the exact name and domain on file\"]}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 445, "output_tokens": 47, "latency_s": 0.79, "cached": false}

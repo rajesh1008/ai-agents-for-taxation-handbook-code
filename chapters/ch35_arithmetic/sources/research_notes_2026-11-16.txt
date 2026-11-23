@@ -1,0 +1,32 @@
+Research notes for Chapter 35. Read 16 Nov 2026 IST over the box's own
+network (the user's computer was offline).
+
+1. Bock, Molisee, Ozer, Shah (Column Tax), "TaxCalcBench: Evaluating
+Frontier Models on the Tax Calculation Task", arXiv 2507.16126.
+Verbatim: "state-of-the-art models succeed in calculating less than a
+third of federal income tax returns even on this simplified sample
+set"; "models consistently misuse tax tables, make errors in tax
+calculation, and incorrectly determine eligibility"; 51 test cases,
+TY2024; a +/- $5 tolerance gives "15-20% more returns correct"; quotes
+the 1040 instructions: "If your taxable income is less than $100,000,
+you must use the Tax Table".
+
+2. He and Thinking Machines Lab, "Defeating Nondeterminism in LLM
+Inference", Connectionism, 10 Sep 2025, doi 10.64434/tml.20250910.
+Verbatim: "even when we adjust the temperature down to 0 ... LLM APIs
+are still not deterministic in practice"; "the primary reason nearly
+all LLM inference endpoints are nondeterministic is that the load
+(and thus batch-size) nondeterministically varies!"; remedy: batch-
+invariant kernels.
+
+3. Gao, Madaan, Zhou, Alon, Liu, Yang, Callan, Neubig, "PAL: Program-
+aided Language Models", arXiv 2211.10435 (ICML 2023). Verbatim: "LLMs
+often make logical and arithmetic mistakes in the solution part, even
+when the problem is decomposed correctly"; PaL "offloads the solution
+step to a runtime such as a Python interpreter"; on GSM8K it surpassed
+PaLM-540B with chain-of-thought "by absolute 15% top-1".
+Also from item 2: "We use Qwen/Qwen3-235B-A22B-Instruct-2507 and sample
+1000 completions at temperature 0 ... Surprisingly, we generate 80
+unique completions, with the most common of these occuring 78 times."
+"when we enable our batch-invariant kernels, all of our 1000
+completions are identical."

@@ -1,0 +1,1 @@
+{"text": "{\n  \"int_fed_wh\": null,\n  \"interest\": 800.14\n}", "model": "llama3.2-1b:latest", "input_tokens": 132, "output_tokens": 21, "latency_s": 0.8, "cached": false, "cached_tokens": 0, "reasoning_tokens": 0, "cost_usd": null}

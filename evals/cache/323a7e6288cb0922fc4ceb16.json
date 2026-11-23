@@ -1,0 +1,1 @@
+{"text": "Since taxable income is under $100,000, the Tax Table must be used.\n\nFor a single filer with taxable income of $96,179, the Tax Table applies to the range $96,175\u2013$96,200.\n\nLooking up that range in the Tax Table for single filers: **$10,902**", "model": "claude-haiku-4-5-20251001", "input_tokens": 454, "output_tokens": 74, "latency_s": 1.12, "cached": false}

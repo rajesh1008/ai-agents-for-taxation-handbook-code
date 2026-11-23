@@ -1,0 +1,7 @@
+Peppol BIS Billing 3.0 - May 2026 Release, Rules, BR-CO-15, https://docs.peppol.eu/poacc/billing/3.0/rules/ubl-tc434/BR-CO-15/
+Fetched 22 Nov 2026 IST through the web fetch tool.
+
+Message: Invoice total amount with VAT (BT-112) = Invoice total amount without VAT (BT-109) + Invoice total VAT amount (BT-110).
+Context: /ubl:Invoice | /cn:CreditNote
+Test: every $Currency in cbc:DocumentCurrencyCode satisfies (count(cac:TaxTotal/xs:decimal(cbc:TaxAmount[@currencyID=$Currency])) eq 1) and (cac:LegalMonetaryTotal/xs:decimal(cbc:TaxInclusiveAmount) = round( (cac:LegalMonetaryTotal/xs:decimal(cbc:TaxExclusiveAmount) + cac:TaxTotal/xs:decimal(cbc:TaxAmount[@currencyID=$Currency])) * 10 * 10) div 100)
+Usage: /ubl:Invoice/cac:LegalMonetaryTotal/cbc:TaxInclusiveAmount ; /ubl:CreditNote/cac:LegalMonetaryTotal/cbc:TaxInclusiveAmount

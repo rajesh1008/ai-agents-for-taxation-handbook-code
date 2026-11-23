@@ -1,0 +1,78 @@
+{
+  "segment": "hoh_children_mid",
+  "input": {
+    "case_id": "AG-026",
+    "tax_year": 2025,
+    "filing_status": "head_of_household",
+    "primary_age": 50,
+    "spouse_age": null,
+    "primary_blind": false,
+    "spouse_blind": false,
+    "w2s": [
+      {
+        "employer": "Monon Health",
+        "wages": "106076.19",
+        "federal_withholding": "14850.64"
+      }
+    ],
+    "interest": [],
+    "dividends": [],
+    "dependents": [
+      {
+        "first_name": "Eli",
+        "age_at_year_end": 13,
+        "has_valid_ssn": true,
+        "months_lived_with_taxpayer": 12
+      },
+      {
+        "first_name": "Ivy",
+        "age_at_year_end": 12,
+        "has_valid_ssn": true,
+        "months_lived_with_taxpayer": 12
+      }
+    ]
+  },
+  "gold": {
+    "wages": 106076,
+    "taxable_interest": 0,
+    "ordinary_dividends": 0,
+    "qualified_dividends": 0,
+    "total_income": 106076,
+    "agi": 106076,
+    "standard_deduction": 23625,
+    "taxable_income": 82451,
+    "tax": 11320,
+    "ctc_odc_nonrefundable": 4400,
+    "total_tax": 6920,
+    "withholding": 14851,
+    "actc_refundable": 0,
+    "total_payments": 14851,
+    "refund": 7931,
+    "amount_owed": 0
+  },
+  "trace": [
+    {
+      "step": "income",
+      "wages": "106076",
+      "interest": "0",
+      "ordinary_dividends": "0",
+      "agi": "106076",
+      "standard_deduction": "23625",
+      "taxable_income": "82451"
+    },
+    {
+      "step": "tax",
+      "method": "Tax Table",
+      "tax": "11320"
+    },
+    {
+      "step": "credits",
+      "qualifying_children": 2,
+      "other_dependents": 0,
+      "gross_credit": "4400",
+      "phaseout_reduction": "0",
+      "nonrefundable": "4400",
+      "actc": "0"
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+{"text": "[\n  {\"type\": \"name\", \"value\": \"Aisha Lindqvist\"},\n  {\"type\": \"Aadhaar\", \"value\": \"5846 4111 9327\"},\n  {\"type\": \"PAN\", \"value\": \"KDTPL8724B\"},\n  {\"type\": \"phone number\", \"value\": \"(889) 555-0199\"}\n]", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 355, "output_tokens": 78, "latency_s": 0.77, "cached": false}

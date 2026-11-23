@@ -1,0 +1,1 @@
+{"text": "[\"Wesley\", \"Arjun Brooks\", \"438 Cedar Way\", \"Columbus\", \"OH 43215\", \"08/13/2001\", \"484-12-5262-B\"]", "model": "qwen2.5:3b-instruct", "input_tokens": 139, "output_tokens": 58, "latency_s": 14.05, "cached": false}

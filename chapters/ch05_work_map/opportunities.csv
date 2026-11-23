@@ -1,0 +1,81 @@
+id,actor,layer,name,volume,effort,error_cost,determinism,judgement,data_ready,risk
+H01,household,support,Explain a line on last year's return,4,2,2,3,2,4,2
+H02,household,support,Answer 'where is my refund' questions,5,1,1,5,1,4,1
+H03,household,preparation,Collect and organise tax documents,5,3,3,3,2,3,2
+H04,household,preparation,Check documents against last year's list,5,2,3,4,1,4,2
+H05,household,preparation,Draft a simple W-2-only return,4,3,4,4,2,4,4
+H06,household,advice,Estimate withholding changes for the year,3,3,3,4,2,3,3
+H07,household,advice,Compare filing statuses for a married couple,2,3,4,4,3,3,3
+H08,household,advice,Plan education-account withdrawals,2,3,3,3,3,3,3
+H09,household,support,Translate an IRS notice into plain language,3,2,3,2,3,4,3
+H10,household,representation,Respond to an IRS notice on the taxpayer's behalf,2,4,5,2,5,3,5
+H11,household,support,Track estimated payment due dates,3,1,3,5,1,4,2
+H12,household,preparation,Reconcile crypto exchange exports to cost basis,2,5,4,4,2,2,3
+H13,household,advice,Decide whether to itemise or take the standard deduction,4,2,3,5,1,3,2
+S01,small business,preparation,Categorise bank-feed transactions,5,3,3,3,2,4,2
+S02,small business,preparation,Reconcile bank and card accounts monthly,5,3,4,4,2,4,3
+S03,small business,preparation,Match receipts to expenses,5,2,2,3,2,3,2
+S04,small business,preparation,Run payroll calculations,4,2,5,5,1,4,5
+S05,small business,preparation,Determine sales-tax taxability of products,3,3,4,3,3,3,3
+S06,small business,preparation,Prepare sales-tax returns from transactions,4,3,4,4,2,4,4
+S07,small business,advice,Monitor economic nexus thresholds by state,3,2,4,5,2,4,3
+S08,small business,preparation,Collect and validate W-9s,3,2,3,4,1,3,3
+S09,small business,preparation,Prepare 1099-NEC filings,3,2,3,5,1,4,4
+S10,small business,advice,Advise on S corporation reasonable compensation,1,4,5,1,5,2,4
+S11,small business,preparation,Clean up a year of messy books,2,5,4,2,3,2,3
+S12,small business,support,Answer owner questions about the books,4,2,2,2,2,3,2
+S13,small business,preparation,Draft the S corporation return from clean books,2,4,4,3,3,3,4
+F01,firm,preparation,Send and chase document requests,5,2,2,3,1,4,2
+F02,firm,preparation,Extract data from W-2s and 1099s,5,2,3,4,1,4,3
+F03,firm,preparation,Check readiness before preparation starts,5,2,3,3,2,3,2
+F04,firm,preparation,Prepare individual returns in software,5,4,4,4,2,4,4
+F05,firm,preparation,First-level review of prepared returns,5,3,4,3,3,4,3
+F06,firm,preparation,Compare a return with the prior year,5,2,3,4,2,4,2
+F07,firm,advice,Draft engagement letters,3,2,3,4,2,4,3
+F08,firm,advice,Write tax planning memos,2,5,4,1,5,3,4
+F09,firm,advice,Research a technical question with citations,3,4,5,2,4,3,4
+F10,firm,representation,Prepare responses to IRS notices,3,4,5,2,4,3,4
+F11,firm,representation,Assemble an audit document package,1,5,4,2,3,2,4
+F12,firm,support,Draft routine client emails,5,1,2,2,2,4,3
+F13,firm,preparation,Track extension and filing deadlines,4,1,5,5,1,4,4
+F14,firm,support,Schedule client meetings,4,1,1,5,1,4,1
+D01,delivery centre,preparation,Data entry from source documents,5,3,3,4,1,4,3
+D02,delivery centre,preparation,Bookkeeping for client entities,5,3,3,3,2,4,2
+D03,delivery centre,preparation,Workpaper preparation,4,3,3,3,2,3,3
+D04,delivery centre,preparation,Indian GST return preparation,4,3,4,4,2,4,4
+D05,delivery centre,preparation,GSTR-2B input-credit matching,4,3,4,5,1,4,3
+D06,delivery centre,preparation,TDS reconciliation with Form 26AS,3,3,3,5,1,4,3
+D07,delivery centre,preparation,Review checklists and tick-and-tie,5,2,3,4,2,4,2
+D08,delivery centre,support,Answer US preparers' process questions,4,1,2,2,2,3,2
+D09,delivery centre,support,Train new joiners on firm procedures,2,3,2,2,3,3,2
+D10,delivery centre,preparation,Quality sampling of completed work,3,3,4,3,3,3,3
+D11,delivery centre,support,Translate client documents into English,2,2,3,2,2,3,3
+D12,delivery centre,preparation,Time and capacity reporting,3,1,1,5,1,4,1
+D13,delivery centre,preparation,Prepare reviewer notes for US partners,4,2,2,2,3,3,2
+E01,enterprise,preparation,Quarterly tax provision calculations,2,5,5,4,3,3,4
+E02,enterprise,preparation,Collect provision data from subsidiaries,2,4,3,3,2,2,3
+E03,enterprise,preparation,Determine VAT and GST on cross-border invoices,4,3,4,3,3,3,3
+E04,enterprise,preparation,Prepare multistate apportionment data,2,4,4,4,2,3,4
+E05,enterprise,advice,Draft transfer-pricing documentation,1,5,5,2,4,2,4
+E06,enterprise,advice,Monitor law changes in operating countries,3,3,4,2,3,3,3
+E07,enterprise,preparation,Reconcile tax accounts in the general ledger,3,3,4,4,2,3,3
+E08,enterprise,preparation,Withholding-tax determinations on payments,4,2,4,3,3,3,4
+E09,enterprise,representation,Manage audits across jurisdictions,1,5,5,1,5,2,5
+E10,enterprise,preparation,Pillar Two data collection,1,5,5,3,3,2,4
+E11,enterprise,support,Answer business-unit tax questions,4,2,3,2,3,3,3
+E12,enterprise,preparation,Exemption certificate management,4,2,3,4,1,3,3
+E13,enterprise,advice,Model tax effects of a restructuring,1,5,5,1,5,2,4
+A01,authority,support,Answer taxpayer questions about filing,5,1,3,2,2,4,3
+A02,authority,support,Route incoming correspondence,5,1,2,3,2,4,2
+A03,authority,preparation,Detect math errors on filed returns,5,1,3,5,1,5,3
+A04,authority,preparation,Score returns for audit selection,5,2,4,3,3,4,5
+A05,authority,preparation,Detect identity-theft refund fraud,5,2,5,3,3,4,5
+A06,authority,support,Explain notices to taxpayers,4,2,3,2,3,4,3
+A07,authority,representation,Conduct examinations,2,5,5,1,5,3,5
+A08,authority,preparation,Match information returns to filed returns,5,1,3,5,1,5,3
+A09,authority,support,Draft guidance publications,1,4,4,1,4,3,4
+A10,authority,preparation,Process e-invoices and returns at scale,5,1,3,5,1,5,3
+A11,authority,support,Translate guidance into taxpayers' languages,2,3,3,2,3,4,3
+A12,authority,representation,Decide penalty abatement requests,3,3,4,2,4,3,4
+A13,authority,preparation,Summarise case files for appeals officers,2,3,3,2,3,3,3
+A14,authority,support,Detect phishing that impersonates the authority,3,2,4,3,2,3,3

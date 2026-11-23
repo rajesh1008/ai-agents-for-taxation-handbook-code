@@ -1,0 +1,33 @@
+Chapter 56 sources (verified 22 Nov 2026 IST)
+
+1. xAI models and pricing, https://docs.x.ai/docs/models (pricing page "Last updated October 10, 2026"):
+   grok-4.20-0309-non-reasoning: <200k prompt $1.25 in / $0.20 cached in / $2.50 out per 1M; >=200k $2.50 / $0.40 / $5.00.
+   grok-4.3: same rates as grok-4.20. grok-4.7 (<200k): $2.00 / $0.50 / $6.00. grok-build-0.1: $1.00 / $0.20 / $2.00.
+   A prompt at or above 200k tokens is billed at the higher rate for all its tokens.
+   Voice: speech-to-speech $0.08/min; text-to-speech $15 per 1M characters.
+2. xAI Batch API docs: 20% discount on eligible text models; batches typically complete within 24 hours, no guarantee; batch requests do not count toward rate limits.
+3. Book's own response cache code/evals/cache (19,818 entries at 22 Nov 2026): provider-reported tokens per call.
+   grok-4.20-0309-non-reasoning 15,211 calls, 3,024,484 in, 614,891 out; grok-4.3 3,982 calls, 100,659 in, 14,447 out.
+   (Also 553 claude-haiku entries from early chapters and 72 local qwen entries; not priced here.)
+4. Chapter 2/18-20 scoreboard figure: model-only cost per return about $0.004 (hosted).
+5. Chapter 21 costs.py: per-design cost per unit of work at the same list prices.
+6. docs.x.ai/docs/models embedded model table (read 22 Nov 2026), grok-4.20-0309-non-reasoning on cluster us-east-1:
+   promptTextTokenPrice 12500, cachedPromptTokenPrice 2000, completionTextTokenPrice 25000 (units of $0.0001 per 1M => $1.25/$0.20/$2.50),
+   long-context 25000/4000/50000, longContextThreshold 200000, maxPromptLength 1,000,000, rpm 1800, tpm 10,000,000,
+   batchDiscountPercent 20, batchEnabled true. Limits differ by cluster and account tier.
+7. Raw xAI usage blocks (14,065 cached responses): prompt_tokens_details.cached_tokens, completion_tokens_details.reasoning_tokens,
+   cost_in_usd_ticks. Recomputed cost = (uncached x input + cached x cached rate + (completion + reasoning) x output) matched
+   cost_in_usd_ticks / 1e10 exactly for 14,065 of 14,065 calls (so 1 tick = $1e-10; reasoning tokens billed at the output rate and
+   not counted in completion_tokens).
+8. Chen, Zaharia, Zou, "FrugalGPT: How to Use Large Language Models While Reducing Cost and Improving Performance", arXiv 2305.05176 (9 May 2023):
+   prompt adaptation, LLM approximation, LLM cascade; up to 98% cost reduction matching GPT-4 on their tasks.
+9. Ong, Almahairi, Wu, Chiang, Wu, Gonzalez, Kadous, Stoica, "RouteLLM: Learning to Route LLMs with Preference Data", arXiv 2406.18665 (26 Jun 2024):
+   routers between strong and weak model; cost reduced by over 2x in some cases without quality loss.
+10. Ding, Mallick, Wang, Sim, Mukherjee, Ruhle, Lakshmanan, Awadallah, "Hybrid LLM: Cost-Efficient and Quality-Aware Query Routing",
+   arXiv 2404.14618 (ICLR 2024): up to 40% fewer calls to the large model with no drop in quality.
+11. Indiana IC 6-2.5-4-16.7 (P.L.200-2018): remotely accessed prewritten software is not a retail transaction (no sales/use tax),
+   from 1 Jul 2018; DOR Sales Tax Information Bulletin #8 (Jan 2023).
+12. India: import of services by a business in the taxable territory taxed under reverse charge (IGST Act s.5(3); Notification
+   10/2017-Integrated Tax (Rate)); UK: reverse charge on B2B services received from abroad (VAT Notice 741A); Germany: UStG s.13b.
+13. Circular 230 s.10.27 and OPR AI guidance on passing savings openly (Chapter 51 sources); AICPA objection Sept 2026 (Ch 51).
+14. SSA 2025 contribution and benefit base $176,100 (used in docs.py check).

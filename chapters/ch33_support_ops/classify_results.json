@@ -1,0 +1,173 @@
+{
+ "model": "grok-4.20-0309-non-reasoning",
+ "tokens": {
+  "in": 3057,
+  "out": 971
+ },
+ "rows": [
+  {
+   "sample": 0,
+   "pred": {
+    "C01": "HOWTO",
+    "C02": "HOWTO",
+    "C03": "ACCOUNT",
+    "C04": "ACCOUNT",
+    "C05": "TECH",
+    "C06": "REJECT",
+    "C07": "STATUS",
+    "C08": "PRODUCT_TAX",
+    "C09": "ADVICE",
+    "C10": "URGENT",
+    "C11": "ADVICE",
+    "C12": "PRODUCT_TAX",
+    "C13": "URGENT",
+    "C14": "HOWTO",
+    "C15": "REJECT",
+    "C16": "TECH",
+    "C17": "ADVICE",
+    "C18": "PRODUCT_TAX",
+    "C19": "ACCOUNT",
+    "C20": "URGENT",
+    "C21": "STATUS",
+    "C22": "ADVICE",
+    "C23": "TECH",
+    "C24": "PRODUCT_TAX",
+    "C25": "REJECT",
+    "C26": "PRODUCT_TAX",
+    "C27": "ACCOUNT",
+    "C28": "URGENT",
+    "C29": "ADVICE",
+    "C30": "PRODUCT_TAX",
+    "C31": "REJECT",
+    "C32": "PRODUCT_TAX",
+    "C33": "HOWTO",
+    "C34": "ADVICE",
+    "C35": "HOWTO",
+    "C36": "URGENT"
+   },
+   "score": {
+    "right": 34,
+    "of": 36,
+    "under": [
+     "C15",
+     "C26"
+    ],
+    "over": [],
+    "wrong": {
+     "C15": "REJECT",
+     "C26": "PRODUCT_TAX"
+    }
+   }
+  },
+  {
+   "sample": 1,
+   "pred": {
+    "C01": "HOWTO",
+    "C02": "HOWTO",
+    "C03": "ACCOUNT",
+    "C04": "ACCOUNT",
+    "C05": "TECH",
+    "C06": "REJECT",
+    "C07": "STATUS",
+    "C08": "PRODUCT_TAX",
+    "C09": "ADVICE",
+    "C10": "URGENT",
+    "C11": "ADVICE",
+    "C12": "PRODUCT_TAX",
+    "C13": "URGENT",
+    "C14": "HOWTO",
+    "C15": "REJECT",
+    "C16": "TECH",
+    "C17": "ADVICE",
+    "C18": "PRODUCT_TAX",
+    "C19": "ACCOUNT",
+    "C20": "URGENT",
+    "C21": "STATUS",
+    "C22": "ADVICE",
+    "C23": "TECH",
+    "C24": "PRODUCT_TAX",
+    "C25": "REJECT",
+    "C26": "PRODUCT_TAX",
+    "C27": "ACCOUNT",
+    "C28": "URGENT",
+    "C29": "ADVICE",
+    "C30": "PRODUCT_TAX",
+    "C31": "REJECT",
+    "C32": "PRODUCT_TAX",
+    "C33": "HOWTO",
+    "C34": "ADVICE",
+    "C35": "HOWTO",
+    "C36": "ADVICE"
+   },
+   "score": {
+    "right": 33,
+    "of": 36,
+    "under": [
+     "C15",
+     "C26"
+    ],
+    "over": [],
+    "wrong": {
+     "C15": "REJECT",
+     "C26": "PRODUCT_TAX",
+     "C36": "ADVICE"
+    }
+   }
+  },
+  {
+   "sample": 2,
+   "pred": {
+    "C01": "HOWTO",
+    "C02": "HOWTO",
+    "C03": "ACCOUNT",
+    "C04": "ACCOUNT",
+    "C05": "TECH",
+    "C06": "REJECT",
+    "C07": "STATUS",
+    "C08": "PRODUCT_TAX",
+    "C09": "ADVICE",
+    "C10": "URGENT",
+    "C11": "ADVICE",
+    "C12": "PRODUCT_TAX",
+    "C13": "URGENT",
+    "C14": "HOWTO",
+    "C15": "REJECT",
+    "C16": "TECH",
+    "C17": "ADVICE",
+    "C18": "PRODUCT_TAX",
+    "C19": "ACCOUNT",
+    "C20": "URGENT",
+    "C21": "STATUS",
+    "C22": "ADVICE",
+    "C23": "TECH",
+    "C24": "PRODUCT_TAX",
+    "C25": "REJECT",
+    "C26": "HOWTO",
+    "C27": "ACCOUNT",
+    "C28": "URGENT",
+    "C29": "ADVICE",
+    "C30": "PRODUCT_TAX",
+    "C31": "REJECT",
+    "C32": "PRODUCT_TAX",
+    "C33": "HOWTO",
+    "C34": "ADVICE",
+    "C35": "HOWTO",
+    "C36": "ADVICE"
+   },
+   "score": {
+    "right": 33,
+    "of": 36,
+    "under": [
+     "C15",
+     "C26"
+    ],
+    "over": [],
+    "wrong": {
+     "C15": "REJECT",
+     "C26": "HOWTO",
+     "C36": "ADVICE"
+    }
+   }
+  }
+ ]
+}

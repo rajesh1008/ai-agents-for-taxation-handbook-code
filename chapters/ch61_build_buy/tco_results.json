@@ -1,0 +1,240 @@
+{
+ "model_cost_per_return": 0.0026077055555555556,
+ "firm": {
+  "returns": [
+   4300,
+   4500,
+   4700
+  ],
+  "preparer_rate": 62.0,
+  "reviewer_rate": 118.0,
+  "realised": 0.5
+ },
+ "base": {
+  "build": {
+   "option": "build",
+   "years": [
+    {
+     "year": 1,
+     "returns": 4300,
+     "spend": 1040011.2131338889,
+     "saved": 152005.0,
+     "net": -888006.2131338889
+    },
+    {
+     "year": 2,
+     "returns": 4500,
+     "spend": 440011.734675,
+     "saved": 159075.0,
+     "net": -280936.734675
+    },
+    {
+     "year": 3,
+     "returns": 4700,
+     "spend": 440012.2562161111,
+     "saved": 166145.0,
+     "net": -273867.2562161111
+    }
+   ],
+   "spend": 1920035.204025,
+   "saved": 477225.0,
+   "net": -1442810.204025
+  },
+  "buy": {
+   "option": "buy",
+   "years": [
+    {
+     "year": 1,
+     "returns": 4300,
+     "spend": 287500.0,
+     "saved": 152005.0,
+     "net": -135495.0
+    },
+    {
+     "year": 2,
+     "returns": 4500,
+     "spend": 212500.0,
+     "saved": 159075.0,
+     "net": -53425.0
+    },
+    {
+     "year": 3,
+     "returns": 4700,
+     "spend": 217500.0,
+     "saved": 166145.0,
+     "net": -51355.0
+    }
+   ],
+   "spend": 717500.0,
+   "saved": 477225.0,
+   "net": -240275.0
+  },
+  "configure": {
+   "option": "configure",
+   "years": [
+    {
+     "year": 1,
+     "returns": 4300,
+     "spend": 144500.0,
+     "saved": 152005.0,
+     "net": 7505.0
+    },
+    {
+     "year": 2,
+     "returns": 4500,
+     "spend": 127500.0,
+     "saved": 159075.0,
+     "net": 31575.0
+    },
+    {
+     "year": 3,
+     "returns": 4700,
+     "spend": 130500.0,
+     "saved": 166145.0,
+     "net": 35645.0
+    }
+   ],
+   "spend": 402500.0,
+   "saved": 477225.0,
+   "net": 74725.0
+  },
+  "hybrid": {
+   "option": "hybrid",
+   "years": [
+    {
+     "year": 1,
+     "returns": 4300,
+     "spend": 334511.2131338889,
+     "saved": 152005.0,
+     "net": -182506.2131338889
+    },
+    {
+     "year": 2,
+     "returns": 4500,
+     "spend": 277511.734675,
+     "saved": 159075.0,
+     "net": -118436.73467500001
+    },
+    {
+     "year": 3,
+     "returns": 4700,
+     "spend": 280512.2562161111,
+     "saved": 166145.0,
+     "net": -114367.25621611113
+    }
+   ],
+   "spend": 892535.2040250001,
+   "saved": 477225.0,
+   "net": -415310.2040250001
+  }
+ },
+ "base_exit": {
+  "build": -1442810.204025,
+  "buy": -360275.0,
+  "configure": 14725.0,
+  "hybrid": -435310.2040250001
+ },
+ "realised": {
+  "0.25": {
+   "build": -1681423,
+   "buy": -478888,
+   "configure": -163888,
+   "hybrid": -653923
+  },
+  "0.5": {
+   "build": -1442810,
+   "buy": -240275,
+   "configure": 74725,
+   "hybrid": -415310
+  },
+  "1.0": {
+   "build": -965585,
+   "buy": 236950,
+   "configure": 551950,
+   "hybrid": 61915
+  }
+ },
+ "breakeven": {
+  "build": 18107,
+  "buy": 12239,
+  "configure": 3277,
+  "hybrid": 11304
+ },
+ "sweep": [
+  {
+   "licence": 5,
+   "buy": 447500,
+   "build": 1920035
+  },
+  {
+   "licence": 10,
+   "buy": 515000,
+   "build": 1920035
+  },
+  {
+   "licence": 15,
+   "buy": 582500,
+   "build": 1920035
+  },
+  {
+   "licence": 20,
+   "buy": 650000,
+   "build": 1920035
+  },
+  {
+   "licence": 25,
+   "buy": 717500,
+   "build": 1920035
+  },
+  {
+   "licence": 30,
+   "buy": 785000,
+   "build": 1920035
+  },
+  {
+   "licence": 35,
+   "buy": 852500,
+   "build": 1920035
+  },
+  {
+   "licence": 40,
+   "buy": 920000,
+   "build": 1920035
+  },
+  {
+   "licence": 45,
+   "buy": 987500,
+   "build": 1920035
+  },
+  {
+   "licence": 50,
+   "buy": 1055000,
+   "build": 1920035
+  },
+  {
+   "licence": 55,
+   "buy": 1122500,
+   "build": 1920035
+  },
+  {
+   "licence": 60,
+   "buy": 1190000,
+   "build": 1920035
+  }
+ ],
+ "licence_parity": 114.08,
+ "volume_parity_at_25": 20600,
+ "model_x10": 317,
+ "eval_share": {
+  "build": 0.094,
+  "buy": 0.251,
+  "configure": 0.447,
+  "hybrid": 0.202
+ },
+ "hybrid_extra_per_return": 36.3,
+ "catch_gain": {
+  "point": 30.37,
+  "low": 5.79,
+  "high": 99.77
+ }
+}

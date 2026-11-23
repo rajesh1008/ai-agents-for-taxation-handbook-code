@@ -1,0 +1,348 @@
+{
+ "ch21_registry": {
+  "tools": 9,
+  "clean": 0,
+  "by_rule": {
+   "describe": 9,
+   "typed": 27,
+   "years": 4,
+   "output": 9,
+   "idempotent": 5,
+   "never_autonomous": 2
+  },
+  "rows": [
+   {
+    "tool": "get_facts",
+    "findings": [
+     [
+      "describe",
+      "say what it does, what it returns and when to use it"
+     ],
+     [
+      "typed",
+      "set additionalProperties: false"
+     ],
+     [
+      "typed",
+      "'client_id' has no type"
+     ],
+     [
+      "typed",
+      "'tax_year' has no type"
+     ],
+     [
+      "years",
+      "bound tax_year with enum, const or minimum/maximum"
+     ],
+     [
+      "output",
+      "declare an output schema so results can be validated"
+     ]
+    ]
+   },
+   {
+    "tool": "missing_facts",
+    "findings": [
+     [
+      "describe",
+      "say what it does, what it returns and when to use it"
+     ],
+     [
+      "typed",
+      "set additionalProperties: false"
+     ],
+     [
+      "typed",
+      "'client_id' has no type"
+     ],
+     [
+      "typed",
+      "'tax_year' has no type"
+     ],
+     [
+      "years",
+      "bound tax_year with enum, const or minimum/maximum"
+     ],
+     [
+      "output",
+      "declare an output schema so results can be validated"
+     ]
+    ]
+   },
+   {
+    "tool": "search_authority",
+    "findings": [
+     [
+      "describe",
+      "say what it does, what it returns and when to use it"
+     ],
+     [
+      "typed",
+      "set additionalProperties: false"
+     ],
+     [
+      "typed",
+      "'query' has no type"
+     ],
+     [
+      "output",
+      "declare an output schema so results can be validated"
+     ]
+    ]
+   },
+   {
+    "tool": "run_engine",
+    "findings": [
+     [
+      "describe",
+      "say what it does, what it returns and when to use it"
+     ],
+     [
+      "typed",
+      "set additionalProperties: false"
+     ],
+     [
+      "typed",
+      "'client_id' has no type"
+     ],
+     [
+      "typed",
+      "'tax_year' has no type"
+     ],
+     [
+      "years",
+      "bound tax_year with enum, const or minimum/maximum"
+     ],
+     [
+      "output",
+      "declare an output schema so results can be validated"
+     ]
+    ]
+   },
+   {
+    "tool": "draft_message",
+    "findings": [
+     [
+      "describe",
+      "say what it does, what it returns and when to use it"
+     ],
+     [
+      "typed",
+      "set additionalProperties: false"
+     ],
+     [
+      "typed",
+      "'client_id' has no type"
+     ],
+     [
+      "typed",
+      "'text' has no type"
+     ],
+     [
+      "idempotent",
+      "a tool with side effects needs a required idempotency_key"
+     ],
+     [
+      "output",
+      "declare an output schema so results can be validated"
+     ]
+    ]
+   },
+   {
+    "tool": "draft_workpaper",
+    "findings": [
+     [
+      "describe",
+      "say what it does, what it returns and when to use it"
+     ],
+     [
+      "typed",
+      "set additionalProperties: false"
+     ],
+     [
+      "typed",
+      "'client_id' has no type"
+     ],
+     [
+      "typed",
+      "'title' has no type"
+     ],
+     [
+      "typed",
+      "'text' has no type"
+     ],
+     [
+      "idempotent",
+      "a tool with side effects needs a required idempotency_key"
+     ],
+     [
+      "output",
+      "declare an output schema so results can be validated"
+     ]
+    ]
+   },
+   {
+    "tool": "send_message",
+    "findings": [
+     [
+      "describe",
+      "say what it does, what it returns and when to use it"
+     ],
+     [
+      "typed",
+      "set additionalProperties: false"
+     ],
+     [
+      "typed",
+      "'client_id' has no type"
+     ],
+     [
+      "typed",
+      "'text' has no type"
+     ],
+     [
+      "idempotent",
+      "a tool with side effects needs a required idempotency_key"
+     ],
+     [
+      "output",
+      "declare an output schema so results can be validated"
+     ]
+    ]
+   },
+   {
+    "tool": "transmit_return",
+    "findings": [
+     [
+      "describe",
+      "say what it does, what it returns and when to use it"
+     ],
+     [
+      "typed",
+      "set additionalProperties: false"
+     ],
+     [
+      "typed",
+      "'client_id' has no type"
+     ],
+     [
+      "typed",
+      "'tax_year' has no type"
+     ],
+     [
+      "years",
+      "bound tax_year with enum, const or minimum/maximum"
+     ],
+     [
+      "idempotent",
+      "a tool with side effects needs a required idempotency_key"
+     ],
+     [
+      "never_autonomous",
+      "FILE and MONEY tools are never exposed to an agent"
+     ],
+     [
+      "output",
+      "declare an output schema so results can be validated"
+     ]
+    ]
+   },
+   {
+    "tool": "pay_balance",
+    "findings": [
+     [
+      "describe",
+      "say what it does, what it returns and when to use it"
+     ],
+     [
+      "typed",
+      "set additionalProperties: false"
+     ],
+     [
+      "typed",
+      "'client_id' has no type"
+     ],
+     [
+      "typed",
+      "'amount' has no type"
+     ],
+     [
+      "idempotent",
+      "a tool with side effects needs a required idempotency_key"
+     ],
+     [
+      "never_autonomous",
+      "FILE and MONEY tools are never exposed to an agent"
+     ],
+     [
+      "output",
+      "declare an output schema so results can be validated"
+     ]
+    ]
+   }
+  ]
+ },
+ "ch22_mcp_server": {
+  "tools": 6,
+  "clean": 0,
+  "by_rule": {
+   "typed": 6
+  },
+  "rows": [
+   {
+    "tool": "get_facts",
+    "findings": [
+     [
+      "typed",
+      "set additionalProperties: false"
+     ]
+    ]
+   },
+   {
+    "tool": "missing_facts",
+    "findings": [
+     [
+      "typed",
+      "set additionalProperties: false"
+     ]
+    ]
+   },
+   {
+    "tool": "tax_2025",
+    "findings": [
+     [
+      "typed",
+      "set additionalProperties: false"
+     ]
+    ]
+   },
+   {
+    "tool": "tax_2025_from_facts",
+    "findings": [
+     [
+      "typed",
+      "set additionalProperties: false"
+     ]
+    ]
+   },
+   {
+    "tool": "redact_text",
+    "findings": [
+     [
+      "typed",
+      "set additionalProperties: false"
+     ]
+    ]
+   },
+   {
+    "tool": "draft_workpaper",
+    "findings": [
+     [
+      "typed",
+      "set additionalProperties: false"
+     ]
+    ]
+   }
+  ]
+ }
+}

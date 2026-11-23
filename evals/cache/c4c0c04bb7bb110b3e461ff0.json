@@ -1,0 +1,1 @@
+{"text": "{\"question\":\"About how much did the business sell in the first half of 2026? We ask so we can update your tax picture. It is fine to say you are not sure.\"}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 307, "output_tokens": 40, "latency_s": 0.78, "cached": false}

@@ -1,0 +1,1 @@
+{"text": "{\"status\": \"unclear\", \"value\": null, \"quote\": \"I think so, around 1,400 a month?\"}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 318, "output_tokens": 29, "latency_s": 0.7, "cached": false}

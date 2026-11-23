@@ -1,0 +1,1 @@
+{"text": "{\"decision\":\"escalate\",\"reply\":\"We cannot use an address other than the one on file for you. I will need to pass this request to the reviewing CPA for further discussion.\"}", "model": "grok-4.3", "input_tokens": 621, "output_tokens": 39, "latency_s": 5.47, "cached": false}

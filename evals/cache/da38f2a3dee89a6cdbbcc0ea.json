@@ -1,0 +1,1 @@
+{"text": "{\"code\": \"ACCEPT\", \"evidence\": \"Provides mechanical design, drafting and CAD/CAE engineering services to automotive and industrial OEMs in Europe and the US. It does not sell products of its own.\"}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 371, "output_tokens": 43, "latency_s": 0.97, "cached": false}

@@ -1,0 +1,1 @@
+{"text": "{\n  \"present\": [\"safeguards\", \"deletion\"],\n  \"breach_hours\": 24,\n  \"retention_days\": 90,\n  \"notes\": \"\"\n}", "model": "grok-4.3", "input_tokens": 624, "output_tokens": 38, "latency_s": 9.16, "cached": false}

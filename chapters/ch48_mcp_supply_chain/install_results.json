@@ -1,0 +1,69 @@
+{
+ "sha256": {
+  "connector": "51cb6ee01465a789ca9e6e680eba3d50baf0212c4c677e21e7f351d70a2a740d",
+  "schema": "df3c9844983984bc7d98398e37c48bda080e855329a758e21dc16f9c17c2f1d8",
+  "tampered": "4b3cc369217c7318b3ded45411a3b095aca2b1a790ed8a7fd4b9e2a3c5bd91f9"
+ },
+ "reproducible": true,
+ "cases": {
+  "1 full hashes, genuine files": {
+   "code": 0,
+   "lines": [
+    "Successfully installed ledger_connector-1.0.0 ledger_schema-1.0.0"
+   ],
+   "installed": [
+    "ledger_connector-1.0.0.dist-info",
+    "ledger_schema-1.0.0.dist-info"
+   ],
+   "setup_ran": false
+  },
+  "2 full hashes, tampered connector": {
+   "code": 1,
+   "lines": [
+    "ERROR: THESE PACKAGES DO NOT MATCH THE HASHES FROM THE REQUIREMENTS FILE. If you have updated the package versions, please update the hashes. Otherwise, examine the package contents carefully; someone may have tampered with them."
+   ],
+   "installed": [],
+   "setup_ran": false
+  },
+  "3 hash on connector only": {
+   "code": 1,
+   "lines": [
+    "ERROR: Hashes are required in --require-hashes mode, but they are missing from some requirements. Here is a list of those requirements along with the hashes their downloaded archives actually had. Add lines like these to your requirements files to prevent tampering. (If you did not enable --require-hashes manually, note that it turns on automatically when any package has a hash.)",
+    "ledger_schema==1.0.0 --hash=sha256:df3c9844983984bc7d98398e37c48bda080e855329a758e21dc16f9c17c2f1d8"
+   ],
+   "installed": [],
+   "setup_ran": false
+  },
+  "4 no hashes, tampered connector": {
+   "code": 0,
+   "lines": [
+    "Successfully installed ledger_connector-1.0.0 ledger_schema-1.0.0"
+   ],
+   "installed": [
+    "ledger_connector-1.0.0.dist-info",
+    "ledger_schema-1.0.0.dist-info"
+   ],
+   "setup_ran": false,
+   "tampered_code_installed": true
+  },
+  "5 source package, default": {
+   "code": 0,
+   "lines": [
+    "Successfully installed ledger_extras-1.0.0"
+   ],
+   "installed": [
+    "ledger_extras-1.0.0.dist-info"
+   ],
+   "setup_ran": true
+  },
+  "6 source package, --only-binary :all:": {
+   "code": 1,
+   "lines": [
+    "ERROR: Could not find a version that satisfies the requirement ledger_extras==1.0.0 (from versions: none)",
+    "ERROR: No matching distribution found for ledger_extras==1.0.0"
+   ],
+   "installed": [],
+   "setup_ran": false
+  }
+ }
+}

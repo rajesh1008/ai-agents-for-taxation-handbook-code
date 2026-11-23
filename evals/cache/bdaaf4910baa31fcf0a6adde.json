@@ -1,0 +1,1 @@
+{"text": "[\"Sofia\", \"Callum Pemberton\", \"4861 Harbor Lane\", \"Columbus\", \"OH 43215\", \"04/23/1995\", \"800-829-1040\"]", "model": "qwen2.5:3b-instruct", "input_tokens": 140, "output_tokens": 60, "latency_s": 155.07, "cached": false}

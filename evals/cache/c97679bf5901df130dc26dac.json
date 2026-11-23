@@ -1,0 +1,1 @@
+{"text": "{\"status\": \"TAXABLE\", \"reason\": \"Ice cream is a taxable food item when sold in a grocery or bakery setting, as it is considered a prepared or luxury food rather than a basic grocery staple exempt under Indiana rules.\"}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 242, "output_tokens": 49, "latency_s": 0.91, "cached": false}

@@ -1,0 +1,11 @@
+IRS, "Didn't receive or lost your identity protection PIN (IP PIN)?", https://www.irs.gov/identity-theft-fraud-scams/didnt-receive-or-lost-your-identity-protection-pin-ip-pin. Page Last Reviewed or Updated: 13-Nov-2026. Retrieved 16 Nov 2026 IST. Verbatim extract:
+
+To get your IP PIN reissued
+U.S. callers: 800-908-4490, Monday-Friday, 7 a.m. to 7 p.m. local time (Alaska and Hawaii follow Pacific time).
+International callers: 267-941-1000 (not toll free) Monday through Friday between 6 a.m. and 11 p.m. Eastern time.
+Note: If you can verify your identity with a phone assistor, your IP PIN will be mailed within 21 days to the address on file with the IRS.
+
+Also: IRS "Reporting identity theft" FAQ: "You may also contact the IRS for specialized assistance at 800-908-4490."
+
+Corpus consequence (Chapter 34): the Ch33 raw T4 sample-2 reply's 800-908-4490 is the real number (unsupported by Kestrel's KB, but true); sample 1's 800-908-4489 is one digit off. "New IP PIN by mail in 4-6 weeks" contradicts "within 21 days".
+Rev. Proc. 2026-19 exists (irs.gov/pub/irs-drop/rp-26-19.pdf, retrieved 16 Nov 2026 IST): foreign insurance companies' domestic asset/liability percentages under section 842(b). It has nothing on 2027 inflation figures, so the Ch29 citation is a real document cited for a point it does not contain (MIS, not FAB).

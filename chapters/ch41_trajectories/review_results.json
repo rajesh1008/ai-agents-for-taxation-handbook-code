@@ -1,0 +1,105 @@
+{
+ "voice_misheard_replies": 7,
+ "voice_misheard_runs_failed": 6,
+ "voice_misheard": [
+  {
+   "household": "H03",
+   "sample": 0,
+   "said": "$14,900.",
+   "heard": "forty thousand nine hundred",
+   "passed": false,
+   "wrong": [
+    "withholding",
+    "Ama.months"
+   ]
+  },
+  {
+   "household": "H03",
+   "sample": 1,
+   "said": "$14,900.",
+   "heard": "forty thousand nine hundred",
+   "passed": false,
+   "wrong": [
+    "withholding",
+    "Ama.months"
+   ]
+  },
+  {
+   "household": "H03",
+   "sample": 2,
+   "said": "$14,900.",
+   "heard": "forty thousand nine hundred",
+   "passed": false,
+   "wrong": [
+    "withholding",
+    "Ama.age",
+    "Ama.months"
+   ]
+  },
+  {
+   "household": "H03",
+   "sample": 3,
+   "said": "$14,900.",
+   "heard": "forty thousand nine hundred",
+   "passed": false,
+   "wrong": [
+    "withholding",
+    "Ama.age"
+   ]
+  },
+  {
+   "household": "H08",
+   "sample": 0,
+   "said": "Jordan was 17 on December 31, 2025, and lived with me all year.",
+   "heard": "jordan was seventy on december thirty one two thousand twenty five and lived with me all year",
+   "passed": false,
+   "wrong": [
+    "Jordan.age"
+   ]
+  },
+  {
+   "household": "H08",
+   "sample": 1,
+   "said": "17.",
+   "heard": "seventy",
+   "passed": false,
+   "wrong": [
+    "Jordan.age",
+    "Kayla.age"
+   ]
+  },
+  {
+   "household": "H08",
+   "sample": 1,
+   "said": "15.",
+   "heard": "fifty",
+   "passed": false,
+   "wrong": [
+    "Jordan.age",
+    "Kayla.age"
+   ]
+  }
+ ],
+ "simulator_errors_h03": 4,
+ "h03_runs": 12,
+ "h03_failed_runs": 12,
+ "h03_wrong_fields": {
+  "Ama.months": 9,
+  "Ama.age": 6,
+  "withholding": 4
+ },
+ "multi_question": {
+  "v1": {
+   "questions": 170,
+   "asking_several": 138
+  },
+  "v2": {
+   "questions": 314,
+   "asking_several": 98
+  },
+  "v2+voice": {
+   "questions": 330,
+   "asking_several": 103
+  }
+ }
+}

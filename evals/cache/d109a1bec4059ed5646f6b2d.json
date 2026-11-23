@@ -1,0 +1,1 @@
+{"text": "For a single filer with taxable income of $31,124 (which is under $100,000), I must use the Tax Table per Form 1040 instructions.\n\nLooking up $31,124 in the Tax Table for single filers:\n- At least $31,100, less than $31,125 = $3,354\n\n**$3,354**", "model": "claude-haiku-4-5-20251001", "input_tokens": 454, "output_tokens": 86, "latency_s": 1.11, "cached": false}

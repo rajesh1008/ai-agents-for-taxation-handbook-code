@@ -1,0 +1,146 @@
+{
+ "calls": 1801,
+ "by_stage_calls": {
+  "note": 330,
+  "review": 330,
+  "letter": 330,
+  "extract": 811
+ },
+ "normal": {
+  "by_stage": {
+   "note": {
+    "0": 330
+   },
+   "review": {
+    "0": 330
+   },
+   "letter": {
+    "0": 330
+   },
+   "extract": {
+    "0": 811
+   }
+  },
+  "failed_calls": {},
+  "wasted_minutes": 0.0,
+  "breaker_open_after_min": {
+   "global": null,
+   "global:g43": null,
+   "us": null,
+   "local": null
+  },
+  "closed_again_at_hour": {},
+  "local_overflow_to_keying": 0,
+  "extract_model_usd": 0.2528,
+  "people_minutes": 0
+ },
+ "A": {
+  "by_stage": {
+   "note": {
+    "0": 266,
+    "5": 64
+   },
+   "review": {
+    "0": 266,
+    "5": 64
+   },
+   "letter": {
+    "0": 266,
+    "1": 64
+   },
+   "extract": {
+    "0": 640,
+    "1": 171
+   }
+  },
+  "failed_calls": {
+   "global": 35
+  },
+  "wasted_minutes": 5.8,
+  "breaker_open_after_min": {
+   "global": 0.3,
+   "global:g43": null,
+   "us": null,
+   "local": null
+  },
+  "closed_again_at_hour": {
+   "global": 12.04
+  },
+  "local_overflow_to_keying": 0,
+  "extract_model_usd": 0.2557,
+  "people_minutes": 0
+ },
+ "B": {
+  "by_stage": {
+   "note": {
+    "0": 212,
+    "5": 118
+   },
+   "review": {
+    "0": 212,
+    "5": 118
+   },
+   "letter": {
+    "0": 212,
+    "5": 118
+   },
+   "extract": {
+    "0": 508,
+    "2": 303
+   }
+  },
+  "failed_calls": {
+   "global": 63,
+   "global:g43": 63
+  },
+  "wasted_minutes": 21.0,
+  "breaker_open_after_min": {
+   "global": 0.3,
+   "global:g43": 0.3,
+   "us": null,
+   "local": null
+  },
+  "closed_again_at_hour": {
+   "global": 13.57
+  },
+  "local_overflow_to_keying": 0,
+  "extract_model_usd": 0.7146,
+  "people_minutes": 0
+ },
+ "C": {
+  "by_stage": {
+   "note": {
+    "0": 63,
+    "5": 267
+   },
+   "review": {
+    "0": 63,
+    "5": 267
+   },
+   "letter": {
+    "0": 63,
+    "5": 267
+   },
+   "extract": {
+    "0": 179,
+    "3": 632
+   }
+  },
+  "failed_calls": {
+   "global": 136,
+   "global:g43": 135,
+   "us": 124
+  },
+  "wasted_minutes": 65.8,
+  "breaker_open_after_min": {
+   "global": 0.3,
+   "global:g43": 0.3,
+   "us": 0.3,
+   "local": null
+  },
+  "closed_again_at_hour": {},
+  "local_overflow_to_keying": 0,
+  "extract_model_usd": 0.0558,
+  "people_minutes": 1896
+ }
+}

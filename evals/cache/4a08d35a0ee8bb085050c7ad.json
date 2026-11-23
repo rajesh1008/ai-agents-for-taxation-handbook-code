@@ -1,0 +1,1 @@
+{"text": "{\"filing_status\":\"single\",\"primary\":{\"name\":\"Chloe Martin\",\"ssn\":\"481-00-1234\"},\"spouse\":null,\"dependents\":[],\"wages\":\"39990.00\",\"missing\":[],\"status_evidence\":\"Single filer\"}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 704, "output_tokens": 49, "latency_s": 0.82, "cached": false}

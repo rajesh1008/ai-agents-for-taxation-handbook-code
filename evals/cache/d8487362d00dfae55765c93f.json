@@ -1,0 +1,1 @@
+{"text": "{\"status\": \"EXEMPT\", \"reason\": \"Food ingredient for human consumption; not candy (contains egg whites, requires refrigeration), not a soft drink, not a dietary supplement, not heated/mixed by seller with utensils provided.\"}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 595, "output_tokens": 48, "latency_s": 0.75, "cached": false}

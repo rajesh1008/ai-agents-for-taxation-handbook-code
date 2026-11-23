@@ -1,0 +1,51 @@
+CBIC Notification No. 60/2020-Central Tax, 30 July 2020 (e-invoice schema version 1.1), from einvoice.gst.gov.in, fetched 16 Nov 2026 IST. Lines 100-130 and the GSTIN rows.
+
+                                                                                       DEXP: Deemed Export
+
+1.3   Document_ 1..1      Code            Mandato Enumerated List         INV /        Type of Document:
+      Type_Code           for Document    ry                              CRN /
+                          Type                                            DBN          INV for Invoice,
+
+                                                                                       CRN for Credit Note,
+                                                                                     DBN for Debit note.
+
+
+1.4   Document_ 1..1     Document        Mandato String                  Sa/1/2019   This is as per relevant rule in
+      Num                Number          ry      (Max Length:16)                     CGST/SGST/UTGST
+                                                                                     Rules.
+
+1.5   Document_ 1..1     Document        Mandato String                  21/07/201   The date on which the
+      Date               Date            ry      (DD/MM/YYYY)            9           Invoice was issued. Format
+                                                                                     "DD/MM/YYYY"
+
+1.6   Additional_ 0..1   Additional    Optional     Enumerated List      USD, EUR The field is for reporting
+      Currency_          Currency Code                                            additional currency, if any,
+      Code                                                                        in which all invoice amounts
+                                                                                  can be given, along with
+                                                                                  INR.
+
+                                                                                     One      such        additional
+                                                                                     currency may be used in the
+                                                                                     invoice, as per list published
+                                                                                     under ISO 4217 standard.
+
+                                                                                     List published and updated
+                                                                                     from time to time at
+4.2     Supplier_Tr 0..1    Trade Name of Optional      String (Max       ABC       A name by which the
+        ade_ Name           Supplier                    length:100)       Traders   Supplier is known, i.e.
+                                                                                    Business Name, other than
+                                                                                    legal name
+4.3     Supplier_    1..1   GSTIN of         Mandato String (Length:15)   29AADFV GSTIN of the Supplier
+         GSTIN              Supplier         ry                           7589C1ZX
+4.4     Supplier_    1..1   Supplier         Mandato String (Max          # 1-23-   Address 1 of the Supplier
+        Address1            Address 1        ry      length:100)          120, Flat (Building/Flat no.,
+                                                                          No. 3,    Road/Street, Locality etc.)
+                                                                          Nalanda
+                                                                          Apartment
+
+Older portal document E-INVOICE-SCHEMA.pdf (PDF created 10 Jan 2020), https://einvoice1.gst.gov.in/Documents/E-INVOICE-SCHEMA.pdf:
+38:11    Document Date                DocDtls.Dt          String (10)
+205:                                          1.00                 Mandatory
+238:             YYYY-MM-DD                   2019-12-01            Mandatory
+307:             Refer Master           10011000               Mandatory
+337:             YYYY-MM-DD   2020-05-01    Optional

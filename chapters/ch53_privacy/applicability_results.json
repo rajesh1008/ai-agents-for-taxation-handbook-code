@@ -1,0 +1,466 @@
+{
+ "flows": 29,
+ "subject_rows": 5810,
+ "per_regime": {
+  "FTC Safeguards | financial institution": 5332,
+  "IRC 7216 | preparer": 5332,
+  "Indiana breach | data base owner": 4489,
+  "DPDP | s.17(1)(d): s.8(1), 8(5) only": 1036,
+  "CERT-In | service provider in India": 1467,
+  "GDPR | controller": 46,
+  "UK GDPR | controller": 11,
+  "DPDP | fiduciary": 22,
+  "DPDP | processor": 412,
+  "GDPR | processor": 10,
+  "UK GDPR | processor": 38
+ },
+ "people_per_regime": {
+  "FTC Safeguards | financial institution": 4300,
+  "IRC 7216 | preparer": 4300,
+  "Indiana breach | data base owner": 3620,
+  "DPDP | s.17(1)(d): s.8(1), 8(5) only": 1036,
+  "CERT-In | service provider in India": 1467,
+  "GDPR | controller": 38,
+  "UK GDPR | controller": 9,
+  "DPDP | fiduciary": 21,
+  "DPDP | processor": 412,
+  "GDPR | processor": 5,
+  "UK GDPR | processor": 38
+ },
+ "people": 4773,
+ "excluded": {
+  "Indiana CDPA | IC 24-15-1-1(b)(2) financial institution": 4489,
+  "CCPA | 1798.140(d)(1)(A); 1798.145(e)": 92
+ },
+ "max_regimes_flow": {
+  "flow": [
+   "client",
+   "US-IN",
+   "ashgrove",
+   "IN"
+  ],
+  "n": 869,
+  "regimes": [
+   "CERT-In (service provider in India)",
+   "DPDP (s.17(1)(d): s.8(1), 8(5) only)",
+   "FTC Safeguards (financial institution)",
+   "IRC 7216 (preparer)",
+   "Indiana breach (data base owner)"
+  ]
+ },
+ "rows": [
+  {
+   "flow": [
+    "client",
+    "US-IN",
+    "ashgrove",
+    "US"
+   ],
+   "n": 3620,
+   "regimes": [
+    "FTC Safeguards (financial institution)",
+    "IRC 7216 (preparer)",
+    "Indiana breach (data base owner)"
+   ]
+  },
+  {
+   "flow": [
+    "client",
+    "US-IN",
+    "ashgrove",
+    "IN"
+   ],
+   "n": 869,
+   "regimes": [
+    "CERT-In (service provider in India)",
+    "DPDP (s.17(1)(d): s.8(1), 8(5) only)",
+    "FTC Safeguards (financial institution)",
+    "IRC 7216 (preparer)",
+    "Indiana breach (data base owner)"
+   ]
+  },
+  {
+   "flow": [
+    "client",
+    "US-OH",
+    "ashgrove",
+    "US"
+   ],
+   "n": 210,
+   "regimes": [
+    "FTC Safeguards (financial institution)",
+    "IRC 7216 (preparer)"
+   ]
+  },
+  {
+   "flow": [
+    "client",
+    "US-OH",
+    "ashgrove",
+    "IN"
+   ],
+   "n": 50,
+   "regimes": [
+    "CERT-In (service provider in India)",
+    "DPDP (s.17(1)(d): s.8(1), 8(5) only)",
+    "FTC Safeguards (financial institution)",
+    "IRC 7216 (preparer)"
+   ]
+  },
+  {
+   "flow": [
+    "client",
+    "US-IL",
+    "ashgrove",
+    "US"
+   ],
+   "n": 190,
+   "regimes": [
+    "FTC Safeguards (financial institution)",
+    "IRC 7216 (preparer)"
+   ]
+  },
+  {
+   "flow": [
+    "client",
+    "US-IL",
+    "ashgrove",
+    "IN"
+   ],
+   "n": 46,
+   "regimes": [
+    "CERT-In (service provider in India)",
+    "DPDP (s.17(1)(d): s.8(1), 8(5) only)",
+    "FTC Safeguards (financial institution)",
+    "IRC 7216 (preparer)"
+   ]
+  },
+  {
+   "flow": [
+    "client",
+    "US-MI",
+    "ashgrove",
+    "US"
+   ],
+   "n": 120,
+   "regimes": [
+    "FTC Safeguards (financial institution)",
+    "IRC 7216 (preparer)"
+   ]
+  },
+  {
+   "flow": [
+    "client",
+    "US-MI",
+    "ashgrove",
+    "IN"
+   ],
+   "n": 29,
+   "regimes": [
+    "CERT-In (service provider in India)",
+    "DPDP (s.17(1)(d): s.8(1), 8(5) only)",
+    "FTC Safeguards (financial institution)",
+    "IRC 7216 (preparer)"
+   ]
+  },
+  {
+   "flow": [
+    "client",
+    "US-CA",
+    "ashgrove",
+    "US"
+   ],
+   "n": 74,
+   "regimes": [
+    "FTC Safeguards (financial institution)",
+    "IRC 7216 (preparer)"
+   ]
+  },
+  {
+   "flow": [
+    "client",
+    "US-CA",
+    "ashgrove",
+    "IN"
+   ],
+   "n": 18,
+   "regimes": [
+    "CERT-In (service provider in India)",
+    "DPDP (s.17(1)(d): s.8(1), 8(5) only)",
+    "FTC Safeguards (financial institution)",
+    "IRC 7216 (preparer)"
+   ]
+  },
+  {
+   "flow": [
+    "client",
+    "DE",
+    "ashgrove",
+    "US"
+   ],
+   "n": 21,
+   "regimes": [
+    "FTC Safeguards (financial institution)",
+    "GDPR (controller)",
+    "IRC 7216 (preparer)"
+   ]
+  },
+  {
+   "flow": [
+    "client",
+    "DE",
+    "ashgrove",
+    "IN"
+   ],
+   "n": 5,
+   "regimes": [
+    "CERT-In (service provider in India)",
+    "DPDP (s.17(1)(d): s.8(1), 8(5) only)",
+    "FTC Safeguards (financial institution)",
+    "GDPR (controller)",
+    "IRC 7216 (preparer)"
+   ]
+  },
+  {
+   "flow": [
+    "client",
+    "FR",
+    "ashgrove",
+    "US"
+   ],
+   "n": 6,
+   "regimes": [
+    "FTC Safeguards (financial institution)",
+    "GDPR (controller)",
+    "IRC 7216 (preparer)"
+   ]
+  },
+  {
+   "flow": [
+    "client",
+    "FR",
+    "ashgrove",
+    "IN"
+   ],
+   "n": 1,
+   "regimes": [
+    "CERT-In (service provider in India)",
+    "DPDP (s.17(1)(d): s.8(1), 8(5) only)",
+    "FTC Safeguards (financial institution)",
+    "GDPR (controller)",
+    "IRC 7216 (preparer)"
+   ]
+  },
+  {
+   "flow": [
+    "client",
+    "NL",
+    "ashgrove",
+    "US"
+   ],
+   "n": 5,
+   "regimes": [
+    "FTC Safeguards (financial institution)",
+    "GDPR (controller)",
+    "IRC 7216 (preparer)"
+   ]
+  },
+  {
+   "flow": [
+    "client",
+    "NL",
+    "ashgrove",
+    "IN"
+   ],
+   "n": 1,
+   "regimes": [
+    "CERT-In (service provider in India)",
+    "DPDP (s.17(1)(d): s.8(1), 8(5) only)",
+    "FTC Safeguards (financial institution)",
+    "GDPR (controller)",
+    "IRC 7216 (preparer)"
+   ]
+  },
+  {
+   "flow": [
+    "client",
+    "IE",
+    "ashgrove",
+    "US"
+   ],
+   "n": 6,
+   "regimes": [
+    "FTC Safeguards (financial institution)",
+    "GDPR (controller)",
+    "IRC 7216 (preparer)"
+   ]
+  },
+  {
+   "flow": [
+    "client",
+    "IE",
+    "ashgrove",
+    "IN"
+   ],
+   "n": 1,
+   "regimes": [
+    "CERT-In (service provider in India)",
+    "DPDP (s.17(1)(d): s.8(1), 8(5) only)",
+    "FTC Safeguards (financial institution)",
+    "GDPR (controller)",
+    "IRC 7216 (preparer)"
+   ]
+  },
+  {
+   "flow": [
+    "client",
+    "GB",
+    "ashgrove",
+    "US"
+   ],
+   "n": 9,
+   "regimes": [
+    "FTC Safeguards (financial institution)",
+    "IRC 7216 (preparer)",
+    "UK GDPR (controller)"
+   ]
+  },
+  {
+   "flow": [
+    "client",
+    "GB",
+    "ashgrove",
+    "IN"
+   ],
+   "n": 2,
+   "regimes": [
+    "CERT-In (service provider in India)",
+    "DPDP (s.17(1)(d): s.8(1), 8(5) only)",
+    "FTC Safeguards (financial institution)",
+    "IRC 7216 (preparer)",
+    "UK GDPR (controller)"
+   ]
+  },
+  {
+   "flow": [
+    "client",
+    "IN",
+    "ashgrove",
+    "US"
+   ],
+   "n": 3,
+   "regimes": [
+    "DPDP (fiduciary)",
+    "FTC Safeguards (financial institution)",
+    "IRC 7216 (preparer)"
+   ]
+  },
+  {
+   "flow": [
+    "client",
+    "IN",
+    "ashgrove",
+    "IN"
+   ],
+   "n": 1,
+   "regimes": [
+    "CERT-In (service provider in India)",
+    "DPDP (fiduciary)",
+    "FTC Safeguards (financial institution)",
+    "IRC 7216 (preparer)"
+   ]
+  },
+  {
+   "flow": [
+    "client",
+    "US-FL",
+    "ashgrove",
+    "US"
+   ],
+   "n": 36,
+   "regimes": [
+    "FTC Safeguards (financial institution)",
+    "IRC 7216 (preparer)"
+   ]
+  },
+  {
+   "flow": [
+    "client",
+    "US-FL",
+    "ashgrove",
+    "IN"
+   ],
+   "n": 9,
+   "regimes": [
+    "CERT-In (service provider in India)",
+    "DPDP (s.17(1)(d): s.8(1), 8(5) only)",
+    "FTC Safeguards (financial institution)",
+    "IRC 7216 (preparer)"
+   ]
+  },
+  {
+   "flow": [
+    "client_employee",
+    "IN",
+    "northbridge_india",
+    "IN"
+   ],
+   "n": 412,
+   "regimes": [
+    "CERT-In (service provider in India)",
+    "DPDP (processor)"
+   ]
+  },
+  {
+   "flow": [
+    "client_employee",
+    "DE",
+    "northbridge_gmbh",
+    "IN"
+   ],
+   "n": 5,
+   "regimes": [
+    "CERT-In (service provider in India)",
+    "DPDP (s.17(1)(d): s.8(1), 8(5) only)",
+    "GDPR (processor)"
+   ]
+  },
+  {
+   "flow": [
+    "client_employee",
+    "DE",
+    "northbridge_gmbh",
+    "US"
+   ],
+   "n": 5,
+   "regimes": [
+    "GDPR (processor)"
+   ]
+  },
+  {
+   "flow": [
+    "client_employee",
+    "GB",
+    "northbridge_uk",
+    "US"
+   ],
+   "n": 38,
+   "regimes": [
+    "UK GDPR (processor)"
+   ]
+  },
+  {
+   "flow": [
+    "staff",
+    "IN",
+    "ashgrove",
+    "IN"
+   ],
+   "n": 18,
+   "regimes": [
+    "CERT-In (service provider in India)",
+    "DPDP (fiduciary)"
+   ]
+  }
+ ]
+}

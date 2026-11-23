@@ -1,0 +1,225 @@
+{
+ "reviews": 2240,
+ "signals": {
+  "P01": {
+   "items": 448,
+   "median_s": 1219.8579999751705,
+   "share_fast": 0.0,
+   "approve_rate": 0.9129464285714286,
+   "longest_approve_run": 49,
+   "streak_raw": true,
+   "seeded": 17,
+   "seeded_caught": 16,
+   "seed_hi": 0.9895395990150025,
+   "flags": []
+  },
+  "P02": {
+   "items": 448,
+   "median_s": 1205.3025795925264,
+   "share_fast": 0.0,
+   "approve_rate": 0.921875,
+   "longest_approve_run": 104,
+   "streak_raw": true,
+   "seeded": 19,
+   "seeded_caught": 19,
+   "seed_hi": 1.0,
+   "flags": []
+  },
+  "P03": {
+   "items": 448,
+   "median_s": 896.7388080939293,
+   "share_fast": 0.35267857142857145,
+   "approve_rate": 0.9263392857142857,
+   "longest_approve_run": 56,
+   "streak_raw": true,
+   "seeded": 26,
+   "seeded_caught": 8,
+   "seed_hi": 0.4998825832219837,
+   "flags": [
+    "fast",
+    "missed_seeds"
+   ]
+  },
+  "P04": {
+   "items": 448,
+   "median_s": 1270.0743013049628,
+   "share_fast": 0.0,
+   "approve_rate": 0.875,
+   "longest_approve_run": 26,
+   "streak_raw": false,
+   "seeded": 24,
+   "seeded_caught": 22,
+   "seed_hi": 0.9768411847029567,
+   "flags": []
+  },
+  "P05": {
+   "items": 448,
+   "median_s": 1193.06185309613,
+   "share_fast": 0.0,
+   "approve_rate": 0.9709821428571429,
+   "longest_approve_run": 96,
+   "streak_raw": true,
+   "seeded": 20,
+   "seeded_caught": 12,
+   "seed_hi": 0.781193467627183,
+   "flags": [
+    "approve_high",
+    "missed_seeds"
+   ]
+  }
+ },
+ "flags_by_week": {
+  "1": {
+   "P01": [
+    "approve_high"
+   ],
+   "P02": [],
+   "P03": [
+    "fast",
+    "missed_seeds"
+   ],
+   "P04": [],
+   "P05": [
+    "approve_high"
+   ]
+  },
+  "2": {
+   "P01": [],
+   "P02": [],
+   "P03": [
+    "fast",
+    "missed_seeds"
+   ],
+   "P04": [],
+   "P05": [
+    "approve_high"
+   ]
+  },
+  "4": {
+   "P01": [],
+   "P02": [],
+   "P03": [
+    "fast",
+    "missed_seeds"
+   ],
+   "P04": [],
+   "P05": [
+    "approve_high",
+    "missed_seeds"
+   ]
+  }
+ },
+ "seeds": {
+  "P01": {
+   "1": {
+    "rate": 1.0,
+    "lo": 0.20654931437723745,
+    "hi": 1.0,
+    "n": 1
+   },
+   "4": {
+    "rate": 0.9411764705882353,
+    "lo": 0.7301796936242461,
+    "hi": 0.9895395990150025,
+    "n": 17
+   }
+  },
+  "P02": {
+   "1": {
+    "rate": 1.0,
+    "lo": 0.6456695649333126,
+    "hi": 1.0,
+    "n": 7
+   },
+   "4": {
+    "rate": 1.0,
+    "lo": 0.8318207759473837,
+    "hi": 1.0,
+    "n": 19
+   }
+  },
+  "P03": {
+   "1": {
+    "rate": 0.125,
+    "lo": 0.02241749145005667,
+    "hi": 0.4708881822128535,
+    "n": 8
+   },
+   "4": {
+    "rate": 0.3076923076923077,
+    "lo": 0.16501315595463767,
+    "hi": 0.4998825832219837,
+    "n": 26
+   }
+  },
+  "P04": {
+   "1": {
+    "rate": 1.0,
+    "lo": 0.34238022750665303,
+    "hi": 1.0,
+    "n": 2
+   },
+   "4": {
+    "rate": 0.9166666666666666,
+    "lo": 0.741511978067893,
+    "hi": 0.9768411847029567,
+    "n": 24
+   }
+  },
+  "P05": {
+   "1": {
+    "rate": 0.625,
+    "lo": 0.30574239460262737,
+    "hi": 0.8631557141764026,
+    "n": 8
+   },
+   "4": {
+    "rate": 0.6,
+    "lo": 0.3865815007622531,
+    "hi": 0.781193467627183,
+    "n": 20
+   }
+  }
+ },
+ "team_seeds": {
+  "rate": 0.7264150943396226,
+  "lo": 0.6347527565057559,
+  "hi": 0.8022407113100302,
+  "n": 106
+ },
+ "signing": {
+  "ok": {
+   "n": 24,
+   "refused": 0,
+   "reasons": []
+  },
+  "self_approve": {
+   "n": 4,
+   "refused": 4,
+   "reasons": [
+    "four eyes"
+   ]
+  },
+  "tier": {
+   "n": 4,
+   "refused": 4,
+   "reasons": [
+    "role cannot approve tier high"
+   ]
+  },
+  "no_ptin": {
+   "n": 4,
+   "refused": 4,
+   "reasons": [
+    "signer has no PTIN"
+   ]
+  },
+  "unapproved": {
+   "n": 4,
+   "refused": 4,
+   "reasons": [
+    "not approved"
+   ]
+  }
+ }
+}

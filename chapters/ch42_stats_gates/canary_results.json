@@ -1,0 +1,12 @@
+{
+ "sample": 7,
+ "passes": 48,
+ "floor": 42,
+ "reference_rate": 0.9333,
+ "alert": false,
+ "invented": 0,
+ "tokens": [
+  109652,
+  3259
+ ]
+}

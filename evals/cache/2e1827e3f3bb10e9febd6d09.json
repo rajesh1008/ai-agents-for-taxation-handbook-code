@@ -1,0 +1,1 @@
+{"text": "{\"category\": \"none\", \"reason\": \"Interest income on bank deposits is standard financial income with no GloBE-specific adjustment or exclusion under the provided categories.\"}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 366, "output_tokens": 33, "latency_s": 0.61, "cached": false}

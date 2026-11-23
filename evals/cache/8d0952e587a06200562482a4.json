@@ -1,0 +1,1 @@
+{"text": "{\"interest\":4452.26,\"int_fed_wh\":0.0}", "model": "grok-4.3", "input_tokens": 348, "output_tokens": 17, "latency_s": 1.13, "cached": false, "cached_tokens": 256, "reasoning_tokens": 0, "cost_usd": 0.0002087}

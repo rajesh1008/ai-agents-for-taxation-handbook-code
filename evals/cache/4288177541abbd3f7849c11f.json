@@ -1,0 +1,1 @@
+{"text": "{\"kind\": \"deposit_in_transit\", \"entry\": [\"1050\", \"1240.00\", \"4000\", \"0.00\"], \"why\": \"Wholesale deposit not yet in bank stmt; record to sales per policy\"}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 581, "output_tokens": 50, "latency_s": 1.26, "cached": false}

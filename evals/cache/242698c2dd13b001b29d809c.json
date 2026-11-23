@@ -1,0 +1,1 @@
+{"text": "{\"filing_status\":\"hoh\",\"primary\":{\"name\":\"Tom Becker\",\"ssn\":\"422-00-8810\"},\"spouse\":null,\"dependents\":[],\"wages\":\"72300.00\",\"missing\":[\"dependents\"],\"status_evidence\":\"wants to file as head of household\"}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 726, "output_tokens": 58, "latency_s": 0.88, "cached": false}

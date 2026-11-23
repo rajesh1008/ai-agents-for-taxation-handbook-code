@@ -1,0 +1,71 @@
+M01 ['us/irc/179', '1120-S:K11'] {'passages': (0, 4), 'passages+comp': (1, 4), 'graph, forms only': (4, 4), 'graph': (4, 4), 'graph+passages': (4, 4)}
+M02 [] {'passages': (0, 3), 'passages+comp': (0, 3), 'graph, forms only': (0, 3), 'graph': (0, 3), 'graph+passages': (0, 3)}
+M03 ['1120-S:K12a'] {'passages': (0, 2), 'passages+comp': (1, 2), 'graph, forms only': (2, 2), 'graph': (2, 2), 'graph+passages': (2, 2)}
+M04 ['K-1(1120-S):16D'] {'passages': (0, 2), 'passages+comp': (0, 2), 'graph, forms only': (2, 2), 'graph': (2, 2), 'graph+passages': (2, 2)}
+M05 ['K-1(1120-S):17V'] {'passages': (0, 1), 'passages+comp': (0, 1), 'graph, forms only': (1, 1), 'graph': (1, 1), 'graph+passages': (1, 1)}
+M06 ['SchC:31'] {'passages': (0, 3), 'passages+comp': (0, 3), 'graph, forms only': (3, 3), 'graph': (3, 3), 'graph+passages': (3, 3)}
+M07 ['SchD:21'] {'passages': (1, 2), 'passages+comp': (2, 2), 'graph, forms only': (2, 2), 'graph': (2, 2), 'graph+passages': (2, 2)}
+M08 ['W-2:10'] {'passages': (0, 3), 'passages+comp': (0, 3), 'graph, forms only': (3, 3), 'graph': (3, 3), 'graph+passages': (3, 3)}
+M09 ['W-2:6'] {'passages': (0, 2), 'passages+comp': (0, 2), 'graph, forms only': (1, 2), 'graph': (2, 2), 'graph+passages': (2, 2)}
+M10 ['8949:totals'] {'passages': (2, 2), 'passages+comp': (2, 2), 'graph, forms only': (1, 2), 'graph': (1, 2), 'graph+passages': (2, 2)}
+M11 [] {'passages': (0, 2), 'passages+comp': (0, 2), 'graph, forms only': (0, 2), 'graph': (0, 2), 'graph+passages': (0, 2)}
+M12 [] {'passages': (1, 2), 'passages+comp': (2, 2), 'graph, forms only': (0, 2), 'graph': (0, 2), 'graph+passages': (1, 2)}
+{
+ "graph": {
+  "nodes": 58298,
+  "edges": 51082,
+  "by_type": {
+   "Entity": 2,
+   "Form": 18,
+   "Jurisdiction": 2,
+   "Line": 53,
+   "Person": 2,
+   "Provision": 58221
+  },
+  "by_relation": {
+   "CITES": 33423,
+   "FILES": 3,
+   "FLOWS_TO": 48,
+   "GOVERNED_BY": 20,
+   "HAS_LINE": 53,
+   "IN": 1,
+   "ISSUES": 1,
+   "LIMITED_BY": 9,
+   "OWNS": 2,
+   "USES_TERM": 17522
+  }
+ },
+ "dangling statute refs skipped": 2743,
+ "summary": {
+  "passages": {
+   "complete": "1/12",
+   "gold recall": 0.143,
+   "mean provisions": 5.0,
+   "mean words": 819
+  },
+  "passages+comp": {
+   "complete": "3/12",
+   "gold recall": 0.286,
+   "mean provisions": 10.3,
+   "mean words": 1614
+  },
+  "graph, forms only": {
+   "complete": "7/12",
+   "gold recall": 0.679,
+   "mean provisions": 2.2,
+   "mean words": 535
+  },
+  "graph": {
+   "complete": "8/12",
+   "gold recall": 0.714,
+   "mean provisions": 8.9,
+   "mean words": 5764
+  },
+  "graph+passages": {
+   "complete": "9/12",
+   "gold recall": 0.786,
+   "mean provisions": 13.6,
+   "mean words": 6544
+  }
+ }
+}

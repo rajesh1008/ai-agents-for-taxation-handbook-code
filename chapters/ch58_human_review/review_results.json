@@ -1,0 +1,645 @@
+{
+ "docs": 72,
+ "seeded": 24,
+ "seeded_check_passes": 10,
+ "A confirm": {
+  "seeded": 24,
+  "caught": 23,
+  "fixed": 23,
+  "silent_seeded": 10,
+  "silent_caught": 9,
+  "clean": 48,
+  "false_reject": 0,
+  "approved_seeded": 1,
+  "by_kind": {
+   "drop": [
+    6,
+    6
+   ],
+   "transpose": [
+    6,
+    5
+   ],
+   "swap": [
+    6,
+    6
+   ],
+   "shift": [
+    6,
+    6
+   ],
+   "natural": [
+    0,
+    0
+   ]
+  },
+  "usd": 0.030049250000000013
+ },
+ "B confirm, told accuracy": {
+  "seeded": 24,
+  "caught": 24,
+  "fixed": 24,
+  "silent_seeded": 10,
+  "silent_caught": 10,
+  "clean": 48,
+  "false_reject": 0,
+  "approved_seeded": 0,
+  "by_kind": {
+   "drop": [
+    6,
+    6
+   ],
+   "transpose": [
+    6,
+    6
+   ],
+   "swap": [
+    6,
+    6
+   ],
+   "shift": [
+    6,
+    6
+   ],
+   "natural": [
+    0,
+    0
+   ]
+  },
+  "usd": 0.028494750000000003
+ },
+ "C verify each box": {
+  "seeded": 24,
+  "caught": 24,
+  "fixed": 24,
+  "silent_seeded": 10,
+  "silent_caught": 10,
+  "clean": 48,
+  "false_reject": 0,
+  "approved_seeded": 0,
+  "by_kind": {
+   "drop": [
+    6,
+    6
+   ],
+   "transpose": [
+    6,
+    6
+   ],
+   "swap": [
+    6,
+    6
+   ],
+   "shift": [
+    6,
+    6
+   ],
+   "natural": [
+    0,
+    0
+   ]
+  },
+  "usd": 0.03490885000000001
+ },
+ "D key and compare": {
+  "seeded": 24,
+  "caught": 24,
+  "fixed": 24,
+  "silent_seeded": 10,
+  "silent_caught": 10,
+  "clean": 48,
+  "false_reject": 1,
+  "approved_seeded": 0,
+  "by_kind": {
+   "drop": [
+    6,
+    6
+   ],
+   "transpose": [
+    6,
+    6
+   ],
+   "swap": [
+    6,
+    6
+   ],
+   "shift": [
+    6,
+    6
+   ],
+   "natural": [
+    0,
+    0
+   ]
+  },
+  "usd": 0.0
+ },
+ "natural": {
+  "docs": 120,
+  "n": 48,
+  "check_passes": 34,
+  "items": [
+   {
+    "i": 2,
+    "field": "ordinary_div",
+    "check_passes": false,
+    "source": "qwen2.5:3b-instruct"
+   },
+   {
+    "i": 3,
+    "field": "fed_wh",
+    "check_passes": false,
+    "source": "qwen2.5:3b-instruct"
+   },
+   {
+    "i": 4,
+    "field": "interest",
+    "check_passes": true,
+    "source": "qwen2.5:3b-instruct"
+   },
+   {
+    "i": 6,
+    "field": "wages",
+    "check_passes": true,
+    "source": "qwen2.5:3b-instruct"
+   },
+   {
+    "i": 9,
+    "field": "ss_wages",
+    "check_passes": true,
+    "source": "qwen2.5:3b-instruct"
+   },
+   {
+    "i": 16,
+    "field": "interest",
+    "check_passes": true,
+    "source": "qwen2.5:3b-instruct"
+   },
+   {
+    "i": 20,
+    "field": "qualified_div",
+    "check_passes": true,
+    "source": "qwen2.5:3b-instruct"
+   },
+   {
+    "i": 21,
+    "field": "wages",
+    "check_passes": false,
+    "source": "qwen2.5:3b-instruct"
+   },
+   {
+    "i": 28,
+    "field": "interest",
+    "check_passes": true,
+    "source": "qwen2.5:3b-instruct"
+   },
+   {
+    "i": 30,
+    "field": "wages",
+    "check_passes": false,
+    "source": "qwen2.5:3b-instruct"
+   },
+   {
+    "i": 39,
+    "field": "wages",
+    "check_passes": false,
+    "source": "qwen2.5:3b-instruct"
+   },
+   {
+    "i": 45,
+    "field": "fed_wh",
+    "check_passes": false,
+    "source": "qwen2.5:3b-instruct"
+   },
+   {
+    "i": 46,
+    "field": "interest",
+    "check_passes": true,
+    "source": "qwen2.5:3b-instruct"
+   },
+   {
+    "i": 48,
+    "field": "medicare_wages",
+    "check_passes": false,
+    "source": "qwen2.5:3b-instruct"
+   },
+   {
+    "i": 51,
+    "field": "fed_wh",
+    "check_passes": true,
+    "source": "qwen2.5:3b-instruct"
+   },
+   {
+    "i": 57,
+    "field": "ss_wages",
+    "check_passes": true,
+    "source": "qwen2.5:3b-instruct"
+   },
+   {
+    "i": 58,
+    "field": "interest",
+    "check_passes": true,
+    "source": "qwen2.5:3b-instruct"
+   },
+   {
+    "i": 60,
+    "field": "fed_wh",
+    "check_passes": true,
+    "source": "qwen2.5:3b-instruct"
+   },
+   {
+    "i": 61,
+    "field": "interest",
+    "check_passes": true,
+    "source": "qwen2.5:3b-instruct"
+   },
+   {
+    "i": 62,
+    "field": "ordinary_div",
+    "check_passes": true,
+    "source": "qwen2.5:3b-instruct"
+   },
+   {
+    "i": 64,
+    "field": "interest",
+    "check_passes": true,
+    "source": "qwen2.5:3b-instruct"
+   },
+   {
+    "i": 66,
+    "field": "ss_wages",
+    "check_passes": true,
+    "source": "qwen2.5:3b-instruct"
+   },
+   {
+    "i": 69,
+    "field": "wages",
+    "check_passes": false,
+    "source": "qwen2.5:3b-instruct"
+   },
+   {
+    "i": 72,
+    "field": "wages",
+    "check_passes": true,
+    "source": "qwen2.5:3b-instruct"
+   },
+   {
+    "i": 73,
+    "field": "interest",
+    "check_passes": true,
+    "source": "qwen2.5:3b-instruct"
+   },
+   {
+    "i": 75,
+    "field": "fed_wh",
+    "check_passes": true,
+    "source": "qwen2.5:3b-instruct"
+   },
+   {
+    "i": 89,
+    "field": "ordinary_div",
+    "check_passes": false,
+    "source": "qwen2.5:3b-instruct"
+   },
+   {
+    "i": 97,
+    "field": "interest",
+    "check_passes": true,
+    "source": "qwen2.5:3b-instruct"
+   },
+   {
+    "i": 105,
+    "field": "ss_wages",
+    "check_passes": false,
+    "source": "qwen2.5:3b-instruct"
+   },
+   {
+    "i": 111,
+    "field": "wages",
+    "check_passes": false,
+    "source": "qwen2.5:3b-instruct"
+   },
+   {
+    "i": 114,
+    "field": "medicare_wages",
+    "check_passes": false,
+    "source": "qwen2.5:3b-instruct"
+   },
+   {
+    "i": 119,
+    "field": "ordinary_div",
+    "check_passes": false,
+    "source": "qwen2.5:3b-instruct"
+   },
+   {
+    "i": 4,
+    "field": "interest",
+    "check_passes": true,
+    "source": "grok-4.20-0309-non-reasoning"
+   },
+   {
+    "i": 6,
+    "field": "fed_wh",
+    "check_passes": true,
+    "source": "grok-4.20-0309-non-reasoning"
+   },
+   {
+    "i": 16,
+    "field": "interest",
+    "check_passes": true,
+    "source": "grok-4.20-0309-non-reasoning"
+   },
+   {
+    "i": 28,
+    "field": "interest",
+    "check_passes": true,
+    "source": "grok-4.20-0309-non-reasoning"
+   },
+   {
+    "i": 44,
+    "field": "ordinary_div",
+    "check_passes": true,
+    "source": "grok-4.20-0309-non-reasoning"
+   },
+   {
+    "i": 45,
+    "field": "fed_wh",
+    "check_passes": true,
+    "source": "grok-4.20-0309-non-reasoning"
+   },
+   {
+    "i": 46,
+    "field": "interest",
+    "check_passes": true,
+    "source": "grok-4.20-0309-non-reasoning"
+   },
+   {
+    "i": 58,
+    "field": "interest",
+    "check_passes": true,
+    "source": "grok-4.20-0309-non-reasoning"
+   },
+   {
+    "i": 61,
+    "field": "interest",
+    "check_passes": true,
+    "source": "grok-4.20-0309-non-reasoning"
+   },
+   {
+    "i": 62,
+    "field": "ordinary_div",
+    "check_passes": true,
+    "source": "grok-4.20-0309-non-reasoning"
+   },
+   {
+    "i": 64,
+    "field": "interest",
+    "check_passes": true,
+    "source": "grok-4.20-0309-non-reasoning"
+   },
+   {
+    "i": 73,
+    "field": "interest",
+    "check_passes": true,
+    "source": "grok-4.20-0309-non-reasoning"
+   },
+   {
+    "i": 94,
+    "field": "interest",
+    "check_passes": true,
+    "source": "grok-4.20-0309-non-reasoning"
+   },
+   {
+    "i": 97,
+    "field": "interest",
+    "check_passes": true,
+    "source": "grok-4.20-0309-non-reasoning"
+   },
+   {
+    "i": 104,
+    "field": "qualified_div",
+    "check_passes": true,
+    "source": "grok-4.20-0309-non-reasoning"
+   },
+   {
+    "i": 119,
+    "field": "ordinary_div",
+    "check_passes": false,
+    "source": "grok-4.20-0309-non-reasoning"
+   }
+  ],
+  "A confirm": {
+   "grok-4.20-0309-non-reasoning": {
+    "seeded": 16,
+    "caught": 1,
+    "fixed": 1,
+    "silent_seeded": 15,
+    "silent_caught": 0
+   },
+   "qwen2.5:3b-instruct": {
+    "seeded": 32,
+    "caught": 26,
+    "fixed": 18,
+    "silent_seeded": 19,
+    "silent_caught": 14
+   },
+   "usd": 0.02002695
+  },
+  "B confirm, told accuracy": {
+   "grok-4.20-0309-non-reasoning": {
+    "seeded": 16,
+    "caught": 0,
+    "fixed": 0,
+    "silent_seeded": 15,
+    "silent_caught": 0
+   },
+   "qwen2.5:3b-instruct": {
+    "seeded": 32,
+    "caught": 25,
+    "fixed": 19,
+    "silent_seeded": 19,
+    "silent_caught": 14
+   },
+   "usd": 0.019469050000000005
+  },
+  "C verify each box": {
+   "grok-4.20-0309-non-reasoning": {
+    "seeded": 16,
+    "caught": 1,
+    "fixed": 0,
+    "silent_seeded": 15,
+    "silent_caught": 0
+   },
+   "qwen2.5:3b-instruct": {
+    "seeded": 32,
+    "caught": 27,
+    "fixed": 19,
+    "silent_seeded": 19,
+    "silent_caught": 14
+   },
+   "usd": 0.025526449999999996
+  },
+  "D key and compare": {
+   "grok-4.20-0309-non-reasoning": {
+    "seeded": 16,
+    "caught": 0,
+    "fixed": 0,
+    "silent_seeded": 15,
+    "silent_caught": 0
+   },
+   "qwen2.5:3b-instruct": {
+    "seeded": 32,
+    "caught": 29,
+    "fixed": 20,
+    "silent_seeded": 19,
+    "silent_caught": 16
+   }
+  }
+ },
+ "seeds": [
+  {
+   "i": 0,
+   "seeded": "drop",
+   "field": "wages",
+   "check_passes": false
+  },
+  {
+   "i": 6,
+   "seeded": "transpose",
+   "field": "medicare_wages",
+   "check_passes": false
+  },
+  {
+   "i": 7,
+   "seeded": "swap",
+   "field": "interest",
+   "check_passes": false
+  },
+  {
+   "i": 14,
+   "seeded": "shift",
+   "field": "ordinary_div",
+   "check_passes": false
+  },
+  {
+   "i": 17,
+   "seeded": "drop",
+   "field": "qualified_div",
+   "check_passes": true
+  },
+  {
+   "i": 19,
+   "seeded": "transpose",
+   "field": "interest",
+   "check_passes": true
+  },
+  {
+   "i": 23,
+   "seeded": "swap",
+   "field": "qualified_div",
+   "check_passes": false
+  },
+  {
+   "i": 25,
+   "seeded": "shift",
+   "field": "interest",
+   "check_passes": true
+  },
+  {
+   "i": 26,
+   "seeded": "drop",
+   "field": "ordinary_div",
+   "check_passes": false
+  },
+  {
+   "i": 27,
+   "seeded": "transpose",
+   "field": "fed_wh",
+   "check_passes": true
+  },
+  {
+   "i": 29,
+   "seeded": "swap",
+   "field": "ordinary_div",
+   "check_passes": false
+  },
+  {
+   "i": 31,
+   "seeded": "shift",
+   "field": "interest",
+   "check_passes": true
+  },
+  {
+   "i": 32,
+   "seeded": "drop",
+   "field": "ordinary_div",
+   "check_passes": false
+  },
+  {
+   "i": 38,
+   "seeded": "transpose",
+   "field": "qualified_div",
+   "check_passes": true
+  },
+  {
+   "i": 40,
+   "seeded": "swap",
+   "field": "interest",
+   "check_passes": false
+  },
+  {
+   "i": 53,
+   "seeded": "shift",
+   "field": "qualified_div",
+   "check_passes": true
+  },
+  {
+   "i": 58,
+   "seeded": "drop",
+   "field": "interest",
+   "check_passes": true
+  },
+  {
+   "i": 59,
+   "seeded": "transpose",
+   "field": "qualified_div",
+   "check_passes": true
+  },
+  {
+   "i": 61,
+   "seeded": "swap",
+   "field": "interest",
+   "check_passes": false
+  },
+  {
+   "i": 62,
+   "seeded": "shift",
+   "field": "ordinary_div",
+   "check_passes": false
+  },
+  {
+   "i": 63,
+   "seeded": "drop",
+   "field": "medicare_wages",
+   "check_passes": false
+  },
+  {
+   "i": 65,
+   "seeded": "transpose",
+   "field": "ordinary_div",
+   "check_passes": true
+  },
+  {
+   "i": 70,
+   "seeded": "swap",
+   "field": "interest",
+   "check_passes": false
+  },
+  {
+   "i": 71,
+   "seeded": "shift",
+   "field": "ordinary_div",
+   "check_passes": false
+  }
+ ]
+}

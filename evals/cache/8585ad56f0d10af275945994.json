@@ -1,0 +1,1 @@
+{"text": "{\"kind\":\"transposition\",\"entry\":[{\"account\":\"5000\",\"debit\":\"9.00\",\"credit\":\"0.00\"},{\"account\":\"6145\",\"debit\":\"0.00\",\"credit\":\"9.00\"}],\"why\":\"9 difference is transposition (bank cleared 1245, books recorded 1254)\"}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 625, "output_tokens": 62, "latency_s": 1.07, "cached": false}

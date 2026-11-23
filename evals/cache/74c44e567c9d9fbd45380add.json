@@ -1,0 +1,1 @@
+{"text": "{\"code\": \"ACCEPT\", \"evidence\": \"Engineering design and analysis services for industrial machinery makers; reports a single engineering services segment.\"}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 355, "output_tokens": 28, "latency_s": 0.48, "cached": false}

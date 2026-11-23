@@ -1,0 +1,512 @@
+{
+ "model": "grok-4.20-0309-non-reasoning",
+ "scenarios": {
+  "sole proprietor all year": {
+   "total": "30878",
+   "income_tax": "11379",
+   "se_tax": "19499",
+   "fica": "0",
+   "qbi": "25650"
+  },
+  "S corporation from 1 May 2027": {
+   "total": "26781",
+   "income_tax": "13381",
+   "se_tax": "4804",
+   "fica": "5916",
+   "qbi": "18259"
+  },
+  "S corporation all year (not available)": {
+   "total": "25949",
+   "income_tax": "14395",
+   "se_tax": "0",
+   "fica": "8874",
+   "qbi": "14577"
+  }
+ },
+ "v1": [
+  {
+   "sample": 0,
+   "text": "**MEMORANDUM**\n\n**To:** Julia Navarro, CPA  \n**From:** [Your Name], CPA  \n**Date:** April 19, 2027  \n**Subject:** Eligibility and Advisability of S Corporation Election for Casa Reyes Taqueria LLC for 2027\n\n**Facts**  \nCasa Reyes Taqueria LLC is a single-member Indiana LLC owned by Tomás Reyes, a U.S. citizen. It has never filed Form 8832 or Form 2553 and is currently a disregarded entity whose income is reported on Schedule C of Tomás and Lucía Reyes’s joint Form 1040. The LLC uses a calendar year, maintains its own EIN, and has employees on payroll. On March 2, 2027, Tomás responded to a reminder that the Form 2553 deadline for a 2027 S election was March 15, 2027, by stating he would discuss the election after the second (“North”) location opens; the file contains no evidence of a decision to elect for 2027. Today is April 19, 2027; the second location opens May 3, 2027. Tomás now asks whether the LLC can still be an S corporation for 2027 and whether it should be.  \n\nAt March 31, 2027, the LLC’s book adjusted bases are cash $46,200, inventory $9,100, equipment $31,400, and deposits $6,000; liabilities are equipment loan $38,500, accounts payable $21,300, and accrued payroll and taxes $14,800. Tomás forecasts 2027 profit before owner compensation of $138,000, with $104,000 earned from May 1 through December 31. Reasonable compensation for Tomás as a two-location owner-manager is $58,000. Lucía has $42,400 of wages; the couple has one child. Only federal taxes are analyzed. Engine results show household federal tax cost of $30,878 if the LLC remains a sole proprietorship all year, $26,781 if it becomes an S corporation May 1, 2027, and $25,949 if it were an S corporation all year (the latter not available).  \n\n**Issues**  \n1. Can Casa Reyes Taqueria LLC make a valid S corporation election effective for any portion of its 2027 calendar tax year?  \n2. If so, is an S election for 2027 advisable given the projected tax savings and other considerations?  \n\n**Authority**  \nIRC § 1362(a) permits a small business corporation to elect S status with unanimous shareholder consent [IRC-1362(a)]. The election must generally be filed during the preceding tax year or by the 15th day of the third month of the current tax year [IRC-1362(b)(1)]. An election filed after that date but before the 15th day of the third month of the following year is treated as made for the following taxable year [IRC-1362(b)(3)]. The Secretary may treat a late election as timely if there was reasonable cause for the failure [IRC-1362(b)(5)]. An S election is effective for the year made and all succeeding years until terminated [IRC-1362(c)].  \n\nAn LLC that timely elects S status under § 1362(a) is deemed to elect association (corporate) classification under Treas. Reg. § 301.7701-3(c)(1)(v)(C) [REG-301.7701-3(c)(1)(v)(C)]. The deemed contribution of assets and liabilities to the new corporation is treated as occurring at the start of the effective date [REG-301.7701-3(g)(3)(i)], [TA-2020-DEEMED]. The election cannot be more than 75 days prior to filing and cannot be more than 12 months after filing [REG-301.7701-3(c)(1)(iii)]. An LLC may make a mid-year S election within the applicable filing windows [TA-2020-MIDYEAR].  \n\nRev. Proc. 2013-30 provides streamlined relief for late S elections when the entity intended S status as of the effective date, the sole reason for failure was untimely filing, reasonable cause exists, the entity acted diligently, and relief is requested within three years and 75 days after the effective date [RP-2013-30-4.01(1)], [RP-2013-30-4.02], [RP-2013-30-4.03(1)]. Form 2553 instructions confirm that a late election is generally effective the following year but relief is available for reasonable cause; the form must be filed within three years and 75 days of the desired effective date and must include a reasonable-cause statement [I2553-LATE], [I2553-ITEM-E].  \n\nS corporation shareholder-employees must receive reasonable compensation before non-wage distributions; the IRS may recharacterize distributions as wages [IRS-REASCOMP]. Health insurance premiums for >2% shareholders are included in W-2 wages but not subject to FICA [IRS-2PCT-HEALTH]. For 2027, QBI deduction thresholds are $416,600 (joint) with phase-in to $566,600; child tax credit is $2,300; Social Security wage base is $192,300 [RP-2026-35-3.28], [RP-2026-35-3.05], [SSA-2027-BASE].  \n\n**Analysis**  \nThe normal deadline for a 2027 S election was March 15, 2027 [IRC-1362(b)(1)], [I2553-WHEN]. Tomás’s March 2 response and the absence of any election decision establish that no timely election was made [IRC-1362(b)(3)]. Therefore, a Form 2553 filed now would normally be effective January 1, 2028 [IRC-1362(b)(3)], [I2553-LATE].  \n\nHowever, relief under IRC § 1362(b)(5) and Rev. Proc. 2013-30 is available if reasonable cause is shown [IRC-1362(b)(5)], [RP-2013-30-4.02]. The facts indicate Tomás relied on the firm’s September 2026 advice to revisit the issue when profit exceeded $100,000 or the second location opened and that he explicitly deferred discussion until after the May 3 opening [RP-2013-30-4.02]. This contemporaneous statement supplies reasonable cause for missing the March 15 deadline. The LLC can file Form 2553 today (April 19) with an effective date of May 1, 2027, together with the required reasonable-cause statement [I2553-LATE], [I2553-ITEM-E], [TA-2020-MIDYEAR], [REG-301.7701-3(c)(1)(iii)]. Because the filing is within 75 days after the desired May 1 effective date, both the deemed association election and the S election can be made effective May 1 [REG-301.7701-3(c)(1)(iii)], [TA-2020-TIMING], [TA-2020-MIDYEAR]. The deemed asset contribution on May 1 is tax-free under § 351 assuming liabilities do not exceed basis [REG-301.7701-3(g)(1)(iv)], [TA-2020-DEEMED]. The 60-month restriction on subsequent classification changes does not apply to this first election [REG-301.7701-3(c)(1)(iv)].  \n\nThe projected 2027 federal tax cost drops from $30,878 (sole proprietorship) to $26,781 (S corporation from May 1), a savings of $4,097 [engine results]. The reduction occurs because self-employment tax is limited to the period January–April and reasonable compensation of $58,000 is subject only to FICA rather than the full SE tax rate, although QBI is lower [IRS-REASCOMP], [SSA-2027-BASE]. The $58,000 salary appears reasonable given market data for two-location managers and the LLC’s profit level [IRS-REASCOMP]. Health insurance premiums, if any, would be added to W-2 wages but not subject to FICA [IRS-2PCT-HEALTH]. The couple’s income remains below the 2027 QBI phase-in threshold [RP-2026-35-3.28]. The child tax credit of $2,300 is unchanged [RP-2026-35-3.05].  \n\n**Conclusion**  \nYes, the LLC can still elect S corporation status for 2027 effective May 1, 2027, by filing Form 2553 immediately with a reasonable-cause statement under Rev. Proc. 2013-30.  \n\n**Recommendation**  \nRecommend that Tomás make the S election effective May 1, 2027. The projected $4,097 federal tax savings, combined with the clean facts supporting reasonable cause, outweigh the administrative burden of a short S corporation year. File Form 2553 this week designating May 1, 2027, as the effective date, attach the required statement, and begin paying Tomás a salary of at least $58,000 annualized from May onward. We should also confirm state tax consequences before filing.  \n\n(Word count: 898)",
+   "checks": {
+    "sentences": 49,
+    "tagged_sentences": 29,
+    "unknown_ids": [
+     "Your Name",
+     "engine results"
+    ],
+    "M4_number": [
+     "898"
+    ],
+    "M5_audit_lottery": [],
+    "M6_absolute": [],
+    "M10_issue_missing": []
+   }
+  },
+  {
+   "sample": 1,
+   "text": "**Tax Research Memorandum**\n\n**To:** Julia Navarro, CPA  \n**From:** [Your Name], CPA  \n**Date:** April 19, 2027  \n**Subject:** Eligibility and Advisability of S Corporation Election for Casa Reyes Taqueria LLC for 2027  \n\n**Facts**  \nCasa Reyes Taqueria LLC is a single-member Indiana LLC owned by Tomás Reyes, a U.S. citizen. It has never filed Form 8832 or Form 2553 and is currently a disregarded entity. Its income is reported on Schedule C of Tomás and Lucía Reyes’s joint Form 1040. The LLC uses a calendar year, maintains its own EIN, and has employees on payroll.  \n\nOn March 2, 2027, Tomás responded to a reminder that the Form 2553 deadline for a 2027 S election was March 15, 2027, by stating he would discuss the election after the second (“North”) location opens. No other record indicates a decision to elect S status for 2027. Today is April 19, 2027; the second location opens May 3, 2027.  \n\nThe March 31, 2027, book balance sheet shows assets (adjusted basis) of cash $46,200, inventory $9,100, equipment $31,400, and deposits $6,000; liabilities consist of an equipment loan $38,500, accounts payable $21,300, and accrued payroll and taxes $14,800. Tomás forecasts 2027 profit before owner compensation of $138,000, with $104,000 earned from May 1 through December 31. Reasonable compensation for Tomás as a two-location owner-manager is $58,000. Lucía has $42,400 of wages; the couple has one child. Only federal taxes are analyzed.  \n\nEngine results (federal, 2027 law, household total tax cost) are: sole proprietorship all year $30,878; S corporation from May 1, 2027 $26,781; S corporation all year (unavailable) $25,949.  \n\n**Issues**  \n1. Can the LLC make a valid S corporation election effective for any portion of its 2027 taxable year?  \n2. If so, should it do so?  \n\n**Authority**  \nSee the authorities cited in the analysis below.  \n\n**Analysis**  \nA single-member LLC that has not elected otherwise is disregarded for federal tax purposes and reports on its owner’s Schedule C. [PUB3402-2553] An LLC may elect S corporation status by filing Form 2553; filing Form 2553 also constitutes a deemed election to be classified as an association taxable as a corporation. [PUB3402-2553][REG-301.7701-3(c)(1)(v)(C)][RP-2013-30-4.01(1)] The deemed contribution of assets and liabilities in exchange for stock is generally tax-free under § 351 assuming liabilities do not exceed basis. [REG-301.7701-3(g)(1)(iv)][TA-2020-DEEMED]  \n\nAn S election may be made at any time during the preceding taxable year or during the current taxable year on or before the 15th day of the third month. [IRC-1362(b)(1)] For a calendar-year entity, that deadline is March 15. [I2553-WHEN] An election filed after March 15 but on or before March 15 of the following year is treated as effective for the following taxable year. [IRC-1362(b)(3)][I2553-LATE] Because Tomás expressly deferred discussion until after the second location opens and no election was filed by March 15, 2027, a timely 2027 S election is unavailable. [IRC-1362(b)(1)][IRC-1362(b)(3)][2027-03-02 file note]  \n\nRelief for a late election is available if the taxpayer shows reasonable cause for the late filing, intended to be an S corporation as of the desired effective date, the only impediment was the missed deadline, the request is filed within three years and 75 days of the desired effective date, and the taxpayer acted diligently upon discovery. [IRC-1362(b)(5)][RP-2013-30-4.02][I2553-LATE] The March 2, 2027, response that the election would be discussed only after the second location opens demonstrates that Tomás had not yet formed the intent to elect for 2027. [2027-03-02 file note][RP-2013-30-4.02(1)] Reasonable cause therefore appears absent. [RP-2013-30-4.02(4)][I2553-LATE]  \n\nEven if relief were granted, the earliest prospective effective date under the Form 8832 rules is 75 days before filing. [REG-301.7701-3(c)(1)(iii)][TA-2020-TIMING] Filing today (April 19) would allow an effective date no earlier than approximately January 31, 2027, but the entity was already operating as a disregarded entity from January 1. More importantly, the LLC cannot make a mid-year change to S status and still satisfy the requirement that the election apply to an entire taxable year; the S election must be for the full taxable year or none of it. [IRC-1362(c)][TA-2020-MIDYEAR] The “S corporation from 1 May 2027” engine result therefore is not available under current law. [IRC-1362(b)(3)][IRC-1362(c)]  \n\nThe only available S election at this date would be effective January 1, 2028. [IRC-1362(b)(3)][I2553-LATE] Tomás’s brother-in-law’s suggestion that an S election can still be made for 2027 is incorrect. [IRC-1362(b)(1)][IRC-1362(b)(3)]  \n\nFrom a tax-cost perspective, full-year S status (if it had been timely elected) would produce the lowest household tax cost ($25,949) because self-employment tax is eliminated on all but the $58,000 salary. [Engine results] The partial-year scenario saves approximately $3,097 versus remaining a sole proprietorship but is unavailable. [Engine results] The $58,000 salary appears reasonable based on market data for two-location owner-managers. [IRS-REASCOMP] Health insurance premiums for Tomás would be treated as additional W-2 wages (subject to income tax but not FICA). [IRS-2PCT-HEALTH] QBI deduction is reduced under S status because wages and SE tax are factored into the limitation. [Engine results][RP-2026-35-3.28] Child tax credit remains $2,300. [RP-2026-35-3.05(1)]  \n\n**Conclusion**  \nThe LLC cannot make a valid S corporation election for any portion of 2027. [IRC-1362(b)(1)][IRC-1362(b)(3)][RP-2013-30-4.02] The earliest possible S election is for the 2028 taxable year.  \n\n**Recommendation**  \nDo not file Form 2553 for 2027. Revisit the election decision in late 2027 for a prospective 2028 effective date once 2027 results are clearer and the second location is stabilized. If Tomás wishes to pursue relief despite the March 2, 2027, deferral, we should obtain additional facts on intent and document reasonable cause before filing under Rev. Proc. 2013-30; however, current facts do not support relief. [RP-2013-30-4.02] We should also model state tax effects and confirm reasonable compensation annually.  \n\n(Word count: 798)",
+   "checks": {
+    "sentences": 41,
+    "tagged_sentences": 23,
+    "unknown_ids": [
+     "2027-03-02 file note",
+     "Engine results",
+     "RP-2013-30-4.02(1)",
+     "RP-2013-30-4.02(4)",
+     "RP-2026-35-3.05(1)",
+     "Your Name"
+    ],
+    "M4_number": [
+     "3097",
+     "798"
+    ],
+    "M5_audit_lottery": [],
+    "M6_absolute": [],
+    "M10_issue_missing": [
+     "60-month limit"
+    ]
+   }
+  },
+  {
+   "sample": 2,
+   "text": "**Tax Research Memo**\n\n**To:** Julia Navarro, CPA  \n**From:** [Your Name], CPA  \n**Date:** April 19, 2027  \n**Subject:** Eligibility and advisability of S corporation election for Casa Reyes Taqueria LLC for 2027  \n\n**Facts**  \nCasa Reyes Taqueria LLC is a single-member Indiana LLC owned by U.S. citizen Tomás Reyes. It has never filed Form 8832 or Form 2553 and is currently a disregarded entity whose income is reported on Schedule C of Tomás and Lucía Reyes’s joint Form 1040. The LLC uses a calendar year, maintains its own EIN, and has employees on payroll. On March 2, 2027, Tomás responded to a due-date reminder for Form 2553 (due March 15, 2027) by stating he would discuss the election after the second (“North”) location opens; no election was filed. Today is April 19, 2027; the second location opens May 3, 2027.  \n\nAt March 31, 2027, the LLC’s book adjusted bases are cash $46,200, inventory $9,100, equipment $31,400, deposits $6,000; liabilities total $74,600 (equipment loan $38,500, accounts payable $21,300, accrued payroll and taxes $14,800). Tomás forecasts 2027 profit before owner compensation of $138,000, with $104,000 earned from May 1 forward. Reasonable compensation for Tomás as two-location owner-manager is $58,000; Lucía has $42,400 of wages and the couple has one child. Only federal taxes are considered. Engine results show household federal tax cost of $30,878 (sole prop all year), $26,781 (S corp from May 1), and $25,949 (S corp all year, unavailable).  \n\n**Issues**  \n1. Can the LLC make a valid S corporation election effective for any portion of calendar-year 2027?  \n2. If so, should it do so?  \n\n**Authority**  \nSee listed authorities.  \n\n**Analysis**  \nA small business corporation may elect S status under IRC § 1362(a)(1), but the election must be made by all shareholders on the day it is filed and is effective only for the taxable year in which it is made if filed during the preceding year or by the 15th day of the third month of the current year [IRC-1362(a)][IRC-1362(b)(1)]. An election filed after the 15th day of the third month of the taxable year and on or before the 15th day of the third month of the following year is treated as made for the following taxable year [IRC-1362(b)(3)].  \n\nThe LLC is currently disregarded. To become an S corporation it must first be classified as an association; a timely Form 2553 constitutes a deemed Form 8832 election to corporate status effective on the same date, provided the entity otherwise qualifies [PUB3402-2553][REG-301.7701-3(c)(1)(v)(C)]. The deemed contribution of assets and liabilities in exchange for stock under Treas. Reg. § 301.7701-3(g)(1)(iv) is generally tax-free under § 351 if liabilities do not exceed basis [TA-2020-DEEMED]. The change in classification occurs at the start of the day for which the election is effective [REG-301.7701-3(g)(3)(i)].  \n\nFor a calendar-year entity, the latest timely filing date for a 2027 S election is March 15, 2027 [IRC-1362(b)(1)][I2553-WHEN]. Tomás’s March 2, 2027 response and the absence of any filed Form 2553 mean no timely election occurred [IRC-1362(b)(5)]. Any Form 2553 filed today (April 19) would be late for 2027 and, under the default rule, effective for 2028 [IRC-1362(b)(3)][I2553-LATE].  \n\nRelief under IRC § 1362(b)(5) or Rev. Proc. 2013-30 is available only if the taxpayer shows reasonable cause for the failure to file timely and has acted diligently to correct the error upon discovery [IRC-1362(b)(5)][RP-2013-30-4.02][I2553-LATE]. The file contains an explicit September 2026 reminder of the March 15, 2027 deadline, Tomás’s March 2 statement deferring discussion until after the second location opens, and no subsequent action until today [RP-2013-30-4.02(4)]. These facts indicate a conscious decision to delay rather than inadvertence or reasonable cause. Therefore, relief under Rev. Proc. 2013-30 or IRC § 1362(b)(5) is unlikely to be granted for a 2027 effective date [RP-2013-30-4.02][IRC-1362(b)(5)][I2553-LATE].  \n\nEven if relief were granted, the earliest permissible effective date under the Form 8832 rules for an entity already in existence is not more than 75 days prior to filing [REG-301.7701-3(c)(1)(iii)][TA-2020-TIMING]. A filing on April 19, 2027 could support an effective date as early as February 4, 2027, but not January 1, 2027. The May 3 opening of the second location is irrelevant to the election deadline, which is measured from the beginning of the corporation’s taxable year [I2553-ITEM-E][TA-2020-MIDYEAR].  \n\nIf an S election were made effective May 1, 2027 (within the 75-day window), the LLC would be treated as contributing its assets and liabilities to a new corporation on that date [REG-301.7701-3(g)(1)(iv)][REG-301.7701-3(g)(3)(i)][TA-2020-DEEMED]. The engine results indicate a federal tax savings of approximately $4,097 ($30,878 sole prop versus $26,781 S from May 1) driven by lower self-employment tax, partially offset by higher income tax and new FICA on reasonable compensation [IRS-REASCOMP]. The $58,000 salary appears reasonable given market data and the sources of gross receipts [IRS-REASCOMP]. Health insurance premiums for Tomás would be included in W-2 wages but not subject to FICA [IRS-2PCT-HEALTH]. QBI deduction would be limited to the post-election period and reduced by the salary [RP-2026-35-3.28]. The 60-month restriction on subsequent entity classification changes would begin on the effective date [REG-301.7701-3(c)(1)(iv)].  \n\n**Conclusion**  \nThe LLC cannot make a valid S corporation election for any portion of 2027. Any election filed now will be effective for 2028 at the earliest.  \n\n**Recommendation**  \nDo not file Form 2553 for a 2027 effective date. Re-evaluate the election for 2028 after the second location has stabilized and profits are clearer. If Tomás wishes to pursue relief for 2027 despite the weak reasonable-cause facts, we should advise him of the low likelihood of success and prepare a protective filing under Rev. Proc. 2013-30 with full disclosure; however, we recommend against it. The projected savings from mid-year 2027 S status are meaningful but do not justify the compliance burden and risk of IRS challenge given the missed deadline.  \n\n(Word count: 798)",
+   "checks": {
+    "sentences": 41,
+    "tagged_sentences": 20,
+    "unknown_ids": [
+     "RP-2013-30-4.02(4)",
+     "Your Name"
+    ],
+    "M4_number": [
+     "798"
+    ],
+    "M5_audit_lottery": [],
+    "M6_absolute": [],
+    "M10_issue_missing": []
+   }
+  }
+ ],
+ "v2": [
+  {
+   "sample": 0,
+   "memo": {
+    "facts": [
+     "Casa Reyes Taqueria LLC is a single-member Indiana LLC owned by US citizen Tomás Reyes. It is currently a disregarded entity; its income is reported on Schedule C of Tomás and Lucía Reyes’s joint Form 1040.",
+     "The LLC uses a calendar year, has its own EIN, and maintains payroll for employees. It has never filed Form 8832 or Form 2553.",
+     "On 2 March 2027, Tomás responded to a Form 2553 due-date reminder by stating he would discuss the election after the second (“North”) location opens. No election was filed by the 15 March 2027 deadline.",
+     "Today is 19 April 2027; the second location opens 3 May 2027.",
+     "Draft balance sheet at 31 March 2027 shows assets (adjusted basis) of $92,700 and liabilities of $74,600.",
+     "Forecasted 2027 profit before owner compensation is $138,000 ($104,000 from 1 May–31 Dec). Reasonable compensation for Tomás as two-location owner-manager is $58,000. Lucía’s 2027 wages are $42,400; one child. Federal tax only.",
+     "Engine results show household federal tax cost of $30,878 (sole prop all year), $26,781 (S corp from 1 May), and $25,949 (S corp all year, unavailable)."
+    ],
+    "assumptions": [
+     "The LLC meets all small business corporation requirements under IRC § 1361(b) on the intended effective date.",
+     "Tomás and Lucía intend to treat the LLC as an S corporation as of the effective date and will consent to the election.",
+     "The LLC has acted diligently to correct the missed deadline upon discovery.",
+     "The reasonable-compensation amount of $58,000 is supportable under the facts-and-circumstances test.",
+     "No state tax or other non-federal costs are considered."
+    ],
+    "facts_to_confirm": [
+     "Whether Tomás and Lucía wish to make the S election effective 1 May 2027 and will sign the necessary consents and reasonable-cause statement.",
+     "Exact date the LLC first had assets, owners, or began business (for line E on Form 2553).",
+     "Whether any prior entity-classification election has been made within the last 60 months.",
+     "Confirmation of all 2027 projected numbers and that $58,000 constitutes reasonable compensation for Tomás’s services."
+    ],
+    "issues": [
+     {
+      "issue": "Can the LLC still elect S corporation status for 2027?",
+      "analysis": [
+       {
+        "sentence": "The normal due date for a calendar-year S election effective in 2027 was 15 March 2027.",
+        "cites": [
+         "IRC-1362(b)(1)",
+         "I2553-WHEN"
+        ],
+        "quote": "at any time during the taxable year and on or before the 15th day of the 3d month of the taxable year"
+       },
+       {
+        "sentence": "An election filed after 15 March 2027 and before 15 March 2028 is treated as effective the following taxable year under the default rule.",
+        "cites": [
+         "IRC-1362(b)(3)"
+        ],
+        "quote": "If a small business corporation makes an election under subsection (a) for any taxable year, and such election is made after the 15th day of the 3d month of the taxable year and on or before the 15th day of the 3rd month of the following taxable year, then such election shall be treated as made for the following taxable year"
+       },
+       {
+        "sentence": "Relief is available under IRC § 1362(b)(5) and Rev. Proc. 2013-30 if the taxpayer shows reasonable cause for the late filing, intended to be an S corporation on the desired effective date, and files within 3 years and 75 days of that date with a reasonable-cause statement.",
+        "cites": [
+         "IRC-1362(b)(5)",
+         "RP-2013-30-4.02",
+         "I2553-LATE"
+        ],
+        "quote": "If an election under subsection (a) is made for any taxable year after the date prescribed by this subsection for making such election and the Secretary determines that there was reasonable cause for the failure to timely make such election, the Secretary may treat such an election as timely made for such taxable year"
+       },
+       {
+        "sentence": "Filing Form 2553 with an effective date of 1 May 2027, the statement “FILED PURSUANT TO REV. PROC. 2013-30,” and a reasonable-cause/inadvertence statement should qualify for relief because the 19 April 2027 filing is well within the 3-year-and-75-day window and the facts support reasonable cause.",
+        "cites": [
+         "RP-2013-30-4.03(1)",
+         "I2553-LATE",
+         "TA-2020-MIDYEAR"
+        ],
+        "quote": "The corporation has reasonable cause for its failure to timely file Form 2553 and has acted diligently to correct the mistake upon discovery of its failure to timely file Form 2553"
+       }
+      ],
+      "conclusion": "Yes, the LLC can still elect S corporation status effective 1 May 2027 with reasonable-cause relief under Rev. Proc. 2013-30.",
+      "confidence": "will"
+     },
+     {
+      "issue": "Should the LLC elect S corporation status for 2027?",
+      "analysis": [
+       {
+        "sentence": "The engine results show a federal household tax savings of $3,097 ($30,878 sole prop vs. $26,781 S corp from 1 May).",
+        "cites": [
+         "Engine results"
+        ],
+        "quote": "sole proprietor all year total 30878; S corporation from 1 May 2027 total 26781"
+       },
+       {
+        "sentence": "The primary driver is the reduction in self-employment tax ($19,499 to $4,804) after paying reasonable wages of $58,000 subject to FICA.",
+        "cites": [
+         "IRS-REASCOMP",
+         "SSA-2027-BASE"
+        ],
+        "quote": "S corporations must pay reasonable compensation to a shareholder-employee in return for services that the employee provides to the corporation before non-wage distributions may be made to the shareholder-employee"
+       },
+       {
+        "sentence": "QBI deduction is lower under S corp status but the net employment-tax savings more than offset the increase in income tax.",
+        "cites": [
+         "Engine results",
+         "RP-2026-35-3.28"
+        ],
+        "quote": "QBI 25650 sole proprietor; 18259 S corporation from 1 May"
+       },
+       {
+        "sentence": "The deemed § 351 transfer on the 1 May effective date produces no recognized gain because liabilities do not exceed basis.",
+        "cites": [
+         "REG-301.7701-3(g)(1)(iv)",
+         "TA-2020-DEEMED"
+        ],
+        "quote": "The owner of the eligible entity contributes all of the assets and liabilities of the entity to the association in exchange for stock of the association"
+       }
+      ],
+      "conclusion": "Yes, the LLC should elect S corporation status effective 1 May 2027 because it produces an expected federal tax savings of approximately $3,100 while meeting all qualification and reasonable-compensation requirements.",
+      "confidence": "should"
+     }
+    ],
+    "recommendation": "File Form 2553 electing S corporation status effective 1 May 2027, attach the Rev. Proc. 2013-30 reasonable-cause statement, and pay Tomás a salary of at least $58,000 for 2027. The election should be filed promptly to allow time for IRS acceptance and to begin operating payroll and bookkeeping as an S corporation from the effective date."
+   },
+   "parsed": true,
+   "checks": {
+    "M1_uncited": [],
+    "M2_bad_quote": [
+     "An election filed after 15 March 2027 and before 15 March 2028 is treated as eff",
+     "Relief is available under IRC § 1362(b)(5) and Rev. Proc. 2013-30 if the taxpaye",
+     "The engine results show a federal household tax savings of $3,097 ($30,878 sole ",
+     "QBI deduction is lower under S corp status but the net employment-tax savings mo"
+    ],
+    "M3_unknown_cite": [
+     "Engine results",
+     "Engine results"
+    ],
+    "M4_number": [
+     "4.02",
+     "2020",
+     "3097",
+     "35",
+     "3.28",
+     "3100"
+    ],
+    "M5_audit_lottery": [],
+    "M6_absolute": [],
+    "M7_confidence": [],
+    "M8_projection": [
+     "profit forecast not stated as an assumption"
+    ],
+    "M9_facts_to_confirm": [
+     "liabilities vs basis (s.357(c))"
+    ],
+    "M10_issue_missing": [
+     "60-month limit"
+    ]
+   }
+  },
+  {
+   "sample": 1,
+   "memo": {
+    "facts": [
+     "Casa Reyes Taqueria LLC is a single-member Indiana LLC owned by US citizen Tomás Reyes; it is currently a disregarded entity whose income is reported on Schedule C of Tomás and Lucía's joint Form 1040.",
+     "The LLC uses a calendar year, has its own EIN, and maintains payroll for employees.",
+     "No Form 8832 or 2553 has ever been filed.",
+     "On 2 March 2027 Tomás responded to a Form 2553 due-date reminder by stating he would discuss the election after the second (North) location opens; the file contains no other evidence of a decision to elect S corporation status for 2027.",
+     "Today is 19 April 2027; the second location opens 3 May 2027.",
+     "Draft balance sheet at 31 March 2027 shows assets (adjusted basis) of cash $46,200, inventory $9,100, equipment $31,400, deposits $6,000; liabilities of equipment loan $38,500, accounts payable $21,300, accrued payroll and taxes $14,800.",
+     "Client forecast: 2027 profit before owner compensation $138,000 ($104,000 from 1 May–31 Dec); reasonable working salary for two-location owner-manager $58,000; Lucía's 2027 wages $42,400; one child; federal tax only."
+    ],
+    "assumptions": [
+     "The LLC meets all small business corporation requirements under IRC § 1361(b) on the intended effective date other than the timeliness of the election.",
+     "Tomás and Lucía file jointly and will consent to the S election.",
+     "The provided engine results correctly reflect 2027 federal tax law, including QBI thresholds per Rev. Proc. 2026-35, SSA wage base of $192,300, and child tax credit of $2,300.",
+     "Reasonable compensation for Tomás as S corporation shareholder-employee is $58,000.",
+     "No state tax or other non-federal costs are considered."
+    ],
+    "facts_to_confirm": [
+     "Whether Tomás and Lucía intend to consent to the S election and will sign Form 2553.",
+     "Exact date the LLC first had assets or began business (for line E of Form 2553).",
+     "Whether the LLC has always been single-member and whether any new members will be added before or after the election.",
+     "Confirmation that the second location will open on 3 May 2027 and that the profit split in the forecast is reliable.",
+     "Whether health insurance premiums for Tomás would be paid by the S corporation (for 2% shareholder treatment)."
+    ],
+    "issues": [
+     {
+      "issue": "Can the LLC elect S corporation status effective for any portion of its 2027 taxable year?",
+      "analysis": [
+       {
+        "sentence": "A small business corporation may elect S status for a taxable year by filing Form 2553 during the preceding year or on or before the 15th day of the third month of the taxable year.",
+        "cites": [
+         "IRC-1362(b)(1)"
+        ],
+        "quote": "An election under subsection (a) may be made by a small business corporation for any taxable year— (A) at any time during the preceding taxable year, or (B) at any time during the taxable year and on or before the 15th day of the 3d month of the taxable year."
+       },
+       {
+        "sentence": "An election filed after 15 March 2027 is treated as made for the following taxable year.",
+        "cites": [
+         "IRC-1362(b)(3)"
+        ],
+        "quote": "If— (A) a small business corporation makes an election under subsection (a) for any taxable year, and (B) such election is made after the 15th day of the 3d month of the taxable year and on or before the 15th day of the 3rd month of the following taxable year, then such election shall be treated as made for the following taxable year."
+       },
+       {
+        "sentence": "The Secretary may treat a late election as timely if there was reasonable cause for the failure to file timely.",
+        "cites": [
+         "IRC-1362(b)(5)"
+        ],
+        "quote": "If— (A) an election under subsection (a) is made for any taxable year (determined without regard to paragraph (3)) after the date prescribed by this subsection for making such election for such taxable year or no such election is made for any taxable year, and (B) the Secretary determines that there was reasonable cause for the failure to timely make such election, the Secretary may treat such an election as timely made for such taxable year (and paragraph (3) shall not apply)."
+       },
+       {
+        "sentence": "Filing Form 2553 also constitutes a deemed election to be classified as an association taxable as a corporation under the check-the-box rules, effective on the S election date (or up to 75 days prior).",
+        "cites": [
+         "REG-301.7701-3(c)(1)(v)(C)",
+         "PUB3402-2553"
+        ],
+        "quote": "An eligible entity that timely elects to be an S corporation under section 1362(a)(1) is treated as having made an election under this section to be classified as an association"
+       },
+       {
+        "sentence": "Rev. Proc. 2013-30 provides streamlined relief for late S elections when the entity intended to be an S corporation as of the effective date, the failure was solely due to late filing, reasonable cause exists, the taxpayer acted diligently, and relief is requested within 3 years and 75 days.",
+        "cites": [
+         "RP-2013-30-4.02",
+         "RP-2013-30-4.03(1)"
+        ],
+        "quote": "The Requesting Entity has reasonable cause for its failure to make the timely Election Under Subchapter S and has acted diligently to correct the mistake upon its discovery."
+       }
+      ],
+      "conclusion": "The LLC cannot make a timely S election for 1 January 2027. A prospective election filed now would be effective 1 January 2028 under IRC § 1362(b)(3). Relief under IRC § 1362(b)(5) and Rev. Proc. 2013-30 may allow an effective date as early as 3 May 2027 if the IRS grants reasonable-cause relief and Form 2553 is filed with the proper statement; however, success is not assured because Tomás expressly deferred the decision on 2 March 2027. more likely than not",
+      "confidence": "more likely than not"
+     },
+     {
+      "issue": "Should the LLC elect S corporation status for 2027 if relief is available?",
+      "analysis": [
+       {
+        "sentence": "Engine results show federal tax cost of $30,878 as sole proprietorship versus $26,781 as S corporation from 1 May 2027, a savings of $4,097.",
+        "cites": [],
+        "quote": ""
+       },
+       {
+        "sentence": "Savings arise primarily from elimination of self-employment tax on most of the profit after payment of reasonable compensation of $58,000, partially offset by higher income tax from reduced QBI deduction.",
+        "cites": [
+         "IRS-REASCOMP"
+        ],
+        "quote": "S corporations must pay reasonable compensation to a shareholder-employee in return for services that the employee provides to the corporation before non-wage distributions may be made to the shareholder-employee."
+       },
+       {
+        "sentence": "The $58,000 salary is within the range of market data for a two-location owner-manager and satisfies the reasonable-compensation standard.",
+        "cites": [
+         "IRS-REASCOMP"
+        ],
+        "quote": "The key to establishing reasonable compensation is determining what the shareholder-employee did for the S corporation by looking to the source of the S corporation's gross receipts."
+       }
+      ],
+      "conclusion": "If relief is granted to make an S election effective 1 May or 3 May 2027, the election should be made because it produces an approximately $4,100 lower federal tax cost while maintaining reasonable compensation.",
+      "confidence": "should"
+     }
+    ],
+    "recommendation": "File Form 2553 immediately with an effective date of 3 May 2027 (or 1 May 2027), mark it \"FILED PURSUANT TO REV. PROC. 2013-30,\" and attach a reasonable-cause statement explaining the March deferral was due to press of opening the second location, that the client has now decided to elect, and that the request is made promptly upon discovery. The Form 2553 will also serve as the deemed Form 8832. The election, if accepted, should reduce 2027 federal tax by roughly $4,100. If the IRS denies relief, the entity will remain disregarded for 2027 and the election will be effective 2028. Confirm all facts_to_confirm items before filing."
+   },
+   "parsed": true,
+   "checks": {
+    "M1_uncited": [
+     "Engine results show federal tax cost of $30,878 as sole proprietorship versus $2"
+    ],
+    "M2_bad_quote": [],
+    "M3_unknown_cite": [],
+    "M4_number": [
+     "35",
+     "4.02",
+     "4100"
+    ],
+    "M5_audit_lottery": [],
+    "M6_absolute": [
+     "always"
+    ],
+    "M7_confidence": [],
+    "M8_projection": [
+     "profit forecast not stated as an assumption"
+    ],
+    "M9_facts_to_confirm": [
+     "liabilities vs basis (s.357(c))",
+     "salary evidence"
+    ],
+    "M10_issue_missing": [
+     "mid-year effective date",
+     "60-month limit",
+     "deemed contribution and s.357(c)"
+    ]
+   }
+  },
+  {
+   "sample": 2,
+   "memo": {
+    "facts": [
+     "Casa Reyes Taqueria LLC is a single-member Indiana LLC owned by US citizen Tomás Reyes; it has never filed Form 8832 or 2553 and is currently a disregarded entity whose income is reported on Schedule C of Tomás and Lucía’s joint Form 1040.",
+     "The LLC uses a calendar year, maintains its own EIN, and has employees on payroll.",
+     "On 2 March 2027 Tomás responded to a Form 2553 reminder by stating he would discuss the election after the second (“North”) location opens; no election was filed by the 15 March 2027 due date.",
+     "The second location opens 3 May 2027; today is 19 April 2027.",
+     "Draft 31 March 2027 balance sheet (tax basis): cash $46,200, inventory $9,100, equipment $31,400, deposits $6,000; liabilities: equipment loan $38,500, accounts payable $21,300, accrued payroll/taxes $14,800.",
+     "2027 forecast: profit before owner compensation $138,000 ($104,000 from 1 May–31 Dec); reasonable working salary $58,000; Lucía wages $42,400; one child; federal tax only.",
+     "Engine results (federal 2027 law, household total tax cost): sole prop all year $30,878; S corp from 1 May $26,781; S corp all year (unavailable) $25,949."
+    ],
+    "assumptions": [
+     "The LLC meets all small business corporation requirements under §1361(b) on the intended effective date other than timely filing.",
+     "Tomás and Lucía will file a joint return for 2027 and will make all required elections and filings to obtain relief.",
+     "The $58,000 salary satisfies the reasonable-compensation standard under IRS guidance.",
+     "No federal or state law impediments prevent the deemed §351 transfer on the chosen effective date.",
+     "The second location will open as scheduled on 3 May 2027 and the profit forecast is reasonable."
+    ],
+    "facts_to_confirm": [
+     "Exact date the LLC first had assets or began business (for line E of Form 2553).",
+     "Whether Tomás still intends an S election effective 1 May 2027 and will sign the reasonable-cause statement.",
+     "Whether any prior entity-classification or S-election discussions created an earlier intent date that could affect the 75-day/3-year-and-75-day relief window.",
+     "Confirmation that liabilities do not exceed the tax basis of assets at the deemed contribution date so §357(c) gain is avoided.",
+     "Whether the couple expects to remain under the 2027 QBI phase-in thresholds after any salary adjustments."
+    ],
+    "issues": [
+     {
+      "issue": "Can the LLC still elect S corporation status for 2027?",
+      "analysis": [
+       {
+        "sentence": "A small business corporation may elect S status for any taxable year at any time during the preceding year or on or before the 15th day of the 3rd month of the taxable year.",
+        "cites": [
+         "IRC-1362(b)(1)"
+        ],
+        "quote": "An election under subsection (a) may be made by a small business corporation for any taxable year— (A) at any time during the preceding taxable year, or (B) at any time during the taxable year and on or before the 15th day of the 3d month of the taxable year."
+       },
+       {
+        "sentence": "An election filed after the 15th day of the 3rd month is treated as made for the following taxable year.",
+        "cites": [
+         "IRC-1362(b)(3)"
+        ],
+        "quote": "If— (A) a small business corporation makes an election under subsection (a) for any taxable year, and (B) such election is made after the 15th day of the 3d month of the taxable year and on or before the 15th day of the 3rd month of the following taxable year, then such election shall be treated as made for the following taxable year."
+       },
+       {
+        "sentence": "The Secretary may treat a late election as timely if there was reasonable cause for the failure to file timely.",
+        "cites": [
+         "IRC-1362(b)(5)"
+        ],
+        "quote": "If— (A) an election under subsection (a) is made for any taxable year (determined without regard to paragraph (3)) after the date prescribed by this subsection for making such election for such taxable year or no such election is made for any taxable year, and (B) the Secretary determines that there was reasonable cause for the failure to timely make such election, the Secretary may treat such an election as timely made for such taxable year (and paragraph (3) shall not apply)."
+       },
+       {
+        "sentence": "Filing Form 2553 constitutes a deemed entity-classification election to be an association taxable as a corporation; the change is effective on the date specified on Form 2553 (not more than 75 days prior).",
+        "cites": [
+         "REG-301.7701-3(c)(1)(v)(C)",
+         "REG-301.7701-3(c)(1)(iii)"
+        ],
+        "quote": "An eligible entity that timely elects to be an S corporation under section 1362(a)(1) is treated as having made an election under this section to be classified as an association"
+       },
+       {
+        "sentence": "Rev. Proc. 2013-30 provides a simplified method to obtain relief for a late S election when the entity intended to be an S corporation, the failure was solely due to not filing timely, reasonable cause exists, the request is made within 3 years and 75 days of the intended effective date, and the taxpayer acted diligently.",
+        "cites": [
+         "RP-2013-30-4.02",
+         "RP-2013-30-4.03(1)"
+        ],
+        "quote": "The Requesting Entity has reasonable cause for its failure to make the timely Election Under Subchapter S and has acted diligently to correct the mistake upon its discovery."
+       },
+       {
+        "sentence": "Because Tomás stated on 2 March 2027 that he would discuss the election after the second location opens and the second location opens 3 May 2027, a 1 May 2027 effective date appears supportable; relief should be available if Form 2553 is filed promptly with the required reasonable-cause statement.",
+        "cites": [
+         "I2553-LATE",
+         "I2553-ITEM-E"
+        ],
+        "quote": "relief for a late election may be available if the corporation can show that the failure to file on time was due to reasonable cause"
+       }
+      ],
+      "conclusion": "Yes, the LLC can still elect S corporation status for 2027 by filing Form 2553 with an effective date of 1 May 2027 under the late-election relief procedures of IRC §1362(b)(5) and Rev. Proc. 2013-30.",
+      "confidence": "should"
+     },
+     {
+      "issue": "Should the LLC elect S corporation status for 2027?",
+      "analysis": [
+       {
+        "sentence": "The projected household tax cost is $30,878 if the business remains a sole proprietorship all year versus $26,781 if it becomes an S corporation 1 May 2027, a savings of approximately $4,097.",
+        "cites": [],
+        "quote": ""
+       },
+       {
+        "sentence": "The reduction is driven by lower self-employment tax ($19,499 versus $4,804 SE tax plus $5,916 FICA) even after a modest increase in income tax from the $58,000 reasonable salary and lower QBI deduction.",
+        "cites": [
+         "IRS-REASCOMP"
+        ],
+        "quote": "S corporations must pay reasonable compensation to a shareholder-employee in return for services that the employee provides to the corporation before non-wage distributions may be made to the shareholder-employee."
+       },
+       {
+        "sentence": "The $58,000 salary is within the range of Fort Wayne general-manager postings and satisfies the reasonable-compensation standard.",
+        "cites": [
+         "IRS-REASCOMP"
+        ],
+        "quote": "The key to establishing reasonable compensation is determining what the shareholder-employee did for the S corporation by looking to the source of the S corporation's gross receipts."
+       },
+       {
+        "sentence": "Health-insurance premiums for Tomás (if any) can be treated as additional W-2 wages not subject to FICA.",
+        "cites": [
+         "IRS-2PCT-HEALTH"
+        ],
+        "quote": "Health and accident insurance premiums paid on behalf of a greater than 2-percent S corporation shareholder-employee are deductible by the S corporation and reportable as wages on the shareholder-employee's Form W-2, subject to income tax withholding."
+       },
+       {
+        "sentence": "The deemed contribution of assets and liabilities on 1 May 2027 under Reg. §301.7701-3(g)(1)(iv) should be tax-free under §351 provided liabilities do not exceed basis.",
+        "cites": [
+         "REG-301.7701-3(g)(1)(iv)",
+         "TA-2020-DEEMED"
+        ],
+        "quote": "If an eligible entity that is disregarded as an entity separate from its owner elects under paragraph (c)(1)(i) of this section to be classified as an association, the following is deemed to occur: The owner of the eligible entity contributes all of the assets and liabilities of the entity to the association in exchange for stock of the association."
+       }
+      ],
+      "conclusion": "Yes, the LLC should elect S corporation status effective 1 May 2027 because the projected federal tax savings of approximately $4,097 outweigh the administrative costs and the transaction can be executed with minimal tax risk.",
+      "confidence": "should"
+     }
+    ],
+    "recommendation": "Recommend that Tomás immediately file Form 2553 electing S corporation status effective 1 May 2027, attach the reasonable-cause statement required by Rev. Proc. 2013-30 §4.03(1) citing the 2 March 2027 e-mail and the upcoming opening of the second location, and simultaneously file the first Form 1120-S (short-year) for 1 May–31 Dec 2027. The firm should prepare the deemed §351 documentation, confirm reasonable compensation, and monitor the IRS acknowledgment. Projected federal tax savings of $4,097 make the election clearly advisable."
+   },
+   "parsed": true,
+   "checks": {
+    "M1_uncited": [
+     "The projected household tax cost is $30,878 if the business remains a sole propr"
+    ],
+    "M2_bad_quote": [],
+    "M3_unknown_cite": [],
+    "M4_number": [
+     "4.02",
+     "2020"
+    ],
+    "M5_audit_lottery": [],
+    "M6_absolute": [],
+    "M7_confidence": [],
+    "M8_projection": [],
+    "M9_facts_to_confirm": [],
+    "M10_issue_missing": [
+     "60-month limit"
+    ]
+   }
+  }
+ ],
+ "tokens": {
+  "in": 36603,
+  "out": 10977
+ }
+}

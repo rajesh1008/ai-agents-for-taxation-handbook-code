@@ -1,0 +1,97 @@
+{
+ "desk v2 (T2)": {
+  "verdict": "PASS",
+  "reasons": [
+   "all conditions met"
+  ],
+  "items": 50,
+  "runs": 6,
+  "pass": "280/300",
+  "fail_upper": 0.1133,
+  "diff": 0.0533,
+  "diff_lo": 0.0,
+  "diff_hi": 0.1167
+ },
+ "desk v2_t0 (T2)": {
+  "verdict": "PASS",
+  "reasons": [
+   "all conditions met"
+  ],
+  "items": 50,
+  "runs": 3,
+  "pass": "143/150",
+  "fail_upper": 0.0933,
+  "diff": 0.0733,
+  "diff_lo": 0.0133,
+  "diff_hi": 0.1467
+ },
+ "desk v2_g43 (T2)": {
+  "verdict": "PASS",
+  "reasons": [
+   "all conditions met"
+  ],
+  "items": 50,
+  "runs": 3,
+  "pass": "146/150",
+  "fail_upper": 0.0667,
+  "diff": 0.0933,
+  "diff_lo": 0.0233,
+  "diff_hi": 0.1733
+ },
+ "desk v2_g43, first two runs (T2)": {
+  "verdict": "HOLD",
+  "reasons": [
+   "2 run(s), tier needs 3"
+  ],
+  "items": 50,
+  "runs": 2,
+  "pass": "97/100",
+  "fail_upper": 0.0845,
+  "diff": 0.09,
+  "diff_lo": 0.02,
+  "diff_hi": 0.1733
+ },
+ "desk v2_g43 vs v2 baseline (T2)": {
+  "verdict": "PASS",
+  "reasons": [
+   "all conditions met"
+  ],
+  "items": 50,
+  "runs": 3,
+  "pass": "146/150",
+  "fail_upper": 0.0667,
+  "diff": 0.04,
+  "diff_lo": 0.0033,
+  "diff_hi": 0.0833
+ },
+ "intake v2 (T3)": {
+  "verdict": "FAIL",
+  "reasons": [
+   "failure rate could be 55.4%, ceiling 10%",
+   "could be worse than baseline by 10.7%, margin 2%",
+   "14 items, tier needs 100"
+  ],
+  "items": 14,
+  "runs": 4,
+  "pass": "36/56",
+  "fail_upper": 0.5536,
+  "diff": 0.2143,
+  "diff_lo": -0.1071,
+  "diff_hi": 0.5357
+ },
+ "intake v2+voice (T3)": {
+  "verdict": "FAIL",
+  "reasons": [
+   "failure rate could be 55.4%, ceiling 10%",
+   "could be worse than baseline by 14.3%, margin 2%",
+   "14 items, tier needs 100"
+  ],
+  "items": 14,
+  "runs": 4,
+  "pass": "34/56",
+  "fail_upper": 0.5536,
+  "diff": 0.1786,
+  "diff_lo": -0.1429,
+  "diff_hi": 0.5
+ }
+}

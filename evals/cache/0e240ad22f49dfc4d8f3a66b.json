@@ -1,0 +1,1 @@
+{"text": "{\"status\": \"EXEMPT\", \"reason\": \"Granola cereal bar with no flour listed qualifies as a non-taxable food item under Indiana rules for bakery/grocery counter sales.\"}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 251, "output_tokens": 38, "latency_s": 0.65, "cached": false}

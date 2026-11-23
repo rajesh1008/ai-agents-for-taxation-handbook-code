@@ -1,0 +1,1 @@
+{"text": "{\"status\": \"answered\", \"value\": 0, \"quote\": \"No, none this year.\"}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 304, "output_tokens": 23, "latency_s": 0.87, "cached": false}

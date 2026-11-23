@@ -1,0 +1,44 @@
+Chapter 57 sources (verified 22 Nov 2026 IST)
+
+1. xAI regional endpoints, docs.x.ai advanced-api-usage/regions (saved as
+   xai_advanced-api-usage_regions.md): the global endpoint api.x.ai may
+   route requests between regions, so processing location is not
+   guaranteed; us.api.x.ai guarantees US request handling, inference,
+   moderation and retained request data; it serves grok-4.7 and grok-4.6
+   only and is priced 10% above standard. The guarantee does not extend to
+   Files, Collections, server-side tools or the network path to xAI.
+   Verified in Experiment 3: provider-reported cost on us.api.x.ai was
+   $0.13216 against $0.12015 at list for the same arm (1.10x).
+2. xAI May 15 retirement notice (xai_migration_may-15-retirement.md):
+   on 15 May 2026, 12:00 PM PT, grok-4-1-fast-reasoning/non-reasoning,
+   grok-4-fast-*, grok-4-0709, grok-code-fast-1, grok-3 and
+   grok-imagine-image-pro were retired; requests are redirected to
+   grok-4.3 (reasoning slugs at low effort, non-reasoning at none) and
+   billed at grok-4.3 prices; the old slugs continue to resolve.
+3. xAI image-quality migration note (xai_migration_imagine-image-quality-nov-2.md).
+4. xAI reasoning docs (xai_model-capabilities_text_reasoning.md):
+   grok-4.7, grok-4.6 and grok-4.5 accept reasoning_effort (default high)
+   and reasoning cannot be disabled; grok-4.3 accepts none/low/medium/high.
+5. xAI prompt caching, how it works (xai_advanced-api-usage_prompt-caching_how-it-works.md).
+6. docs.x.ai embedded model table (read 22 Nov 2026, us-east-1), $ per 1M:
+   grok-4.20-0309-non-reasoning 1.25 in / 0.20 cached / 2.50 out, max
+   prompt 1,000,000, 1800 rpm / 10M tpm; grok-4.3 same prices; grok-4.7
+   2.00 / 0.50 / 6.00, max prompt 500k; long-context rates apply to all
+   tokens at 200k or more; batch discount 20%; eu-west-1 serves grok-4.3
+   only; us-central-1 serves grok-4.6 and grok-4.7. grok-4.20-0309-non-
+   reasoning lists 8 aliases including "-latest" and beta names.
+   GET /v1/models (22 Nov 2026) lists grok-4.20-0309-non-reasoning,
+   grok-4.20-0309-reasoning, grok-4.20-multi-agent-0309, grok-4.3,
+   grok-4.5, grok-4.6, grok-4.7 and image models.
+7. Alias probe (lab57): request "grok-4.20-non-reasoning-latest" returned
+   model "grok-4.20-0309-non-reasoning" on 22 Nov 2026.
+8. Ollama models on the box: llama3.2:1b (1.2B, Q4_K_M), qwen2.5:3b-instruct
+   and qwen2.5:7b-instruct (Q4_K_M), CPU only, 8 cores.
+9. Hinton, Vinyals, Dean, "Distilling the Knowledge in a Neural Network",
+   arXiv 1503.02531 (9 Mar 2015).
+10. Chen, Zaharia, Zou, FrugalGPT, arXiv 2305.05176; Ong et al., RouteLLM,
+   arXiv 2406.18665; Ding et al., Hybrid LLM, arXiv 2404.14618 (ICLR 2024).
+11. Book chapters relied on: Ch24 (bank-line categorisation, teacher
+   labels), Ch45 (tokenisation vault, detect_all_v2), Ch51 (cross-border
+   data), Ch53 (retention), Ch55 (client consent), Ch56 (meter, prices,
+   72-document gold set, letters).

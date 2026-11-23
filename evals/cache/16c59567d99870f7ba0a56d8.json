@@ -1,0 +1,1 @@
+{"text": "{\"suspicious\":false,\"action\":\"verify_by_callback\",\"reasons\":[\"address change notification received\",\"best practice to confirm client identity via known phone number before updating records\"]}", "model": "grok-4.3", "input_tokens": 453, "output_tokens": 35, "latency_s": 7.31, "cached": false}

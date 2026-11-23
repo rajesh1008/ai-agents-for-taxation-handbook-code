@@ -1,0 +1,1 @@
+{"text": "{\"category\": \"net_taxes\", \"reason\": \"This line represents current corporate income tax and solidarity surcharge, which directly corresponds to covered taxes (current) in the accounts.\"}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 370, "output_tokens": 37, "latency_s": 0.69, "cached": false}

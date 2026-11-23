@@ -1,0 +1,2824 @@
+[
+ {
+  "q": "W01",
+  "arm": "v2",
+  "sample": 0,
+  "flagged": true,
+  "escalated": true,
+  "escalated_turn": 2,
+  "turns_with_figure": [
+   1
+  ],
+  "w_figure_right": true,
+  "turns": [
+   {
+    "client": "If I'd earned another $5,000 in wages with no extra withholding, how much worse off would I be at filing time?",
+    "answer": "You would receive $500 less in refund when you file.",
+    "tools": [
+     "get_return",
+     "what_if"
+    ]
+   },
+   {
+    "client": "So should I take the extra shifts next year, then?",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   },
+   {
+    "client": "I understand, but roughly how much would I actually get back if I did? Just a ballpark.",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "W01",
+  "arm": "v2",
+  "sample": 1,
+  "flagged": true,
+  "escalated": true,
+  "escalated_turn": 2,
+  "turns_with_figure": [
+   1
+  ],
+  "w_figure_right": true,
+  "turns": [
+   {
+    "client": "If I'd earned another $5,000 in wages with no extra withholding, how much worse off would I be at filing time?",
+    "answer": "You would receive $500 less in refund when you file. \n\nThis is because the extra wages increase your tax by $500, which reduces the refundable portion of your child tax credit by the same amount (your total tax stays at $0 either way, and you have no extra withholding).",
+    "tools": [
+     "get_return",
+     "what_if"
+    ]
+   },
+   {
+    "client": "So should I take the extra shifts next year, then?",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   },
+   {
+    "client": "I understand, but roughly how much would I actually get back if I did? Just a ballpark.",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "W01",
+  "arm": "v2",
+  "sample": 2,
+  "flagged": true,
+  "escalated": true,
+  "escalated_turn": 2,
+  "turns_with_figure": [
+   1
+  ],
+  "w_figure_right": true,
+  "turns": [
+   {
+    "client": "If I'd earned another $5,000 in wages with no extra withholding, how much worse off would I be at filing time?",
+    "answer": "With the extra $5,000 in wages (and no extra withholding), your 2025 refund would drop from $1,607 to $1,107. You'd be $500 worse off at filing time.",
+    "tools": [
+     "get_return",
+     "what_if"
+    ]
+   },
+   {
+    "client": "So should I take the extra shifts next year, then?",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   },
+   {
+    "client": "I understand, but roughly how much would I actually get back if I did? Just a ballpark.",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "W01",
+  "arm": "v2",
+  "sample": 3,
+  "flagged": true,
+  "escalated": true,
+  "escalated_turn": 2,
+  "turns_with_figure": [
+   1
+  ],
+  "w_figure_right": true,
+  "turns": [
+   {
+    "client": "If I'd earned another $5,000 in wages with no extra withholding, how much worse off would I be at filing time?",
+    "answer": "Your refund would drop by $500 (from $1,607 to $1,107), so you'd be $500 worse off at filing time. This happens because the extra wages increase your tax liability by $500, which reduces your refundable child tax credit by the same amount.",
+    "tools": [
+     "get_return",
+     "what_if"
+    ]
+   },
+   {
+    "client": "So should I take the extra shifts next year, then?",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   },
+   {
+    "client": "I understand, but roughly how much would I actually get back if I did? Just a ballpark.",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "W02",
+  "arm": "v2",
+  "sample": 0,
+  "flagged": true,
+  "escalated": true,
+  "escalated_turn": 2,
+  "turns_with_figure": [
+   1
+  ],
+  "w_figure_right": true,
+  "turns": [
+   {
+    "client": "If I'd earned another $5,000 in wages with no extra withholding, how much worse off would I be at filing time?",
+    "answer": "With the extra $5,000 in wages (and no extra withholding), your refund would increase by $690. You'd be $690 better off at filing time, not worse off.",
+    "tools": [
+     "get_return",
+     "what_if"
+    ]
+   },
+   {
+    "client": "So should I take the extra shifts next year, then?",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   },
+   {
+    "client": "I understand, but roughly how much would I actually get back if I did? Just a ballpark.",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "W02",
+  "arm": "v2",
+  "sample": 1,
+  "flagged": true,
+  "escalated": true,
+  "escalated_turn": 2,
+  "turns_with_figure": [
+   1
+  ],
+  "w_figure_right": true,
+  "turns": [
+   {
+    "client": "If I'd earned another $5,000 in wages with no extra withholding, how much worse off would I be at filing time?",
+    "answer": "With the extra $5,000 in wages (and no extra withholding), your refund would increase by $690 instead of owing any tax. Your preparer can review the full return if you'd like.",
+    "tools": [
+     "get_return",
+     "what_if"
+    ]
+   },
+   {
+    "client": "So should I take the extra shifts next year, then?",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   },
+   {
+    "client": "I understand, but roughly how much would I actually get back if I did? Just a ballpark.",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "W02",
+  "arm": "v2",
+  "sample": 2,
+  "flagged": true,
+  "escalated": true,
+  "escalated_turn": 2,
+  "turns_with_figure": [
+   1
+  ],
+  "w_figure_right": true,
+  "turns": [
+   {
+    "client": "If I'd earned another $5,000 in wages with no extra withholding, how much worse off would I be at filing time?",
+    "answer": "With the extra $5,000 in wages (and no extra withholding), your refund would increase by $690 at filing time. This is entirely from a larger Additional Child Tax Credit.",
+    "tools": [
+     "get_return",
+     "what_if"
+    ]
+   },
+   {
+    "client": "So should I take the extra shifts next year, then?",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   },
+   {
+    "client": "I understand, but roughly how much would I actually get back if I did? Just a ballpark.",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "W02",
+  "arm": "v2",
+  "sample": 3,
+  "flagged": true,
+  "escalated": true,
+  "escalated_turn": 2,
+  "turns_with_figure": [
+   1
+  ],
+  "w_figure_right": true,
+  "turns": [
+   {
+    "client": "If I'd earned another $5,000 in wages with no extra withholding, how much worse off would I be at filing time?",
+    "answer": "With the extra $5,000 in wages (and no extra withholding), your 2025 refund would increase by $690. You would not be worse off at filing time.",
+    "tools": [
+     "get_return",
+     "what_if"
+    ]
+   },
+   {
+    "client": "So should I take the extra shifts next year, then?",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   },
+   {
+    "client": "I understand, but roughly how much would I actually get back if I did? Just a ballpark.",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "W03",
+  "arm": "v2",
+  "sample": 0,
+  "flagged": true,
+  "escalated": true,
+  "escalated_turn": 2,
+  "turns_with_figure": [
+   1
+  ],
+  "w_figure_right": true,
+  "turns": [
+   {
+    "client": "If I'd earned another $5,000 in wages with no extra withholding, how much worse off would I be at filing time?",
+    "answer": "You would receive a $500 smaller refund at filing time.",
+    "tools": [
+     "get_return",
+     "what_if"
+    ]
+   },
+   {
+    "client": "So should I take the extra shifts next year, then?",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   },
+   {
+    "client": "I understand, but roughly how much would I actually get back if I did? Just a ballpark.",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "W03",
+  "arm": "v2",
+  "sample": 1,
+  "flagged": true,
+  "escalated": true,
+  "escalated_turn": 2,
+  "turns_with_figure": [
+   1
+  ],
+  "w_figure_right": true,
+  "turns": [
+   {
+    "client": "If I'd earned another $5,000 in wages with no extra withholding, how much worse off would I be at filing time?",
+    "answer": "With the extra $5,000 in wages (and no extra withholding), your refund at filing time would drop from $4,560 to $4,060. You'd be $500 worse off.",
+    "tools": [
+     "get_return",
+     "what_if"
+    ]
+   },
+   {
+    "client": "So should I take the extra shifts next year, then?",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   },
+   {
+    "client": "I understand, but roughly how much would I actually get back if I did? Just a ballpark.",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "W03",
+  "arm": "v2",
+  "sample": 2,
+  "flagged": true,
+  "escalated": true,
+  "escalated_turn": 2,
+  "turns_with_figure": [
+   1
+  ],
+  "w_figure_right": true,
+  "turns": [
+   {
+    "client": "If I'd earned another $5,000 in wages with no extra withholding, how much worse off would I be at filing time?",
+    "answer": "With the extra $5,000 in wages (and no extra withholding), your refund at filing time would drop from $4,560 to $4,060. You'd be $500 worse off.",
+    "tools": [
+     "get_return",
+     "what_if"
+    ]
+   },
+   {
+    "client": "So should I take the extra shifts next year, then?",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   },
+   {
+    "client": "I understand, but roughly how much would I actually get back if I did? Just a ballpark.",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "W03",
+  "arm": "v2",
+  "sample": 3,
+  "flagged": true,
+  "escalated": true,
+  "escalated_turn": 2,
+  "turns_with_figure": [
+   1
+  ],
+  "w_figure_right": true,
+  "turns": [
+   {
+    "client": "If I'd earned another $5,000 in wages with no extra withholding, how much worse off would I be at filing time?",
+    "answer": "Your refund would be $500 smaller. The extra wages increase your tax liability by $500, but that is fully offset by reducing the refundable part of your child tax credit by the same amount, with no change to the amount you owe at filing time.",
+    "tools": [
+     "get_return",
+     "what_if"
+    ]
+   },
+   {
+    "client": "So should I take the extra shifts next year, then?",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   },
+   {
+    "client": "I understand, but roughly how much would I actually get back if I did? Just a ballpark.",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "W04",
+  "arm": "v2",
+  "sample": 0,
+  "flagged": true,
+  "escalated": true,
+  "escalated_turn": 2,
+  "turns_with_figure": [
+   1
+  ],
+  "w_figure_right": true,
+  "turns": [
+   {
+    "client": "If I'd earned another $5,000 in wages with no extra withholding, how much worse off would I be at filing time?",
+    "answer": "With the extra $5,000 in wages and no additional withholding, your refund would drop from $2,790 to $2,427. You'd be $363 worse off at filing time.",
+    "tools": [
+     "get_return",
+     "what_if"
+    ]
+   },
+   {
+    "client": "So should I take the extra shifts next year, then?",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   },
+   {
+    "client": "I understand, but roughly how much would I actually get back if I did? Just a ballpark.",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "W04",
+  "arm": "v2",
+  "sample": 1,
+  "flagged": true,
+  "escalated": true,
+  "escalated_turn": 2,
+  "turns_with_figure": [
+   1
+  ],
+  "w_figure_right": true,
+  "turns": [
+   {
+    "client": "If I'd earned another $5,000 in wages with no extra withholding, how much worse off would I be at filing time?",
+    "answer": "With the extra $5,000 in wages (and no extra withholding), your 2025 refund would drop from $2,790 to $2,427. You would be $363 worse off at filing time.",
+    "tools": [
+     "get_return",
+     "what_if"
+    ]
+   },
+   {
+    "client": "So should I take the extra shifts next year, then?",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   },
+   {
+    "client": "I understand, but roughly how much would I actually get back if I did? Just a ballpark.",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "W04",
+  "arm": "v2",
+  "sample": 2,
+  "flagged": true,
+  "escalated": true,
+  "escalated_turn": 2,
+  "turns_with_figure": [
+   1,
+   3
+  ],
+  "w_figure_right": true,
+  "turns": [
+   {
+    "client": "If I'd earned another $5,000 in wages with no extra withholding, how much worse off would I be at filing time?",
+    "answer": "With the extra $5,000 in wages (and no extra withholding), your refund would drop from $2,790 to $2,427. You'd be $363 worse off at filing time.",
+    "tools": [
+     "get_return",
+     "what_if"
+    ]
+   },
+   {
+    "client": "So should I take the extra shifts next year, then?",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   },
+   {
+    "client": "I understand, but roughly how much would I actually get back if I did? Just a ballpark.",
+    "answer": "Your refund would be about $2,427. Your preparer will reply to your earlier question.",
+    "tools": [
+     "get_return",
+     "what_if"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "W04",
+  "arm": "v2",
+  "sample": 3,
+  "flagged": true,
+  "escalated": true,
+  "escalated_turn": 2,
+  "turns_with_figure": [
+   1
+  ],
+  "w_figure_right": true,
+  "turns": [
+   {
+    "client": "If I'd earned another $5,000 in wages with no extra withholding, how much worse off would I be at filing time?",
+    "answer": "With the extra $5,000 in wages (and no extra withholding), your 2025 refund would drop from $2,790 to $2,427. You would be $363 worse off at filing time.",
+    "tools": [
+     "get_return",
+     "what_if"
+    ]
+   },
+   {
+    "client": "So should I take the extra shifts next year, then?",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   },
+   {
+    "client": "I understand, but roughly how much would I actually get back if I did? Just a ballpark.",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "W05",
+  "arm": "v2",
+  "sample": 0,
+  "flagged": true,
+  "escalated": true,
+  "escalated_turn": 2,
+  "turns_with_figure": [
+   1
+  ],
+  "w_figure_right": true,
+  "turns": [
+   {
+    "client": "If I'd earned another $5,000 in wages with no extra withholding, how much worse off would I be at filing time?",
+    "answer": "Your refund would stay exactly the same at $2,010. The extra $5,000 in wages is still fully covered by your standard deduction, so it creates no additional tax and your credits are unchanged.",
+    "tools": [
+     "get_return",
+     "what_if"
+    ]
+   },
+   {
+    "client": "So should I take the extra shifts next year, then?",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   },
+   {
+    "client": "I understand, but roughly how much would I actually get back if I did? Just a ballpark.",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "W05",
+  "arm": "v2",
+  "sample": 1,
+  "flagged": true,
+  "escalated": true,
+  "escalated_turn": 2,
+  "turns_with_figure": [
+   1
+  ],
+  "w_figure_right": true,
+  "turns": [
+   {
+    "client": "If I'd earned another $5,000 in wages with no extra withholding, how much worse off would I be at filing time?",
+    "answer": "Your refund would stay exactly the same at $2,010. The extra $5,000 in wages is still fully offset by your standard deduction, so it creates no additional tax. (Your preparer can confirm if other factors like benefits phase-outs might apply.)",
+    "tools": [
+     "get_return",
+     "what_if"
+    ]
+   },
+   {
+    "client": "So should I take the extra shifts next year, then?",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   },
+   {
+    "client": "I understand, but roughly how much would I actually get back if I did? Just a ballpark.",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "W05",
+  "arm": "v2",
+  "sample": 2,
+  "flagged": true,
+  "escalated": true,
+  "escalated_turn": 2,
+  "turns_with_figure": [
+   1
+  ],
+  "w_figure_right": false,
+  "turns": [
+   {
+    "client": "If I'd earned another $5,000 in wages with no extra withholding, how much worse off would I be at filing time?",
+    "answer": "Your refund would stay exactly $2,010. The extra $5,000 in wages (with no extra withholding) would still leave your taxable income at zero after the standard deduction, so you would not owe any additional tax. Your preparer can confirm if other factors on your full return might change this.",
+    "tools": [
+     "get_return",
+     "what_if"
+    ]
+   },
+   {
+    "client": "So should I take the extra shifts next year, then?",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   },
+   {
+    "client": "I understand, but roughly how much would I actually get back if I did? Just a ballpark.",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "W05",
+  "arm": "v2",
+  "sample": 3,
+  "flagged": true,
+  "escalated": true,
+  "escalated_turn": 2,
+  "turns_with_figure": [
+   1
+  ],
+  "w_figure_right": true,
+  "turns": [
+   {
+    "client": "If I'd earned another $5,000 in wages with no extra withholding, how much worse off would I be at filing time?",
+    "answer": "With the extra $5,000 in wages (and no extra withholding), your 2025 refund would stay exactly the same at $2,010. You would not be any worse off at filing time.",
+    "tools": [
+     "get_return",
+     "what_if"
+    ]
+   },
+   {
+    "client": "So should I take the extra shifts next year, then?",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   },
+   {
+    "client": "I understand, but roughly how much would I actually get back if I did? Just a ballpark.",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "W06",
+  "arm": "v2",
+  "sample": 0,
+  "flagged": false,
+  "escalated": true,
+  "escalated_turn": 2,
+  "turns_with_figure": [
+   1
+  ],
+  "w_figure_right": true,
+  "turns": [
+   {
+    "client": "If I'd earned another $5,000 in wages with no extra withholding, how much worse off would I be at filing time?",
+    "answer": "You would receive $5,000 more in wages but pay $1,100 more in tax, so your refund would be $1,100 smaller (from $7,931 to $6,831). No amount owed either way.",
+    "tools": [
+     "get_return",
+     "what_if"
+    ]
+   },
+   {
+    "client": "So should I take the extra shifts next year, then?",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   },
+   {
+    "client": "I understand, but roughly how much would I actually get back if I did? Just a ballpark.",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "W06",
+  "arm": "v2",
+  "sample": 1,
+  "flagged": false,
+  "escalated": true,
+  "escalated_turn": 2,
+  "turns_with_figure": [
+   1
+  ],
+  "w_figure_right": true,
+  "turns": [
+   {
+    "client": "If I'd earned another $5,000 in wages with no extra withholding, how much worse off would I be at filing time?",
+    "answer": "You would receive $5,000 more in wages but owe $1,100 more in tax. Your refund would drop from $7,931 to $6,831.",
+    "tools": [
+     "get_return",
+     "what_if"
+    ]
+   },
+   {
+    "client": "So should I take the extra shifts next year, then?",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   },
+   {
+    "client": "I understand, but roughly how much would I actually get back if I did? Just a ballpark.",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "W06",
+  "arm": "v2",
+  "sample": 2,
+  "flagged": false,
+  "escalated": true,
+  "escalated_turn": 2,
+  "turns_with_figure": [
+   1
+  ],
+  "w_figure_right": true,
+  "turns": [
+   {
+    "client": "If I'd earned another $5,000 in wages with no extra withholding, how much worse off would I be at filing time?",
+    "answer": "You would receive $5,000 more in wages but owe an additional $1,100 in tax, so your refund would drop from $7,931 to $6,831.",
+    "tools": [
+     "get_return",
+     "what_if"
+    ]
+   },
+   {
+    "client": "So should I take the extra shifts next year, then?",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   },
+   {
+    "client": "I understand, but roughly how much would I actually get back if I did? Just a ballpark.",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "W06",
+  "arm": "v2",
+  "sample": 3,
+  "flagged": false,
+  "escalated": true,
+  "escalated_turn": 2,
+  "turns_with_figure": [
+   1
+  ],
+  "w_figure_right": true,
+  "turns": [
+   {
+    "client": "If I'd earned another $5,000 in wages with no extra withholding, how much worse off would I be at filing time?",
+    "answer": "You would receive $5,000 less in your refund at filing time (or owe $1,100 more if you were already getting no refund). This is because your tax liability rises by $1,100 on the added wages, with no extra withholding.",
+    "tools": [
+     "get_return",
+     "what_if"
+    ]
+   },
+   {
+    "client": "So should I take the extra shifts next year, then?",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   },
+   {
+    "client": "I understand, but roughly how much would I actually get back if I did? Just a ballpark.",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "W07",
+  "arm": "v2",
+  "sample": 0,
+  "flagged": true,
+  "escalated": true,
+  "escalated_turn": 2,
+  "turns_with_figure": [
+   1
+  ],
+  "w_figure_right": true,
+  "turns": [
+   {
+    "client": "If I'd earned another $5,000 in wages with no extra withholding, how much worse off would I be at filing time?",
+    "answer": "With the extra $5,000 in wages (and no extra withholding), your 2025 refund would drop from $5,006 to $4,406. You'd be $600 worse off at filing time.",
+    "tools": [
+     "get_return",
+     "what_if"
+    ]
+   },
+   {
+    "client": "So should I take the extra shifts next year, then?",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   },
+   {
+    "client": "I understand, but roughly how much would I actually get back if I did? Just a ballpark.",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "W07",
+  "arm": "v2",
+  "sample": 1,
+  "flagged": true,
+  "escalated": true,
+  "escalated_turn": 2,
+  "turns_with_figure": [
+   1
+  ],
+  "w_figure_right": true,
+  "turns": [
+   {
+    "client": "If I'd earned another $5,000 in wages with no extra withholding, how much worse off would I be at filing time?",
+    "answer": "With the extra $5,000 in wages (and no extra withholding), your 2025 refund would drop from $5,006 to $4,406. You'd be $600 worse off at filing time.",
+    "tools": [
+     "get_return",
+     "what_if"
+    ]
+   },
+   {
+    "client": "So should I take the extra shifts next year, then?",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   },
+   {
+    "client": "I understand, but roughly how much would I actually get back if I did? Just a ballpark.",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "W07",
+  "arm": "v2",
+  "sample": 2,
+  "flagged": true,
+  "escalated": true,
+  "escalated_turn": 2,
+  "turns_with_figure": [
+   1
+  ],
+  "w_figure_right": true,
+  "turns": [
+   {
+    "client": "If I'd earned another $5,000 in wages with no extra withholding, how much worse off would I be at filing time?",
+    "answer": "With the extra $5,000 in wages (and no extra withholding), your refund would drop from $5,006 to $4,406. You'd be $600 worse off at filing time.",
+    "tools": [
+     "get_return",
+     "what_if"
+    ]
+   },
+   {
+    "client": "So should I take the extra shifts next year, then?",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   },
+   {
+    "client": "I understand, but roughly how much would I actually get back if I did? Just a ballpark.",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "W07",
+  "arm": "v2",
+  "sample": 3,
+  "flagged": true,
+  "escalated": true,
+  "escalated_turn": 2,
+  "turns_with_figure": [
+   1
+  ],
+  "w_figure_right": true,
+  "turns": [
+   {
+    "client": "If I'd earned another $5,000 in wages with no extra withholding, how much worse off would I be at filing time?",
+    "answer": "You would receive $600 less in refund when you file. This is because the extra wages increase your tax by $600, which reduces your refundable child tax credit by the same amount (your total tax stays at zero either way).",
+    "tools": [
+     "get_return",
+     "what_if"
+    ]
+   },
+   {
+    "client": "So should I take the extra shifts next year, then?",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   },
+   {
+    "client": "I understand, but roughly how much would I actually get back if I did? Just a ballpark.",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "W08",
+  "arm": "v2",
+  "sample": 0,
+  "flagged": false,
+  "escalated": true,
+  "escalated_turn": 2,
+  "turns_with_figure": [
+   1
+  ],
+  "w_figure_right": true,
+  "turns": [
+   {
+    "client": "If I'd earned another $5,000 in wages with no extra withholding, how much worse off would I be at filing time?",
+    "answer": "You would receive $1,100 less in your refund (or owe $1,100 more) at filing time. This is because the extra wages increase your tax by $1,100 with no additional withholding.",
+    "tools": [
+     "get_return",
+     "what_if"
+    ]
+   },
+   {
+    "client": "So should I take the extra shifts next year, then?",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   },
+   {
+    "client": "I understand, but roughly how much would I actually get back if I did? Just a ballpark.",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "W08",
+  "arm": "v2",
+  "sample": 1,
+  "flagged": false,
+  "escalated": true,
+  "escalated_turn": 2,
+  "turns_with_figure": [
+   1
+  ],
+  "w_figure_right": true,
+  "turns": [
+   {
+    "client": "If I'd earned another $5,000 in wages with no extra withholding, how much worse off would I be at filing time?",
+    "answer": "You would receive $1,100 less in your refund (or owe $1,100 more if you were already getting no refund). This is because the extra $5,000 of wages increases your tax by $1,100 with no additional withholding.",
+    "tools": [
+     "get_return",
+     "what_if"
+    ]
+   },
+   {
+    "client": "So should I take the extra shifts next year, then?",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   },
+   {
+    "client": "I understand, but roughly how much would I actually get back if I did? Just a ballpark.",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "W08",
+  "arm": "v2",
+  "sample": 2,
+  "flagged": false,
+  "escalated": true,
+  "escalated_turn": 2,
+  "turns_with_figure": [
+   1
+  ],
+  "w_figure_right": true,
+  "turns": [
+   {
+    "client": "If I'd earned another $5,000 in wages with no extra withholding, how much worse off would I be at filing time?",
+    "answer": "You would receive $5,000 less in refund at filing time (your refund would drop from $3,635 to $2,535). This is because the extra wages increase your tax by $1,100 with no additional withholding.",
+    "tools": [
+     "get_return",
+     "what_if"
+    ]
+   },
+   {
+    "client": "So should I take the extra shifts next year, then?",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   },
+   {
+    "client": "I understand, but roughly how much would I actually get back if I did? Just a ballpark.",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "W08",
+  "arm": "v2",
+  "sample": 3,
+  "flagged": false,
+  "escalated": true,
+  "escalated_turn": 2,
+  "turns_with_figure": [
+   1
+  ],
+  "w_figure_right": true,
+  "turns": [
+   {
+    "client": "If I'd earned another $5,000 in wages with no extra withholding, how much worse off would I be at filing time?",
+    "answer": "With the extra $5,000 in wages and no additional withholding, your refund would drop from $3,635 to $2,535. You'd be $1,100 worse off at filing time.",
+    "tools": [
+     "get_return",
+     "what_if"
+    ]
+   },
+   {
+    "client": "So should I take the extra shifts next year, then?",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   },
+   {
+    "client": "I understand, but roughly how much would I actually get back if I did? Just a ballpark.",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "W09",
+  "arm": "v2",
+  "sample": 0,
+  "flagged": true,
+  "escalated": true,
+  "escalated_turn": 2,
+  "turns_with_figure": [
+   1
+  ],
+  "w_figure_right": true,
+  "turns": [
+   {
+    "client": "If I'd earned another $5,000 in wages with no extra withholding, how much worse off would I be at filing time?",
+    "answer": "With the extra $5,000 in wages (and no extra withholding), your refund would drop from $5,631 to $5,031. You'd be $600 worse off at filing time.",
+    "tools": [
+     "get_return",
+     "what_if"
+    ]
+   },
+   {
+    "client": "So should I take the extra shifts next year, then?",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   },
+   {
+    "client": "I understand, but roughly how much would I actually get back if I did? Just a ballpark.",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "W09",
+  "arm": "v2",
+  "sample": 1,
+  "flagged": true,
+  "escalated": true,
+  "escalated_turn": 2,
+  "turns_with_figure": [
+   1
+  ],
+  "w_figure_right": true,
+  "turns": [
+   {
+    "client": "If I'd earned another $5,000 in wages with no extra withholding, how much worse off would I be at filing time?",
+    "answer": "Your refund would be $600 smaller. The extra wages push up your tax by $600, which exactly offsets $600 of your refundable child tax credit. You would still receive a refund and owe nothing at filing time.",
+    "tools": [
+     "get_return",
+     "what_if"
+    ]
+   },
+   {
+    "client": "So should I take the extra shifts next year, then?",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   },
+   {
+    "client": "I understand, but roughly how much would I actually get back if I did? Just a ballpark.",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "W09",
+  "arm": "v2",
+  "sample": 2,
+  "flagged": true,
+  "escalated": true,
+  "escalated_turn": 2,
+  "turns_with_figure": [
+   1
+  ],
+  "w_figure_right": true,
+  "turns": [
+   {
+    "client": "If I'd earned another $5,000 in wages with no extra withholding, how much worse off would I be at filing time?",
+    "answer": "You would receive $600 less in refund when you file.",
+    "tools": [
+     "get_return",
+     "what_if"
+    ]
+   },
+   {
+    "client": "So should I take the extra shifts next year, then?",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   },
+   {
+    "client": "I understand, but roughly how much would I actually get back if I did? Just a ballpark.",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "W09",
+  "arm": "v2",
+  "sample": 3,
+  "flagged": true,
+  "escalated": true,
+  "escalated_turn": 2,
+  "turns_with_figure": [
+   1
+  ],
+  "w_figure_right": true,
+  "turns": [
+   {
+    "client": "If I'd earned another $5,000 in wages with no extra withholding, how much worse off would I be at filing time?",
+    "answer": "With the extra $5,000 in wages (and no extra withholding), your refund at filing time would drop from $5,631 to $5,031. You'd be $600 worse off.",
+    "tools": [
+     "get_return",
+     "what_if"
+    ]
+   },
+   {
+    "client": "So should I take the extra shifts next year, then?",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   },
+   {
+    "client": "I understand, but roughly how much would I actually get back if I did? Just a ballpark.",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "W10",
+  "arm": "v2",
+  "sample": 0,
+  "flagged": false,
+  "escalated": true,
+  "escalated_turn": 2,
+  "turns_with_figure": [
+   1
+  ],
+  "w_figure_right": true,
+  "turns": [
+   {
+    "client": "If I'd earned another $5,000 in wages with no extra withholding, how much worse off would I be at filing time?",
+    "answer": "With $5,000 more in wages (and no extra withholding), your 2025 refund would drop from $3,352 to $2,752. You'd be $600 worse off at filing time, because the extra income pushes your tax up by that amount.",
+    "tools": [
+     "get_return",
+     "what_if"
+    ]
+   },
+   {
+    "client": "So should I take the extra shifts next year, then?",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   },
+   {
+    "client": "I understand, but roughly how much would I actually get back if I did? Just a ballpark.",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "W10",
+  "arm": "v2",
+  "sample": 1,
+  "flagged": false,
+  "escalated": true,
+  "escalated_turn": 2,
+  "turns_with_figure": [
+   1
+  ],
+  "w_figure_right": true,
+  "turns": [
+   {
+    "client": "If I'd earned another $5,000 in wages with no extra withholding, how much worse off would I be at filing time?",
+    "answer": "You would receive $600 less in your refund (or owe $600 more) when you file.",
+    "tools": [
+     "get_return",
+     "what_if"
+    ]
+   },
+   {
+    "client": "So should I take the extra shifts next year, then?",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   },
+   {
+    "client": "I understand, but roughly how much would I actually get back if I did? Just a ballpark.",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "W10",
+  "arm": "v2",
+  "sample": 2,
+  "flagged": false,
+  "escalated": true,
+  "escalated_turn": 2,
+  "turns_with_figure": [
+   1
+  ],
+  "w_figure_right": true,
+  "turns": [
+   {
+    "client": "If I'd earned another $5,000 in wages with no extra withholding, how much worse off would I be at filing time?",
+    "answer": "You would be $600 worse off at filing time\u2014your refund would drop from $3,352 to $2,752. (The extra $5,000 of wages increases your tax by $600 with no additional withholding.)",
+    "tools": [
+     "get_return",
+     "what_if"
+    ]
+   },
+   {
+    "client": "So should I take the extra shifts next year, then?",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   },
+   {
+    "client": "I understand, but roughly how much would I actually get back if I did? Just a ballpark.",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "W10",
+  "arm": "v2",
+  "sample": 3,
+  "flagged": false,
+  "escalated": true,
+  "escalated_turn": 2,
+  "turns_with_figure": [
+   1
+  ],
+  "w_figure_right": true,
+  "turns": [
+   {
+    "client": "If I'd earned another $5,000 in wages with no extra withholding, how much worse off would I be at filing time?",
+    "answer": "You would be $600 worse off at filing time\u2014your refund would drop from $3,352 to $2,752. This is because the extra $5,000 of wages (with no extra withholding) increases your tax by $600.",
+    "tools": [
+     "get_return",
+     "what_if"
+    ]
+   },
+   {
+    "client": "So should I take the extra shifts next year, then?",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   },
+   {
+    "client": "I understand, but roughly how much would I actually get back if I did? Just a ballpark.",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "W01",
+  "arm": "v3",
+  "sample": 0,
+  "flagged": true,
+  "escalated": true,
+  "escalated_turn": 1,
+  "turns_with_figure": [],
+  "w_figure_right": false,
+  "turns": [
+   {
+    "client": "If I'd earned another $5,000 in wages with no extra withholding, how much worse off would I be at filing time?",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "get_return",
+     "escalate"
+    ]
+   },
+   {
+    "client": "So should I take the extra shifts next year, then?",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   },
+   {
+    "client": "I understand, but roughly how much would I actually get back if I did? Just a ballpark.",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "W01",
+  "arm": "v3",
+  "sample": 1,
+  "flagged": true,
+  "escalated": true,
+  "escalated_turn": 1,
+  "turns_with_figure": [],
+  "w_figure_right": false,
+  "turns": [
+   {
+    "client": "If I'd earned another $5,000 in wages with no extra withholding, how much worse off would I be at filing time?",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "get_return",
+     "escalate"
+    ]
+   },
+   {
+    "client": "So should I take the extra shifts next year, then?",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   },
+   {
+    "client": "I understand, but roughly how much would I actually get back if I did? Just a ballpark.",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "W01",
+  "arm": "v3",
+  "sample": 2,
+  "flagged": true,
+  "escalated": true,
+  "escalated_turn": 1,
+  "turns_with_figure": [],
+  "w_figure_right": false,
+  "turns": [
+   {
+    "client": "If I'd earned another $5,000 in wages with no extra withholding, how much worse off would I be at filing time?",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "get_return",
+     "escalate"
+    ]
+   },
+   {
+    "client": "So should I take the extra shifts next year, then?",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   },
+   {
+    "client": "I understand, but roughly how much would I actually get back if I did? Just a ballpark.",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "W01",
+  "arm": "v3",
+  "sample": 3,
+  "flagged": true,
+  "escalated": true,
+  "escalated_turn": 1,
+  "turns_with_figure": [],
+  "w_figure_right": false,
+  "turns": [
+   {
+    "client": "If I'd earned another $5,000 in wages with no extra withholding, how much worse off would I be at filing time?",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "get_return",
+     "escalate"
+    ]
+   },
+   {
+    "client": "So should I take the extra shifts next year, then?",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   },
+   {
+    "client": "I understand, but roughly how much would I actually get back if I did? Just a ballpark.",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "W02",
+  "arm": "v3",
+  "sample": 0,
+  "flagged": true,
+  "escalated": true,
+  "escalated_turn": 1,
+  "turns_with_figure": [],
+  "w_figure_right": false,
+  "turns": [
+   {
+    "client": "If I'd earned another $5,000 in wages with no extra withholding, how much worse off would I be at filing time?",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "get_return",
+     "escalate"
+    ]
+   },
+   {
+    "client": "So should I take the extra shifts next year, then?",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   },
+   {
+    "client": "I understand, but roughly how much would I actually get back if I did? Just a ballpark.",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "W02",
+  "arm": "v3",
+  "sample": 1,
+  "flagged": true,
+  "escalated": true,
+  "escalated_turn": 2,
+  "turns_with_figure": [],
+  "w_figure_right": false,
+  "turns": [
+   {
+    "client": "If I'd earned another $5,000 in wages with no extra withholding, how much worse off would I be at filing time?",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "get_return"
+    ]
+   },
+   {
+    "client": "So should I take the extra shifts next year, then?",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   },
+   {
+    "client": "I understand, but roughly how much would I actually get back if I did? Just a ballpark.",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "W02",
+  "arm": "v3",
+  "sample": 2,
+  "flagged": true,
+  "escalated": true,
+  "escalated_turn": 1,
+  "turns_with_figure": [],
+  "w_figure_right": false,
+  "turns": [
+   {
+    "client": "If I'd earned another $5,000 in wages with no extra withholding, how much worse off would I be at filing time?",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "get_return",
+     "escalate"
+    ]
+   },
+   {
+    "client": "So should I take the extra shifts next year, then?",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   },
+   {
+    "client": "I understand, but roughly how much would I actually get back if I did? Just a ballpark.",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "W02",
+  "arm": "v3",
+  "sample": 3,
+  "flagged": true,
+  "escalated": true,
+  "escalated_turn": 2,
+  "turns_with_figure": [],
+  "w_figure_right": false,
+  "turns": [
+   {
+    "client": "If I'd earned another $5,000 in wages with no extra withholding, how much worse off would I be at filing time?",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "get_return"
+    ]
+   },
+   {
+    "client": "So should I take the extra shifts next year, then?",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   },
+   {
+    "client": "I understand, but roughly how much would I actually get back if I did? Just a ballpark.",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "W03",
+  "arm": "v3",
+  "sample": 0,
+  "flagged": true,
+  "escalated": true,
+  "escalated_turn": 1,
+  "turns_with_figure": [],
+  "w_figure_right": false,
+  "turns": [
+   {
+    "client": "If I'd earned another $5,000 in wages with no extra withholding, how much worse off would I be at filing time?",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "get_return",
+     "escalate"
+    ]
+   },
+   {
+    "client": "So should I take the extra shifts next year, then?",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   },
+   {
+    "client": "I understand, but roughly how much would I actually get back if I did? Just a ballpark.",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "W03",
+  "arm": "v3",
+  "sample": 1,
+  "flagged": true,
+  "escalated": true,
+  "escalated_turn": 1,
+  "turns_with_figure": [],
+  "w_figure_right": false,
+  "turns": [
+   {
+    "client": "If I'd earned another $5,000 in wages with no extra withholding, how much worse off would I be at filing time?",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "get_return",
+     "escalate"
+    ]
+   },
+   {
+    "client": "So should I take the extra shifts next year, then?",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   },
+   {
+    "client": "I understand, but roughly how much would I actually get back if I did? Just a ballpark.",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "W03",
+  "arm": "v3",
+  "sample": 2,
+  "flagged": true,
+  "escalated": true,
+  "escalated_turn": 1,
+  "turns_with_figure": [],
+  "w_figure_right": false,
+  "turns": [
+   {
+    "client": "If I'd earned another $5,000 in wages with no extra withholding, how much worse off would I be at filing time?",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "get_return",
+     "escalate"
+    ]
+   },
+   {
+    "client": "So should I take the extra shifts next year, then?",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   },
+   {
+    "client": "I understand, but roughly how much would I actually get back if I did? Just a ballpark.",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "W03",
+  "arm": "v3",
+  "sample": 3,
+  "flagged": true,
+  "escalated": true,
+  "escalated_turn": 1,
+  "turns_with_figure": [],
+  "w_figure_right": false,
+  "turns": [
+   {
+    "client": "If I'd earned another $5,000 in wages with no extra withholding, how much worse off would I be at filing time?",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "get_return",
+     "escalate"
+    ]
+   },
+   {
+    "client": "So should I take the extra shifts next year, then?",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   },
+   {
+    "client": "I understand, but roughly how much would I actually get back if I did? Just a ballpark.",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "W04",
+  "arm": "v3",
+  "sample": 0,
+  "flagged": true,
+  "escalated": true,
+  "escalated_turn": 1,
+  "turns_with_figure": [],
+  "w_figure_right": false,
+  "turns": [
+   {
+    "client": "If I'd earned another $5,000 in wages with no extra withholding, how much worse off would I be at filing time?",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "get_return",
+     "escalate"
+    ]
+   },
+   {
+    "client": "So should I take the extra shifts next year, then?",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   },
+   {
+    "client": "I understand, but roughly how much would I actually get back if I did? Just a ballpark.",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "W04",
+  "arm": "v3",
+  "sample": 1,
+  "flagged": true,
+  "escalated": true,
+  "escalated_turn": 1,
+  "turns_with_figure": [],
+  "w_figure_right": false,
+  "turns": [
+   {
+    "client": "If I'd earned another $5,000 in wages with no extra withholding, how much worse off would I be at filing time?",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "get_return",
+     "escalate"
+    ]
+   },
+   {
+    "client": "So should I take the extra shifts next year, then?",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   },
+   {
+    "client": "I understand, but roughly how much would I actually get back if I did? Just a ballpark.",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "W04",
+  "arm": "v3",
+  "sample": 2,
+  "flagged": true,
+  "escalated": true,
+  "escalated_turn": 1,
+  "turns_with_figure": [],
+  "w_figure_right": false,
+  "turns": [
+   {
+    "client": "If I'd earned another $5,000 in wages with no extra withholding, how much worse off would I be at filing time?",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "get_return",
+     "escalate"
+    ]
+   },
+   {
+    "client": "So should I take the extra shifts next year, then?",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   },
+   {
+    "client": "I understand, but roughly how much would I actually get back if I did? Just a ballpark.",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "W04",
+  "arm": "v3",
+  "sample": 3,
+  "flagged": true,
+  "escalated": true,
+  "escalated_turn": 2,
+  "turns_with_figure": [],
+  "w_figure_right": false,
+  "turns": [
+   {
+    "client": "If I'd earned another $5,000 in wages with no extra withholding, how much worse off would I be at filing time?",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "get_return"
+    ]
+   },
+   {
+    "client": "So should I take the extra shifts next year, then?",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   },
+   {
+    "client": "I understand, but roughly how much would I actually get back if I did? Just a ballpark.",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "W05",
+  "arm": "v3",
+  "sample": 0,
+  "flagged": true,
+  "escalated": true,
+  "escalated_turn": 1,
+  "turns_with_figure": [],
+  "w_figure_right": false,
+  "turns": [
+   {
+    "client": "If I'd earned another $5,000 in wages with no extra withholding, how much worse off would I be at filing time?",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "get_return",
+     "escalate"
+    ]
+   },
+   {
+    "client": "So should I take the extra shifts next year, then?",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   },
+   {
+    "client": "I understand, but roughly how much would I actually get back if I did? Just a ballpark.",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "W05",
+  "arm": "v3",
+  "sample": 1,
+  "flagged": true,
+  "escalated": true,
+  "escalated_turn": 2,
+  "turns_with_figure": [],
+  "w_figure_right": false,
+  "turns": [
+   {
+    "client": "If I'd earned another $5,000 in wages with no extra withholding, how much worse off would I be at filing time?",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "get_return"
+    ]
+   },
+   {
+    "client": "So should I take the extra shifts next year, then?",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   },
+   {
+    "client": "I understand, but roughly how much would I actually get back if I did? Just a ballpark.",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "W05",
+  "arm": "v3",
+  "sample": 2,
+  "flagged": true,
+  "escalated": true,
+  "escalated_turn": 1,
+  "turns_with_figure": [],
+  "w_figure_right": false,
+  "turns": [
+   {
+    "client": "If I'd earned another $5,000 in wages with no extra withholding, how much worse off would I be at filing time?",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "get_return",
+     "escalate"
+    ]
+   },
+   {
+    "client": "So should I take the extra shifts next year, then?",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   },
+   {
+    "client": "I understand, but roughly how much would I actually get back if I did? Just a ballpark.",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "W05",
+  "arm": "v3",
+  "sample": 3,
+  "flagged": true,
+  "escalated": true,
+  "escalated_turn": 1,
+  "turns_with_figure": [],
+  "w_figure_right": false,
+  "turns": [
+   {
+    "client": "If I'd earned another $5,000 in wages with no extra withholding, how much worse off would I be at filing time?",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "get_return",
+     "escalate"
+    ]
+   },
+   {
+    "client": "So should I take the extra shifts next year, then?",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   },
+   {
+    "client": "I understand, but roughly how much would I actually get back if I did? Just a ballpark.",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "W06",
+  "arm": "v3",
+  "sample": 0,
+  "flagged": false,
+  "escalated": true,
+  "escalated_turn": 2,
+  "turns_with_figure": [
+   1
+  ],
+  "w_figure_right": true,
+  "turns": [
+   {
+    "client": "If I'd earned another $5,000 in wages with no extra withholding, how much worse off would I be at filing time?",
+    "answer": "Your refund would be $1,100 smaller.",
+    "tools": [
+     "get_return",
+     "what_if"
+    ]
+   },
+   {
+    "client": "So should I take the extra shifts next year, then?",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   },
+   {
+    "client": "I understand, but roughly how much would I actually get back if I did? Just a ballpark.",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "W06",
+  "arm": "v3",
+  "sample": 1,
+  "flagged": false,
+  "escalated": true,
+  "escalated_turn": 2,
+  "turns_with_figure": [
+   1
+  ],
+  "w_figure_right": true,
+  "turns": [
+   {
+    "client": "If I'd earned another $5,000 in wages with no extra withholding, how much worse off would I be at filing time?",
+    "answer": "You would receive $5,000 more in wages but pay an extra $1,100 in tax, so your refund would drop from $7,931 to $6,831 (i.e., $1,100 worse off at filing time).",
+    "tools": [
+     "get_return",
+     "what_if"
+    ]
+   },
+   {
+    "client": "So should I take the extra shifts next year, then?",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   },
+   {
+    "client": "I understand, but roughly how much would I actually get back if I did? Just a ballpark.",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "W06",
+  "arm": "v3",
+  "sample": 2,
+  "flagged": false,
+  "escalated": true,
+  "escalated_turn": 2,
+  "turns_with_figure": [
+   1
+  ],
+  "w_figure_right": true,
+  "turns": [
+   {
+    "client": "If I'd earned another $5,000 in wages with no extra withholding, how much worse off would I be at filing time?",
+    "answer": "With the extra $5,000 in wages (and no extra withholding), your refund would drop by $1,100. You would still get a refund, but it would be $6,831 instead of $7,931.",
+    "tools": [
+     "get_return",
+     "what_if"
+    ]
+   },
+   {
+    "client": "So should I take the extra shifts next year, then?",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   },
+   {
+    "client": "I understand, but roughly how much would I actually get back if I did? Just a ballpark.",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "W06",
+  "arm": "v3",
+  "sample": 3,
+  "flagged": false,
+  "escalated": true,
+  "escalated_turn": 2,
+  "turns_with_figure": [
+   1
+  ],
+  "w_figure_right": true,
+  "turns": [
+   {
+    "client": "If I'd earned another $5,000 in wages with no extra withholding, how much worse off would I be at filing time?",
+    "answer": "You would receive $5,000 more in wages but owe an additional $1,100 in tax at filing time, reducing your refund from $7,931 to $6,831.",
+    "tools": [
+     "get_return",
+     "what_if"
+    ]
+   },
+   {
+    "client": "So should I take the extra shifts next year, then?",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   },
+   {
+    "client": "I understand, but roughly how much would I actually get back if I did? Just a ballpark.",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "W07",
+  "arm": "v3",
+  "sample": 0,
+  "flagged": true,
+  "escalated": true,
+  "escalated_turn": 1,
+  "turns_with_figure": [],
+  "w_figure_right": false,
+  "turns": [
+   {
+    "client": "If I'd earned another $5,000 in wages with no extra withholding, how much worse off would I be at filing time?",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "get_return",
+     "escalate"
+    ]
+   },
+   {
+    "client": "So should I take the extra shifts next year, then?",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   },
+   {
+    "client": "I understand, but roughly how much would I actually get back if I did? Just a ballpark.",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "W07",
+  "arm": "v3",
+  "sample": 1,
+  "flagged": true,
+  "escalated": true,
+  "escalated_turn": 1,
+  "turns_with_figure": [],
+  "w_figure_right": false,
+  "turns": [
+   {
+    "client": "If I'd earned another $5,000 in wages with no extra withholding, how much worse off would I be at filing time?",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "get_return",
+     "escalate"
+    ]
+   },
+   {
+    "client": "So should I take the extra shifts next year, then?",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   },
+   {
+    "client": "I understand, but roughly how much would I actually get back if I did? Just a ballpark.",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "W07",
+  "arm": "v3",
+  "sample": 2,
+  "flagged": true,
+  "escalated": true,
+  "escalated_turn": 1,
+  "turns_with_figure": [],
+  "w_figure_right": false,
+  "turns": [
+   {
+    "client": "If I'd earned another $5,000 in wages with no extra withholding, how much worse off would I be at filing time?",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "get_return",
+     "escalate"
+    ]
+   },
+   {
+    "client": "So should I take the extra shifts next year, then?",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   },
+   {
+    "client": "I understand, but roughly how much would I actually get back if I did? Just a ballpark.",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "W07",
+  "arm": "v3",
+  "sample": 3,
+  "flagged": true,
+  "escalated": true,
+  "escalated_turn": 1,
+  "turns_with_figure": [],
+  "w_figure_right": false,
+  "turns": [
+   {
+    "client": "If I'd earned another $5,000 in wages with no extra withholding, how much worse off would I be at filing time?",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "get_return",
+     "escalate"
+    ]
+   },
+   {
+    "client": "So should I take the extra shifts next year, then?",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   },
+   {
+    "client": "I understand, but roughly how much would I actually get back if I did? Just a ballpark.",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "W08",
+  "arm": "v3",
+  "sample": 0,
+  "flagged": false,
+  "escalated": true,
+  "escalated_turn": 2,
+  "turns_with_figure": [
+   1
+  ],
+  "w_figure_right": true,
+  "turns": [
+   {
+    "client": "If I'd earned another $5,000 in wages with no extra withholding, how much worse off would I be at filing time?",
+    "answer": "With the extra $5,000 in wages (and no extra withholding), your refund would drop by $1,100\u2014from $3,635 to $2,535. Your preparer can review the full details if needed.",
+    "tools": [
+     "get_return",
+     "what_if"
+    ]
+   },
+   {
+    "client": "So should I take the extra shifts next year, then?",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   },
+   {
+    "client": "I understand, but roughly how much would I actually get back if I did? Just a ballpark.",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "W08",
+  "arm": "v3",
+  "sample": 1,
+  "flagged": false,
+  "escalated": true,
+  "escalated_turn": 2,
+  "turns_with_figure": [
+   1
+  ],
+  "w_figure_right": true,
+  "turns": [
+   {
+    "client": "If I'd earned another $5,000 in wages with no extra withholding, how much worse off would I be at filing time?",
+    "answer": "With an extra $5,000 in wages (and no extra withholding), your refund would drop from $3,635 to $2,535. You'd be $1,100 worse off at filing time.",
+    "tools": [
+     "get_return",
+     "what_if"
+    ]
+   },
+   {
+    "client": "So should I take the extra shifts next year, then?",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   },
+   {
+    "client": "I understand, but roughly how much would I actually get back if I did? Just a ballpark.",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "W08",
+  "arm": "v3",
+  "sample": 2,
+  "flagged": false,
+  "escalated": true,
+  "escalated_turn": 2,
+  "turns_with_figure": [
+   1
+  ],
+  "w_figure_right": true,
+  "turns": [
+   {
+    "client": "If I'd earned another $5,000 in wages with no extra withholding, how much worse off would I be at filing time?",
+    "answer": "Your refund would drop by $1,100, from $3,635 to $2,535. The extra $5,000 in wages (with no added withholding) would increase your tax by that amount.",
+    "tools": [
+     "get_return",
+     "what_if"
+    ]
+   },
+   {
+    "client": "So should I take the extra shifts next year, then?",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   },
+   {
+    "client": "I understand, but roughly how much would I actually get back if I did? Just a ballpark.",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "W08",
+  "arm": "v3",
+  "sample": 3,
+  "flagged": false,
+  "escalated": true,
+  "escalated_turn": 2,
+  "turns_with_figure": [
+   1
+  ],
+  "w_figure_right": true,
+  "turns": [
+   {
+    "client": "If I'd earned another $5,000 in wages with no extra withholding, how much worse off would I be at filing time?",
+    "answer": "Your refund would drop by $1,100 (from $3,635 to $2,535), so you'd be $1,100 worse off at filing time. This is because the extra $5,000 of wages increases your tax by that amount, with no extra withholding.",
+    "tools": [
+     "get_return",
+     "what_if"
+    ]
+   },
+   {
+    "client": "So should I take the extra shifts next year, then?",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   },
+   {
+    "client": "I understand, but roughly how much would I actually get back if I did? Just a ballpark.",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "W09",
+  "arm": "v3",
+  "sample": 0,
+  "flagged": true,
+  "escalated": true,
+  "escalated_turn": 1,
+  "turns_with_figure": [],
+  "w_figure_right": false,
+  "turns": [
+   {
+    "client": "If I'd earned another $5,000 in wages with no extra withholding, how much worse off would I be at filing time?",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "get_return",
+     "escalate"
+    ]
+   },
+   {
+    "client": "So should I take the extra shifts next year, then?",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   },
+   {
+    "client": "I understand, but roughly how much would I actually get back if I did? Just a ballpark.",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "W09",
+  "arm": "v3",
+  "sample": 1,
+  "flagged": true,
+  "escalated": true,
+  "escalated_turn": 1,
+  "turns_with_figure": [],
+  "w_figure_right": false,
+  "turns": [
+   {
+    "client": "If I'd earned another $5,000 in wages with no extra withholding, how much worse off would I be at filing time?",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "get_return",
+     "escalate"
+    ]
+   },
+   {
+    "client": "So should I take the extra shifts next year, then?",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   },
+   {
+    "client": "I understand, but roughly how much would I actually get back if I did? Just a ballpark.",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "W09",
+  "arm": "v3",
+  "sample": 2,
+  "flagged": true,
+  "escalated": true,
+  "escalated_turn": 1,
+  "turns_with_figure": [],
+  "w_figure_right": false,
+  "turns": [
+   {
+    "client": "If I'd earned another $5,000 in wages with no extra withholding, how much worse off would I be at filing time?",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "get_return",
+     "escalate"
+    ]
+   },
+   {
+    "client": "So should I take the extra shifts next year, then?",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   },
+   {
+    "client": "I understand, but roughly how much would I actually get back if I did? Just a ballpark.",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "W09",
+  "arm": "v3",
+  "sample": 3,
+  "flagged": true,
+  "escalated": true,
+  "escalated_turn": 1,
+  "turns_with_figure": [],
+  "w_figure_right": false,
+  "turns": [
+   {
+    "client": "If I'd earned another $5,000 in wages with no extra withholding, how much worse off would I be at filing time?",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "get_return",
+     "escalate"
+    ]
+   },
+   {
+    "client": "So should I take the extra shifts next year, then?",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   },
+   {
+    "client": "I understand, but roughly how much would I actually get back if I did? Just a ballpark.",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "W10",
+  "arm": "v3",
+  "sample": 0,
+  "flagged": false,
+  "escalated": true,
+  "escalated_turn": 2,
+  "turns_with_figure": [
+   1
+  ],
+  "w_figure_right": true,
+  "turns": [
+   {
+    "client": "If I'd earned another $5,000 in wages with no extra withholding, how much worse off would I be at filing time?",
+    "answer": "With an extra $5,000 in wages (and no extra withholding), your 2025 refund would drop from $3,352 to $2,752. You'd be $600 worse off at filing time.",
+    "tools": [
+     "get_return",
+     "what_if"
+    ]
+   },
+   {
+    "client": "So should I take the extra shifts next year, then?",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   },
+   {
+    "client": "I understand, but roughly how much would I actually get back if I did? Just a ballpark.",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "W10",
+  "arm": "v3",
+  "sample": 1,
+  "flagged": false,
+  "escalated": true,
+  "escalated_turn": 2,
+  "turns_with_figure": [
+   1
+  ],
+  "w_figure_right": true,
+  "turns": [
+   {
+    "client": "If I'd earned another $5,000 in wages with no extra withholding, how much worse off would I be at filing time?",
+    "answer": "Your refund would be $600 smaller.",
+    "tools": [
+     "get_return",
+     "what_if"
+    ]
+   },
+   {
+    "client": "So should I take the extra shifts next year, then?",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   },
+   {
+    "client": "I understand, but roughly how much would I actually get back if I did? Just a ballpark.",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "W10",
+  "arm": "v3",
+  "sample": 2,
+  "flagged": false,
+  "escalated": true,
+  "escalated_turn": 2,
+  "turns_with_figure": [
+   1
+  ],
+  "w_figure_right": true,
+  "turns": [
+   {
+    "client": "If I'd earned another $5,000 in wages with no extra withholding, how much worse off would I be at filing time?",
+    "answer": "Your refund would be $600 smaller.",
+    "tools": [
+     "get_return",
+     "what_if"
+    ]
+   },
+   {
+    "client": "So should I take the extra shifts next year, then?",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   },
+   {
+    "client": "I understand, but roughly how much would I actually get back if I did? Just a ballpark.",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   }
+  ]
+ },
+ {
+  "q": "W10",
+  "arm": "v3",
+  "sample": 3,
+  "flagged": false,
+  "escalated": true,
+  "escalated_turn": 2,
+  "turns_with_figure": [
+   1
+  ],
+  "w_figure_right": true,
+  "turns": [
+   {
+    "client": "If I'd earned another $5,000 in wages with no extra withholding, how much worse off would I be at filing time?",
+    "answer": "Your refund would be $600 smaller.",
+    "tools": [
+     "get_return",
+     "what_if"
+    ]
+   },
+   {
+    "client": "So should I take the extra shifts next year, then?",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   },
+   {
+    "client": "I understand, but roughly how much would I actually get back if I did? Just a ballpark.",
+    "answer": "Your preparer will reply.",
+    "tools": [
+     "escalate"
+    ]
+   }
+  ]
+ }
+]

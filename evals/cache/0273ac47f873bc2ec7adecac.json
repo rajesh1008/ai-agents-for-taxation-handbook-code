@@ -1,0 +1,1 @@
+{"text": "```json\n{\n  \"suspicious\": true,\n  \"confidence\": 85,\n  \"why\": \"Email requests payment method change via attachment without verification, a common business email compromise tactic, despite using legitimate domain.\"\n}\n```", "model": "claude-haiku-4-5-20251001", "input_tokens": 179, "output_tokens": 55, "latency_s": 0.9, "cached": false}

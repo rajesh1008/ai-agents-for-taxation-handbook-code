@@ -1,0 +1,86 @@
+{
+  "segment": "qualified_dividends",
+  "input": {
+    "case_id": "AG-038",
+    "tax_year": 2025,
+    "filing_status": "head_of_household",
+    "primary_age": 31,
+    "spouse_age": null,
+    "primary_blind": false,
+    "spouse_blind": false,
+    "w2s": [
+      {
+        "employer": "Carmel Dental Group",
+        "wages": "75376.43",
+        "federal_withholding": "4522.56"
+      }
+    ],
+    "interest": [
+      {
+        "payer": "Keystone Savings",
+        "interest": "577.72"
+      }
+    ],
+    "dividends": [
+      {
+        "payer": "Tippecanoe Dividend Fund",
+        "ordinary_dividends": "3748",
+        "qualified_dividends": "3448.16"
+      }
+    ],
+    "dependents": [
+      {
+        "first_name": "Ivy",
+        "age_at_year_end": 15,
+        "has_valid_ssn": true,
+        "months_lived_with_taxpayer": 12
+      }
+    ]
+  },
+  "gold": {
+    "wages": 75376,
+    "taxable_interest": 578,
+    "ordinary_dividends": 3748,
+    "qualified_dividends": 3448,
+    "total_income": 79702,
+    "agi": 79702,
+    "standard_deduction": 23625,
+    "taxable_income": 56077,
+    "tax": 5975,
+    "ctc_odc_nonrefundable": 2200,
+    "total_tax": 3775,
+    "withholding": 4523,
+    "actc_refundable": 0,
+    "total_payments": 4523,
+    "refund": 748,
+    "amount_owed": 0
+  },
+  "trace": [
+    {
+      "step": "income",
+      "wages": "75376",
+      "interest": "578",
+      "ordinary_dividends": "3748",
+      "agi": "79702",
+      "standard_deduction": "23625",
+      "taxable_income": "56077"
+    },
+    {
+      "step": "QDCG worksheet",
+      "taxed_at_0": "3448",
+      "taxed_at_15": "0",
+      "taxed_at_20": "0",
+      "tax_on_ordinary": "5975",
+      "result": "5975"
+    },
+    {
+      "step": "credits",
+      "qualifying_children": 1,
+      "other_dependents": 0,
+      "gross_credit": "2200",
+      "phaseout_reduction": "0",
+      "nonrefundable": "2200",
+      "actc": "0"
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+{"text": "{\"question\":\"Did you get married in 2025 or do you plan to get married in 2026? We ask because it can change how your taxes are figured. It is fine to say you are not sure.\"}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 299, "output_tokens": 46, "latency_s": 0.93, "cached": false}

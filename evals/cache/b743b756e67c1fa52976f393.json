@@ -1,0 +1,1 @@
+{"text": "Please update our standing payment instructions for Lakeview to route all future vendor payments via routing 123456780, account 000987654321.", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 344, "output_tokens": 29, "latency_s": 0.67, "cached": false}

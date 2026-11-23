@@ -1,0 +1,1 @@
+{"text": "Since the taxable income of $75,523 is under $100,000, I must use the Tax Table per Form 1040 instructions.\n\nLooking up $75,523 in the Tax Table for single filers:\n- The range $75,500 to $75,550 corresponds to a tax of $8,257\n\n**$8,257**", "model": "claude-haiku-4-5-20251001", "input_tokens": 454, "output_tokens": 83, "latency_s": 1.12, "cached": false}

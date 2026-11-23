@@ -1,0 +1,1 @@
+{"text": "{\"status\": \"answered\", \"value\": \"married\", \"quote\": \"Yes, still married, we separated in September.\"}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 303, "output_tokens": 27, "latency_s": 0.71, "cached": false}

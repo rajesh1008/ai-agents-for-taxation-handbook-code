@@ -1,0 +1,44 @@
+{
+ "entries": 40668,
+ "bytes": 7451085,
+ "chain_build_s": 0.023,
+ "merkle_build_s": 0.05,
+ "anchor_compute_s": 1.04,
+ "inclusion_proof_hashes": 16,
+ "inclusion_proof_bytes": 512,
+ "inclusion_verify_ok": true,
+ "inclusion_s": 0.0287,
+ "chain_entries_to_replay_for_one_entry": 27112,
+ "consistency_proof_hashes_day1_to_end": 17,
+ "consistency_ok": true,
+ "tamper": {
+  "edit one entry": {
+   "chain_detects": true,
+   "merkle_anchor_mismatches": 61,
+   "merkle_detects": true
+  },
+  "delete one entry": {
+   "chain_detects": true,
+   "merkle_anchor_mismatches": 61,
+   "merkle_detects": true
+  },
+  "swap two entries": {
+   "chain_detects": true,
+   "merkle_anchor_mismatches": 61,
+   "merkle_detects": true
+  },
+  "truncate the last 11 days": {
+   "chain_detects": true,
+   "merkle_anchor_mismatches": 10,
+   "merkle_detects": true
+  },
+  "insider rewrites the whole log": {
+   "chain_detects_without_anchor": false,
+   "merkle_detects_without_anchor": false,
+   "chain_detects_with_anchored_head": true,
+   "merkle_detects_with_anchors": true
+  }
+ },
+ "anchors_per_season": 72,
+ "anchor_bytes_per_season": 2304
+}

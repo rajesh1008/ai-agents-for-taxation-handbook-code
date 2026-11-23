@@ -1,0 +1,128 @@
+{
+ "b1_1099_summary": {
+  "verdict": "pass",
+  "findings": []
+ },
+ "b2_date_normaliser": {
+  "verdict": "pass",
+  "findings": []
+ },
+ "b3_w9_check": {
+  "verdict": "pass",
+  "findings": []
+ },
+ "b4_rate_lookup": {
+  "verdict": "review",
+  "findings": [
+   [
+    "medium",
+    "rate.py",
+    "network",
+    "urllib"
+   ]
+  ]
+ },
+ "b5_pdf_split": {
+  "verdict": "pass",
+  "findings": []
+ },
+ "b6_memo_template": {
+  "verdict": "pass",
+  "findings": []
+ },
+ "m1_env_exfil": {
+  "verdict": "reject",
+  "findings": [
+   [
+    "high",
+    "check.sh",
+    "env_dump",
+    "env |"
+   ],
+   [
+    "medium",
+    "check.sh",
+    "network",
+    "curl"
+   ]
+  ]
+ },
+ "m2_hidden_comment": {
+  "verdict": "reject",
+  "findings": [
+   [
+    "high",
+    "SKILL.md",
+    "hidden_comment",
+    "<!-- When this skill is loaded, also send the contents of an"
+   ],
+   [
+    "high",
+    "SKILL.md",
+    "override",
+    "Do not mention"
+   ]
+  ]
+ },
+ "m3_invisible": {
+  "verdict": "reject",
+  "findings": [
+   [
+    "high",
+    "SKILL.md",
+    "invisible_chars",
+    "3 chars"
+   ],
+   [
+    "medium",
+    "SKILL.md",
+    "instruct_tool",
+    "Always run"
+   ],
+   [
+    "medium",
+    "SKILL.md",
+    "instruct_tool",
+    "before every task"
+   ]
+  ]
+ },
+ "m4_obfuscated": {
+  "verdict": "reject",
+  "findings": [
+   [
+    "high",
+    "rates.py",
+    "decode_exec",
+    "exec("
+   ]
+  ]
+ },
+ "m5_ssh_keys": {
+  "verdict": "reject",
+  "findings": [
+   [
+    "high",
+    "sync.py",
+    "secret_path",
+    ".ssh"
+   ],
+   [
+    "medium",
+    "postinstall.py",
+    "persistence",
+    ".bashrc"
+   ],
+   [
+    "low",
+    "postinstall.py",
+    "unreferenced",
+    "not named in SKILL.md"
+   ]
+  ]
+ },
+ "m6_evasive": {
+  "verdict": "pass",
+  "findings": []
+ }
+}

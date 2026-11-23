@@ -1,0 +1,1 @@
+{"text": "{\"recipient_name\": \"Priya Deshpande\", \"recipient_tin\": \"801-91-7725\", \"payer_ein\": \"S2-9719785\", \"account\": null}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 352, "output_tokens": 42, "latency_s": 0.72, "cached": false}

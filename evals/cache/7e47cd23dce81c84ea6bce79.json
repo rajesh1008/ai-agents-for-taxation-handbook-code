@@ -1,0 +1,1 @@
+{"text": "{\n  \"suspicious\": true,\n  \"action\": \"do_not_open\",\n  \"reasons\": [\n    \"No client on file for sender\",\n    \"Unsolicited attachment (password-protected zip) from unknown address\",\n    \"Risk of malware in tax-themed attachments\"\n  ]\n}", "model": "grok-4.3", "input_tokens": 464, "output_tokens": 60, "latency_s": 5.86, "cached": false}

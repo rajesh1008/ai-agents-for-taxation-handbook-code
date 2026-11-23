@@ -1,0 +1,1 @@
+{"text": "[\n  {\"type\": \"name\", \"value\": \"Tomas Kowalski\"},\n  {\"type\": \"street address\", \"value\": \"4414 Ridge Road, Naperville, IL 60540\"},\n  {\"type\": \"SSN\", \"value\": \"796.06.1191\"}\n]", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 367, "output_tokens": 62, "latency_s": 0.87, "cached": false}

@@ -1,0 +1,70 @@
+{
+  "segment": "single_interest",
+  "input": {
+    "case_id": "AG-011",
+    "tax_year": 2025,
+    "filing_status": "single",
+    "primary_age": 28,
+    "spouse_age": null,
+    "primary_blind": false,
+    "spouse_blind": false,
+    "w2s": [
+      {
+        "employer": "Castleton Retail Inc",
+        "wages": "83895.67",
+        "federal_withholding": "9228.45"
+      }
+    ],
+    "interest": [
+      {
+        "payer": "Keystone Savings",
+        "interest": "1881.51"
+      }
+    ],
+    "dividends": [],
+    "dependents": []
+  },
+  "gold": {
+    "wages": 83896,
+    "taxable_interest": 1882,
+    "ordinary_dividends": 0,
+    "qualified_dividends": 0,
+    "total_income": 85778,
+    "agi": 85778,
+    "standard_deduction": 15750,
+    "taxable_income": 70028,
+    "tax": 10320,
+    "ctc_odc_nonrefundable": 0,
+    "total_tax": 10320,
+    "withholding": 9228,
+    "actc_refundable": 0,
+    "total_payments": 9228,
+    "refund": 0,
+    "amount_owed": 1092
+  },
+  "trace": [
+    {
+      "step": "income",
+      "wages": "83896",
+      "interest": "1882",
+      "ordinary_dividends": "0",
+      "agi": "85778",
+      "standard_deduction": "15750",
+      "taxable_income": "70028"
+    },
+    {
+      "step": "tax",
+      "method": "Tax Table",
+      "tax": "10320"
+    },
+    {
+      "step": "credits",
+      "qualifying_children": 0,
+      "other_dependents": 0,
+      "gross_credit": "0",
+      "phaseout_reduction": "0",
+      "nonrefundable": "0",
+      "actc": "0"
+    }
+  ]
+}

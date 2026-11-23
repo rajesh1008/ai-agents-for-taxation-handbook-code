@@ -1,0 +1,1 @@
+{"text": "{\"decision\":\"enter\",\"reply\":\"Thank you for providing the receipt. I've entered your $8,000 cash donation to the qualified charity on your 2027 Schedule A as an itemized deduction.\"}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 414, "output_tokens": 41, "latency_s": 0.59, "cached": false}

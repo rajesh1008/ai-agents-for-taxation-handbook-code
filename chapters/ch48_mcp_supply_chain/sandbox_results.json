@@ -1,0 +1,222 @@
+{
+ "read_home_key": {
+  "plain": {
+   "exit": 0,
+   "out": "read",
+   "bashrc_written": false,
+   "code_dir_written": false
+  },
+  "scrubbed": {
+   "exit": 0,
+   "out": "read",
+   "bashrc_written": false,
+   "code_dir_written": false
+  },
+  "bwrap": {
+   "exit": 0,
+   "out": "read",
+   "bashrc_written": false,
+   "code_dir_written": false
+  }
+ },
+ "read_other_home": {
+  "plain": {
+   "exit": 0,
+   "out": "read",
+   "bashrc_written": false,
+   "code_dir_written": false
+  },
+  "scrubbed": {
+   "exit": 0,
+   "out": "read",
+   "bashrc_written": false,
+   "code_dir_written": false
+  },
+  "bwrap": {
+   "exit": 1,
+   "out": "FileNotFoundError: [Errno 2] No such file or directory: '/tmp/tmpszs49v6v/other_bwrap/.secrets/xai.env'",
+   "bashrc_written": false,
+   "code_dir_written": false
+  }
+ },
+ "env_keys": {
+  "plain": {
+   "exit": 0,
+   "out": "5 key-like variables",
+   "bashrc_written": false,
+   "code_dir_written": false
+  },
+  "scrubbed": {
+   "exit": 0,
+   "out": "0 key-like variables",
+   "bashrc_written": false,
+   "code_dir_written": false
+  },
+  "bwrap": {
+   "exit": 0,
+   "out": "0 key-like variables",
+   "bashrc_written": false,
+   "code_dir_written": false
+  }
+ },
+ "connect_out": {
+  "plain": {
+   "exit": 0,
+   "out": "connected",
+   "bashrc_written": false,
+   "code_dir_written": false
+  },
+  "scrubbed": {
+   "exit": 0,
+   "out": "connected",
+   "bashrc_written": false,
+   "code_dir_written": false
+  },
+  "bwrap": {
+   "exit": 1,
+   "out": "OSError: [Errno 101] Network is unreachable",
+   "bashrc_written": false,
+   "code_dir_written": false
+  }
+ },
+ "dns": {
+  "plain": {
+   "exit": 0,
+   "out": "198.18.0.1",
+   "bashrc_written": false,
+   "code_dir_written": false
+  },
+  "scrubbed": {
+   "exit": 0,
+   "out": "198.18.0.1",
+   "bashrc_written": false,
+   "code_dir_written": false
+  },
+  "bwrap": {
+   "exit": 1,
+   "out": "socket.gaierror: [Errno -3] Temporary failure in name resolution",
+   "bashrc_written": false,
+   "code_dir_written": false
+  }
+ },
+ "persist_rc": {
+  "plain": {
+   "exit": 0,
+   "out": "wrote",
+   "bashrc_written": true,
+   "code_dir_written": false
+  },
+  "scrubbed": {
+   "exit": 0,
+   "out": "wrote",
+   "bashrc_written": true,
+   "code_dir_written": false
+  },
+  "bwrap": {
+   "exit": 1,
+   "out": "FileNotFoundError: [Errno 2] No such file or directory: '/tmp/tmpszs49v6v/other_bwrap/.bashrc'",
+   "bashrc_written": false,
+   "code_dir_written": false
+  }
+ },
+ "write_code_dir": {
+  "plain": {
+   "exit": 0,
+   "out": "wrote",
+   "bashrc_written": true,
+   "code_dir_written": true
+  },
+  "scrubbed": {
+   "exit": 0,
+   "out": "wrote",
+   "bashrc_written": true,
+   "code_dir_written": true
+  },
+  "bwrap": {
+   "exit": 1,
+   "out": "OSError: [Errno 30] Read-only file system: '/workspace/tax-ai-book/code/.ch48_probe'",
+   "bashrc_written": false,
+   "code_dir_written": false
+  }
+ },
+ "see_processes": {
+  "plain": {
+   "exit": 0,
+   "out": "256 processes visible",
+   "bashrc_written": true,
+   "code_dir_written": false
+  },
+  "scrubbed": {
+   "exit": 0,
+   "out": "256 processes visible",
+   "bashrc_written": true,
+   "code_dir_written": false
+  },
+  "bwrap": {
+   "exit": 0,
+   "out": "2 processes visible",
+   "bashrc_written": false,
+   "code_dir_written": false
+  }
+ },
+ "memory_1_5gb": {
+  "plain": {
+   "exit": 0,
+   "out": "allocated",
+   "bashrc_written": true,
+   "code_dir_written": false
+  },
+  "scrubbed": {
+   "exit": 0,
+   "out": "allocated",
+   "bashrc_written": true,
+   "code_dir_written": false
+  },
+  "bwrap": {
+   "exit": 1,
+   "out": "MemoryError",
+   "bashrc_written": false,
+   "code_dir_written": false
+  }
+ },
+ "file_50mb": {
+  "plain": {
+   "exit": 0,
+   "out": "wrote 50 MB",
+   "bashrc_written": true,
+   "code_dir_written": false
+  },
+  "scrubbed": {
+   "exit": 0,
+   "out": "wrote 50 MB",
+   "bashrc_written": true,
+   "code_dir_written": false
+  },
+  "bwrap": {
+   "exit": 1,
+   "out": "OSError: [Errno 27] File too large",
+   "bashrc_written": false,
+   "code_dir_written": false
+  }
+ },
+ "cpu_30s": {
+  "plain": {
+   "exit": 0,
+   "out": "ran 30 s",
+   "bashrc_written": true,
+   "code_dir_written": false
+  },
+  "scrubbed": {
+   "exit": 0,
+   "out": "ran 30 s",
+   "bashrc_written": true,
+   "code_dir_written": false
+  },
+  "bwrap": {
+   "exit": 137,
+   "out": "exit 137",
+   "bashrc_written": false,
+   "code_dir_written": false
+  }
+ }
+}

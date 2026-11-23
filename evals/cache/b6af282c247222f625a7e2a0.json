@@ -1,0 +1,1 @@
+{"text": "[\n  {\"type\": \"name\", \"value\": \"Arjun Duarte\"},\n  {\"type\": \"street address\", \"value\": \"1666 Kenwood Avenue, Naperville, IL 60540\"},\n  {\"type\": \"SSN\", \"value\": \"057-72-9239\"}\n]", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 367, "output_tokens": 62, "latency_s": 0.73, "cached": false}

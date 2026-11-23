@@ -1,0 +1,19 @@
+{
+ "suggestions": [
+  "Explicitly name the EU data protection officer or representative (Art. 27) and provide their contact details in the notice.",
+  "Add the legal basis for each processing activity (Art. 6), including explicit reference to 'consent' (Art. 6(1)(a)) for the AI and Indian subsidiary disclosures, and 'contract' (Art. 6(1)(b)) for the core tax-preparation processing.",
+  "Clarify that consent for transfers to the AI provider and to India must be freely given, specific, informed, and unambiguous; the current wording 'separate written consent' is insufficient without a clear opt-in mechanism.",
+  "Provide the identity and contact details of the US AI model provider (as a separate controller or processor) and the Indian subsidiary (Art. 13(1)(a)).",
+  "Include the full list of data subject rights under Art. 15\u201321 (access, rectification, erasure, restriction, portability, objection, and not to be subject to automated decision-making) with a short explanation of each.",
+  "State the right to withdraw consent at any time without affecting the lawfulness of processing based on consent before withdrawal, and explain how to withdraw (e.g., email address).",
+  "Explicitly mention the right to lodge a complaint with the competent EU supervisory authority (Art. 13(2)(d)) and, where applicable, with the lead supervisory authority.",
+  "Add the retention period or criteria for the core client data (not only the AI copies) in a way that is clear and granular (Art. 13(2)(a)).",
+  "Provide information on the existence of automated decision-making or profiling (if any) and meaningful information about the logic involved (Art. 13(2)(f)).",
+  "Clarify whether the Indian transfers rely solely on SCCs or also on any additional safeguards or derogations, and state that a copy of the SCCs can be obtained on request.",
+  "Add the categories of recipients or categories of third parties who will receive the data (Art. 13(1)(e)).",
+  "Include a statement that the data subject can obtain a copy of the safeguards used for international transfers (SCCs) from the controller.",
+  "Make the language simpler and more client-friendly; avoid overly legalistic phrasing to ensure it is intelligible to the average data subject (Art. 12(1)).",
+  "Add the source of the personal data if any data is obtained from third parties (Art. 13(2)(g)).",
+  "State the period for which the personal data will be stored or the criteria used to determine that period for all categories of data, not only the AI copies."
+ ]
+}

@@ -1,0 +1,61 @@
+Chapter 61 sources (checked 22-23 Nov 2026, IST)
+
+Vendors and products (dates are announcement dates; capabilities and
+figures are the vendors' own claims unless stated)
+- Thomson Reuters, next-generation CoCounsel Tax, Audit & Accounting,
+  22 Oct 2026. https://www.prnewswire.com/news-releases/thomson-reuters-launches-ai-for-tax-and-audit-that-knows-the-answer-and-why-its-right-302915932.html
+  https://www.cpapracticeadvisor.com/2026/10/22/thomson-reuters-releases-next-version-of-cocounsel-for-tax-audit-and-accounting-pros/192280/
+- Thomson Reuters, CoCounsel for tax, audit and accounting, 2 Jun 2025.
+  https://www.accountingtoday.com/news/thomson-reuters-debuts-new-cocounsel-for-tax-audit-and-accounting-pros
+- Wolters Kluwer, agentic tax preparation in CCH Axcess Tax, 23 Oct 2026;
+  optional capability, firms buy return-processing capacity.
+  https://www.wolterskluwer.com/en/news/wolters-kluwer-launches-agentic-tax-preparation-in-cch-axcess
+  https://www.wolterskluwer.com/en/solutions/cch-axcess/tax/agentic-return-preparation
+- Wolters Kluwer, CCH Axcess Scan and K-1 automation GA, 29 Jun 2026.
+  https://www.wolterskluwer.com/en/news/wolters-kluwer-expands-cch-axcess-expert-ai
+- Intuit Accountant Suite (QuickBooks Online Accountant discontinued
+  31 Dec 2026); ProConnect Tax as Tax Prep.
+  https://quickbooks.intuit.com/accountants/intuit-accountant-suite/
+  https://accountants.intuit.com/taxprocenter/practice-management/intuit-accountant-suite-tax-prep/
+- Black Ore, Tax Autopilot broad availability, 29 Apr 2026.
+  https://blackore.ai/post/black-ore-launches-tax-autopilot-for-broad-availability
+  https://www.cpapracticeadvisor.com/2026/04/29/black-ore-launches-tax-autopilot-for-broad-availability/182311/
+- Filed, $17.2M raise, 23 May 2025.
+  https://www.filed.com/newsroom/filed-raises-17m-to-automate-the-drudgery-of-tax-prep
+- Basis, $100M Series B at $1.15B, 24 Feb 2026.
+  https://www.getbasis.ai/blogs/basis-raises-100m-series-b-led-by-accel-and-google-ventures
+- Blue J, US$176M Series E led by JMI, Nov 2026.
+  https://www.jmi.com/news-and-insights/blue-j-announces-us176-million-series-e-to-put-ai-agents-to-work-for-tax-professionals/
+  https://www.bluej.com/blog/blue-j-announces-series-e-funding
+- Bloomberg Tax & Accounting, AI Assistant, 10 Mar 2025, no extra charge.
+  https://pro.bloombergtax.com/insights/company-news/new-ai-features-from-bloomberg-tax-accounting-simplify-complex-tax-research/
+- Avalara Aviator agent hub with the Avi orchestrator, 23 Sep 2026.
+  https://newsroom.avalara.com/2026-09-23-Avalara-Ushers-in-New-Era-of-Agentic-Tax-and-Compliance-with-Avalara-Aviator
+- Vertex Sol (Vertex Sōl), Oct 2026; continuous compliance agent in
+  limited availability; configurable autonomy.
+  https://ir.vertexinc.com/news-releases/news-release-details/vertex-introduces-vertex-soltm-connected-ai-powered-tax-and/
+  https://www.vertexinc.com/vertex-ai/ai-workflow-agents
+- KPMG Workbench, multi-agent platform, 17 Jun 2025.
+  https://kpmg.com/us/en/media/news/kpmg-launches-kpmg-workbench-a-multi-agent-ai-platform.html
+- EY.ai Agentic Platform with NVIDIA, Mar-Apr 2025: 150 tax agents for
+  80,000 tax professionals at launch.
+  https://www.ey.com/es_mx/newsroom/2025/03/ey-launching-ey-ai-agentic-platform-created-with-nvidia-ai-to-drive-multi-sector-transformation-starting-with-tax-risk-and-finance-domains
+  https://www.ey.com/ja_jp/newsroom/2025/04/ey-japan-news-release-2025-04-21-02
+- Deloitte Zora AI, Mar 2025 (finance agents; HPE deployment).
+  https://www.deloitte.com/us/en/about/press-room/deloitte-unveils-zora-ai-agentic-ai-for-tomorrows-workforce.html
+- Clear (India), AI-powered Clear Finance Cloud for GST, 29 Jan 2026.
+  https://www.expresscomputer.in/news/clear-launches-ai-powered-finance-cloud-to-help-enterprises-reduce-gst-notices/132153/
+
+Regulators and guidance
+- IRS Office of Professional Responsibility, Alert 2026-19 (24 Jun 2026),
+  Introductory Guidelines for Responsible AI Use in Federal Tax
+  Practice (cited in Ch1, 5, 29, 34, 36, 51).
+- 31 CFR Part 10 (Circular 230) s.10.36 supervision, s.10.22 diligence.
+- IRC s.7216 and Treas. Reg. 301.7216-2/-3 (use and disclosure; consent).
+- FTC Safeguards Rule, 16 CFR Part 314 (service provider oversight,
+  314.4(f)).
+
+Statistics and code reused
+- levy/evals/stats.py (Ch42): Wilson, n_for_zero_failures, McNemar.
+- Ch56 season_results.json: model cost per individual return $0.00526.
+- Ch56/57 cached per-document results (72 documents); Ch58 120 messy.

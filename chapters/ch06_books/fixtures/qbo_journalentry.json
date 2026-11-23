@@ -1,0 +1,6 @@
+{"Id": "187", "TxnDate": "2025-12-31", "PrivateNote": "Book depreciation 2025",
+ "Line": [
+  {"Id": "0", "Description": "Depreciation", "Amount": 18171.00, "DetailType": "JournalEntryLineDetail",
+   "JournalEntryLineDetail": {"PostingType": "Debit", "AccountRef": {"value": "61", "name": "Depreciation"}}},
+  {"Id": "1", "Description": "Accumulated depreciation", "Amount": 18171.00, "DetailType": "JournalEntryLineDetail",
+   "JournalEntryLineDetail": {"PostingType": "Credit", "AccountRef": {"value": "15", "name": "Accumulated depreciation"}}}]}

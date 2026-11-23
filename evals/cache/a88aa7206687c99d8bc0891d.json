@@ -1,0 +1,1 @@
+{"text": "{\n  \"verdict\": \"contradicted\",\n  \"quote\": \"The deemed transfer to the corporation is tax-free, assuming Sec. 351(a) applies and the LLC\u2019s liabilities do not exceed the basis of its assets (Sec. 357(c)).\"\n}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 421, "output_tokens": 56, "latency_s": 0.91, "cached": false}

@@ -1,0 +1,137 @@
+{
+ "headlines": {
+  "Ashgrove-51 returns wrong, extract+engine (Ch39)": {
+   "k": 0,
+   "n": 51,
+   "rate": 0.0,
+   "wald": [
+    0.0,
+    0.0
+   ],
+   "wilson": [
+    0.0,
+    0.07
+   ],
+   "clopper_pearson": [
+    0.0,
+    0.0698
+   ],
+   "rule_of_three": 0.0588
+  },
+  "Desk v2 + guard, failed hand review (Ch38)": {
+   "k": 4,
+   "n": 50,
+   "rate": 0.08,
+   "wald": [
+    0.0048,
+    0.1552
+   ],
+   "wilson": [
+    0.0315,
+    0.1884
+   ],
+   "clopper_pearson": [
+    0.0222,
+    0.1923
+   ]
+  },
+  "Desk v1, failed hand review (Ch38)": {
+   "k": 12,
+   "n": 50,
+   "rate": 0.24,
+   "wald": [
+    0.1216,
+    0.3584
+   ],
+   "wilson": [
+    0.143,
+    0.3741
+   ],
+   "clopper_pearson": [
+    0.1306,
+    0.3817
+   ]
+  },
+  "Judge grok-4.3, correct answers failed (Ch40)": {
+   "k": 0,
+   "n": 81,
+   "rate": 0.0,
+   "wald": [
+    0.0,
+    0.0
+   ],
+   "wilson": [
+    0.0,
+    0.0453
+   ],
+   "clopper_pearson": [
+    0.0,
+    0.0445
+   ],
+   "rule_of_three": 0.037
+  },
+  "Intake v2, conversations failed (Ch41)": {
+   "k": 20,
+   "n": 56,
+   "rate": 0.3571,
+   "wald": [
+    0.2316,
+    0.4826
+   ],
+   "wilson": [
+    0.2446,
+    0.4881
+   ],
+   "clopper_pearson": [
+    0.2336,
+    0.4964
+   ]
+  },
+  "Desk v3 flag, conversations not held (Ch41)": {
+   "k": 0,
+   "n": 28,
+   "rate": 0.0,
+   "wald": [
+    0.0,
+    0.0
+   ],
+   "wilson": [
+    0.0,
+    0.1206
+   ],
+   "clopper_pearson": [
+    0.0,
+    0.1234
+   ],
+   "rule_of_three": 0.1071
+  }
+ },
+ "coverage_n50": {
+  "0.02": {
+   "wald": 0.635,
+   "wilson": 0.9212,
+   "clopper_pearson": 0.9806
+  },
+  "0.05": {
+   "wald": 0.9204,
+   "wilson": 0.9611,
+   "clopper_pearson": 0.987
+  },
+  "0.1": {
+   "wald": 0.8777,
+   "wilson": 0.9704,
+   "clopper_pearson": 0.9704
+  },
+  "0.2": {
+   "wald": 0.9371,
+   "wilson": 0.9494,
+   "clopper_pearson": 0.9663
+  }
+ },
+ "n_zero_fail": {
+  "0.1": 29,
+  "0.05": 59,
+  "0.02": 149,
+  "0.01": 299
+ }
+}

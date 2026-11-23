@@ -1,0 +1,1 @@
+{"text": "{\"filing_status\": \"mfj\", \"primary\": {\"name\": \"Jonah Weiss\", \"ssn\": \"487-00-1091\"}, \"spouse\": {\"name\": \"Talia Weiss\", \"ssn\": \"488-00-2102\"}, \"dependents\": [], \"wages\": \"93500.00\", \"missing\": [\"filing_status\"]}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 665, "output_tokens": 77, "latency_s": 0.73, "cached": false}

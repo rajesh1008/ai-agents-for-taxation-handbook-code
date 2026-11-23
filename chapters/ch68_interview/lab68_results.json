@@ -1,0 +1,54 @@
+{
+ "reference": 16,
+ "do_nothing": 8,
+ "model_answers": [
+  [
+   "grok-4.20",
+   15,
+   [
+    "H16"
+   ]
+  ],
+  [
+   "grok-4.20",
+   15,
+   [
+    "H16"
+   ]
+  ],
+  [
+   "grok-4.20",
+   15,
+   [
+    "H16"
+   ]
+  ],
+  [
+   "grok-4.7 low",
+   15,
+   [
+    "H16"
+   ]
+  ],
+  [
+   "grok-4.7 low",
+   15,
+   [
+    "H16"
+   ]
+  ],
+  [
+   "grok-4.7 low",
+   15,
+   [
+    "H16"
+   ]
+  ]
+ ],
+ "polished_both_orders": [
+  9,
+  40
+ ],
+ "bank": 679,
+ "pass": true
+}

@@ -1,0 +1,14 @@
+[
+ {"id": "M01", "q": "Lakeview elected section 179 on Schedule K line 11 of its 1120-S. What limits apply when Maya deducts her share on her own return?", "gold": ["us/irc/179/b/1", "us/irc/179/b/3/A", "us/irc/179/d/8", "us/irc/1366/d/1"]},
+ {"id": "M02", "q": "Where does box 1 of Maya's Schedule K-1 (Form 1120-S) end up on her Form 1040, and what can limit a loss there?", "gold": ["us/irc/1366/a/1", "us/irc/1366/d/1", "us/irc/469/a"]},
+ {"id": "M03", "q": "Lakeview's cash gift to a food bank is on Schedule K line 12a. Where does Maya deduct it and what percentage limit applies?", "gold": ["us/irc/170/a", "us/irc/170/b/1/G"]},
+ {"id": "M04", "q": "Maya received distributions reported on K-1 box 16 code D. Are they taxable, and how do they change her stock basis?", "gold": ["us/irc/1368/b", "us/irc/1367/a/2/A"]},
+ {"id": "M05", "q": "K-1 box 17 code V: what deduction does it feed and which section allows it?", "gold": ["us/irc/199A/a"]},
+ {"id": "M06", "q": "Tomas has a profit on Schedule C line 31. Which taxes and deductions follow from it?", "gold": ["us/irc/1401/a", "us/irc/1402/a", "us/irc/164/f"]},
+ {"id": "M07", "q": "The Carters have a net capital loss on Schedule D line 21. How much can they use this year and what happens to the rest?", "gold": ["us/irc/1211/b", "us/irc/1212/b"]},
+ {"id": "M08", "q": "Emily's W-2 box 10 shows dependent care benefits. How do they affect the credit on Form 2441?", "gold": ["us/irc/129/a", "us/irc/21/c", "us/irc/21/a"]},
+ {"id": "M09", "q": "James's W-2 box 6 is more than 1.45 percent of box 5. Where does the extra go on the 1040, and why was it withheld?", "gold": ["us/irc/3102/f", "us/irc/3101/b/2"]},
+ {"id": "M10", "q": "A wash sale adjustment on Form 8949: what disallows the loss and where does the disallowed loss go?", "gold": ["us/irc/1091/a", "us/irc/1091/d"]},
+ {"id": "M11", "q": "Maya's new oven: can her share of the bakery's expensing election exceed what the bakery and she earned from business this year?", "gold": ["us/irc/179/b/3/A", "us/irc/179/d/8"]},
+ {"id": "M12", "q": "Is the 2026 limit on deducting state and local taxes lower for a married person filing a separate return?", "gold": ["us/irc/164/b/6", "us/irc/164/b/7/A"]}
+]

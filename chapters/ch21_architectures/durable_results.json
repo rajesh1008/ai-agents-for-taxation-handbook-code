@@ -1,0 +1,16 @@
+[
+ {
+  "mode": "naive",
+  "cases": 200,
+  "retries": 86,
+  "duplicate_workpapers": 22,
+  "duplicate_client_drafts": 19
+ },
+ {
+  "mode": "journaled",
+  "cases": 200,
+  "retries": 86,
+  "duplicate_workpapers": 0,
+  "duplicate_client_drafts": 0
+ }
+]

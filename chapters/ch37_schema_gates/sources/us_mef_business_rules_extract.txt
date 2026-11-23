@@ -1,0 +1,142 @@
+IRS, 1040 Business Rules for Tax Year 2014, Version 2014v4.0 (Release 9.5), https://www.irs.gov/pub/irs-schema/1040busrulestaxyear014v4%200.pdf
+Fetched 16 Nov 2026 IST. A public, archived edition; current MeF business rules are distributed through e-Services SOR (Chapter 25).
+Parse counts (tools in levy/schema/rules.py docstring): 1,410 rule numbers; 1,407 'Reject', 3 'Alert'.
+
+Tax Year 2014v4.0 1040 Business Rules                                                                                                                       Release 9.5
+
+
+
+
+                                                  1040 BUSINESS RULES FOR TAX YEAR 2014
+                                                              Version 2014v4.0
+
+    Rule Number          Rule Text                                                                                          Error Category   Severity   Rule
+                                                                                                                                                        Status
+    F1040-001-02         If Form 1040, Line 75 'OverpaidAmt' has a non-zero value and Line 79 'EsPenaltyAmt' is greater     Incorrect Data   Reject     Active
+                         than Line 75 'OverpaidAmt', then Line 78 'OwedAmt' must have a non-zero value.
+    F1040-002-03         If Form 1040, Line 75 'OverpaidAmt' has a non-zero value and Line 79 'EsPenaltyAmt' is less than   Incorrect Data   Reject     Active
+                         or equal to Line 75 'OverpaidAmt', then Line 78 'OwedAmt' must be equal to zero if an amount is
+                         entered.
+    F1040-003-01         If Form 1040, Line 4 checkbox "Head of household" is checked (element                              Missing Data     Reject     Active
+                         'IndividualReturnFilingStatusCd' has the value 4), then one of the following fields must have a
+                         value: [ Line 4 'QualifyingHOHNm' and Line 4 'QualifyingHOHSSN' ] , Line 6c
+                         'ChldWhoLivedWithYouCnt', or Line 6c 'OtherDependentsListedCnt'.
+    F1040-004-01         If Form 1040, Line 4 checkbox "Head of household" is checked (element                              Missing Data     Reject     Active
+                         'IndividualReturnFilingStatusCd' has the value 4) and 'QualifyingHOHNm' has a value, then
+                         'QualifyingHOHSSN' must have a value.
+    F1040-005            If Form 1040, Line 4 'QualifyingHOHSSN' has a value, then it cannot be equal to the Primary SSN    Incorrect Data   Reject     Active
+                         or the Spouse SSN in the Return Header.
+    F1040-006-01         If Form 1040, Line 4 'QualifyingHOHSSN' has a value, then it must be within the valid range of     Incorrect Data   Reject     Active
+                         SSN/ITIN/ATIN.
+    F1040-007            If Form 1040, Line 2 checkbox "Married filing jointly" is checked (element                         Missing Data     Reject     Active
+                         'IndividualReturnFilingStatusCd' has the value 2), then both the Primary SSN and the Spouse
+                         SSN must be present in the Return Header.
+    F1040-008            If Form 1040, Line 3 checkbox "Married filing separately" (element                                 Missing Data     Reject     Active
+                         'IndividualReturnFilingStatusCd' has the value 3), and Line 6b checkbox 'ExemptSpouseInd' are
+                         checked, then both the Primary SSN and the Spouse SSN must be present in the Return Header.
+    F1040-009            If Form 1040, Line 4 checkbox "Head of household" (element 'IndividualReturnFilingStatusCd'        Missing Data     Reject     Active
+                         has the value 4), and Line 6b checkbox 'ExemptSpouseInd' are checked, then both the Primary
+                         SSN and the Spouse SSN must be present in the Return Header.
+    F1040-010-02         Each 'DependentSSN' that has a value on Form 1040, Line 6c(2) must be within the valid range of    Incorrect Data   Reject     Active
+                         SSN/ITIN/ATIN.
+    F1040-011-01         Form 1040, Line 6c(2), each 'DependentSSN' provided must be unique among all the dependent         Duplicate        Reject     Active
+                         SSNs in Line 6c(2).                                                                                Condition
+    F1040-012-01         Form 1040, Line 6c(2), each 'DependentSSN' provided must not be the same as the 'PrimarySSN'       Incorrect Data   Reject     Active
+                         or the 'SpouseSSN' in the Return Header.
+    F1040-013-01         If Form 1040, Line 66a 'EICEligibilityLiteralCd' has the value 'NO', then Line 66a                 Incorrect Data   Reject     Active
+                         'EarnedIncomeCreditAmt' must be equal to zero or not be present.
+    F1040-014-01         If Schedule EIC (Form 1040) is present in the return, Form 1040, Line 66a                          Incorrect Data   Reject     Active
+                         'EarnedIncomeCreditAmt' must have a non-zero value.
+
+
+
+
+1040BusRulesTY2014v4.0Rpt                                                                                                                                  Page 1 of 89
+Tax Year 2014v4.0 1040 Business Rules                                                                                                                         Release 9.5
+
+    Rule Number          Rule Text                                                                                            Error Category   Severity   Rule
+                                                                                                                                                          Status
+    F1040-016-02         If Form 1040, Line 66a 'EarnedIncomeCreditAmt' has a non-zero value, then at least one of the        Incorrect Data   Reject     Active
+                         following must be true: (1) In [WagesNotShownSchedule] attached to Form 1040, Line 7, at least
+                         one 'WagesLiteralCd' must have the value "HSH" and the corresponding 'WagesNotShownAmt'
+                         must be greater than zero; (2) [OtherIncomeTypeStatement] must be attached to Form 1040,
+                         Line 21; (3) Form W-2 must be present; (4) Form 1099-R must be present; (5) Schedule C (Form
+                         1040) must be present; (6) Schedule E (Form 1040), Line 28(b) 'PartnershipSCorpCd' must have
+                         the value "P" for at least one entry in Line 28; (7) Schedule F (Form 1040) must be present; (8)
+                         Schedule C-EZ (Form 1040) must be present; (9) Form 8919 must be present.
+    F1040-017            If Form 1040, Line 8a 'TaxableInterestAmt' is greater than 1500, then it must be equal to Schedule   Data Mismatch    Reject     Active
+                         B (Form 1040), Line 4 'CalculatedTotalTaxableIntAmt' unless Form 8958 is present in the return.
+    F1040-018            If Form 1040, Line 9a 'OrdinaryDividendsAmt' is greater than 1500, then it must be equal to          Data Mismatch    Reject     Active
+                         Schedule B (Form 1040), Line 6 'TotalOrdinaryDividendsAmt' unless Form 8958 is present in the
+                         return.
+    F1040-020-01         Form 1040, Line 17 'RentalRealEstateIncomeLossAmt' must be equal to non-zero amount from             Data Mismatch    Reject     Active
+                         Schedule E (Form 1040), Line 26 'TotalIncomeOrLossAmt' or Line 41
+                         'TotalSuppIncomeOrLossAmt' unless Form 8958 is present in the return. If both Schedule E
+                         (Form 1040), Line 26 and Line 41 have non-zero values, then Form 1040, Line 17 must be equal to
+                         Schedule E (Form 1040), Line 41.
+    F1040-021-01         If Schedule A (Form 1040) is present in the return, then Form 1040, Line 40                          Data Mismatch    Reject     Active
+                         'TotalItemizedOrStandardDedAmt' must be equal to Schedule A (Form 1040), Line 29
+                         'TotalItemizedDeductionsAmt'.
+    F1040-022-02         Form 1040, Line 49 'CreditForChildAndDepdCareAmt' must be equal to Form 2441, Line 11                Data Mismatch    Reject     Active
+                         'CreditForChildAndDepdCareAmt'.
+    F1040-025-02         If Form 1040, Line 73 'OverpaidAmt' is greater than Line 77 'EsPenaltyAmt', then the sum of Line     Math Error       Reject     Active
+                         74a 'RefundAmt', Line 75 'AppliedToEsTaxAmt', and Line 77 'EsPenaltyAmt' must be equal to Line
+                         73 'OverpaidAmt'.
+    F1040-025-04         If Form 1040, Line 75 'OverpaidAmt' is greater than zero and less than Line 79 'EsPenaltyAmt',       Math Error       Reject     Active
+                         then (Line 76a 'RefundAmt' and Line 77 'AppliedToEsTaxAmt' must be equal to zero if an amount
+                         is entered ) and [ Line 78 'OwedAmt' must be equal to ( Line 79 'EsPenaltyAmt' minus(-) Line 75
+                         'OverpaidAmt') ].
+    F1040-026-01         If Form 1040, Line 31a 'TotalAlimonyPaidAmt' has a non-zero value, then there must be at least       Incorrect Data   Reject     Active
+                         one 'RecipientSSN' provided on Line 31b.
+    F1040-027-02         Each 'RecipientSSN' that has a value on Form 1040, Line 31b must be within the valid range of        Incorrect Data   Reject     Active
+                         SSN/ITIN and must not be an ATIN.
+    F1040-028-01         Each 'RecipientSSN' provided on Form 1040, Line 31b must not be the same as 'PrimarySSN' in          Incorrect Data   Reject     Active
+                         the Return Header.
+    F1040-031            If Form 1040, Line 13 checkbox 'CapitalDistributionInd' is checked, then Schedule D (Form 1040)      Incorrect Data   Reject     Active
+                         must NOT be present in the return.
+    F1040-032            If Form 1040, Line 13 checkbox 'CapitalDistributionInd' is not checked and Line 13                   Missing          Reject     Active
+                         'CapitalGainLossAmt' has a non-zero value, then Schedule D (Form 1040) must be attached.             Document
+
+
+
+
+1040BusRulesTY2014v4.0Rpt                                                                                                                                    Page 2 of 89
+Tax Year 2014v4.0 1040 Business Rules                                                                                                                         Release 9.5
+
+=== Current Free File Fillable Forms page, https://www.irs.gov/filing/free-file-fillable-forms/f1040-340-11, fetched 16 Nov 2026 IST ===
+Business Rule F1040-340
+More In File
+Individuals
+Who should file
+Steps to file your taxes
+File your tax return
+Free File
+Get an extension
+Amend return
+Your information
+Life events
+Students
+Employees
+Parents
+Military
+Seniors and retirees
+Businesses and self-employed
+Charities and nonprofits
+International taxpayers
+Governmental liaisons
+Federal, state and local governments
+Indian tribal governments
+Tax exempt bonds
+Taxpayer identification numbers (TIN)
+Error
+The standard deduction amount on your return (Form 1040, line 12e) is incorrect for your filing status.
+Solution
+Review your standard deduction and make sure it is entered correctly.
+If you filed as Single and all of the following apply:
+You are not claimed as a dependent
+You checked one box for age or blindness
+You are not required to itemize deductions
+You did not itemize deductions (Schedule A is not included)
+Then you must claim the standard deduction for your filing status and age/blindness selection for the tax year you are filing.
+Check the standard deduction amount on Form 1040 and update it if needed.
+If you intend to item

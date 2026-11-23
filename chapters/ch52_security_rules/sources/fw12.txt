@@ -1,0 +1,197 @@
+Form   W-12
+(Rev. October 2026)
+                                  IRS Paid Preparer Tax Identification Number (PTIN)
+                                               Application and Renewal                                                              OMB No. 1545-2190
+Department of the Treasury
+Internal Revenue Service                Go to www.irs.gov/FormW12 for instructions and the latest information.
+   1 Name and PTIN First name                                               Middle name                  Last name
+     (Print in ink
+     or Type)
+                       Initial application                        Renewal application                    (Enter PTIN: P                                 )
+     Current IRS             Are you a current IRS employee?      Yes          No      Are you a current TIGTA employee?             Yes         No
+     employee                IRS and TIGTA employees are prohibited from preparing or assisting in the preparation of tax returns for compensation.
+   2 Year of                 If you are submitting this form between October 1 and December 31, indicate below whether you want your
+     Application/            PTIN to be valid for the remainder of this calendar year or for the next calendar year.
+     Renewal            Current calendar year                                  Next calendar year
+     Note: PTINs are
+     issued by       Prior year(s) (YYYY): If you are applying for a prior year(s), write each year(s) below. Use the following format.
+     calendar year   (YYYY) See line 2 instructions for additional guidance.
+     not tax year.
+ 3a SSN and Date             Provide your U.S. issued Social Security Number        SSN                                Provide your Date of Birth.
+    of Birth                 (SSN). If you have an SSN, you are required to                                            Make sure to use the standard
+    You must                 provide it.                                                                               U.S. format (Month/Day/Year)
+    provide your                                                                                                       (Example: “April 01, 1956" =
+                             Failure to provide your SSN or check the N/A           If you do not have an SSN,         (04/01/1956))
+    SSN or check                                                                    then check the N/A box.
+                             box will result in your PTIN application being
+    the N/A box
+                             rejected.                                                 N/A
+
+  b ITIN/IRSN                Have you received an Individual Taxpayer Identification Number (ITIN) or an Internal             Yes                No
+                             Revenue Service Number (IRSN)?
+                             No/Don't know. Skip line 3c.
+                             Yes. Complete line 3c. If more than one, list on a sheet and attach to this form (see instructions).
+   c ITIN and/or    ITIN                                                            IRSN
+     IRSN and name
+     under which it First name                                              Middle name                  Last name
+     was issued
+   4 Personal     Street address. Use a P.O. box number only if the post office does not deliver mail to your street address.
+     Mailing
+     Address and  City or town, state or province, country, and ZIP or foreign postal code. Do not abbreviate name of country.
+     Phone Number
+
+                                                                                                         Phone Number
+ 5a Business        Business address
+    Name, Mailing Enter the business name
+    Address and
+    Phone Number
+                    Street address. Use a P.O. box number only if the post office does not deliver mail to your street address.
+    Everyone must
+    complete 5a,
+    enter the       City or town, state or province, country, and ZIP or foreign postal code. Do not abbreviate name of country.
+    information of
+    the business
+    you work for or Domestic business phone number                        International business phone number
+    the business
+    you own.                                            EXT.              +
+
+For Privacy Act and Paperwork Reduction Act Notice, see instructions.                        Cat. No. 55469F                     Form W-12 (Rev. 10-2026)
+
+
+                                                                                                         For Internal Use Only
+
+
+                                                                                                         PID:
+
+
+                                                                                                         CS:
+
+
+                                                                                                         Date & Int:
+
+
+                                                                                                         LTR:
+Form W-12 (Rev. 10-2026)                                                                                                                Page 2
+  b Business               Are you self-employed or an owner, partner, or officer of a tax return preparation business?          Yes
+    Identification         If “Yes,” then complete this line. If “No,” go to line 6.                                             No
+     EFIN If you have EFIN                               EIN                                         Your CAF Number
+     one you MUST
+     enter it here.   Business website address. If you have one you MUST enter it here.
+
+
+
+  6 Email Address          Enter the email address that should be used to contact you. Provide an email address you have access to at
+                           ALL times. Note: If you have linked your PTIN account to ID.Me, email address changes must be made through
+                           your ID.me account.
+
+
+  7 Past Felony     Have you been convicted of a felony in the past 10 years?       You must check a box                         Yes
+    Convictions     Provide your felony conviction date. Use the standard U.S. format (Month/Day/Year)                           No
+    If “Yes,” you   (Example: "April 01, 1956" = (04/01/1956))
+    must provide an
+    explanation.
+                           If “Yes,” list the date and the type of felony conviction(s).
+     If this line is
+     left blank, your
+     form will not
+     be processed
+
+
+
+
+  8 Address of             Enter the address used on your last U.S. federal tax return you filed.
+    Your
+    Last U.S.
+    Federal Tax
+    Return Filed               Check here if you have never filed a U.S. federal tax return or do not have a U.S. federal tax filing
+                               requirement. If this is an initial application, See line 8 instructions for documents that must be submitted
+                               with this form.
+  9 Filing Status             Single                                       Head of Household
+    and Tax Year
+    on Last U.S.              Married filing jointly                       Qualifying widow(er) with dependent child
+    Federal Tax
+    Return Filed              Married filing separately                Tax Year (YYYY)
+                           Note: If your last return was filed more than 4 years ago, see instructions.
+ 10 Federal Tax            Are you current on both your individual and business federal taxes, including any corporate and employment
+    Compliance             tax obligations? Note: If you have never filed a U.S. federal tax return because you are not required to do so,
+                           check the “Yes” box.                                                You must check a box              Yes
+     If this line is
+     left blank, your                                                                                                            No
+     form will not    If “No,” provide an explanation.
+     be processed
+
+
+
+
+ 11 Data Security    I am aware that paid tax return preparers are required by law to create and maintain a written information
+    Responsibilities security plan that provides data and system security protections for all taxpayer information.
+                                                                                               You must check a box              Yes
+                                                                                                                                 No
+                           See IRS Publication 5708 and 4557 for more information about your responsibilities.
+                                                                                                                       Form W-12 (Rev. 10-2026)
+Form W-12 (Rev. 10-2026)                                                                                                                Page 3
+ 12 Professional           Check all that apply. Note: DO NOT check any professional credentials that are currently expired or
+    Credentials            retired. Enter state abbreviation and appropriate number(s). If the expiration date is left blank or incomplete,
+                           that professional credential will NOT be added when the application is processed.
+     Note: Your EA
+     address is               Attorney—Licensed in which
+     publicly                 jurisdiction(s):                           Number(s):                           Expiration Date(s):
+     available on the         Certified Public Accountant (CPA)—
+     IRS website in           Licensed in which jurisdiction(s):         Number(s):                           Expiration Date(s):
+     accordance
+     with the                 Enrolled Agent (EA)                        Number(s):                           Expiration Date(s):
+     Freedom of
+                              Enrolled Actuary                           Number(s):                           Expiration Date(s):
+     Information Act.
+                              Enrolled Retirement Plan Agent (ERPA)      Number(s):                           Expiration Date(s):
+
+                              State Regulated Tax Return Preparer
+                              —Licensed in which jurisdiction(s):        Number(s):                           Expiration Date(s):
+
+                              Certifying Acceptance Agent (CAA)          Number:
+
+                              None
+
+     If you are an    EA address change here
+     Enrolled Agent Street address. Use a P.O. box number only if the post office does not deliver mail to your street address.
+     (EA) and would
+     like the address
+     in your EA
+     account to be    City or town, state or province, country, and ZIP or foreign postal code. Do not abbreviate name of country.
+     updated enter it
+     here.
+ 13 Fees                   The fee to obtain or renew a PTIN is $18.75 for 2027. Full payment must be included with your application, or it
+    The fee is an          will be rejected.
+    application
+    processing fee.        You must include a separate check or money order for EACH calendar year. Indicate the calendar year you
+    It is                  intend the payment for on each check or money order.
+    nonrefundable          If your payment(s) is returned your PTIN will be placed in Suspended status. You are responsible for
+    and non-               submitting the proper payment(s) to ensure your PTIN remains valid.
+    transferable.
+                           Make your check or money order payable to IRS Tax Pro PTIN Fee. Do not paper clip, staple, or otherwise
+                           attach the payment to Form W-12. See the PTIN fee information below.
+                           2027 & 2026 PTIN fee: $18.75 for each year.
+                           2025 - 2021 PTIN fee: $19.75 for each year.
+                           No fee is due for years 2020 or prior.
+
+               Under penalties of perjury, I declare that I have examined this application and to the best of my knowledge and belief, it
+               is true, correct, and complete. I understand any false or misleading information may result in criminal penalties and/or
+               the denial or termination of a PTIN.
+Sign CAUTION: If you're a foreign preparer that resides outside of the U.S. and you obtain a PTIN without a U. S.
+     issued (SSN), you are not authorized to prepare federal tax returns in the U.S. for compensation.
+Here Your signature (Please use blue or black ink)                                      Date (MM/DD/YYYY)
+
+                                                                                                                   /                /
+ How To File
+ Online. Go to the webpage www.irs.gov/ptin for information. Follow the instructions to submit Form W-12. If you submit your
+ application online, your PTIN generally will be provided to you immediately after you complete the application.
+
+ By mail. Complete Form W-12. Send the form to:
+    IRS Tax Professional PTIN Processing Center
+    PO Box 380638
+    San Antonio, TX 78268
+ Note: Allow 6 weeks for processing of PTIN applications. For additional information, refer to the separate Instructions for Form W-12.
+ If your application is incomplete and you do not supply the required information upon request, the IRS will be unable to process your
+ application.
+For Internal Use Only                                                                                                  Form W-12 (Rev. 10-2025)
+

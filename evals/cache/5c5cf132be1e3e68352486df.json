@@ -1,0 +1,1 @@
+{"text": "[\n  {\"type\": \"name\", \"value\": \"Callum Vasquez\"},\n  {\"type\": \"street address\", \"value\": \"6018 Larch Street, Madison, WI 53703\"},\n  {\"type\": \"SSN\", \"value\": \"594.41.4210\"}\n]", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 367, "output_tokens": 61, "latency_s": 0.71, "cached": false}

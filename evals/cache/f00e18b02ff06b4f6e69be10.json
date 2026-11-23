@@ -1,0 +1,1 @@
+{"text": "[\n  {\"type\": \"name\", \"value\": \"Grace Nair\"},\n  {\"type\": \"street address\", \"value\": \"7344 Harbor Lane, Oak Park, IL 60302\"},\n  {\"type\": \"SSN\", \"value\": \"283-28-2309\"}\n]", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 369, "output_tokens": 60, "latency_s": 1.57, "cached": false}

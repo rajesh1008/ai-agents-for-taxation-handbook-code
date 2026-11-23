@@ -1,0 +1,1 @@
+{"text": "{\"status\": \"TAXABLE\", \"reason\": \"Cotton candy is candy (preparation of sugar in the form of a confection) and is explicitly excluded from the food exemption.\"}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 595, "output_tokens": 39, "latency_s": 0.73, "cached": false}

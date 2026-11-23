@@ -1,0 +1,41 @@
+{
+ "problems": [],
+ "agents": [
+  {
+   "agent": "bookkeeping",
+   "standing_tools": 4,
+   "tasks": 3,
+   "largest_task_tools": 2
+  },
+  {
+   "agent": "desk",
+   "standing_tools": 5,
+   "tasks": 1,
+   "largest_task_tools": 5
+  },
+  {
+   "agent": "intake",
+   "standing_tools": 2,
+   "tasks": 1,
+   "largest_task_tools": 2
+  },
+  {
+   "agent": "notices",
+   "standing_tools": 3,
+   "tasks": 1,
+   "largest_task_tools": 3
+  },
+  {
+   "agent": "preparer",
+   "standing_tools": 3,
+   "tasks": 2,
+   "largest_task_tools": 2
+  },
+  {
+   "agent": "reviewer",
+   "standing_tools": 2,
+   "tasks": 1,
+   "largest_task_tools": 2
+  }
+ ]
+}

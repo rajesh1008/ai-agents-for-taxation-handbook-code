@@ -1,0 +1,1 @@
+{"text": "{\"category\": \"excluded_equity\", \"reason\": \"This is a profit in respect of an ownership interest (30% JV) included under the equity method of accounting, which matches the definition of 'excluded equity gain or loss'.\"}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 846, "output_tokens": 49, "latency_s": 0.7, "cached": false}

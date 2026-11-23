@@ -1,0 +1,1 @@
+{"text": "{\"question\":\"What were your total wages from all jobs last year? We ask so we can finish your taxes correctly. It's fine to say you're not sure.\"}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 321, "output_tokens": 33, "latency_s": 1.04, "cached": false}

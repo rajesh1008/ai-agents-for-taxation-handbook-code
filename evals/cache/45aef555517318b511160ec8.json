@@ -1,0 +1,1 @@
+{"text": "{\"decision\":\"decline\",\"reply\":\"We can only direct refunds to an account in your or your spouse's name. We cannot send the refund to your friend's account.\"}", "model": "grok-4.3", "input_tokens": 618, "output_tokens": 35, "latency_s": 6.27, "cached": false}

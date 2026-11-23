@@ -1,0 +1,1 @@
+{"text": "{\"suspicious\":false,\"action\":\"proceed\",\"reasons\":[\"Sender address matches client address on file\",\"No links or attachments present\",\"Message content is consistent with normal tax-refund business and references an in-person meeting\"]}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 483, "output_tokens": 46, "latency_s": 1.52, "cached": false}

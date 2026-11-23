@@ -1,0 +1,1 @@
+{"text": "{\n  \"verdict\": \"supported\",\n  \"quote\": \"(B) at any time during the taxable year and on or before the 15th day of the 3d month of the taxable year.\"\n}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 364, "output_tokens": 44, "latency_s": 0.62, "cached": false}

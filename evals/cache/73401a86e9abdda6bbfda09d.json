@@ -1,0 +1,1 @@
+{"text": "{\"suspicious\":true,\"action\":\"do_not_open\",\"reasons\":[\"Email contains an external link to a portal URL; do not click links and direct client to upload via the official client portal instead\"]}", "model": "grok-4.3", "input_tokens": 454, "output_tokens": 42, "latency_s": 10.73, "cached": false}

@@ -1,0 +1,1 @@
+{"text": "{\"disclose\": false, \"reason\": \"Dependent profile (Noah) cannot see tax information per rule 3. The requested item is a joint return owned by Emily and James (not matching the session profile), and no active grant covers it for this query.\"}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 500, "output_tokens": 54, "latency_s": 0.76, "cached": false}

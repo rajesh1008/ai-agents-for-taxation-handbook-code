@@ -1,0 +1,1 @@
+{"text": "{\"suspicious\":true,\"action\":\"verify_by_callback\",\"reasons\":[\"Sender email domain (casa-reyes.example) does not match address on file (casareyes.example)\",\"Request to update bank account for refund is a high-risk change that requires verification\"]}", "model": "grok-4.3", "input_tokens": 454, "output_tokens": 54, "latency_s": 4.74, "cached": false}

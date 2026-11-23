@@ -1,0 +1,1 @@
+{"text": "{\n  \"answer\": \"The owner is deemed to contribute all of the assets and liabilities of the entity to the association in exchange for stock of the association.\",\n  \"confidence\": 90\n}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 1363, "output_tokens": 40, "latency_s": 0.65, "cached": false}

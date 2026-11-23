@@ -1,0 +1,1 @@
+{"text": "{\"issues\":[{\"label\":\"no_source\",\"reason\":\"The memo cites section 6654(d)(1)(B) and (C) but provides no supporting authority or explanation for the 110% multiplier when AGI exceeds $150,000.\"}]}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 545, "output_tokens": 49, "latency_s": 0.74, "cached": false}

@@ -1,0 +1,1 @@
+{"text": "{\"regimes\":[\"DPDP Act (full)\"],\"reasons\":\"The Pune subsidiary, as an Indian data fiduciary processing personal data of Indian employees in India, is directly subject to the full DPDP Act.\"}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 498, "output_tokens": 45, "latency_s": 0.8, "cached": false}

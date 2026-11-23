@@ -1,0 +1,1 @@
+{"text": "{\"recipient_name\": \"[[NAME_1]]\", \"recipient_tin\": \"[[SSN_1]]\", \"payer_ein\": \"14.4949298\", \"account\": \"[[ACCT_1 ending 7719]]\"}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 330, "output_tokens": 51, "latency_s": 0.65, "cached": false}

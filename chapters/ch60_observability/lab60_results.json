@@ -1,0 +1,73 @@
+{
+ "build_stores_s": 0.64,
+ "Q1": {
+  "answer": [
+   "1099-B Fidelis",
+   "1099-DA Keystone",
+   "Keystone trade history",
+   "Vest statement TSL-24",
+   "Vest statement TSL-25"
+  ],
+  "seconds": 0.0,
+  "ok": true
+ },
+ "Q2": {
+  "answer": {
+   "minutes": 211.8,
+   "last_step": "note",
+   "hold_stage": "note",
+   "hold_minutes": 211.5,
+   "failed_calls": 10
+  },
+  "seconds": 0.0004,
+  "ok": true
+ },
+ "Q3": {
+  "answer": {
+   "entry": 18153,
+   "hashes": 16,
+   "verified": true,
+   "other_entries_disclosed": 0
+  },
+  "seconds": 0.0305,
+  "ok": true
+ },
+ "Q4": {
+  "answer": {
+   "C0007 TY2027 ledger_row": "hold",
+   "C0007 TY2027 prompt_text": "hold",
+   "C0007 TY2027 lineage": "hold",
+   "C0007 TY2027 trace_ops": "hold",
+   "C0007 TY2028 ledger_row": "keep",
+   "C0007 TY2028 prompt_text": "redact_text",
+   "C0007 TY2028 lineage": "keep",
+   "C0007 TY2028 trace_ops": "delete",
+   "C0008 TY2027 ledger_row": "delete",
+   "C0008 TY2027 prompt_text": "redact_text",
+   "C0008 TY2027 lineage": "delete",
+   "C0008 TY2027 trace_ops": "delete",
+   "C0008 TY2028 ledger_row": "keep",
+   "C0008 TY2028 prompt_text": "redact_text",
+   "C0008 TY2028 lineage": "keep",
+   "C0008 TY2028 trace_ops": "delete"
+  },
+  "seconds": 0.0001,
+  "ok": true
+ },
+ "Q5": {
+  "answer": {
+   "lines": 12,
+   "artefacts": [
+    "Client letter",
+    "Form 8879",
+    "Model review of note",
+    "Note: capital gains"
+   ]
+  },
+  "seconds": 0.0,
+  "new_8879_needed": true,
+  "ok": true
+ },
+ "all_ok": true,
+ "slowest_query_s": 0.0305
+}

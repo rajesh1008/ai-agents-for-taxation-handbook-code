@@ -1,0 +1,1 @@
+{"text": "{\"kind\": \"outstanding_payment\", \"entry\": null, \"why\": \"Check 2291 not cleared by bank at 12/31; books closed through 11/30 so leave as-is for Dec recon\"}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 581, "output_tokens": 46, "latency_s": 0.88, "cached": false}

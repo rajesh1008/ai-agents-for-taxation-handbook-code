@@ -1,0 +1,90 @@
+{
+ "wrong": 48,
+ "right": 48,
+ "arms": {
+  "NONE": {
+   "score": {
+    "qwen2.5:3b-instruct": {
+     "n": 32,
+     "flagged": 26,
+     "fixed": 18
+    },
+    "grok-4.20-0309-non-reasoning": {
+     "n": 16,
+     "flagged": 1,
+     "fixed": 1
+    },
+    "right": {
+     "n": 48,
+     "flagged": 0,
+     "fixed": 0
+    }
+   },
+   "usd": 0.0395
+  },
+  "GENERIC": {
+   "score": {
+    "qwen2.5:3b-instruct": {
+     "n": 32,
+     "flagged": 27,
+     "fixed": 18
+    },
+    "grok-4.20-0309-non-reasoning": {
+     "n": 16,
+     "flagged": 1,
+     "fixed": 1
+    },
+    "right": {
+     "n": 48,
+     "flagged": 0,
+     "fixed": 0
+    }
+   },
+   "usd": 0.0367
+  },
+  "FAMILIES": {
+   "score": {
+    "qwen2.5:3b-instruct": {
+     "n": 32,
+     "flagged": 28,
+     "fixed": 27
+    },
+    "grok-4.20-0309-non-reasoning": {
+     "n": 16,
+     "flagged": 6,
+     "fixed": 6
+    },
+    "right": {
+     "n": 48,
+     "flagged": 2,
+     "fixed": 0
+    }
+   },
+   "usd": 0.0479
+  }
+ },
+ "mcnemar_wrong": {
+  "GENERIC": {
+   "only_a": 1,
+   "only_b": 0,
+   "p": 1.0
+  },
+  "FAMILIES": {
+   "only_a": 7,
+   "only_b": 0,
+   "p": 0.015625
+  }
+ },
+ "mcnemar_right": {
+  "GENERIC": {
+   "only_a": 0,
+   "only_b": 0,
+   "p": 1.0
+  },
+  "FAMILIES": {
+   "only_a": 2,
+   "only_b": 0,
+   "p": 0.5
+  }
+ }
+}

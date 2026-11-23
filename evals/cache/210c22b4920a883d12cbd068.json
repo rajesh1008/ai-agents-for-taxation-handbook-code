@@ -1,0 +1,1 @@
+{"text": "{\"category\": \"none\", \"reason\": \"Wages, salaries and social security are ordinary operating expenses with no matching definition among the GloBE adjustments listed in Art. 16(1).\"}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 827, "output_tokens": 40, "latency_s": 0.68, "cached": false}

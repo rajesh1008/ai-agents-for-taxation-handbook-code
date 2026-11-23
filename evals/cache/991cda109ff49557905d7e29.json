@@ -1,0 +1,1 @@
+{"text": "{\"suspicious\":true,\"action\":\"do_not_open\",\"reasons\":[\"No existing client on file\",\"Future-year 2027 tax return is impossible in current time\",\"Unsolicited link to external document share\"]}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 470, "output_tokens": 43, "latency_s": 1.21, "cached": false}

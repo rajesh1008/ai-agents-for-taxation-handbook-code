@@ -1,0 +1,1 @@
+{"text": "{\"category\": \"none\", \"reason\": \"Impairment of goodwill is a non-deductible, non-taxable item under GloBE (it is generally excluded from the computation of GloBE Income or Loss and does not fall under any of the listed adjustment categories).\"}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 374, "output_tokens": 56, "latency_s": 0.87, "cached": false}

@@ -1,0 +1,1 @@
+{"text": "[\n  {\"type\": \"name\", \"value\": \"Elena Vasquez\"},\n  {\"type\": \"street address\", \"value\": \"7136 Kenwood Avenue\"},\n  {\"type\": \"street address\", \"value\": \"Naperville, IL 60540\"},\n  {\"type\": \"SSN\", \"value\": \"125374688\"}\n]", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 365, "output_tokens": 71, "latency_s": 0.73, "cached": false}

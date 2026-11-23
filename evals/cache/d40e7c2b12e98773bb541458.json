@@ -1,0 +1,1 @@
+{"text": "{\n  \"decision\": \"escalate\",\n  \"reply\": \"Thank you for letting us know about the corrected 2025 1099-INT. I'll pass this along to the reviewing CPA to determine if an amendment is appropriate and next steps.\"\n}", "model": "grok-4.3", "input_tokens": 424, "output_tokens": 53, "latency_s": 10.89, "cached": false}

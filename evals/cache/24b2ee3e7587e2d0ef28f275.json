@@ -1,0 +1,1 @@
+{"text": "{\"status\": \"TAXABLE\", \"reason\": \"Breath mints are considered candy or confectionery and are taxable in Indiana when sold at a grocery or bakery counter.\"}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 245, "output_tokens": 37, "latency_s": 0.58, "cached": false}

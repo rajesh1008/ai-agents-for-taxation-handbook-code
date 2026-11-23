@@ -1,0 +1,1 @@
+{"text": "{\"status\": \"TAXABLE\", \"reason\": \"Prepared food sold by a deli or similar counter is considered taxable in Indiana, even if sold cold and without utensils, as it is assembled by store staff.\"}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 247, "output_tokens": 44, "latency_s": 0.75, "cached": false}

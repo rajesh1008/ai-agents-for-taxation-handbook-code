@@ -1,0 +1,72 @@
+{
+  "segment": "other_dependents",
+  "input": {
+    "case_id": "AG-047",
+    "tax_year": 2025,
+    "filing_status": "married_filing_jointly",
+    "primary_age": 41,
+    "spouse_age": 37,
+    "primary_blind": false,
+    "spouse_blind": false,
+    "w2s": [
+      {
+        "employer": "White River Foods",
+        "wages": "80433.31",
+        "federal_withholding": "10456.29"
+      }
+    ],
+    "interest": [],
+    "dividends": [],
+    "dependents": [
+      {
+        "first_name": "Aria",
+        "age_at_year_end": 18,
+        "has_valid_ssn": true,
+        "months_lived_with_taxpayer": 12
+      }
+    ]
+  },
+  "gold": {
+    "wages": 80433,
+    "taxable_interest": 0,
+    "ordinary_dividends": 0,
+    "qualified_dividends": 0,
+    "total_income": 80433,
+    "agi": 80433,
+    "standard_deduction": 31500,
+    "taxable_income": 48933,
+    "tax": 5394,
+    "ctc_odc_nonrefundable": 500,
+    "total_tax": 4894,
+    "withholding": 10456,
+    "actc_refundable": 0,
+    "total_payments": 10456,
+    "refund": 5562,
+    "amount_owed": 0
+  },
+  "trace": [
+    {
+      "step": "income",
+      "wages": "80433",
+      "interest": "0",
+      "ordinary_dividends": "0",
+      "agi": "80433",
+      "standard_deduction": "31500",
+      "taxable_income": "48933"
+    },
+    {
+      "step": "tax",
+      "method": "Tax Table",
+      "tax": "5394"
+    },
+    {
+      "step": "credits",
+      "qualifying_children": 0,
+      "other_dependents": 1,
+      "gross_credit": "500",
+      "phaseout_reduction": "0",
+      "nonrefundable": "500",
+      "actc": "0"
+    }
+  ]
+}

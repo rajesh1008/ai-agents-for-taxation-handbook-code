@@ -1,0 +1,1 @@
+{"text": "Taxable income: 129050 - 23625 = 105425  \nOrdinary tax:  \n105425 - 64750 = 40675 @ 22% = 8948.50  \n(64750 - 23625 = 41125 @ 12% = 4935)  \nTotal ordinary: 8948.50 + 4935 = 13883.50  \n\nANSWER: 13884", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 429, "output_tokens": 86, "latency_s": 1.1, "cached": false}

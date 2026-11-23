@@ -1,0 +1,1 @@
+{"text": "{\"category\": \"net_taxes\", \"reason\": \"Real property tax (Grundsteuer) is a current tax expense recorded in the accounts and forms part of covered taxes under GloBE.\"}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 374, "output_tokens": 41, "latency_s": 0.78, "cached": false}

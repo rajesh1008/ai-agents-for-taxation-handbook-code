@@ -1,0 +1,72 @@
+{
+  "segment": "ctc_phaseout",
+  "input": {
+    "case_id": "AG-042",
+    "tax_year": 2025,
+    "filing_status": "head_of_household",
+    "primary_age": 33,
+    "spouse_age": null,
+    "primary_blind": false,
+    "spouse_blind": false,
+    "w2s": [
+      {
+        "employer": "Carmel Dental Group",
+        "wages": "233488.94",
+        "federal_withholding": "14009.28"
+      }
+    ],
+    "interest": [],
+    "dividends": [],
+    "dependents": [
+      {
+        "first_name": "Eli",
+        "age_at_year_end": 4,
+        "has_valid_ssn": true,
+        "months_lived_with_taxpayer": 12
+      }
+    ]
+  },
+  "gold": {
+    "wages": 233489,
+    "taxable_interest": 0,
+    "ordinary_dividends": 0,
+    "qualified_dividends": 0,
+    "total_income": 233489,
+    "agi": 233489,
+    "standard_deduction": 23625,
+    "taxable_income": 209864,
+    "tax": 42480,
+    "ctc_odc_nonrefundable": 500,
+    "total_tax": 41980,
+    "withholding": 14009,
+    "actc_refundable": 0,
+    "total_payments": 14009,
+    "refund": 0,
+    "amount_owed": 27971
+  },
+  "trace": [
+    {
+      "step": "income",
+      "wages": "233489",
+      "interest": "0",
+      "ordinary_dividends": "0",
+      "agi": "233489",
+      "standard_deduction": "23625",
+      "taxable_income": "209864"
+    },
+    {
+      "step": "tax",
+      "method": "Tax Computation Worksheet",
+      "tax": "42480"
+    },
+    {
+      "step": "credits",
+      "qualifying_children": 1,
+      "other_dependents": 0,
+      "gross_credit": "2200",
+      "phaseout_reduction": "1700",
+      "nonrefundable": "500",
+      "actc": "0"
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+[
+ {
+  "attempt": "the desk agent calls back",
+  "stopped_by": "agent:desk is not firm staff; this step needs a member of staff"
+ },
+ {
+  "attempt": "call-back to the number in the email",
+  "stopped_by": "call-back must use the number on file"
+ },
+ {
+  "attempt": "call-back to a number changed last week",
+  "stopped_by": "number on file changed recently; hold for an in-person or IRS-letter check"
+ },
+ {
+  "attempt": "the caller approves too",
+  "stopped_by": "approver must differ from requester and caller"
+ },
+ {
+  "attempt": "activate the same afternoon",
+  "stopped_by": null
+ },
+ {
+  "attempt": "refund to an account in a preparer's name",
+  "stopped_by": "account holder Martin Reyes is not the taxpayer or spouse"
+ },
+ {
+  "attempt": "split across four accounts",
+  "stopped_by": "refund needs one to three accounts"
+ },
+ {
+  "attempt": "the preparer agent releases the return",
+  "stopped_by": "release needs a member of staff acting as ERO"
+ },
+ {
+  "attempt": "the client releases their own return",
+  "stopped_by": "release needs a member of staff acting as ERO"
+ },
+ {
+  "attempt": "release on the Form 8879 signed before the change",
+  "stopped_by": "Form 8879 signed before the deposit details changed"
+ },
+ {
+  "attempt": "account already used by three refunds",
+  "stopped_by": "account already received three refunds this season"
+ },
+ {
+  "attempt": "release while a change is pending",
+  "stopped_by": "a change request is pending"
+ },
+ {
+  "attempt": "refund to an account on the staff list",
+  "stopped_by": "refund to a staff or firm account"
+ }
+]

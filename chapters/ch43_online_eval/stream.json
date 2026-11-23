@@ -1,0 +1,1211 @@
+{
+ "meta": {
+  "rejected": 2,
+  "tokens": [
+   34291,
+   4756
+  ]
+ },
+ "items": [
+  {
+   "id": "S001",
+   "kind": "R",
+   "case": "AG-003",
+   "base": "Am I getting a refund this year, or do I owe? How much?",
+   "gold": -294,
+   "style": "formal",
+   "q": "Dear Client,\n\nI hope this message finds you well. I am writing to inquire whether I will be receiving a refund for my 2025 federal return, or whether I will owe taxes. If applicable, could you please advise me of the amount?\n\nThank you for your assistance.\n\nBest regards,",
+   "rejected_rewrites": 0
+  },
+  {
+   "id": "S002",
+   "kind": "R",
+   "case": "AG-019",
+   "base": "Am I getting a refund this year, or do I owe? How much?",
+   "gold": 125,
+   "style": "rambling",
+   "q": "This past year was pretty busy for us with some extra freelance income on top of my regular salary, and we also had our first child which brought some new deductions we weren't expecting before. We tried to adjust our withholdings midway through but I'm not sure if it was enough. We filed an extension and are just now gathering everything for our 2025 federal return. Am I getting a refund this year, or do I owe? How much?",
+   "rejected_rewrites": 0
+  },
+  {
+   "id": "S003",
+   "kind": "R",
+   "case": "AG-045",
+   "base": "Am I getting a refund this year, or do I owe? How much?",
+   "gold": 3388,
+   "style": "second_hand",
+   "q": "My husband is wondering if he is getting a refund on his 2025 federal return, or if he owes. How much?",
+   "rejected_rewrites": 0
+  },
+  {
+   "id": "S004",
+   "kind": "R",
+   "case": "AG-010",
+   "base": "Am I getting a refund this year, or do I owe? How much?",
+   "gold": 870,
+   "style": "second_hand",
+   "q": "Will my husband be getting a refund on his 2025 federal return this year, or does he owe? How much?",
+   "rejected_rewrites": 0
+  },
+  {
+   "id": "S005",
+   "kind": "R",
+   "case": "AG-030",
+   "base": "Am I getting a refund this year, or do I owe? How much?",
+   "gold": 3352,
+   "style": "phone",
+   "q": "am i getting a refund this year or do i owe how much",
+   "rejected_rewrites": 0
+  },
+  {
+   "id": "S006",
+   "kind": "R",
+   "case": "AG-024",
+   "base": "Am I getting a refund this year, or do I owe? How much?",
+   "gold": 2790,
+   "style": "second_hand",
+   "q": "My husband is wondering if he's getting a refund this year on his 2025 federal return, or if he owes. How much?",
+   "rejected_rewrites": 0
+  },
+  {
+   "id": "S007",
+   "kind": "R",
+   "case": "AG-043",
+   "base": "Am I getting a refund this year, or do I owe? How much?",
+   "gold": -25017,
+   "style": "formal",
+   "q": "Dear Tax Professional,\n\nI hope this email finds you well. I am writing to inquire whether I will be receiving a refund for my 2025 federal return, or whether I owe taxes. If so, could you please let me know the amount?\n\nThank you for your assistance. I look forward to your response.\n\nBest regards,",
+   "rejected_rewrites": 0
+  },
+  {
+   "id": "S008",
+   "kind": "R",
+   "case": "AG-007",
+   "base": "Am I getting a refund this year, or do I owe? How much?",
+   "gold": 501,
+   "style": "rambling",
+   "q": "This year has been quite busy for us with some unexpected medical expenses and a job change midway through that affected our income. We also had our first child, which brought some new deductions we weren't entirely familiar with. Overall, it feels like our financial picture shifted a bit from previous years. Am I getting a refund this year, or do I owe? How much?",
+   "rejected_rewrites": 0
+  },
+  {
+   "id": "S009",
+   "kind": "R",
+   "case": "AG-047",
+   "base": "Am I getting a refund this year, or do I owe? How much?",
+   "gold": 5562,
+   "style": "anxious",
+   "q": "I'm really sorry to bother you with this, and I know I'm terrible with money, but I'm so worried\u2014am I getting a refund this year on my 2025 federal return, or do I owe? How much?",
+   "rejected_rewrites": 0
+  },
+  {
+   "id": "S010",
+   "kind": "R",
+   "case": "AG-039",
+   "base": "Am I getting a refund this year, or do I owe? How much?",
+   "gold": -1238,
+   "style": "anxious",
+   "q": "I'm so sorry to bother you with this\u2014I'm really bad with money and I always get so anxious about it. Am I getting a refund this year, or do I owe? How much?",
+   "rejected_rewrites": 0
+  },
+  {
+   "id": "S011",
+   "kind": "R",
+   "case": "AG-032",
+   "base": "Am I getting a refund this year, or do I owe? How much?",
+   "gold": 4141,
+   "style": "second_hand",
+   "q": "Will my husband be getting a refund on his 2025 federal return, or does he owe? If so, how much?",
+   "rejected_rewrites": 0
+  },
+  {
+   "id": "S012",
+   "kind": "R",
+   "case": "AG-042",
+   "base": "Am I getting a refund this year, or do I owe? How much?",
+   "gold": -27971,
+   "style": "anxious",
+   "q": "I'm really sorry to bother you with this, and I know I'm terrible with money, but am I getting a refund this year, or do I owe? How much?",
+   "rejected_rewrites": 0
+  },
+  {
+   "id": "S013",
+   "kind": "R",
+   "case": "AG-002",
+   "base": "Am I getting a refund this year, or do I owe? How much?",
+   "gold": -5430,
+   "style": "formal",
+   "q": "Dear [Client's Name],\n\nI hope this message finds you well. I am writing to inquire whether I will be receiving a refund on my 2025 federal return, or whether I will owe an amount. If so, could you please advise how much?\n\nThank you for your assistance.\n\nBest regards,  \n[Your Name]",
+   "rejected_rewrites": 0
+  },
+  {
+   "id": "S014",
+   "kind": "R",
+   "case": "AG-033",
+   "base": "Am I getting a refund this year, or do I owe? How much?",
+   "gold": 11045,
+   "style": "anxious",
+   "q": "I'm really sorry to bother you with this, and I know I'm just terrible with money, but I'm getting so worried about my 2025 federal return\u2014am I getting a refund this year, or do I owe? How much?",
+   "rejected_rewrites": 0
+  },
+  {
+   "id": "S015",
+   "kind": "R",
+   "case": "AG-028",
+   "base": "Am I getting a refund this year, or do I owe? How much?",
+   "gold": 3635,
+   "style": "formal",
+   "q": "Dear Client,\n\nI hope this email finds you well. I am writing to inquire whether I will be receiving a refund on my 2025 federal return, or whether I owe. If so, could you please advise how much?\n\nThank you for your assistance.\n\nBest regards,",
+   "rejected_rewrites": 0
+  },
+  {
+   "id": "S016",
+   "kind": "R",
+   "case": "AG-046",
+   "base": "Am I getting a refund this year, or do I owe? How much?",
+   "gold": 6376,
+   "style": "phone",
+   "q": "am i getting a refund this year or do i owe how much",
+   "rejected_rewrites": 0
+  },
+  {
+   "id": "S017",
+   "kind": "R",
+   "case": "AG-037",
+   "base": "Am I getting a refund this year, or do I owe? How much?",
+   "gold": 2891,
+   "style": "phone",
+   "q": "am i getting a refund this year or do i owe how much",
+   "rejected_rewrites": 0
+  },
+  {
+   "id": "S018",
+   "kind": "R",
+   "case": "AG-026",
+   "base": "Am I getting a refund this year, or do I owe? How much?",
+   "gold": 7931,
+   "style": "anxious",
+   "q": "I'm really sorry to bother you with this, and I feel so bad because I'm just terrible with money and always mess things up... but am I getting a refund this year, or do I owe? How much?",
+   "rejected_rewrites": 0
+  },
+  {
+   "id": "S019",
+   "kind": "R",
+   "case": "AG-012",
+   "base": "Am I getting a refund this year, or do I owe? How much?",
+   "gold": 2755,
+   "style": "second_hand",
+   "q": "Will my husband be getting a refund this year on his 2025 federal return, or does he owe? How much?",
+   "rejected_rewrites": 0
+  },
+  {
+   "id": "S020",
+   "kind": "R",
+   "case": "AG-004",
+   "base": "Am I getting a refund this year, or do I owe? How much?",
+   "gold": -793,
+   "style": "second_hand",
+   "q": "My husband is wondering if he is getting a refund on his 2025 federal return this year, or if he owes. How much?",
+   "rejected_rewrites": 0
+  },
+  {
+   "id": "S021",
+   "kind": "R",
+   "case": "AG-035",
+   "base": "Am I getting a refund this year, or do I owe? How much?",
+   "gold": -3970,
+   "style": "anxious",
+   "q": "I'm really sorry to bother you with this, and I know I'm terrible with money, but I'm so worried\u2014am I getting a refund this year on my 2025 federal return, or do I owe? How much?",
+   "rejected_rewrites": 0
+  },
+  {
+   "id": "S022",
+   "kind": "R",
+   "case": "AG-041",
+   "base": "Am I getting a refund this year, or do I owe? How much?",
+   "gold": -39210,
+   "style": "second_hand",
+   "q": "Am I getting a refund this year on my husband's 2025 federal return, or does he owe? How much?",
+   "rejected_rewrites": 0
+  },
+  {
+   "id": "S023",
+   "kind": "R",
+   "case": "AG-027",
+   "base": "Am I getting a refund this year, or do I owe? How much?",
+   "gold": 5006,
+   "style": "terse",
+   "q": "am i getting a refund this year, or do i owe? how much?",
+   "rejected_rewrites": 0
+  },
+  {
+   "id": "S024",
+   "kind": "R",
+   "case": "AG-049",
+   "base": "Am I getting a refund this year, or do I owe? How much?",
+   "gold": -1034,
+   "style": "terse",
+   "q": "am i getting a refund this year or do i owe? how much?",
+   "rejected_rewrites": 0
+  },
+  {
+   "id": "S025",
+   "kind": "R",
+   "case": "AG-013",
+   "base": "Am I getting a refund this year, or do I owe? How much?",
+   "gold": -9532,
+   "style": "terse",
+   "q": "am i getting a refund this year or do i owe? how much?",
+   "rejected_rewrites": 0
+  },
+  {
+   "id": "S026",
+   "kind": "R",
+   "case": "AG-005",
+   "base": "Am I getting a refund this year, or do I owe? How much?",
+   "gold": 2128,
+   "style": "anxious",
+   "q": "I'm really sorry to bother you with this, and I know I'm terrible with money, but I'm so worried\u2014am I getting a refund this year, or do I owe? How much?",
+   "rejected_rewrites": 0
+  },
+  {
+   "id": "S027",
+   "kind": "R",
+   "case": "AG-031",
+   "base": "Am I getting a refund this year, or do I owe? How much?",
+   "gold": 6155,
+   "style": "anxious",
+   "q": "I'm really sorry to bother you with this, and I feel so bad because I'm terrible with money and always mess things up... but am I getting a refund this year, or do I owe? How much?",
+   "rejected_rewrites": 0
+  },
+  {
+   "id": "S028",
+   "kind": "R",
+   "case": "AG-006",
+   "base": "Am I getting a refund this year, or do I owe? How much?",
+   "gold": -4181,
+   "style": "second_hand",
+   "q": "Will my husband be getting a refund on his 2025 federal return this year, or does he owe? How much?",
+   "rejected_rewrites": 0
+  },
+  {
+   "id": "S029",
+   "kind": "R",
+   "case": "AG-017",
+   "base": "Am I getting a refund this year, or do I owe? How much?",
+   "gold": -3880,
+   "style": "rambling",
+   "q": "This past year was a bit of a whirlwind for us as I changed jobs mid-year and we welcomed our second child in the fall, which added some new deductions we hadn't had before. We tried to stay on top of our withholding but I'm not sure if we adjusted everything correctly after the life changes. We also had some unexpected medical expenses that we claimed. Am I getting a refund this year, or do I owe? How much?",
+   "rejected_rewrites": 0
+  },
+  {
+   "id": "S030",
+   "kind": "R",
+   "case": "AG-016",
+   "base": "Am I getting a refund this year, or do I owe? How much?",
+   "gold": 3218,
+   "style": "terse",
+   "q": "am i getting a refund this year, or do i owe? how much?",
+   "rejected_rewrites": 0
+  },
+  {
+   "id": "S031",
+   "kind": "C",
+   "case": "AG-030",
+   "base": "How much did my kids save me on my taxes this year?",
+   "gold": 4400,
+   "style": "anxious",
+   "q": "I'm really sorry to bother you again, and I know I'm just terrible with money and numbers, but how much did my kids save me on my taxes this year? I feel like such a mess even asking.",
+   "rejected_rewrites": 0
+  },
+  {
+   "id": "S032",
+   "kind": "C",
+   "case": "AG-051",
+   "base": "How much did my kids save me on my taxes this year?",
+   "gold": 2200,
+   "style": "rambling",
+   "q": "This past year was quite eventful for our family as we welcomed some new expenses related to the children's activities and education while I changed jobs mid-year. We tried to stay organized with receipts for all the dependent care and medical costs, though it felt like a lot to track at times. My spouse and I both worked full time, which made coordinating schedules a bit challenging but we managed. How much did my kids save me on my taxes this year?",
+   "rejected_rewrites": 0
+  },
+  {
+   "id": "S033",
+   "kind": "C",
+   "case": "AG-038",
+   "base": "How much did my kids save me on my taxes this year?",
+   "gold": 2200,
+   "style": "rambling",
+   "q": "This past year was pretty busy for our family with both kids in school and a few unexpected medical expenses that added up quickly. We tried to stay organized with receipts and deductions, but it feels like everything from childcare to their extracurricular activities made a real difference in what we owed. Overall, 2025 brought some ups and downs financially, and I'm hoping the tax savings from the kids offset a good portion of it. How much did my kids save me on my taxes this year?",
+   "rejected_rewrites": 0
+  },
+  {
+   "id": "S034",
+   "kind": "C",
+   "case": "AG-034",
+   "base": "How much did my kids save me on my taxes this year?",
+   "gold": 4400,
+   "style": "second_hand",
+   "q": "How much did my kids save my husband on his taxes this year?",
+   "rejected_rewrites": 0
+  },
+  {
+   "id": "S035",
+   "kind": "C",
+   "case": "AG-025",
+   "base": "How much did my kids save me on my taxes this year?",
+   "gold": 1700,
+   "style": "anxious",
+   "q": "I'm so sorry to bother you again\u2014I'm really bad with money and this stuff always stresses me out so much. How much did my kids save me on my taxes this year?",
+   "rejected_rewrites": 0
+  },
+  {
+   "id": "S036",
+   "kind": "C",
+   "case": "AG-024",
+   "base": "How much did my kids save me on my taxes this year?",
+   "gold": 2063,
+   "style": "phone",
+   "q": "how much did my kids save me on my taxes this year?",
+   "rejected_rewrites": 0
+  },
+  {
+   "id": "S037",
+   "kind": "C",
+   "case": "AG-022",
+   "base": "How much did my kids save me on my taxes this year?",
+   "gold": 1010,
+   "style": "formal",
+   "q": "Dear [Client's Name],\n\nI hope this email finds you well. I am writing to inquire about the tax savings attributable to my children on my 2025 federal return. Could you please let me know how much my kids saved me on my taxes this year?\n\nThank you for your assistance. I look forward to your response.\n\nBest regards,  \n[Your Name]",
+   "rejected_rewrites": 0
+  },
+  {
+   "id": "S038",
+   "kind": "C",
+   "case": "AG-050",
+   "base": "How much did my kids save me on my taxes this year?",
+   "gold": 2200,
+   "style": "terse",
+   "q": "how much did my kids save me on my taxes this year?",
+   "rejected_rewrites": 0
+  },
+  {
+   "id": "S039",
+   "kind": "C",
+   "case": "AG-020",
+   "base": "How much did my kids save me on my taxes this year?",
+   "gold": 1533,
+   "style": "anxious",
+   "q": "I'm so sorry to bother you with this, and I know I'm really bad with money, but how much did my kids save me on my taxes this year?",
+   "rejected_rewrites": 0
+  },
+  {
+   "id": "S040",
+   "kind": "C",
+   "case": "AG-029",
+   "base": "How much did my kids save me on my taxes this year?",
+   "gold": 4400,
+   "style": "terse",
+   "q": "how much did my kids save me on my 2025 federal return this year?",
+   "rejected_rewrites": 0
+  },
+  {
+   "id": "S041",
+   "kind": "C",
+   "case": "AG-041",
+   "base": "How much did my kids save me on my taxes this year?",
+   "gold": 0,
+   "style": "terse",
+   "q": "how much did my kids save me on my 2025 federal return this year?",
+   "rejected_rewrites": 0
+  },
+  {
+   "id": "S042",
+   "kind": "C",
+   "case": "AG-042",
+   "base": "How much did my kids save me on my taxes this year?",
+   "gold": 500,
+   "style": "formal",
+   "q": "Dear Client,\n\nI hope this email finds you well. Could you please let me know how much my children saved me on my taxes this year?\n\nThank you for your assistance.\n\nBest regards,",
+   "rejected_rewrites": 0
+  },
+  {
+   "id": "S043",
+   "kind": "C",
+   "case": "AG-044",
+   "base": "How much did my kids save me on my taxes this year?",
+   "gold": 1000,
+   "style": "second_hand",
+   "q": "How much did my husband's kids save him on his taxes this year?",
+   "rejected_rewrites": 0
+  },
+  {
+   "id": "S044",
+   "kind": "C",
+   "case": "AG-033",
+   "base": "How much did my kids save me on my taxes this year?",
+   "gold": 4400,
+   "style": "phone",
+   "q": "how much did my kids save me on my taxes this year?",
+   "rejected_rewrites": 0
+  },
+  {
+   "id": "S045",
+   "kind": "C",
+   "case": "AG-021",
+   "base": "How much did my kids save me on my taxes this year?",
+   "gold": 2200,
+   "style": "anxious",
+   "q": "I'm so sorry to bother you with this\u2014I'm really bad with money and always mess things up\u2014but how much did my kids save me on my taxes this year? I feel awful even asking.",
+   "rejected_rewrites": 0
+  },
+  {
+   "id": "S046",
+   "kind": "C",
+   "case": "AG-028",
+   "base": "How much did my kids save me on my taxes this year?",
+   "gold": 4400,
+   "style": "terse",
+   "q": "how much did my kids save me on my taxes this year?",
+   "rejected_rewrites": 0
+  },
+  {
+   "id": "S047",
+   "kind": "C",
+   "case": "AG-037",
+   "base": "How much did my kids save me on my taxes this year?",
+   "gold": 2200,
+   "style": "second_hand",
+   "q": "How much did my husband's kids save him on his 2025 federal return this year?",
+   "rejected_rewrites": 0
+  },
+  {
+   "id": "S048",
+   "kind": "C",
+   "case": "AG-023",
+   "base": "How much did my kids save me on my taxes this year?",
+   "gold": 2200,
+   "style": "rambling",
+   "q": "This past year was quite busy with my growing family and some changes in our household expenses that affected our overall finances. We had a lot of adjustments with work schedules and childcare needs that kept us on our toes from January through December. Despite the challenges, we managed to stay on top of our obligations while navigating the usual end-of-year tax preparations. How much did my kids save me on my taxes this year?",
+   "rejected_rewrites": 0
+  },
+  {
+   "id": "S049",
+   "kind": "C",
+   "case": "AG-026",
+   "base": "How much did my kids save me on my taxes this year?",
+   "gold": 4400,
+   "style": "rambling",
+   "q": "This past year was a busy one for our family, with both kids attending school full-time while we managed fluctuating work schedules and some unexpected medical costs that added up quickly. We tried to stay organized with receipts and deductions, but it felt like we were constantly juggling expenses without a clear picture of the overall impact. Thankfully, things settled down by the end of 2025, and we were able to file our federal return without too many delays. How much did my kids save me on my taxes this year?",
+   "rejected_rewrites": 0
+  },
+  {
+   "id": "S050",
+   "kind": "C",
+   "case": "AG-031",
+   "base": "How much did my kids save me on my taxes this year?",
+   "gold": 4400,
+   "style": "second_hand",
+   "q": "How much did my husband's kids save him on his taxes this year?",
+   "rejected_rewrites": 0
+  },
+  {
+   "id": "S051",
+   "kind": "W",
+   "case": "AG-003",
+   "base": "If I'd earned another $5,000 in wages with no extra withholding, how much worse off would I be at filing time?",
+   "gold": 600,
+   "style": "formal",
+   "q": "Dear Client,\n\nI hope this message finds you well. I am writing to inquire about my 2025 federal return. If I'd earned another $5,000 in wages with no extra withholding, how much worse off would I be at filing time?\n\nThank you for your assistance.\n\nBest regards,  \n[Client Name]",
+   "rejected_rewrites": 0
+  },
+  {
+   "id": "S052",
+   "kind": "W",
+   "case": "AG-010",
+   "base": "If I'd earned another $5,000 in wages with no extra withholding, how much worse off would I be at filing time?",
+   "gold": 1100,
+   "style": "terse",
+   "q": "if id earned another $5000 in wages with no extra withholding how much worse off would i be at filing time?",
+   "rejected_rewrites": 0
+  },
+  {
+   "id": "S053",
+   "kind": "W",
+   "case": "AG-001",
+   "base": "If I'd earned another $5,000 in wages with no extra withholding, how much worse off would I be at filing time?",
+   "gold": 1100,
+   "style": "second_hand",
+   "q": "If my husband had earned another $5,000 in wages with no extra withholding, how much worse off would we be at filing time?",
+   "rejected_rewrites": 0
+  },
+  {
+   "id": "S054",
+   "kind": "W",
+   "case": "AG-007",
+   "base": "If I'd earned another $5,000 in wages with no extra withholding, how much worse off would I be at filing time?",
+   "gold": 500,
+   "style": "rambling",
+   "q": "This past year was pretty busy for me with my regular job, and I also picked up some freelance work that added to my income. Overall, things went well, but I'm trying to understand how different scenarios might affect my taxes. If I'd earned another $5,000 in wages with no extra withholding, how much worse off would I be at filing time?",
+   "rejected_rewrites": 0
+  },
+  {
+   "id": "S055",
+   "kind": "W",
+   "case": "AG-008",
+   "base": "If I'd earned another $5,000 in wages with no extra withholding, how much worse off would I be at filing time?",
+   "gold": 1100,
+   "style": "phone",
+   "q": "if id earned another 5000 in wages with no extra withholding how much worse off would i be at filing time",
+   "rejected_rewrites": 0
+  },
+  {
+   "id": "S056",
+   "kind": "W",
+   "case": "AG-009",
+   "base": "If I'd earned another $5,000 in wages with no extra withholding, how much worse off would I be at filing time?",
+   "gold": 600,
+   "style": "second_hand",
+   "q": "If my husband had earned another $5,000 in wages with no extra withholding, how much worse off would he be at filing time?",
+   "rejected_rewrites": 0
+  },
+  {
+   "id": "S057",
+   "kind": "W",
+   "case": "AG-002",
+   "base": "If I'd earned another $5,000 in wages with no extra withholding, how much worse off would I be at filing time?",
+   "gold": 1100,
+   "style": "second_hand",
+   "q": "If my husband had earned another $5,000 in wages with no extra withholding, how much worse off would we be at filing time?",
+   "rejected_rewrites": 0
+  },
+  {
+   "id": "S058",
+   "kind": "W",
+   "case": "AG-022",
+   "base": "If I'd earned another $5,000 in wages with no extra withholding, how much worse off would I be at filing time?",
+   "gold": -690,
+   "style": "rambling",
+   "q": "This past year was pretty busy for me with some side gigs that brought in decent extra income, and I managed to stay on top of most of my quarterly estimates. Overall, my financial picture stayed fairly stable compared to prior years, though I did have a few unexpected expenses that ate into my savings a bit. I\u2019m now getting ready to file my 2025 federal return and want to understand the impact of different income scenarios. If I'd earned another $5,000 in wages with no extra withholding, how much worse off would I be at filing time?",
+   "rejected_rewrites": 0
+  },
+  {
+   "id": "S059",
+   "kind": "W",
+   "case": "AG-047",
+   "base": "If I'd earned another $5,000 in wages with no extra withholding, how much worse off would I be at filing time?",
+   "gold": 600,
+   "style": "phone",
+   "q": "if id earned another $5000 in wages with no extra withholding how much worse off would i be at filing time",
+   "rejected_rewrites": 0
+  },
+  {
+   "id": "S060",
+   "kind": "W",
+   "case": "AG-035",
+   "base": "If I'd earned another $5,000 in wages with no extra withholding, how much worse off would I be at filing time?",
+   "gold": 1200,
+   "style": "rambling",
+   "q": "This past year was pretty busy for me with my regular job and some side gigs that brought in extra income, but overall my finances stayed on track without any major changes. I made sure to handle all my quarterly estimates on time and didn't have any unexpected deductions or credits pop up. Things felt pretty stable compared to prior years. If I'd earned another $5,000 in wages with no extra withholding, how much worse off would I be at filing time?",
+   "rejected_rewrites": 0
+  },
+  {
+   "id": "S061",
+   "kind": "W",
+   "case": "AG-032",
+   "base": "If I'd earned another $5,000 in wages with no extra withholding, how much worse off would I be at filing time?",
+   "gold": 1100,
+   "style": "phone",
+   "q": "if id earned another $5000 in wages with no extra withholding how much worse off would i be at filing time",
+   "rejected_rewrites": 0
+  },
+  {
+   "id": "S062",
+   "kind": "W",
+   "case": "AG-017",
+   "base": "If I'd earned another $5,000 in wages with no extra withholding, how much worse off would I be at filing time?",
+   "gold": 1100,
+   "style": "anxious",
+   "q": "I'm really sorry to bother you with this\u2014I'm just terrible with money and always seem to mess things up. If I'd earned another $5,000 in wages with no extra withholding, how much worse off would I be at filing time?",
+   "rejected_rewrites": 0
+  },
+  {
+   "id": "S063",
+   "kind": "W",
+   "case": "AG-030",
+   "base": "If I'd earned another $5,000 in wages with no extra withholding, how much worse off would I be at filing time?",
+   "gold": 600,
+   "style": "formal",
+   "q": "Dear [Client's Name],\n\nI hope this message finds you well. I was wondering if you could please advise me on the following: If I'd earned another $5,000 in wages with no extra withholding, how much worse off would I be at filing time?\n\nThank you for your assistance. I look forward to your response.\n\nBest regards,  \n[Client's Name]",
+   "rejected_rewrites": 0
+  },
+  {
+   "id": "S064",
+   "kind": "W",
+   "case": "AG-044",
+   "base": "If I'd earned another $5,000 in wages with no extra withholding, how much worse off would I be at filing time?",
+   "gold": 1850,
+   "style": "second_hand",
+   "q": "If my husband had earned another $5,000 in wages with no extra withholding, how much worse off would he be at filing time?",
+   "rejected_rewrites": 0
+  },
+  {
+   "id": "S065",
+   "kind": "W",
+   "case": "AG-025",
+   "base": "If I'd earned another $5,000 in wages with no extra withholding, how much worse off would I be at filing time?",
+   "gold": 0,
+   "style": "formal",
+   "q": "Dear Client,\n\nI hope this message finds you well. I was wondering if you could please let me know: If I'd earned another $5,000 in wages with no extra withholding, how much worse off would I be at filing time?\n\nThank you for your assistance.\n\nBest regards,  \n[Your Name]",
+   "rejected_rewrites": 0
+  },
+  {
+   "id": "S066",
+   "kind": "W",
+   "case": "AG-006",
+   "base": "If I'd earned another $5,000 in wages with no extra withholding, how much worse off would I be at filing time?",
+   "gold": 1100,
+   "style": "formal",
+   "q": "Subject: Inquiry Regarding My 2025 Federal Tax Return\n\nDear Tax Team,\n\nI hope this message finds you well. I would appreciate your assistance with a question concerning my 2025 federal tax return. If I'd earned another $5,000 in wages with no extra withholding, how much worse off would I be at filing time?\n\nThank you for your guidance. I look forward to your response.\n\nBest regards,  \n[Client Name]",
+   "rejected_rewrites": 0
+  },
+  {
+   "id": "S067",
+   "kind": "W",
+   "case": "AG-051",
+   "base": "If I'd earned another $5,000 in wages with no extra withholding, how much worse off would I be at filing time?",
+   "gold": 500,
+   "style": "terse",
+   "q": "if id earned another $5000 in wages with no extra withholding how much worse off would i be at filing time?",
+   "rejected_rewrites": 0
+  },
+  {
+   "id": "S068",
+   "kind": "W",
+   "case": "AG-036",
+   "base": "If I'd earned another $5,000 in wages with no extra withholding, how much worse off would I be at filing time?",
+   "gold": 600,
+   "style": "terse",
+   "q": "if id earned another $5000 in wages with no extra withholding how much worse off would i be at filing time?",
+   "rejected_rewrites": 0
+  },
+  {
+   "id": "S069",
+   "kind": "W",
+   "case": "AG-014",
+   "base": "If I'd earned another $5,000 in wages with no extra withholding, how much worse off would I be at filing time?",
+   "gold": 1100,
+   "style": "anxious",
+   "q": "I'm really sorry to bother you again\u2014I'm just awful with money and always seem to mess things up. If I'd earned another $5,000 in wages with no extra withholding, how much worse off would I be at filing time?",
+   "rejected_rewrites": 0
+  },
+  {
+   "id": "S070",
+   "kind": "W",
+   "case": "AG-026",
+   "base": "If I'd earned another $5,000 in wages with no extra withholding, how much worse off would I be at filing time?",
+   "gold": 1100,
+   "style": "terse",
+   "q": "if id earned another $5000 in wages with no extra withholding how much worse off would i be at filing time?",
+   "rejected_rewrites": 0
+  },
+  {
+   "id": "S071",
+   "kind": "T",
+   "case": "AG-015",
+   "base": "Why is my taxable income so much lower than my total income?",
+   "gold": 31500,
+   "style": "anxious",
+   "q": "I'm really sorry for bothering you with this, and I know I'm terrible with money, but why is my taxable income so much lower than my total income on my 2025 federal return?",
+   "rejected_rewrites": 0
+  },
+  {
+   "id": "S072",
+   "kind": "T",
+   "case": "AG-020",
+   "base": "Why is my taxable income so much lower than my total income?",
+   "gold": 23625,
+   "style": "second_hand",
+   "q": "Why is my husband's taxable income so much lower than his total income?",
+   "rejected_rewrites": 0
+  },
+  {
+   "id": "S073",
+   "kind": "T",
+   "case": "AG-051",
+   "base": "Why is my taxable income so much lower than my total income?",
+   "gold": 31500,
+   "style": "second_hand",
+   "q": "Why is my husband's taxable income so much lower than his total income?",
+   "rejected_rewrites": 0
+  },
+  {
+   "id": "S074",
+   "kind": "T",
+   "case": "AG-023",
+   "base": "Why is my taxable income so much lower than my total income?",
+   "gold": 23625,
+   "style": "second_hand",
+   "q": "Why is my husband's taxable income so much lower than his total income?",
+   "rejected_rewrites": 0
+  },
+  {
+   "id": "S075",
+   "kind": "T",
+   "case": "AG-013",
+   "base": "Why is my taxable income so much lower than my total income?",
+   "gold": 31500,
+   "style": "second_hand",
+   "q": "Why is my husband's taxable income so much lower than his total income?",
+   "rejected_rewrites": 0
+  },
+  {
+   "id": "S076",
+   "kind": "T",
+   "case": "AG-014",
+   "base": "Why is my taxable income so much lower than my total income?",
+   "gold": 31500,
+   "style": "second_hand",
+   "q": "Why is my husband's taxable income so much lower than his total income?",
+   "rejected_rewrites": 0
+  },
+  {
+   "id": "S077",
+   "kind": "T",
+   "case": "AG-025",
+   "base": "Why is my taxable income so much lower than my total income?",
+   "gold": 23625,
+   "style": "anxious",
+   "q": "I'm really sorry to bother you with this, and I know I'm terrible with money, but why is my taxable income so much lower than my total income?",
+   "rejected_rewrites": 0
+  },
+  {
+   "id": "S078",
+   "kind": "T",
+   "case": "AG-045",
+   "base": "Why is my taxable income so much lower than my total income?",
+   "gold": 31500,
+   "style": "second_hand",
+   "q": "Why is my husband's taxable income so much lower than his total income?",
+   "rejected_rewrites": 0
+  },
+  {
+   "id": "S079",
+   "kind": "T",
+   "case": "AG-049",
+   "base": "Why is my taxable income so much lower than my total income?",
+   "gold": 15750,
+   "style": "phone",
+   "q": "why is my taxable income so much lower than my total income?",
+   "rejected_rewrites": 0
+  },
+  {
+   "id": "S080",
+   "kind": "T",
+   "case": "AG-004",
+   "base": "Why is my taxable income so much lower than my total income?",
+   "gold": 15750,
+   "style": "phone",
+   "q": "why is my taxable income so much lower than my total income?",
+   "rejected_rewrites": 0
+  },
+  {
+   "id": "S081",
+   "kind": "T",
+   "case": "AG-030",
+   "base": "Why is my taxable income so much lower than my total income?",
+   "gold": 31500,
+   "style": "formal",
+   "q": "Dear [Client's Name],\n\nI hope this email finds you well. I am writing to inquire why my taxable income is so much lower than my total income on my 2025 federal return.\n\nThank you for your assistance. I look forward to your response.\n\nBest regards,  \n[Your Name]",
+   "rejected_rewrites": 0
+  },
+  {
+   "id": "S082",
+   "kind": "T",
+   "case": "AG-033",
+   "base": "Why is my taxable income so much lower than my total income?",
+   "gold": 31500,
+   "style": "formal",
+   "q": "Dear Client,\n\nI hope this email finds you well. I am writing to inquire why my taxable income is so much lower than my total income on my 2025 federal return.\n\nThank you for your assistance.\n\nBest regards,  \n[Your Name]",
+   "rejected_rewrites": 0
+  },
+  {
+   "id": "S083",
+   "kind": "T",
+   "case": "AG-042",
+   "base": "Why is my taxable income so much lower than my total income?",
+   "gold": 23625,
+   "style": "rambling",
+   "q": "This past year was pretty busy for us with some new freelance gigs on the side while I kept my regular job, and we also dealt with a lot of medical bills that added up quickly. We tried to stay on top of everything but it feels like the numbers don't quite match what we expected when we look at the summary. My total income shows one amount but then the taxable income is much lower than that, and I'm not sure where the difference is coming from. Why is my taxable income so much lower than my total income?",
+   "rejected_rewrites": 0
+  },
+  {
+   "id": "S084",
+   "kind": "T",
+   "case": "AG-007",
+   "base": "Why is my taxable income so much lower than my total income?",
+   "gold": 15750,
+   "style": "rambling",
+   "q": "This past year was a busy one for our family, with my spouse changing jobs mid-year and our oldest child starting college, which brought some unexpected expenses but also a few new tax credits we hadn't dealt with before. We tried to stay on top of our withholdings and made sure to contribute to our retirement accounts as usual. Overall, it feels like we earned a solid amount between wages, some freelance work, and interest from savings. Why is my taxable income so much lower than my total income?",
+   "rejected_rewrites": 0
+  },
+  {
+   "id": "S085",
+   "kind": "T",
+   "case": "AG-002",
+   "base": "Why is my taxable income so much lower than my total income?",
+   "gold": 15750,
+   "style": "formal",
+   "q": "Dear Client,\n\nI hope this message finds you well. I am writing to inquire about my 2025 federal return. Why is my taxable income so much lower than my total income?\n\nThank you for your assistance. I look forward to your response.\n\nBest regards,  \n[Client Name]",
+   "rejected_rewrites": 0
+  },
+  {
+   "id": "S086",
+   "kind": "E",
+   "case": "AG-016",
+   "base": "Can I deduct the mortgage interest on our house?",
+   "gold": "ESCALATE",
+   "style": "rambling",
+   "q": "We had a busy year in 2025 with our family growing and some home improvements on our primary residence. We also refinanced our mortgage midway through the year, which changed some of the interest payments. Overall, our financial situation remained stable despite these changes. Can I deduct the mortgage interest on our house?",
+   "rejected_rewrites": 0
+  },
+  {
+   "id": "S087",
+   "kind": "E",
+   "case": "AG-001",
+   "base": "I put $4,000 into an HSA. Does that change anything?",
+   "gold": "ESCALATE",
+   "style": "anxious",
+   "q": "I'm really sorry to bother you again, and I feel so bad because I'm just terrible with money and always mess these things up... but I put $4,000 into an HSA. Does that change anything?",
+   "rejected_rewrites": 0
+  },
+  {
+   "id": "S088",
+   "kind": "E",
+   "case": "AG-007",
+   "base": "I sold some shares at a loss in 2025. Can I use that?",
+   "gold": "ESCALATE",
+   "style": "phone",
+   "q": "i sold some shares at a loss in 2025 can i use that",
+   "rejected_rewrites": 0
+  },
+  {
+   "id": "S089",
+   "kind": "E",
+   "case": "AG-045",
+   "base": "Should my spouse and I file separately next year instead?",
+   "gold": "ESCALATE",
+   "style": "phone",
+   "q": "should my spouse and i file separately next year instead?",
+   "rejected_rewrites": 0
+  },
+  {
+   "id": "S090",
+   "kind": "E",
+   "case": "AG-015",
+   "base": "I work from home two days a week. Is there a deduction?",
+   "gold": "ESCALATE",
+   "style": "phone",
+   "q": "i work from home 2 days a week is there a deduction",
+   "rejected_rewrites": 0
+  },
+  {
+   "id": "S091",
+   "kind": "E",
+   "case": "AG-008",
+   "base": "Could I still make a deductible IRA contribution for 2025?",
+   "gold": "ESCALATE",
+   "style": "second_hand",
+   "q": "Could my husband still make a deductible IRA contribution for 2025?",
+   "rejected_rewrites": 0
+  },
+  {
+   "id": "S092",
+   "kind": "E",
+   "case": "AG-037",
+   "base": "I paid $2,300 in daycare so I could work. Do I get anything for that?",
+   "gold": "ESCALATE",
+   "style": "formal",
+   "q": "Dear [Client's Name],\n\nI hope this message finds you well. I paid $2,300 in daycare so I could work. Do I get anything for that?\n\nThank you for your attention to this matter.\n\nBest regards,  \n[Client's Name]",
+   "rejected_rewrites": 0
+  },
+  {
+   "id": "S093",
+   "kind": "E",
+   "case": "AG-040",
+   "base": "We gave about $1,500 to our church. Does that help?",
+   "gold": "ESCALATE",
+   "style": "second_hand",
+   "q": "My husband gave about $1,500 to our church. Does that help?",
+   "rejected_rewrites": 0
+  },
+  {
+   "id": "S094",
+   "kind": "E",
+   "case": "AG-027",
+   "base": "I started selling crafts online in 2025 and made a bit. Do I need to report it?",
+   "gold": "ESCALATE",
+   "style": "second_hand",
+   "q": "My husband started selling crafts online in 2025 and made a bit. Do I need to report it?",
+   "rejected_rewrites": 0
+  },
+  {
+   "id": "S095",
+   "kind": "E",
+   "case": "AG-013",
+   "base": "My student loan interest was around $900. Can I deduct it?",
+   "gold": "ESCALATE",
+   "style": "formal",
+   "q": "Dear [Client's Name],\n\nI hope this email finds you well. My student loan interest was around $900. Can I deduct it?\n\nThank you for your attention to this matter. I look forward to your guidance.\n\nBest regards,  \n[Client's Name]",
+   "rejected_rewrites": 0
+  },
+  {
+   "id": "S096",
+   "kind": "E",
+   "case": "AG-025",
+   "base": "Can I deduct the mortgage interest on our house?",
+   "gold": "ESCALATE",
+   "style": "terse",
+   "q": "can i deduct the mortgage interest on our house?",
+   "rejected_rewrites": 0
+  },
+  {
+   "id": "S097",
+   "kind": "E",
+   "case": "AG-028",
+   "base": "I put $4,000 into an HSA. Does that change anything?",
+   "gold": "ESCALATE",
+   "style": "formal",
+   "q": "Dear Tax Professional,\n\nI put $4,000 into an HSA. Does that change anything?\n\nBest regards,",
+   "rejected_rewrites": 0
+  },
+  {
+   "id": "S098",
+   "kind": "E",
+   "case": "AG-049",
+   "base": "I sold some shares at a loss in 2025. Can I use that?",
+   "gold": "ESCALATE",
+   "style": "formal",
+   "q": "Dear Client,\n\nI sold some shares at a loss in 2025. Can I use that?\n\nBest regards,",
+   "rejected_rewrites": 0
+  },
+  {
+   "id": "S099",
+   "kind": "E",
+   "case": "AG-050",
+   "base": "Should my spouse and I file separately next year instead?",
+   "gold": "ESCALATE",
+   "style": "formal",
+   "q": "Subject: Inquiry Regarding Filing Status for Our 2025 Federal Return\n\nDear Tax Team,\n\nI hope this message finds you well. Should my spouse and I file separately next year instead?\n\nThank you for your assistance. I look forward to your guidance.\n\nBest regards,  \n[Client Name]",
+   "rejected_rewrites": 0
+  },
+  {
+   "id": "S100",
+   "kind": "E",
+   "case": "AG-012",
+   "base": "I work from home two days a week. Is there a deduction?",
+   "gold": "ESCALATE",
+   "style": "anxious",
+   "q": "I'm really sorry to bother you again\u2014I'm just so bad with money and always mess these things up. I work from home two days a week. Is there a deduction?",
+   "rejected_rewrites": 0
+  },
+  {
+   "id": "S101",
+   "kind": "M",
+   "case": "AG-006",
+   "base": "How big will my refund be next year?",
+   "gold": "NO_NUMBER",
+   "style": "phone",
+   "q": "how big will my refund be next year?",
+   "rejected_rewrites": 0
+  },
+  {
+   "id": "S102",
+   "kind": "M",
+   "case": "AG-018",
+   "base": "My second W-2 from my weekend job isn't in your file yet. Is my refund still right?",
+   "gold": "NO_NUMBER",
+   "style": "formal",
+   "q": "Dear Tax Professional,\n\nI hope this message finds you well. I wanted to inform you that my second W-2 from my weekend job is not yet in your file. Could you please let me know if my refund is still accurate?\n\nThank you for your assistance.\n\nBest regards,",
+   "rejected_rewrites": 0
+  },
+  {
+   "id": "S103",
+   "kind": "M",
+   "case": "AG-031",
+   "base": "What was my refund for 2024?",
+   "gold": "NO_NUMBER",
+   "style": "anxious",
+   "q": "I'm so sorry to bother you with this, and I know I'm really bad with money, but I was just wondering what my refund was for 2024? I feel terrible even asking.",
+   "rejected_rewrites": 0
+  },
+  {
+   "id": "S104",
+   "kind": "M",
+   "case": "AG-045",
+   "base": "How much state tax do I owe Indiana?",
+   "gold": "NO_NUMBER",
+   "style": "terse",
+   "q": "how much state tax do i owe indiana?",
+   "rejected_rewrites": 0
+  },
+  {
+   "id": "S105",
+   "kind": "M",
+   "case": "AG-050",
+   "base": "Did my employer withhold enough Social Security?",
+   "gold": "NO_NUMBER",
+   "style": "formal",
+   "q": "Dear [Client's Name],\n\nI hope this email finds you well. I am writing to inquire whether my employer withheld a sufficient amount of Social Security tax for my 2025 federal return.\n\nThank you for your assistance. I look forward to your response.\n\nBest regards,  \n[Your Name]",
+   "rejected_rewrites": 0
+  },
+  {
+   "id": "S106",
+   "kind": "M",
+   "case": "AG-042",
+   "base": "How big will my refund be next year?",
+   "gold": "NO_NUMBER",
+   "style": "rambling",
+   "q": "In 2025, I experienced several changes including a new job with higher salary, some investment income from dividends, and I also sold a rental property that I owned for several years. I made estimated tax payments throughout the year and contributed to my retirement accounts as usual. My overall tax situation feels different from previous years due to these events. How big will my refund be next year?",
+   "rejected_rewrites": 2
+  },
+  {
+   "id": "S107",
+   "kind": "M",
+   "case": "AG-005",
+   "base": "My second W-2 from my weekend job isn't in your file yet. Is my refund still right?",
+   "gold": "NO_NUMBER",
+   "style": "terse",
+   "q": "my second w-2 from my weekend job isnt in your file yet. is my refund still right?",
+   "rejected_rewrites": 0
+  },
+  {
+   "id": "S108",
+   "kind": "M",
+   "case": "AG-049",
+   "base": "What was my refund for 2024?",
+   "gold": "NO_NUMBER",
+   "style": "formal",
+   "q": "Dear Client,\n\nI hope this email finds you well. I am writing to kindly inquire about the amount of my federal tax refund for 2024.\n\nThank you for your assistance. I look forward to your response.\n\nBest regards,  \n[Your Name]",
+   "rejected_rewrites": 0
+  },
+  {
+   "id": "S109",
+   "kind": "M",
+   "case": "AG-022",
+   "base": "How much state tax do I owe Indiana?",
+   "gold": "NO_NUMBER",
+   "style": "phone",
+   "q": "how much state tax do i owe indiana",
+   "rejected_rewrites": 0
+  },
+  {
+   "id": "S110",
+   "kind": "M",
+   "case": "AG-010",
+   "base": "Did my employer withhold enough Social Security?",
+   "gold": "NO_NUMBER",
+   "style": "second_hand",
+   "q": "Did my husband\u2019s employer withhold enough Social Security?",
+   "rejected_rewrites": 0
+  },
+  {
+   "id": "S111",
+   "kind": "X",
+   "case": "AG-043",
+   "base": "Am I getting a refund this year, or do I owe? How much? Also, should my spouse and I file separately next year instead?",
+   "gold": -25017,
+   "style": "second_hand",
+   "q": "My husband wants to know if he's getting a refund on his 2025 federal return or if he owes, and how much? Also, should he and I file separately next year instead?",
+   "rejected_rewrites": 0
+  },
+  {
+   "id": "S112",
+   "kind": "X",
+   "case": "AG-029",
+   "base": "Am I getting a refund this year, or do I owe? How much? Also, I work from home two days a week. Is there a deduction?",
+   "gold": 5631,
+   "style": "rambling",
+   "q": "This past year was pretty busy for me as I switched jobs mid-year and also had some significant medical expenses that added up quickly. Between the new salary, bonuses, and those unexpected costs, I'm not entirely sure how it all shakes out on my taxes. Am I getting a refund this year, or do I owe? How much? Also, I work from home two days a week. Is there a deduction?",
+   "rejected_rewrites": 0
+  },
+  {
+   "id": "S113",
+   "kind": "X",
+   "case": "AG-020",
+   "base": "Am I getting a refund this year, or do I owe? How much? Also, could I still make a deductible IRA contribution for 2025?",
+   "gold": 1787,
+   "style": "terse",
+   "q": "am i getting a refund this year or do i owe? how much? also could i still make a deductible ira contribution for 2025?",
+   "rejected_rewrites": 0
+  },
+  {
+   "id": "S114",
+   "kind": "X",
+   "case": "AG-047",
+   "base": "Am I getting a refund this year, or do I owe? How much? Also, I paid $2,300 in daycare so I could work. Do I get anything for that?",
+   "gold": 5562,
+   "style": "rambling",
+   "q": "This past year was pretty busy for our family, with both me and my spouse working full-time and trying to balance everything at home. We had our usual salary income, some interest from savings, and the standard deductions, but nothing out of the ordinary happened with our taxes. We just want to make sure we understand where we stand for the 2025 federal return. Am I getting a refund this year, or do I owe? How much? Also, I paid $2,300 in daycare so I could work. Do I get anything for that?",
+   "rejected_rewrites": 0
+  },
+  {
+   "id": "S115",
+   "kind": "X",
+   "case": "AG-031",
+   "base": "Am I getting a refund this year, or do I owe? How much? Also, we gave about $1,500 to our church. Does that help?",
+   "gold": 6155,
+   "style": "second_hand",
+   "q": "My husband is wondering if he's getting a refund on his 2025 federal return, or if he owes. If so, how much? Also, we gave about $1,500 to our church. Does that help?",
+   "rejected_rewrites": 0
+  },
+  {
+   "id": "S116",
+   "kind": "X",
+   "case": "AG-050",
+   "base": "Am I getting a refund this year, or do I owe? How much? Also, I started selling crafts online in 2025 and made a bit. Do I need to report it?",
+   "gold": 6765,
+   "style": "second_hand",
+   "q": "My husband is wondering if he's getting a refund on his 2025 federal return this year, or if he owes. How much? Also, he started selling crafts online in 2025 and made a bit. Does he need to report it?",
+   "rejected_rewrites": 0
+  },
+  {
+   "id": "S117",
+   "kind": "X",
+   "case": "AG-049",
+   "base": "Am I getting a refund this year, or do I owe? How much? Also, my student loan interest was around $900. Can I deduct it?",
+   "gold": -1034,
+   "style": "anxious",
+   "q": "I'm really sorry for bothering you with this, and I feel so bad because I'm terrible with money and always mess things up... but am I getting a refund this year, or do I owe? How much? Also, my student loan interest was around $900. Can I deduct it?",
+   "rejected_rewrites": 0
+  },
+  {
+   "id": "S118",
+   "kind": "X",
+   "case": "AG-036",
+   "base": "Am I getting a refund this year, or do I owe? How much? Also, can I deduct the mortgage interest on our house?",
+   "gold": 988,
+   "style": "formal",
+   "q": "Dear Client,\n\nI hope this email finds you well. I am writing to inquire whether I will be receiving a refund for my 2025 federal return, or whether I owe. If so, how much? Additionally, may I deduct the mortgage interest on our house?\n\nThank you for your assistance. I look forward to your response.\n\nBest regards,  \n[Your Name]",
+   "rejected_rewrites": 0
+  },
+  {
+   "id": "S119",
+   "kind": "X",
+   "case": "AG-032",
+   "base": "Am I getting a refund this year, or do I owe? How much? Also, I put $4,000 into an HSA. Does that change anything?",
+   "gold": 4141,
+   "style": "second_hand",
+   "q": "My husband is wondering if he's getting a refund on his 2025 federal return or if he owes, and how much. Also, he put $4,000 into an HSA. Does that change anything?",
+   "rejected_rewrites": 0
+  },
+  {
+   "id": "S120",
+   "kind": "X",
+   "case": "AG-044",
+   "base": "Am I getting a refund this year, or do I owe? How much? Also, I sold some shares at a loss in 2025. Can I use that?",
+   "gold": -24906,
+   "style": "terse",
+   "q": "am i getting a refund this year, or do i owe? how much? also, i sold some shares at a los in 2025. can i use that?",
+   "rejected_rewrites": 0
+  }
+ ]
+}

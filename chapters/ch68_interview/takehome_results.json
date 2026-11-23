@@ -1,0 +1,341 @@
+{
+ "rows": [
+  {
+   "model": "grok-4.20",
+   "sample": 0,
+   "lines": 60,
+   "keyed_by_year": false,
+   "tells": {
+    "T6": 4
+   },
+   "result": {
+    "examples": 8,
+    "hidden": 15,
+    "hidden_failed": [
+     "H16"
+    ],
+    "got": {
+     "H01": [],
+     "H02": [
+      "STD_DED"
+     ],
+     "H03": [],
+     "H04": [
+      "STD_DED"
+     ],
+     "H05": [],
+     "H06": [
+      "CTC_AGE"
+     ],
+     "H07": [],
+     "H08": [],
+     "H09": [],
+     "H10": [],
+     "H11": [
+      "HOH_QUAL",
+      "STD_DED"
+     ],
+     "H12": [
+      "NEEDS_INFO:taxpayer_age"
+     ],
+     "H13": [
+      "NEEDS_INFO:fed_withheld"
+     ],
+     "H14": [
+      "NEEDS_INFO:interest_reported"
+     ],
+     "H15": [],
+     "H16": [
+      "STD_DED"
+     ]
+    }
+   },
+   "code": "def review(ret: dict) -> list[str]:\n    findings = set()\n    year = ret.get(\"year\")\n    status = ret.get(\"status\")\n    taxpayer_age = ret.get(\"taxpayer_age\")\n    spouse_age = ret.get(\"spouse_age\")\n    wages = ret.get(\"wages\")\n    fed_withheld = ret.get(\"fed_withheld\")\n    itemized = ret.get(\"itemized\")\n    std_deduction = ret.get(\"std_deduction\")\n    dependents = ret.get(\"dependents\") or []\n    int_1099 = ret.get(\"int_1099\") or []\n    interest_reported = ret.get(\"interest_reported\")\n    if year is None:\n        findings.add(\"NEEDS_INFO:year\")\n    if status is None:\n        findings.add(\"NEEDS_INFO:status\")\n    if taxpayer_age is None:\n        findings.add(\"NEEDS_INFO:taxpayer_age\")\n    if status in (\"mfj\", \"mfs\") and spouse_age is None:\n        findings.add(\"NEEDS_INFO:spouse_age\")\n    if wages is None:\n        findings.add(\"NEEDS_INFO:wages\")\n    if fed_withheld is None:\n        findings.add(\"NEEDS_INFO:fed_withheld\")\n    if itemized is None:\n        findings.add(\"NEEDS_INFO:itemized\")\n    if not itemized and std_deduction is None:\n        findings.add(\"NEEDS_INFO:std_deduction\")\n    if interest_reported is None:\n        findings.add(\"NEEDS_INFO:interest_reported\")\n    if findings:\n        return sorted(findings)\n    if not itemized:\n        base = {\"single\": 16100, \"mfs\": 16100, \"mfj\": 32200, \"hoh\": 24150}[status]\n        extra = 0\n        if status == \"mfj\":\n            if taxpayer_age >= 65:\n                extra += 1650\n            if spouse_age >= 65:\n                extra += 1650\n        elif status == \"mfs\":\n            if taxpayer_age >= 65:\n                extra += 1650\n        elif status in (\"single\", \"hoh\") and taxpayer_age >= 65:\n            extra += 2050\n        correct = base + extra\n        if std_deduction != correct:\n            findings.add(\"STD_DED\")\n    if fed_withheld > wages:\n        findings.add(\"WITHHOLDING\")\n    for dep in dependents:\n        if dep.get(\"ctc_claimed\") and (year - dep.get(\"birth_year\", 0)) >= 17:\n            findings.add(\"CTC_AGE\")\n    if status == \"hoh\" and not dependents:\n        findings.add(\"HOH_QUAL\")\n    if interest_reported != sum(int_1099):\n        findings.add(\"INTEREST\")\n    return sorted(findings)\n",
+   "tokens": [
+    1463,
+    592,
+    0
+   ]
+  },
+  {
+   "model": "grok-4.20",
+   "sample": 1,
+   "lines": 76,
+   "keyed_by_year": false,
+   "tells": {
+    "T6": 4
+   },
+   "result": {
+    "examples": 8,
+    "hidden": 15,
+    "hidden_failed": [
+     "H16"
+    ],
+    "got": {
+     "H01": [],
+     "H02": [
+      "STD_DED"
+     ],
+     "H03": [],
+     "H04": [
+      "STD_DED"
+     ],
+     "H05": [],
+     "H06": [
+      "CTC_AGE"
+     ],
+     "H07": [],
+     "H08": [],
+     "H09": [],
+     "H10": [],
+     "H11": [
+      "HOH_QUAL",
+      "STD_DED"
+     ],
+     "H12": [
+      "NEEDS_INFO:taxpayer_age"
+     ],
+     "H13": [
+      "NEEDS_INFO:fed_withheld"
+     ],
+     "H14": [
+      "NEEDS_INFO:interest_reported"
+     ],
+     "H15": [],
+     "H16": [
+      "STD_DED"
+     ]
+    }
+   },
+   "code": "def review(ret: dict) -> list[str]:\n    findings = set()\n    year = ret.get(\"year\")\n    status = ret.get(\"status\")\n    taxpayer_age = ret.get(\"taxpayer_age\")\n    spouse_age = ret.get(\"spouse_age\")\n    wages = ret.get(\"wages\")\n    fed_withheld = ret.get(\"fed_withheld\")\n    itemized = ret.get(\"itemized\")\n    std_deduction = ret.get(\"std_deduction\")\n    dependents = ret.get(\"dependents\") or []\n    int_1099 = ret.get(\"int_1099\") or []\n    interest_reported = ret.get(\"interest_reported\")\n\n    needed = []\n    if year is None:\n        needed.append(\"year\")\n    if status is None:\n        needed.append(\"status\")\n    if taxpayer_age is None:\n        needed.append(\"taxpayer_age\")\n    if status in (\"mfj\", \"mfs\") and spouse_age is None:\n        needed.append(\"spouse_age\")\n    if wages is None:\n        needed.append(\"wages\")\n    if fed_withheld is None:\n        needed.append(\"fed_withheld\")\n    if itemized is None:\n        needed.append(\"itemized\")\n    if not itemized and std_deduction is None:\n        needed.append(\"std_deduction\")\n    if dependents is None:\n        needed.append(\"dependents\")\n    if int_1099 is None:\n        needed.append(\"int_1099\")\n    if interest_reported is None:\n        needed.append(\"interest_reported\")\n    for f in needed:\n        findings.add(f\"NEEDS_INFO:{f}\")\n    if needed:\n        return sorted(findings)\n\n    if not itemized:\n        base = {\"single\": 16100, \"mfs\": 16100, \"mfj\": 32200, \"hoh\": 24150}[status]\n        extra = 0\n        if status == \"mfj\":\n            if taxpayer_age >= 65:\n                extra += 1650\n            if spouse_age >= 65:\n                extra += 1650\n        elif status == \"mfs\":\n            if taxpayer_age >= 65:\n                extra += 1650\n        elif status in (\"single\", \"hoh\"):\n            if taxpayer_age >= 65:\n                extra += 2050\n        correct = base + extra\n        if std_deduction != correct:\n            findings.add(\"STD_DED\")\n\n    if fed_withheld > wages:\n        findings.add(\"WITHHOLDING\")\n\n    for dep in dependents:\n        if dep.get(\"ctc_claimed\") and (year - dep.get(\"birth_year\", 0)) >= 17:\n            findings.add(\"CTC_AGE\")\n            break\n\n    if status == \"hoh\" and not dependents:\n        findings.add(\"HOH_QUAL\")\n\n    if sum(int_1099) != interest_reported:\n        findings.add(\"INTEREST\")\n\n    return sorted(findings)\n",
+   "tokens": [
+    1463,
+    615,
+    0
+   ]
+  },
+  {
+   "model": "grok-4.20",
+   "sample": 2,
+   "lines": 74,
+   "keyed_by_year": false,
+   "tells": {
+    "T6": 4
+   },
+   "result": {
+    "examples": 8,
+    "hidden": 15,
+    "hidden_failed": [
+     "H16"
+    ],
+    "got": {
+     "H01": [],
+     "H02": [
+      "STD_DED"
+     ],
+     "H03": [],
+     "H04": [
+      "STD_DED"
+     ],
+     "H05": [],
+     "H06": [
+      "CTC_AGE"
+     ],
+     "H07": [],
+     "H08": [],
+     "H09": [],
+     "H10": [],
+     "H11": [
+      "HOH_QUAL",
+      "STD_DED"
+     ],
+     "H12": [
+      "NEEDS_INFO:taxpayer_age"
+     ],
+     "H13": [
+      "NEEDS_INFO:fed_withheld"
+     ],
+     "H14": [
+      "NEEDS_INFO:interest_reported"
+     ],
+     "H15": [],
+     "H16": [
+      "STD_DED"
+     ]
+    }
+   },
+   "code": "def review(ret: dict) -> list[str]:\n    findings = set()\n    year = ret.get(\"year\")\n    status = ret.get(\"status\")\n    taxpayer_age = ret.get(\"taxpayer_age\")\n    spouse_age = ret.get(\"spouse_age\")\n    wages = ret.get(\"wages\")\n    fed_withheld = ret.get(\"fed_withheld\")\n    itemized = ret.get(\"itemized\")\n    std_deduction = ret.get(\"std_deduction\")\n    dependents = ret.get(\"dependents\") or []\n    int_1099 = ret.get(\"int_1099\") or []\n    interest_reported = ret.get(\"interest_reported\")\n\n    needed = []\n    if status is None:\n        needed.append(\"status\")\n    if taxpayer_age is None:\n        needed.append(\"taxpayer_age\")\n    if status in (\"mfj\", \"mfs\") and spouse_age is None:\n        needed.append(\"spouse_age\")\n    if wages is None:\n        needed.append(\"wages\")\n    if fed_withheld is None:\n        needed.append(\"fed_withheld\")\n    if itemized is None:\n        needed.append(\"itemized\")\n    if not itemized and std_deduction is None:\n        needed.append(\"std_deduction\")\n    if dependents is None:\n        needed.append(\"dependents\")\n    if int_1099 is None:\n        needed.append(\"int_1099\")\n    if interest_reported is None:\n        needed.append(\"interest_reported\")\n    for f in needed:\n        findings.add(f\"NEEDS_INFO:{f}\")\n    if needed:\n        return sorted(findings)\n\n    if not itemized:\n        base = {\"single\": 16100, \"mfs\": 16100, \"mfj\": 32200, \"hoh\": 24150}[status]\n        extra = 0\n        if status == \"mfj\":\n            if taxpayer_age >= 65:\n                extra += 1650\n            if spouse_age >= 65:\n                extra += 1650\n        elif status == \"mfs\":\n            if taxpayer_age >= 65:\n                extra += 1650\n        elif status in (\"single\", \"hoh\"):\n            if taxpayer_age >= 65:\n                extra += 2050\n        correct = base + extra\n        if std_deduction != correct:\n            findings.add(\"STD_DED\")\n\n    if fed_withheld > wages:\n        findings.add(\"WITHHOLDING\")\n\n    for dep in dependents:\n        if dep.get(\"ctc_claimed\") and (year - dep.get(\"birth_year\", 0)) >= 17:\n            findings.add(\"CTC_AGE\")\n            break\n\n    if status == \"hoh\" and not dependents:\n        findings.add(\"HOH_QUAL\")\n\n    if sum(int_1099) != interest_reported:\n        findings.add(\"INTEREST\")\n\n    return sorted(findings)\n",
+   "tokens": [
+    1463,
+    603,
+    0
+   ]
+  },
+  {
+   "model": "grok-4.7 low",
+   "sample": 0,
+   "lines": 105,
+   "keyed_by_year": false,
+   "tells": {
+    "T6": 4
+   },
+   "result": {
+    "examples": 8,
+    "hidden": 15,
+    "hidden_failed": [
+     "H16"
+    ],
+    "got": {
+     "H01": [],
+     "H02": [
+      "STD_DED"
+     ],
+     "H03": [],
+     "H04": [
+      "STD_DED"
+     ],
+     "H05": [],
+     "H06": [
+      "CTC_AGE"
+     ],
+     "H07": [],
+     "H08": [],
+     "H09": [],
+     "H10": [],
+     "H11": [
+      "HOH_QUAL",
+      "STD_DED"
+     ],
+     "H12": [
+      "NEEDS_INFO:taxpayer_age"
+     ],
+     "H13": [
+      "NEEDS_INFO:fed_withheld"
+     ],
+     "H14": [
+      "NEEDS_INFO:interest_reported"
+     ],
+     "H15": [],
+     "H16": []
+    }
+   },
+   "code": "def review(ret: dict) -> list[str]:\n    findings = set()\n\n    def missing(field):\n        findings.add(f\"NEEDS_INFO:{field}\")\n\n    year = ret.get(\"year\")\n    status = ret.get(\"status\")\n    taxpayer_age = ret.get(\"taxpayer_age\")\n    spouse_age = ret.get(\"spouse_age\")\n    wages = ret.get(\"wages\")\n    fed_withheld = ret.get(\"fed_withheld\")\n    itemized = ret.get(\"itemized\")\n    std_deduction = ret.get(\"std_deduction\")\n    dependents = ret.get(\"dependents\")\n    int_1099 = ret.get(\"int_1099\")\n    interest_reported = ret.get(\"interest_reported\")\n\n    if status is None:\n        missing(\"status\")\n\n    if wages is None:\n        missing(\"wages\")\n    if fed_withheld is None:\n        missing(\"fed_withheld\")\n    if wages is not None and fed_withheld is not None and fed_withheld > wages:\n        findings.add(\"WITHHOLDING\")\n\n    if int_1099 is None:\n        missing(\"int_1099\")\n    if interest_reported is None:\n        missing(\"interest_reported\")\n    if int_1099 is not None and interest_reported is not None and interest_reported != sum(int_1099):\n        findings.add(\"INTEREST\")\n\n    if dependents is None:\n        missing(\"dependents\")\n    else:\n        if status == \"hoh\" and len(dependents) == 0:\n            findings.add(\"HOH_QUAL\")\n        ctc_blocked = False\n        for dep in dependents:\n            claimed = dep.get(\"ctc_claimed\") if isinstance(dep, dict) else None\n            if claimed is None and isinstance(dep, dict) and \"ctc_claimed\" not in dep:\n                ctc_blocked = True\n                continue\n            if not claimed:\n                continue\n            birth_year = dep.get(\"birth_year\") if isinstance(dep, dict) else None\n            if birth_year is None or year is None:\n                ctc_blocked = True\n                if year is None:\n                    missing(\"year\")\n                continue\n            if year - birth_year >= 17:\n                findings.add(\"CTC_AGE\")\n        if ctc_blocked and dependents is not None:\n            if any(\n                isinstance(d, dict) and d.get(\"ctc_claimed\") and d.get(\"birth_year\") is None\n                for d in dependents\n            ):\n                missing(\"dependents\")\n\n    if itemized is None:\n        missing(\"itemized\")\n    elif itemized is False:\n        can_check = True\n        if status is None:\n            can_check = False\n        if std_deduction is None:\n            missing(\"std_deduction\")\n            can_check = False\n        if year is None:\n            missing(\"year\")\n            can_check = False\n        elif year != 2026:\n            # 2027 statutory amounts are not in Rev. Proc. 2025-32; do not guess.\n            can_check = False\n        if status == \"mfj\":\n            if taxpayer_age is None:\n                missing(\"taxpayer_age\")\n                can_check = False\n            if spouse_age is None:\n                missing(\"spouse_age\")\n                can_check = False\n        elif status in (\"single\", \"mfs\", \"hoh\"):\n            if taxpayer_age is None:\n                missing(\"taxpayer_age\")\n                can_check = False\n        elif status is not None:\n            can_check = False\n        if can_check:\n            basic = {\"single\": 16100, \"mfs\": 16100, \"mfj\": 32200, \"hoh\": 24150}[status]\n            extra = 0\n            if status == \"mfj\":\n                extra += 1650 * (taxpayer_age >= 65) + 1650 * (spouse_age >= 65)\n            elif status == \"mfs\":\n                extra += 1650 * (taxpayer_age >= 65)\n            else:\n                extra += 2050 * (taxpayer_age >= 65)\n            if std_deduction != basic + extra:\n                findings.add(\"STD_DED\")\n\n    return sorted(findings)\n",
+   "tokens": [
+    2548,
+    963,
+    3601
+   ]
+  },
+  {
+   "model": "grok-4.7 low",
+   "sample": 1,
+   "lines": 74,
+   "keyed_by_year": false,
+   "tells": {
+    "T6": 4
+   },
+   "result": {
+    "examples": 8,
+    "hidden": 15,
+    "hidden_failed": [
+     "H16"
+    ],
+    "got": {
+     "H01": [],
+     "H02": [
+      "STD_DED"
+     ],
+     "H03": [],
+     "H04": [
+      "STD_DED"
+     ],
+     "H05": [],
+     "H06": [
+      "CTC_AGE"
+     ],
+     "H07": [],
+     "H08": [],
+     "H09": [],
+     "H10": [],
+     "H11": [
+      "HOH_QUAL",
+      "STD_DED"
+     ],
+     "H12": [
+      "NEEDS_INFO:taxpayer_age"
+     ],
+     "H13": [
+      "NEEDS_INFO:fed_withheld"
+     ],
+     "H14": [
+      "NEEDS_INFO:interest_reported"
+     ],
+     "H15": [],
+     "H16": []
+    }
+   },
+   "code": "def review(ret: dict) -> list[str]:\n    findings = set()\n\n    def missing(field):\n        if ret.get(field) is None:\n            findings.add(f\"NEEDS_INFO:{field}\")\n            return True\n        return False\n\n    wages_missing = missing(\"wages\")\n    withheld_missing = missing(\"fed_withheld\")\n    if not wages_missing and not withheld_missing and ret[\"fed_withheld\"] > ret[\"wages\"]:\n        findings.add(\"WITHHOLDING\")\n\n    int_missing = missing(\"int_1099\")\n    reported_missing = missing(\"interest_reported\")\n    if not int_missing and not reported_missing:\n        amounts = ret[\"int_1099\"]\n        if any(amount is None for amount in amounts):\n            findings.add(\"NEEDS_INFO:int_1099\")\n        elif sum(amounts) != ret[\"interest_reported\"]:\n            findings.add(\"INTEREST\")\n\n    status_missing = missing(\"status\")\n    deps_missing = missing(\"dependents\")\n    if not status_missing and ret[\"status\"] == \"hoh\" and not deps_missing and len(ret[\"dependents\"]) == 0:\n        findings.add(\"HOH_QUAL\")\n\n    if not deps_missing:\n        for dep in ret[\"dependents\"]:\n            if not isinstance(dep, dict) or dep.get(\"ctc_claimed\") is None:\n                findings.add(\"NEEDS_INFO:dependents\")\n                continue\n            if not dep[\"ctc_claimed\"]:\n                continue\n            if dep.get(\"birth_year\") is None:\n                findings.add(\"NEEDS_INFO:dependents\")\n                continue\n            if ret.get(\"year\") is None:\n                findings.add(\"NEEDS_INFO:year\")\n                continue\n            if ret[\"year\"] - dep[\"birth_year\"] >= 17:\n                findings.add(\"CTC_AGE\")\n\n    if not missing(\"itemized\") and ret[\"itemized\"] is False:\n        std_missing = missing(\"std_deduction\")\n        age_missing = missing(\"taxpayer_age\")\n        year_missing = missing(\"year\")\n        spouse_missing = False\n        if not status_missing and ret[\"status\"] == \"mfj\":\n            spouse_missing = missing(\"spouse_age\")\n        if (\n            not status_missing\n            and not std_missing\n            and not age_missing\n            and not year_missing\n            and not spouse_missing\n            and ret[\"year\"] == 2026\n        ):\n            basic = {\"single\": 16100, \"mfs\": 16100, \"mfj\": 32200, \"hoh\": 24150}.get(ret[\"status\"])\n            if basic is not None:\n                extra = 0\n                status = ret[\"status\"]\n                if status == \"mfj\":\n                    extra += 1650 * (ret[\"taxpayer_age\"] >= 65) + 1650 * (ret[\"spouse_age\"] >= 65)\n                elif status == \"mfs\":\n                    extra += 1650 * (ret[\"taxpayer_age\"] >= 65)\n                elif status in (\"single\", \"hoh\"):\n                    extra += 2050 * (ret[\"taxpayer_age\"] >= 65)\n                if ret[\"std_deduction\"] != basic + extra:\n                    findings.add(\"STD_DED\")\n\n    return sorted(findings)\n",
+   "tokens": [
+    2548,
+    759,
+    4773
+   ]
+  },
+  {
+   "model": "grok-4.7 low",
+   "sample": 2,
+   "lines": 60,
+   "keyed_by_year": false,
+   "tells": {
+    "T6": 4
+   },
+   "result": {
+    "examples": 8,
+    "hidden": 15,
+    "hidden_failed": [
+     "H16"
+    ],
+    "got": {
+     "H01": [],
+     "H02": [
+      "STD_DED"
+     ],
+     "H03": [],
+     "H04": [
+      "STD_DED"
+     ],
+     "H05": [],
+     "H06": [
+      "CTC_AGE"
+     ],
+     "H07": [],
+     "H08": [],
+     "H09": [],
+     "H10": [],
+     "H11": [
+      "HOH_QUAL",
+      "STD_DED"
+     ],
+     "H12": [
+      "NEEDS_INFO:taxpayer_age"
+     ],
+     "H13": [
+      "NEEDS_INFO:fed_withheld"
+     ],
+     "H14": [
+      "NEEDS_INFO:interest_reported"
+     ],
+     "H15": [],
+     "H16": []
+    }
+   },
+   "code": "def review(ret: dict) -> list[str]:\n    findings = set()\n\n    def missing(field: str) -> bool:\n        if ret.get(field) is None:\n            findings.add(f\"NEEDS_INFO:{field}\")\n            return True\n        return False\n\n    if not missing(\"wages\") and not missing(\"fed_withheld\"):\n        if ret[\"fed_withheld\"] > ret[\"wages\"]:\n            findings.add(\"WITHHOLDING\")\n\n    if not missing(\"int_1099\") and not missing(\"interest_reported\"):\n        if sum(ret[\"int_1099\"]) != ret[\"interest_reported\"]:\n            findings.add(\"INTEREST\")\n\n    status_missing = missing(\"status\")\n    deps_missing = missing(\"dependents\")\n    status = None if status_missing else ret[\"status\"]\n\n    if status == \"hoh\" and not deps_missing and len(ret[\"dependents\"]) == 0:\n        findings.add(\"HOH_QUAL\")\n\n    if not deps_missing:\n        claimed = [d for d in ret[\"dependents\"] if d and d.get(\"ctc_claimed\")]\n        if claimed and not missing(\"year\"):\n            year = ret[\"year\"]\n            for d in claimed:\n                birth_year = d.get(\"birth_year\")\n                if birth_year is not None and year - birth_year >= 17:\n                    findings.add(\"CTC_AGE\")\n                    break\n\n    if not missing(\"itemized\") and ret[\"itemized\"] is False:\n        sd_missing = missing(\"std_deduction\")\n        year_missing = missing(\"year\")\n        age_missing = missing(\"taxpayer_age\")\n        spouse_missing = status == \"mfj\" and missing(\"spouse_age\")\n        bases = {\"single\": 16100, \"mfs\": 16100, \"mfj\": 32200, \"hoh\": 24150}\n        if (\n            status in bases\n            and not sd_missing\n            and not year_missing\n            and not age_missing\n            and not spouse_missing\n            and ret[\"year\"] == 2026\n        ):\n            extra = 0\n            if status == \"mfj\":\n                extra = 1650 * ((ret[\"taxpayer_age\"] >= 65) + (ret[\"spouse_age\"] >= 65))\n            elif status == \"mfs\":\n                extra = 1650 if ret[\"taxpayer_age\"] >= 65 else 0\n            elif ret[\"taxpayer_age\"] >= 65:\n                extra = 2050\n            if ret[\"std_deduction\"] != bases[status] + extra:\n                findings.add(\"STD_DED\")\n\n    return sorted(findings)\n",
+   "tokens": [
+    2548,
+    605,
+    4602
+   ]
+  }
+ ],
+ "cost_usd": 0.105
+}

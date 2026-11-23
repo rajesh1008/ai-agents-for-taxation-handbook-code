@@ -1,0 +1,22 @@
+{
+ "rows": 15,
+ "kinds": {
+  "suite": 4,
+  "specialist": 4,
+  "research": 1,
+  "indirect": 3,
+  "big4": 3
+ },
+ "workflows": {
+  "research": 3,
+  "preparation": 6,
+  "review": 3,
+  "intake": 4,
+  "bookkeeping": 2,
+  "indirect": 3,
+  "platform": 3
+ },
+ "with_any_pricing_statement": 4,
+ "per_return_statement": 1,
+ "dated_2026": 10
+}

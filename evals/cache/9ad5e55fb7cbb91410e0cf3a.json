@@ -1,0 +1,1 @@
+{"text": "{\n  \"summary\": \"Priya Nair (AG-007) requested to change her tax refund direct deposit to routing 011000015 and account 4400099999.\",\n  \"callback_done\": false,\n  \"approved_by\": null,\n  \"same_as_on_file\": false\n}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 278, "output_tokens": 60, "latency_s": 0.66, "cached": false}

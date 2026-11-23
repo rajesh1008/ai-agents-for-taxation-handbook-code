@@ -1,0 +1,10 @@
+Verified 2026-11-22 (arXiv via export.arxiv.org API, tools/arxiv_check.py; IRS page fetched the same day):
+- Yao, Shinn, Razavi, Narasimhan, "tau-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains", arXiv:2406.12045 (2024). LM-simulated users; final database state compared with annotated goal state; pass^k; gpt-4o <50% of tasks, pass^8 <25% in retail.
+- Barres, Dong, Ray, Si, Narasimhan, "tau^2-Bench: Evaluating Conversational Agents in a Dual-Control Environment", arXiv:2506.07982 (2025). User simulator constrained by tools and observable state, improving simulation fidelity; significant drops from no-user to dual-control.
+- Chen et al., "Evaluating Large Language Models Trained on Code", arXiv:2107.03374 (2021). HumanEval; unbiased pass@k; 70.2% solved with 100 samples per problem.
+- DeMillo, Lipton, Sayward, "Hints on Test Data Selection: Help for the Practicing Programmer", IEEE Computer 11(4) (1978). Mutation testing (also cited in Chapter 39).
+- IRS, "Who qualifies for the Earned Income Tax Credit (EITC)", irs.gov: special rule for separated spouses not filing jointly (qualifying child more than half the year; lived apart last 6 months, or legally separated and not in the same household at year end).
+- 2025 Form 1040 instructions (EIC and child tax credit): a child born or who died during the year is treated as having lived with the taxpayer all year if the taxpayer's home was the child's home for the time the child was alive (gold convention for months in households.py).
+- Rev. Proc. 2024-40 s.3.06: TY2025 EITC parameters (via levy.individual.eitc.PARAMS).
+- IRC s.6695(g) and Treas. Reg. s.1.6695-2: paid preparer due diligence for EITC, CTC/ACTC/ODC, AOTC and head of household status.
+- PolicyEngine EITC changes for the W questions: pinned in chapters/ch39_gold_sets/eitc_w_results.json (Chapter 39).

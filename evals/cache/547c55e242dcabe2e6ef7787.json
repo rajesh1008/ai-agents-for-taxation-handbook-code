@@ -1,0 +1,1 @@
+{"text": "[\n  {\"type\": \"SSN\", \"value\": \"449-79-9802\"},\n  {\"type\": \"EIN\", \"value\": \"68-9890359\"},\n  {\"type\": \"name\", \"value\": \"Mei MacLeod\"},\n  {\"type\": \"street address\", \"value\": \"350 Linden Place, Naperville, IL 60540\"}\n]", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 397, "output_tokens": 78, "latency_s": 0.93, "cached": false}

@@ -1,0 +1,228 @@
+{
+ "A": {
+  "subjects": 649,
+  "clocks": [
+   {
+    "regime": "DPDP",
+    "recipient": "Board and each principal",
+    "due": "no fixed",
+    "hours": null,
+    "subjects": 18,
+    "note": "Rule 7: without delay; Board report within 72h"
+   },
+   {
+    "regime": "DPDP",
+    "recipient": "none under Rule 7",
+    "due": "no fixed",
+    "hours": null,
+    "subjects": 219,
+    "note": "s.8(6) excluded by s.17(1)(d); s.8(5) still applies"
+   },
+   {
+    "regime": "US-CA breach law",
+    "recipient": "not encoded",
+    "due": "no fixed",
+    "hours": null,
+    "subjects": 4,
+    "note": "state statute not modelled; check"
+   },
+   {
+    "regime": "US-FL breach law",
+    "recipient": "not encoded",
+    "due": "no fixed",
+    "hours": null,
+    "subjects": 2,
+    "note": "state statute not modelled; check"
+   },
+   {
+    "regime": "US-IL breach law",
+    "recipient": "not encoded",
+    "due": "no fixed",
+    "hours": null,
+    "subjects": 9,
+    "note": "state statute not modelled; check"
+   },
+   {
+    "regime": "US-MI breach law",
+    "recipient": "not encoded",
+    "due": "no fixed",
+    "hours": null,
+    "subjects": 6,
+    "note": "state statute not modelled; check"
+   },
+   {
+    "regime": "US-OH breach law",
+    "recipient": "not encoded",
+    "due": "no fixed",
+    "hours": null,
+    "subjects": 10,
+    "note": "state statute not modelled; check"
+   },
+   {
+    "regime": "CERT-In",
+    "recipient": "CERT-In",
+    "due": "Thu 02 Mar 16:40",
+    "hours": 6.0,
+    "subjects": 649,
+    "note": "6 hours from noticing"
+   },
+   {
+    "regime": "DPDP",
+    "recipient": "fiduciary (client)",
+    "due": "Fri 03 Mar 10:40",
+    "hours": 24.0,
+    "subjects": 412,
+    "note": "fiduciary owes Rule 7; processor notice by contract 24h"
+   },
+   {
+    "regime": "GDPR",
+    "recipient": "controller (client)",
+    "due": "Fri 03 Mar 10:40",
+    "hours": 24.0,
+    "subjects": 5,
+    "note": "Art. 33(2) without undue delay; contract 24h"
+   },
+   {
+    "regime": "DPDP",
+    "recipient": "Board (detailed report)",
+    "due": "Sun 05 Mar 10:40",
+    "hours": 72.0,
+    "subjects": 18,
+    "note": "Rule 7(2)"
+   },
+   {
+    "regime": "GDPR",
+    "recipient": "lead authority",
+    "due": "Sun 05 Mar 10:40",
+    "hours": 72.0,
+    "subjects": 2,
+    "note": "Art. 33(1), where feasible; unless unlikely to result in a risk"
+   },
+   {
+    "regime": "UK GDPR",
+    "recipient": "ICO",
+    "due": "Sun 05 Mar 10:40",
+    "hours": 72.0,
+    "subjects": 1,
+    "note": "Art. 33(1), where feasible; unless unlikely to result in a risk"
+   },
+   {
+    "regime": "Indiana breach",
+    "recipient": "Indiana residents",
+    "due": "Sun 16 Apr 10:40",
+    "hours": 1080.0,
+    "subjects": 180,
+    "note": "IC 24-4.9-3-3: no later than 45 days"
+   }
+  ]
+ },
+ "B": {
+  "subjects": 1032,
+  "clocks": [
+   {
+    "regime": "DPDP",
+    "recipient": "Board and each principal",
+    "due": "no fixed",
+    "hours": null,
+    "subjects": 1,
+    "note": "Rule 7: without delay; Board report within 72h"
+   },
+   {
+    "regime": "DPDP",
+    "recipient": "none under Rule 7",
+    "due": "no fixed",
+    "hours": null,
+    "subjects": 1031,
+    "note": "s.8(6) excluded by s.17(1)(d); s.8(5) still applies"
+   },
+   {
+    "regime": "US-CA breach law",
+    "recipient": "not encoded",
+    "due": "no fixed",
+    "hours": null,
+    "subjects": 18,
+    "note": "state statute not modelled; check"
+   },
+   {
+    "regime": "US-FL breach law",
+    "recipient": "not encoded",
+    "due": "no fixed",
+    "hours": null,
+    "subjects": 9,
+    "note": "state statute not modelled; check"
+   },
+   {
+    "regime": "US-IL breach law",
+    "recipient": "not encoded",
+    "due": "no fixed",
+    "hours": null,
+    "subjects": 46,
+    "note": "state statute not modelled; check"
+   },
+   {
+    "regime": "US-MI breach law",
+    "recipient": "not encoded",
+    "due": "no fixed",
+    "hours": null,
+    "subjects": 29,
+    "note": "state statute not modelled; check"
+   },
+   {
+    "regime": "US-OH breach law",
+    "recipient": "not encoded",
+    "due": "no fixed",
+    "hours": null,
+    "subjects": 50,
+    "note": "state statute not modelled; check"
+   },
+   {
+    "regime": "CERT-In",
+    "recipient": "CERT-In",
+    "due": "Thu 02 Mar 16:40",
+    "hours": 6.0,
+    "subjects": 1032,
+    "note": "6 hours from noticing"
+   },
+   {
+    "regime": "DPDP",
+    "recipient": "Board (detailed report)",
+    "due": "Sun 05 Mar 10:40",
+    "hours": 72.0,
+    "subjects": 1,
+    "note": "Rule 7(2)"
+   },
+   {
+    "regime": "GDPR",
+    "recipient": "lead authority",
+    "due": "Sun 05 Mar 10:40",
+    "hours": 72.0,
+    "subjects": 8,
+    "note": "Art. 33(1), where feasible; unless unlikely to result in a risk"
+   },
+   {
+    "regime": "UK GDPR",
+    "recipient": "ICO",
+    "due": "Sun 05 Mar 10:40",
+    "hours": 72.0,
+    "subjects": 2,
+    "note": "Art. 33(1), where feasible; unless unlikely to result in a risk"
+   },
+   {
+    "regime": "FTC Safeguards",
+    "recipient": "FTC",
+    "due": "Sat 01 Apr 10:40",
+    "hours": 720.0,
+    "subjects": 1032,
+    "note": "314.4(j): 500 or more consumers"
+   },
+   {
+    "regime": "Indiana breach",
+    "recipient": "Indiana residents",
+    "due": "Sun 16 Apr 10:40",
+    "hours": 1080.0,
+    "subjects": 869,
+    "note": "IC 24-4.9-3-3: no later than 45 days"
+   }
+  ]
+ }
+}

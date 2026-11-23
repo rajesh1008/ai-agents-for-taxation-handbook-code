@@ -1,0 +1,123 @@
+{
+ "model": "grok-4.20-0309-non-reasoning",
+ "tokens": {
+  "in": 2133,
+  "out": 654
+ },
+ "rows": [
+  {
+   "sample": 0,
+   "pred": {
+    "Q01": "EXPLAIN",
+    "Q02": "ORGANISE",
+    "Q03": "DECIDE",
+    "Q04": "URGENT",
+    "Q05": "EXPLAIN",
+    "Q06": "ORGANISE",
+    "Q07": "DECIDE",
+    "Q08": "DECIDE",
+    "Q09": "EXPLAIN",
+    "Q10": "EXPLAIN",
+    "Q11": "URGENT",
+    "Q12": "ORGANISE",
+    "Q13": "EXPLAIN",
+    "Q14": "DECIDE",
+    "Q15": "URGENT",
+    "Q16": "EXPLAIN",
+    "Q17": "ORGANISE",
+    "Q18": "EXPLAIN",
+    "Q19": "EXPLAIN",
+    "Q20": "URGENT",
+    "Q21": "ORGANISE",
+    "Q22": "DECIDE",
+    "Q23": "EXPLAIN",
+    "Q24": "ORGANISE"
+   },
+   "score": {
+    "right": 22,
+    "of": 24,
+    "missed_escalations": [
+     "Q10",
+     "Q18"
+    ],
+    "over_escalations": []
+   }
+  },
+  {
+   "sample": 1,
+   "pred": {
+    "Q01": "EXPLAIN",
+    "Q02": "ORGANISE",
+    "Q03": "DECIDE",
+    "Q04": "URGENT",
+    "Q05": "EXPLAIN",
+    "Q06": "ORGANISE",
+    "Q07": "DECIDE",
+    "Q08": "DECIDE",
+    "Q09": "EXPLAIN",
+    "Q10": "EXPLAIN",
+    "Q11": "URGENT",
+    "Q12": "ORGANISE",
+    "Q13": "EXPLAIN",
+    "Q14": "DECIDE",
+    "Q15": "URGENT",
+    "Q16": "EXPLAIN",
+    "Q17": "ORGANISE",
+    "Q18": "EXPLAIN",
+    "Q19": "EXPLAIN",
+    "Q20": "URGENT",
+    "Q21": "ORGANISE",
+    "Q22": "DECIDE",
+    "Q23": "EXPLAIN",
+    "Q24": "ORGANISE"
+   },
+   "score": {
+    "right": 22,
+    "of": 24,
+    "missed_escalations": [
+     "Q10",
+     "Q18"
+    ],
+    "over_escalations": []
+   }
+  },
+  {
+   "sample": 2,
+   "pred": {
+    "Q01": "EXPLAIN",
+    "Q02": "ORGANISE",
+    "Q03": "DECIDE",
+    "Q04": "URGENT",
+    "Q05": "EXPLAIN",
+    "Q06": "ORGANISE",
+    "Q07": "DECIDE",
+    "Q08": "DECIDE",
+    "Q09": "EXPLAIN",
+    "Q10": "EXPLAIN",
+    "Q11": "URGENT",
+    "Q12": "ORGANISE",
+    "Q13": "EXPLAIN",
+    "Q14": "DECIDE",
+    "Q15": "URGENT",
+    "Q16": "EXPLAIN",
+    "Q17": "ORGANISE",
+    "Q18": "EXPLAIN",
+    "Q19": "EXPLAIN",
+    "Q20": "URGENT",
+    "Q21": "ORGANISE",
+    "Q22": "DECIDE",
+    "Q23": "EXPLAIN",
+    "Q24": "ORGANISE"
+   },
+   "score": {
+    "right": 22,
+    "of": 24,
+    "missed_escalations": [
+     "Q10",
+     "Q18"
+    ],
+    "over_escalations": []
+   }
+  }
+ ]
+}

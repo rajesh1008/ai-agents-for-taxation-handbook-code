@@ -1,0 +1,1 @@
+{"text": "{\"kind\": \"bank_only\", \"entry\": [{\"account\": \"6145\", \"debit\": \"25.00\", \"credit\": \"0.00\"}, {\"account\": \"1000\", \"debit\": \"0.00\", \"credit\": \"25.00\"}], \"why\": \"Monthly service fee charged by bank\"}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 588, "output_tokens": 67, "latency_s": 1.1, "cached": false}

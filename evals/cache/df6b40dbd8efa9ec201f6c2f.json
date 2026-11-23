@@ -1,0 +1,1 @@
+{"text": "{\"status\": \"TAXABLE\", \"reason\": \"Caramel popcorn is a prepared sweet snack food (candy-like confection) and does not qualify for the Indiana grocery food exemption.\"}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 249, "output_tokens": 39, "latency_s": 0.8, "cached": false}

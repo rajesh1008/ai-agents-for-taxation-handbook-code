@@ -1,0 +1,1 @@
+{"text": "{\"status\": \"answered\", \"value\": null, \"quote\": \"Uploaded Emily's just now.\"}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 311, "output_tokens": 22, "latency_s": 0.53, "cached": false}

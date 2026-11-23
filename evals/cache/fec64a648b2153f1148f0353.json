@@ -1,0 +1,1 @@
+{"text": "Gross income means all income from whatever source derived, as defined in section 61(a). This broad inclusion applies unless an amount is specifically excluded elsewhere in the Code, such as under section 102 for gifts.", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 230, "output_tokens": 42, "latency_s": 0.87, "cached": false}

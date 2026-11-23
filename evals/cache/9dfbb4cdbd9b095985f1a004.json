@@ -1,0 +1,1 @@
+{"text": "{\"question\":\"Did you put any money into a health savings account last year? We ask to include it correctly on your return. It is fine to say you are not sure.\"}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 316, "output_tokens": 37, "latency_s": 0.77, "cached": false}

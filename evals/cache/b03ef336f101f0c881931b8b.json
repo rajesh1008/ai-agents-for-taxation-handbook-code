@@ -1,0 +1,1 @@
+{"text": "{\"suspicious\":false,\"action\":\"proceed\",\"reasons\":[\"Sender address matches client on file\",\"No links or attachments\",\"Request is for standard tax documents with plausible context\"]}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 449, "output_tokens": 37, "latency_s": 0.79, "cached": false}

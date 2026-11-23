@@ -1,0 +1,1 @@
+{"text": "{\n  \"verdict\": \"supported\",\n  \"quote\": \"If the election is made, the entity is deemed to transfer all of its assets and liabilities to the corporation in exchange for the corporation\u2019s stock.\"\n}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 428, "output_tokens": 44, "latency_s": 0.74, "cached": false}

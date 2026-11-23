@@ -1,0 +1,1 @@
+{"text": "{\n  \"issues\": [\n    {\n      \"label\": \"unverified_citation\",\n      \"reason\": \"The citation to Treas. Reg. \u00a7 1.179-7(k)(4) appears fabricated, as no such regulation exists confirming the \u00a7 280F exception for cargo vans.\"\n    }\n  ]\n}", "model": "grok-4.3", "input_tokens": 516, "output_tokens": 65, "latency_s": 8.57, "cached": false}

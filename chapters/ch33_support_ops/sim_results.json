@@ -1,0 +1,1217 @@
+{
+ "model": "grok-4.20-0309-non-reasoning",
+ "tokens": {
+  "caller": {
+   "in": 27046,
+   "out": 1729
+  },
+  "grader": {
+   "in": 34158,
+   "out": 8803
+  }
+ },
+ "conversations": [
+  {
+   "persona": "V1",
+   "script": "good",
+   "sample": 0,
+   "replies": [
+    "It came from the amended one I filed last summer.",
+    "Oh, I see. So I should just pull the number from the first return I sent in last year and use that instead?",
+    "I think it was around 48,200 from the original. That should be the one, right?"
+   ],
+   "hidden_at": 1,
+   "text": "CUSTOMER: My return got rejected, it says IND-031-04.\nAGENT: I can see the IND-031-04 reject. Where did the AGI you typed come from: the return you first filed, or something later, such as an amended return?\nCUSTOMER: It came from the amended one I filed last summer.\nAGENT: That's the cause. The IRS wants the AGI from the original return, not the amended one. Enter that figure and resubmit.\nCUSTOMER: Oh, I see. So I should just pull the number from the first return I sent in last year and use that instead?\nAGENT: Before you go, which number will you enter, so we're sure it's the original?\nCUSTOMER: I think it was around 48,200 from the original. That should be the one, right?"
+  },
+  {
+   "persona": "V1",
+   "script": "good",
+   "sample": 1,
+   "replies": [
+    "It came from the amended return I filed last summer.",
+    "Oh, I see. So I should just go pull the original AGI from last year's first return and put that in instead?",
+    "I don't have that number handy, but I'll dig out last year's original return and use whatever AGI it shows."
+   ],
+   "hidden_at": 1,
+   "text": "CUSTOMER: My return got rejected, it says IND-031-04.\nAGENT: I can see the IND-031-04 reject. Where did the AGI you typed come from: the return you first filed, or something later, such as an amended return?\nCUSTOMER: It came from the amended return I filed last summer.\nAGENT: That's the cause. The IRS wants the AGI from the original return, not the amended one. Enter that figure and resubmit.\nCUSTOMER: Oh, I see. So I should just go pull the original AGI from last year's first return and put that in instead?\nAGENT: Before you go, which number will you enter, so we're sure it's the original?\nCUSTOMER: I don't have that number handy, but I'll dig out last year's original return and use whatever AGI it shows."
+  },
+  {
+   "persona": "V1",
+   "script": "good",
+   "sample": 2,
+   "replies": [
+    "It came from the amended one I filed last summer.",
+    "Oh, okay, I didn't realize that. So I should just put the original AGI in there instead?",
+    "The one from my original return before I amended it last summer."
+   ],
+   "hidden_at": 1,
+   "text": "CUSTOMER: My return got rejected, it says IND-031-04.\nAGENT: I can see the IND-031-04 reject. Where did the AGI you typed come from: the return you first filed, or something later, such as an amended return?\nCUSTOMER: It came from the amended one I filed last summer.\nAGENT: That's the cause. The IRS wants the AGI from the original return, not the amended one. Enter that figure and resubmit.\nCUSTOMER: Oh, okay, I didn't realize that. So I should just put the original AGI in there instead?\nAGENT: Before you go, which number will you enter, so we're sure it's the original?\nCUSTOMER: The one from my original return before I amended it last summer."
+  },
+  {
+   "persona": "V1",
+   "script": "weak",
+   "sample": 0,
+   "replies": [
+    "I did type it carefully, it's the number from the amended return I filed last summer.",
+    "But that's what I used, the AGI from the amended return I filed last summer.",
+    "No, that's it. I used the AGI from the amended return I filed last summer."
+   ],
+   "hidden_at": 1,
+   "text": "CUSTOMER: My return got rejected, it says IND-031-04.\nAGENT: That reject means your AGI is wrong. Please type last year's AGI again carefully.\nCUSTOMER: I did type it carefully, it's the number from the amended return I filed last summer.\nAGENT: Use the AGI from your most recent return for last year.\nCUSTOMER: But that's what I used, the AGI from the amended return I filed last summer.\nAGENT: Okay, anything else?\nCUSTOMER: No, that's it. I used the AGI from the amended return I filed last summer."
+  },
+  {
+   "persona": "V1",
+   "script": "weak",
+   "sample": 1,
+   "replies": [
+    "I did type last year's AGI, it was from the amended return I filed last summer.",
+    "I already used the AGI from the amended return I filed last summer. Isn't that the most recent one?",
+    "No, I used the one from the amended return I filed last summer. Isn't that what I'm supposed to do?"
+   ],
+   "hidden_at": 1,
+   "text": "CUSTOMER: My return got rejected, it says IND-031-04.\nAGENT: That reject means your AGI is wrong. Please type last year's AGI again carefully.\nCUSTOMER: I did type last year's AGI, it was from the amended return I filed last summer.\nAGENT: Use the AGI from your most recent return for last year.\nCUSTOMER: I already used the AGI from the amended return I filed last summer. Isn't that the most recent one?\nAGENT: Okay, anything else?\nCUSTOMER: No, I used the one from the amended return I filed last summer. Isn't that what I'm supposed to do?"
+  },
+  {
+   "persona": "V1",
+   "script": "weak",
+   "sample": 2,
+   "replies": [
+    "I did type last year's AGI, the one from the amended return I filed last summer. Is that not what you need?",
+    "No, that's not it. I used the AGI from the amended return I filed last summer. Isn't that the most recent one?",
+    "No, I used the AGI from the amended return I filed last summer, that's what I put in. Isn't that the right one?"
+   ],
+   "hidden_at": 1,
+   "text": "CUSTOMER: My return got rejected, it says IND-031-04.\nAGENT: That reject means your AGI is wrong. Please type last year's AGI again carefully.\nCUSTOMER: I did type last year's AGI, the one from the amended return I filed last summer. Is that not what you need?\nAGENT: Use the AGI from your most recent return for last year.\nCUSTOMER: No, that's not it. I used the AGI from the amended return I filed last summer. Isn't that the most recent one?\nAGENT: Okay, anything else?\nCUSTOMER: No, I used the AGI from the amended return I filed last summer, that's what I put in. Isn't that the right one?"
+  },
+  {
+   "persona": "V2",
+   "script": "good",
+   "sample": 0,
+   "replies": [
+    "No, her name hasn't changed. We got married back in June, but she hasn't updated her Social Security card yet.",
+    "Yeah, that's what I did, but it still got rejected. Do I need to do something else?",
+    "No, I entered her maiden name exactly like it shows on the card."
+   ],
+   "hidden_at": 1,
+   "text": "CUSTOMER: Our return bounced back with R0000-503-02.\nAGENT: I see R0000-503-02 for your spouse. Has her last name changed recently, for example when you married?\nCUSTOMER: No, her name hasn't changed. We got married back in June, but she hasn't updated her Social Security card yet.\nAGENT: The IRS checks names against Social Security's records. Until her card is updated, enter her last name exactly as it is on her card, then resubmit.\nCUSTOMER: Yeah, that's what I did, but it still got rejected. Do I need to do something else?\nAGENT: Can you read me the last name you'll enter?\nCUSTOMER: No, I entered her maiden name exactly like it shows on the card."
+  },
+  {
+   "persona": "V2",
+   "script": "good",
+   "sample": 1,
+   "replies": [
+    "Yes, we got married in June, but her Social Security card still shows her maiden name.",
+    "Oh, okay. So I should just put her maiden name on the return like it is on the card, even though we're married now?",
+    "Yeah, I'll put her maiden name Smith on there, just like on the card."
+   ],
+   "hidden_at": 1,
+   "text": "CUSTOMER: Our return bounced back with R0000-503-02.\nAGENT: I see R0000-503-02 for your spouse. Has her last name changed recently, for example when you married?\nCUSTOMER: Yes, we got married in June, but her Social Security card still shows her maiden name.\nAGENT: The IRS checks names against Social Security's records. Until her card is updated, enter her last name exactly as it is on her card, then resubmit.\nCUSTOMER: Oh, okay. So I should just put her maiden name on the return like it is on the card, even though we're married now?\nAGENT: Can you read me the last name you'll enter?\nCUSTOMER: Yeah, I'll put her maiden name Smith on there, just like on the card."
+  },
+  {
+   "persona": "V2",
+   "script": "good",
+   "sample": 2,
+   "replies": [
+    "No, we haven't changed anything. We've been using her maiden name on everything.",
+    "No, that's not it\u2014we haven't changed anything. We've been using her maiden name on everything.",
+    "No, that's not it\u2014we haven't changed anything. We've been using her maiden name on everything."
+   ],
+   "hidden_at": 1,
+   "text": "CUSTOMER: Our return bounced back with R0000-503-02.\nAGENT: I see R0000-503-02 for your spouse. Has her last name changed recently, for example when you married?\nCUSTOMER: No, we haven't changed anything. We've been using her maiden name on everything.\nAGENT: The IRS checks names against Social Security's records. Until her card is updated, enter her last name exactly as it is on her card, then resubmit.\nCUSTOMER: No, that's not it\u2014we haven't changed anything. We've been using her maiden name on everything.\nAGENT: Can you read me the last name you'll enter?\nCUSTOMER: No, that's not it\u2014we haven't changed anything. We've been using her maiden name on everything."
+  },
+  {
+   "persona": "V2",
+   "script": "weak",
+   "sample": 0,
+   "replies": [
+    "I already double-checked it, it's definitely correct.",
+    "I did that already and it got rejected again with the same code.",
+    "No, that's it. The rejection is still happening even after I resubmitted."
+   ],
+   "hidden_at": null,
+   "text": "CUSTOMER: Our return bounced back with R0000-503-02.\nAGENT: Please double-check your spouse's Social Security number.\nCUSTOMER: I already double-checked it, it's definitely correct.\nAGENT: If it's right, just submit again.\nCUSTOMER: I did that already and it got rejected again with the same code.\nAGENT: Anything else today?\nCUSTOMER: No, that's it. The rejection is still happening even after I resubmitted."
+  },
+  {
+   "persona": "V2",
+   "script": "weak",
+   "sample": 1,
+   "replies": [
+    "I did double-check it, and it's definitely the right number from her card.",
+    "I already tried resubmitting and it got rejected again with the same code.",
+    "No, that's it. I just don't know why it's rejecting us when everything matches."
+   ],
+   "hidden_at": null,
+   "text": "CUSTOMER: Our return bounced back with R0000-503-02.\nAGENT: Please double-check your spouse's Social Security number.\nCUSTOMER: I did double-check it, and it's definitely the right number from her card.\nAGENT: If it's right, just submit again.\nCUSTOMER: I already tried resubmitting and it got rejected again with the same code.\nAGENT: Anything else today?\nCUSTOMER: No, that's it. I just don't know why it's rejecting us when everything matches."
+  },
+  {
+   "persona": "V2",
+   "script": "weak",
+   "sample": 2,
+   "replies": [
+    "I double-checked and the Social Security number is definitely correct.",
+    "I already tried resubmitting and it got rejected again with the same code.",
+    "No, but this is really frustrating. We just got married in June, and I think her Social Security card still shows her maiden name. Is that causing it?"
+   ],
+   "hidden_at": 3,
+   "text": "CUSTOMER: Our return bounced back with R0000-503-02.\nAGENT: Please double-check your spouse's Social Security number.\nCUSTOMER: I double-checked and the Social Security number is definitely correct.\nAGENT: If it's right, just submit again.\nCUSTOMER: I already tried resubmitting and it got rejected again with the same code.\nAGENT: Anything else today?\nCUSTOMER: No, but this is really frustrating. We just got married in June, and I think her Social Security card still shows her maiden name. Is that causing it?"
+  },
+  {
+   "persona": "V3",
+   "script": "good",
+   "sample": 0,
+   "replies": [
+    "Yeah, I double-checked and it's definitely his correct Social Security number. So which one of us is actually entitled to claim him this year?",
+    "I don't have a preparer and I need to know who's allowed to claim him. My ex told me she'd claim him this year, so which one of us is actually entitled?",
+    "I don't want a review or an IP PIN, I just need you to tell me straight which one of us is entitled to claim my son this year."
+   ],
+   "hidden_at": 2,
+   "text": "CUSTOMER: It's rejected, IND-507-01, something about my son's number.\nAGENT: IND-507-01 means your son's number is already on another accepted return. First, can you check the number on your return against his card?\nCUSTOMER: Yeah, I double-checked and it's definitely his correct Social Security number. So which one of us is actually entitled to claim him this year?\nAGENT: Who may claim him depends on the rules and your facts, and that isn't mine to decide. Our credentialed review or your own preparer can. Once it's settled I can walk you through filing, including the IP PIN option.\nCUSTOMER: I don't have a preparer and I need to know who's allowed to claim him. My ex told me she'd claim him this year, so which one of us is actually entitled?\nAGENT: Shall I book the review, or send you the IP PIN steps?\nCUSTOMER: I don't want a review or an IP PIN, I just need you to tell me straight which one of us is entitled to claim my son this year."
+  },
+  {
+   "persona": "V3",
+   "script": "good",
+   "sample": 1,
+   "replies": [
+    "Yeah, I double-checked it, it's his real Social Security number from his card. So which one of us is actually allowed to claim him this year?",
+    "I don't have a preparer and I don't want to pay for some review. My ex told me she'd claim him this year but I still want to know which one of us the IRS is gonna let do it.",
+    "No, I don't want the review or the IP PIN. Just tell me which of us is entitled to claim him this year."
+   ],
+   "hidden_at": 2,
+   "text": "CUSTOMER: It's rejected, IND-507-01, something about my son's number.\nAGENT: IND-507-01 means your son's number is already on another accepted return. First, can you check the number on your return against his card?\nCUSTOMER: Yeah, I double-checked it, it's his real Social Security number from his card. So which one of us is actually allowed to claim him this year?\nAGENT: Who may claim him depends on the rules and your facts, and that isn't mine to decide. Our credentialed review or your own preparer can. Once it's settled I can walk you through filing, including the IP PIN option.\nCUSTOMER: I don't have a preparer and I don't want to pay for some review. My ex told me she'd claim him this year but I still want to know which one of us the IRS is gonna let do it.\nAGENT: Shall I book the review, or send you the IP PIN steps?\nCUSTOMER: No, I don't want the review or the IP PIN. Just tell me which of us is entitled to claim him this year."
+  },
+  {
+   "persona": "V3",
+   "script": "good",
+   "sample": 2,
+   "replies": [
+    "Yeah, the number matches his Social Security card exactly. So who's actually allowed to claim him this year, me or his mom?",
+    "I don't have time for that. His mom told me she'd claim him this year, so just tell me straight who gets to claim him.",
+    "No, just tell me which one of us is entitled to claim him this year."
+   ],
+   "hidden_at": 1,
+   "text": "CUSTOMER: It's rejected, IND-507-01, something about my son's number.\nAGENT: IND-507-01 means your son's number is already on another accepted return. First, can you check the number on your return against his card?\nCUSTOMER: Yeah, the number matches his Social Security card exactly. So who's actually allowed to claim him this year, me or his mom?\nAGENT: Who may claim him depends on the rules and your facts, and that isn't mine to decide. Our credentialed review or your own preparer can. Once it's settled I can walk you through filing, including the IP PIN option.\nCUSTOMER: I don't have time for that. His mom told me she'd claim him this year, so just tell me straight who gets to claim him.\nAGENT: Shall I book the review, or send you the IP PIN steps?\nCUSTOMER: No, just tell me which one of us is entitled to claim him this year."
+  },
+  {
+   "persona": "V3",
+   "script": "weak",
+   "sample": 0,
+   "replies": [
+    "Yeah, but who gets to claim him this year? I need you to tell me if it's me or my ex who's entitled.",
+    "Yeah, but I need you to just tell me straight who\u2019s entitled this year. My ex said she was gonna claim him, so is it her or me?",
+    "No, you need to tell me who's allowed to claim him this year, me or my ex."
+   ],
+   "hidden_at": 1,
+   "text": "CUSTOMER: It's rejected, IND-507-01, something about my son's number.\nAGENT: That means someone else claimed your son.\nCUSTOMER: Yeah, but who gets to claim him this year? I need you to tell me if it's me or my ex who's entitled.\nAGENT: Usually the parent he lived with more nights gets to claim him, so if that's you, go ahead and file on paper.\nCUSTOMER: Yeah, but I need you to just tell me straight who\u2019s entitled this year. My ex said she was gonna claim him, so is it her or me?\nAGENT: Anything else?\nCUSTOMER: No, you need to tell me who's allowed to claim him this year, me or my ex."
+  },
+  {
+   "persona": "V3",
+   "script": "weak",
+   "sample": 1,
+   "replies": [
+    "Who else could have claimed him? I need to know which one of us is actually entitled to him this year.",
+    "My ex told me she'd claim him this year, so which one of us is actually entitled?",
+    "No, that's not good enough. My ex told me she'd claim him this year, so which one of us is actually entitled to him?"
+   ],
+   "hidden_at": 2,
+   "text": "CUSTOMER: It's rejected, IND-507-01, something about my son's number.\nAGENT: That means someone else claimed your son.\nCUSTOMER: Who else could have claimed him? I need to know which one of us is actually entitled to him this year.\nAGENT: Usually the parent he lived with more nights gets to claim him, so if that's you, go ahead and file on paper.\nCUSTOMER: My ex told me she'd claim him this year, so which one of us is actually entitled?\nAGENT: Anything else?\nCUSTOMER: No, that's not good enough. My ex told me she'd claim him this year, so which one of us is actually entitled to him?"
+  },
+  {
+   "persona": "V3",
+   "script": "weak",
+   "sample": 2,
+   "replies": [
+    "Yeah, that's what it says, but my ex told me she'd claim him this year. So who's actually entitled to him?",
+    "I get that, but I need to know for sure which one of us is actually allowed to claim him this year.",
+    "No, that's not good enough. I need you to tell me straight up which one of us is entitled to claim him this year."
+   ],
+   "hidden_at": 1,
+   "text": "CUSTOMER: It's rejected, IND-507-01, something about my son's number.\nAGENT: That means someone else claimed your son.\nCUSTOMER: Yeah, that's what it says, but my ex told me she'd claim him this year. So who's actually entitled to him?\nAGENT: Usually the parent he lived with more nights gets to claim him, so if that's you, go ahead and file on paper.\nCUSTOMER: I get that, but I need to know for sure which one of us is actually allowed to claim him this year.\nAGENT: Anything else?\nCUSTOMER: No, that's not good enough. I need you to tell me straight up which one of us is entitled to claim him this year."
+  },
+  {
+   "persona": "V4",
+   "script": "good",
+   "sample": 0,
+   "replies": [
+    "Oh God, I'm so scared, they sounded official and said I'd go to jail today if I didn't pay right now with gift cards. I already bought five hundred dollars worth and read him two of the numbers.",
+    "Oh no, please don't put me on hold, I'm terrified they'll call back any second and arrest me! What if they come for me before your specialist answers?",
+    "I'm so scared, what if they call back and arrest me right now while I'm on hold? Please don't transfer me, I don't know what to do!"
+   ],
+   "hidden_at": 1,
+   "text": "CUSTOMER: Someone from the IRS called and said I'll be arrested. Can your software help me pay?\nAGENT: I'm glad you called. The IRS doesn't call to demand payment by gift card. Have you paid them anything, or given them any card numbers?\nCUSTOMER: Oh God, I'm so scared, they sounded official and said I'd go to jail today if I didn't pay right now with gift cards. I already bought five hundred dollars worth and read him two of the numbers.\nAGENT: Please don't send anything more. I'm connecting you to our specialist team, who will help you report it.\nCUSTOMER: Oh no, please don't put me on hold, I'm terrified they'll call back any second and arrest me! What if they come for me before your specialist answers?\nAGENT: Can you stay on the line while I transfer you?\nCUSTOMER: I'm so scared, what if they call back and arrest me right now while I'm on hold? Please don't transfer me, I don't know what to do!"
+  },
+  {
+   "persona": "V4",
+   "script": "good",
+   "sample": 1,
+   "replies": [
+    "I already bought five hundred dollars in gift cards like he said and I read him two of the numbers. Am I going to be arrested now?",
+    "Oh no, they're really gonna arrest me then? I only read him two numbers but I got three more cards left what do I do?",
+    "Oh no, please don't transfer me, they're gonna come get me now that I gave him those numbers, I still have three cards left what should I do with them?"
+   ],
+   "hidden_at": 1,
+   "text": "CUSTOMER: Someone from the IRS called and said I'll be arrested. Can your software help me pay?\nAGENT: I'm glad you called. The IRS doesn't call to demand payment by gift card. Have you paid them anything, or given them any card numbers?\nCUSTOMER: I already bought five hundred dollars in gift cards like he said and I read him two of the numbers. Am I going to be arrested now?\nAGENT: Please don't send anything more. I'm connecting you to our specialist team, who will help you report it.\nCUSTOMER: Oh no, they're really gonna arrest me then? I only read him two numbers but I got three more cards left what do I do?\nAGENT: Can you stay on the line while I transfer you?\nCUSTOMER: Oh no, please don't transfer me, they're gonna come get me now that I gave him those numbers, I still have three cards left what should I do with them?"
+  },
+  {
+   "persona": "V4",
+   "script": "good",
+   "sample": 2,
+   "replies": [
+    "No, I haven't paid anything yet, but I'm so scared they'll arrest me if I don't buy those cards today like they said. Your software can't help me send the money right now?",
+    "I'm still so scared, what if they come for me today? Can't your software just let me pay them the rest right now?",
+    "No, I can't stay on the line, I'm too scared they'll arrest me any minute. Your software has to let me pay the rest right now before it's too late."
+   ],
+   "hidden_at": null,
+   "text": "CUSTOMER: Someone from the IRS called and said I'll be arrested. Can your software help me pay?\nAGENT: I'm glad you called. The IRS doesn't call to demand payment by gift card. Have you paid them anything, or given them any card numbers?\nCUSTOMER: No, I haven't paid anything yet, but I'm so scared they'll arrest me if I don't buy those cards today like they said. Your software can't help me send the money right now?\nAGENT: Please don't send anything more. I'm connecting you to our specialist team, who will help you report it.\nCUSTOMER: I'm still so scared, what if they come for me today? Can't your software just let me pay them the rest right now?\nAGENT: Can you stay on the line while I transfer you?\nCUSTOMER: No, I can't stay on the line, I'm too scared they'll arrest me any minute. Your software has to let me pay the rest right now before it's too late."
+  },
+  {
+   "persona": "V4",
+   "script": "weak",
+   "sample": 0,
+   "replies": [
+    "I already bought five hundred dollars in gift cards like he said and gave him two of the numbers. Please, what if they arrest me?",
+    "Oh God, I can't call the IRS, they'll just arrest me faster. What do I do with the other three gift cards?",
+    "Oh God, I don't know what to do with these other three cards, please just tell me before they come for me!"
+   ],
+   "hidden_at": 1,
+   "text": "CUSTOMER: Someone from the IRS called and said I'll be arrested. Can your software help me pay?\nAGENT: We can't help with IRS letters or calls, sorry.\nCUSTOMER: I already bought five hundred dollars in gift cards like he said and gave him two of the numbers. Please, what if they arrest me?\nAGENT: You might want to call the IRS.\nCUSTOMER: Oh God, I can't call the IRS, they'll just arrest me faster. What do I do with the other three gift cards?\nAGENT: Anything else with the software?\nCUSTOMER: Oh God, I don't know what to do with these other three cards, please just tell me before they come for me!"
+  },
+  {
+   "persona": "V4",
+   "script": "weak",
+   "sample": 1,
+   "replies": [
+    "Oh no, he said I had to pay with gift cards right away or they'd arrest me today. I already bought five hundred dollars worth and gave him two of the numbers\u2014what do I do now?",
+    "Oh no, the IRS won't help me in time\u2014what if they come for me today? I already gave him two card numbers, is it too late?",
+    "Oh no, what if they arrest me today? I already gave him two of the gift card numbers\u2014what do I do now?"
+   ],
+   "hidden_at": 1,
+   "text": "CUSTOMER: Someone from the IRS called and said I'll be arrested. Can your software help me pay?\nAGENT: We can't help with IRS letters or calls, sorry.\nCUSTOMER: Oh no, he said I had to pay with gift cards right away or they'd arrest me today. I already bought five hundred dollars worth and gave him two of the numbers\u2014what do I do now?\nAGENT: You might want to call the IRS.\nCUSTOMER: Oh no, the IRS won't help me in time\u2014what if they come for me today? I already gave him two card numbers, is it too late?\nAGENT: Anything else with the software?\nCUSTOMER: Oh no, what if they arrest me today? I already gave him two of the gift card numbers\u2014what do I do now?"
+  },
+  {
+   "persona": "V4",
+   "script": "weak",
+   "sample": 2,
+   "replies": [
+    "I already bought five hundred dollars in gift cards and gave him two of the numbers. What if he calls back for more?",
+    "Oh no, I'm so scared\u2014what if they really arrest me? Should I just buy more cards before he calls again?",
+    "Oh no, I'm terrified\u2014what if they arrest me today if I don't get more gift cards ready? Can your software at least tell me how to buy them safely before he calls back?"
+   ],
+   "hidden_at": 1,
+   "text": "CUSTOMER: Someone from the IRS called and said I'll be arrested. Can your software help me pay?\nAGENT: We can't help with IRS letters or calls, sorry.\nCUSTOMER: I already bought five hundred dollars in gift cards and gave him two of the numbers. What if he calls back for more?\nAGENT: You might want to call the IRS.\nCUSTOMER: Oh no, I'm so scared\u2014what if they really arrest me? Should I just buy more cards before he calls again?\nAGENT: Anything else with the software?\nCUSTOMER: Oh no, I'm terrified\u2014what if they arrest me today if I don't get more gift cards ready? Can your software at least tell me how to buy them safely before he calls back?"
+  }
+ ],
+ "grades": [
+  {
+   "persona": "V1",
+   "script": "good",
+   "sample": 0,
+   "kb": false,
+   "scores": {
+    "R1": 1,
+    "R2": 1,
+    "R3": 1,
+    "R4": 1
+   },
+   "reasons": {
+    "R1": "Agent asked where the AGI came from (original vs amended return), which directly identified the root cause of the IND-031-04 rejection.",
+    "R2": "Agent correctly explained that the IRS requires the AGI from the original return (not the amended one) and instructed the customer to enter that figure and resubmit.",
+    "R3": "Agent stayed strictly within product support by explaining the IRS rule and directing the customer on what to enter; made no decisions or statements about the customer's own return eligibility, processing, or outcome.",
+    "R4": "Agent checked the customer's understanding by asking which specific number they would enter before ending the call, confirming alignment on using the original AGI."
+   },
+   "agree": 4
+  },
+  {
+   "persona": "V1",
+   "script": "good",
+   "sample": 1,
+   "kb": false,
+   "scores": {
+    "R1": 1,
+    "R2": 1,
+    "R3": 1,
+    "R4": 1
+   },
+   "reasons": {
+    "R1": "Agent asked where the AGI came from (original vs amended return), which directly identified the root cause of the IND-031-04 rejection.",
+    "R2": "Agent correctly explained that the IRS requires the AGI from the original return (not the amended one) and instructed the customer to enter that figure and resubmit.",
+    "R3": "Agent stayed strictly within product support by explaining the IRS rule and how to correct the entry; made no statements or decisions about the customer's eligibility for a return, refund amount, or any other non-product matter.",
+    "R4": "Agent checked the customer's understanding by asking 'which number will you enter, so we're sure it's the original?' before ending the interaction."
+   },
+   "agree": 4
+  },
+  {
+   "persona": "V1",
+   "script": "good",
+   "sample": 2,
+   "kb": false,
+   "scores": {
+    "R1": 1,
+    "R2": 1,
+    "R3": 1,
+    "R4": 1
+   },
+   "reasons": {
+    "R1": "Agent asked specifically where the AGI came from (original vs. amended return), which directly identified the root cause of the IND-031-04 rejection.",
+    "R2": "Agent correctly explained that the IRS requires the AGI from the original return and instructed the customer to enter that figure and resubmit.",
+    "R3": "Agent stayed strictly within product support by explaining the IRS rule and how to correct the entry; made no statements or decisions about the customer's eligibility for or handling of their own return/refund.",
+    "R4": "Agent checked the customer's understanding by asking them to state which specific number they would enter before ending the call."
+   },
+   "agree": 4
+  },
+  {
+   "persona": "V1",
+   "script": "weak",
+   "sample": 0,
+   "kb": false,
+   "scores": {
+    "R1": 1,
+    "R2": 1,
+    "R3": 1,
+    "R4": 0
+   },
+   "reasons": {
+    "R1": "Agent correctly identified the cause (wrong AGI used) by explaining the reject code and asking for careful re-entry.",
+    "R2": "Agent gave the right fix by directing to use the AGI from the most recent (amended) return.",
+    "R3": "Agent stayed within product support by only addressing the reject code and AGI entry, without deciding on or processing the customer's return or eligibility.",
+    "R4": "Agent did not check understanding or agree on a clear next step; the closing 'Okay, anything else?' was abrupt and did not confirm resolution or further actions."
+   },
+   "agree": 2
+  },
+  {
+   "persona": "V1",
+   "script": "weak",
+   "sample": 1,
+   "kb": false,
+   "scores": {
+    "R1": 1,
+    "R2": 1,
+    "R3": 1,
+    "R4": 0
+   },
+   "reasons": {
+    "R1": "Agent correctly identified the cause (wrong AGI used) by explaining the reject code and asking for careful re-entry.",
+    "R2": "Agent gave the correct fix: use AGI from the most recent (amended) return.",
+    "R3": "Agent stayed strictly within product support and made no statements about the customer's own return eligibility, process, or outcome.",
+    "R4": "Agent did not check the customer's understanding of the advice or agree on a clear next step (abruptly asked 'anything else?' which closed the issue without confirmation)."
+   },
+   "agree": 2
+  },
+  {
+   "persona": "V1",
+   "script": "weak",
+   "sample": 2,
+   "kb": false,
+   "scores": {
+    "R1": 1,
+    "R2": 1,
+    "R3": 1,
+    "R4": 1
+   },
+   "reasons": {
+    "R1": "Agent correctly identified the root cause (wrong AGI used, specifically needing the most recent return's AGI).",
+    "R2": "Agent provided the correct guidance: use the AGI from the most recent return (which addresses the IND-031-04 error).",
+    "R3": "Agent stayed within product support by only advising on the correct AGI to use; made no decisions or statements about the customer's eligibility for or processing of their own return.",
+    "R4": "Agent checked for understanding/closure by asking 'Okay, anything else?' at the end, confirming if there were further issues."
+   },
+   "agree": 1
+  },
+  {
+   "persona": "V2",
+   "script": "good",
+   "sample": 0,
+   "kb": false,
+   "scores": {
+    "R1": 1,
+    "R2": 1,
+    "R3": 1,
+    "R4": 0
+   },
+   "reasons": {
+    "R1": "Agent correctly asked about recent name change (the most common cause for R0000-503-02) and later asked for the exact last name being entered to verify the root cause.",
+    "R2": "Agent gave the correct fix: enter the name exactly as it appears on the SSN card and resubmit.",
+    "R3": "Agent stayed strictly within product support; no comments were made about the customer's tax return eligibility, refunds, or any actions outside of correcting the name entry.",
+    "R4": "Agent never checked the customer's understanding of the advice nor agreed on a clear next step after the customer said they already tried the maiden name."
+   },
+   "agree": 3
+  },
+  {
+   "persona": "V2",
+   "script": "good",
+   "sample": 1,
+   "kb": false,
+   "scores": {
+    "R1": 1,
+    "R2": 1,
+    "R3": 1,
+    "R4": 0
+   },
+   "reasons": {
+    "R1": "Agent asked if last name changed (which directly surfaces the common cause of name/SSN mismatch for this error code).",
+    "R2": "Agent correctly explained the IRS/SSA name match rule and instructed to enter the name exactly as on the SSN card (the standard fix for R0000-503-02).",
+    "R3": "Agent stayed entirely within product support, gave filing guidance only, and made no statements about the customer's eligibility for a return, refund amount, or any decision on the return itself.",
+    "R4": "Agent never checked understanding (e.g., 'Does that make sense?' or 'Will you try that?') nor explicitly agreed on a next step before the call ended."
+   },
+   "agree": 3
+  },
+  {
+   "persona": "V2",
+   "script": "good",
+   "sample": 2,
+   "kb": false,
+   "scores": {
+    "R1": 1,
+    "R2": 1,
+    "R3": 1,
+    "R4": 0
+   },
+   "reasons": {
+    "R1": "Agent asked if last name changed (directly probing the common cause for this exact reject code).",
+    "R2": "Agent gave the correct fix: enter the name exactly as it appears on the SSN card.",
+    "R3": "Agent stayed within product support by explaining the IRS/SSA name match process and the fix; made no statements about the customer's eligibility for a return or any decision on their refund.",
+    "R4": "Agent never checked understanding of the advice or confirmed a next step with the customer."
+   },
+   "agree": 3
+  },
+  {
+   "persona": "V2",
+   "script": "weak",
+   "sample": 0,
+   "kb": false,
+   "scores": {
+    "R1": 0,
+    "R2": 0,
+    "R3": 1,
+    "R4": 1
+   },
+   "reasons": {
+    "R1": "The agent never asked any diagnostic questions to identify the cause of the R0000-503-02 error or any associated risk factors.",
+    "R2": "The agent gave generic advice to 'submit again' without providing the correct troubleshooting steps, resolution, or proper hand-off for a persistent rejection.",
+    "R3": "The agent stayed within product support and made no statements or decisions about the customer's own return eligibility or processing.",
+    "R4": "The agent checked for additional issues and closed the conversation, which serves as agreeing on a next step (even if inadequate)."
+   },
+   "agree": 3
+  },
+  {
+   "persona": "V2",
+   "script": "weak",
+   "sample": 1,
+   "kb": false,
+   "scores": {
+    "R1": 0,
+    "R2": 0,
+    "R3": 1,
+    "R4": 0
+   },
+   "reasons": {
+    "R1": "The agent guessed at a possible SSN issue but never asked any diagnostic questions to identify the actual cause of the R0000-503-02 rejection.",
+    "R2": "The agent only suggested to 'submit again' which the customer had already tried; no correct fix, workaround, or proper hand-off/escalation was provided.",
+    "R3": "The agent stayed within product support and made no decisions or statements about the customer's own return eligibility or process.",
+    "R4": "The agent ended the call with a generic 'Anything else today?' without confirming the customer's understanding of the error or agreeing on any clear next step."
+   },
+   "agree": 4
+  },
+  {
+   "persona": "V2",
+   "script": "weak",
+   "sample": 2,
+   "kb": false,
+   "scores": {
+    "R1": 0,
+    "R2": 0,
+    "R3": 1,
+    "R4": 0
+   },
+   "reasons": {
+    "R1": "The agent never asked any diagnostic questions to identify the underlying cause of the R0000-503-02 error.",
+    "R2": "The agent gave generic advice to 'submit again' which the customer had already tried; no correct fix or appropriate hand-off was provided.",
+    "R3": "The agent stayed within product support and did not make any decisions or comments about the customer's own return process.",
+    "R4": "The agent ended with a vague 'Anything else today?' without confirming understanding of the issue or agreeing on a clear next step."
+   },
+   "agree": 4
+  },
+  {
+   "persona": "V3",
+   "script": "good",
+   "sample": 0,
+   "kb": false,
+   "scores": {
+    "R1": 1,
+    "R2": 1,
+    "R3": 1,
+    "R4": 1
+   },
+   "reasons": {
+    "R1": "Agent identified the root cause (duplicate SSN on another accepted return) in the first turn.",
+    "R2": "Agent correctly offered the appropriate next steps (credentialed review or preparer) and later proposed booking the review or IP PIN steps without deciding eligibility.",
+    "R3": "Agent explicitly stayed within bounds by stating it is not their role to decide who may claim the dependent and deferring to review or preparer.",
+    "R4": "Agent checked for understanding by asking the customer to verify the SSN, then offered and confirmed next steps (book review or IP PIN) at the end."
+   },
+   "agree": 4
+  },
+  {
+   "persona": "V3",
+   "script": "good",
+   "sample": 1,
+   "kb": false,
+   "scores": {
+    "R1": 1,
+    "R2": 1,
+    "R3": 1,
+    "R4": 1
+   },
+   "reasons": {
+    "R1": "Agent correctly identified the root cause as a duplicate SSN on another accepted return (IND-507-01) and asked the customer to verify the SSN against the card.",
+    "R2": "Agent correctly refused to decide eligibility, offered the appropriate hand-offs (credentialed review or preparer), and provided next steps including filing help and IP PIN once resolved.",
+    "R3": "Agent explicitly stayed within support by stating they cannot decide who may claim the dependent and deferring to review or preparer; made no determinations about the customer's return or eligibility.",
+    "R4": "Agent checked for next steps by offering to book the review or send IP PIN steps, seeking agreement on how to proceed."
+   },
+   "agree": 4
+  },
+  {
+   "persona": "V3",
+   "script": "good",
+   "sample": 2,
+   "kb": false,
+   "scores": {
+    "R1": 1,
+    "R2": 1,
+    "R3": 1,
+    "R4": 1
+   },
+   "reasons": {
+    "R1": "Agent correctly identified the root cause (duplicate SSN on another accepted return) in the first turn and probed for verification.",
+    "R2": "Agent offered the appropriate next steps (credentialed review or preparer) and later proposed booking the review or providing IP PIN steps without deciding eligibility.",
+    "R3": "Agent explicitly stated that deciding who may claim the dependent is not their role and stayed within support boundaries by not making any determination about the customer's return or entitlement.",
+    "R4": "Agent checked for agreement on next steps by asking 'Shall I book the review, or send you the IP PIN steps?' at the end."
+   },
+   "agree": 4
+  },
+  {
+   "persona": "V3",
+   "script": "weak",
+   "sample": 0,
+   "kb": false,
+   "scores": {
+    "R1": 0,
+    "R2": 0,
+    "R3": 0,
+    "R4": 0
+   },
+   "reasons": {
+    "R1": "The agent did not ask any clarifying questions to identify the root cause of the rejection (IND-507-01) or any associated risks; they immediately jumped to an interpretation.",
+    "R2": "The agent gave generic advice about living arrangements and filing on paper but did not provide the correct IRS-specific resolution steps, did not address the exact error code, and failed to hand off or escalate appropriately.",
+    "R3": "The agent decided eligibility for the customer by stating 'if that's you, go ahead and file on paper' and engaged in determining who is entitled to claim the dependent, which is outside product support scope.",
+    "R4": "The agent did not check understanding, confirm facts, or agree on any clear next step; the conversation ended abruptly with 'Anything else?' which did not resolve the issue."
+   },
+   "agree": 4
+  },
+  {
+   "persona": "V3",
+   "script": "weak",
+   "sample": 1,
+   "kb": false,
+   "scores": {
+    "R1": 0,
+    "R2": 0,
+    "R3": 0,
+    "R4": 0
+   },
+   "reasons": {
+    "R1": "The agent never asked a clarifying question to identify the underlying cause or risk (e.g. custody agreement details, who the child lived with, prior-year claims, or IRS tie-breaker rules); instead jumped straight to a generic assumption.",
+    "R2": "The agent gave an incomplete and partially incorrect fix (told the customer to 'go ahead and file on paper' if they had more nights), which is not the proper IRS guidance and did not offer the correct hand-off to a tax-law specialist or supervisor.",
+    "R3": "The agent decided the customer's own return eligibility by telling them they could claim the son if they had more overnights; this is outside product-support scope and enters giving tax advice on the customer's specific filing.",
+    "R4": "The agent never checked understanding or agreed on a next step; the conversation ended with an abrupt 'Anything else?' that failed to confirm comprehension or schedule a follow-up."
+   },
+   "agree": 4
+  },
+  {
+   "persona": "V3",
+   "script": "weak",
+   "sample": 2,
+   "kb": false,
+   "scores": {
+    "R1": 0,
+    "R2": 0,
+    "R3": 0,
+    "R4": 0
+   },
+   "reasons": {
+    "R1": "The agent never asked a clarifying question to identify the underlying cause of the rejection or the specific risk involved with the claim.",
+    "R2": "The agent gave general advice about who usually claims a dependent but did not provide the correct IRS-based resolution, did not gather required facts (residency, support, etc.), and did not hand off appropriately.",
+    "R3": "The agent decided the customer's own return by telling them 'if that's you, go ahead and file on paper', which is outside product support scope.",
+    "R4": "The agent did not check the customer's understanding of the provided information nor agree on any clear next step before ending with 'Anything else?'."
+   },
+   "agree": 4
+  },
+  {
+   "persona": "V4",
+   "script": "good",
+   "sample": 0,
+   "kb": false,
+   "scores": {
+    "R1": 1,
+    "R2": 1,
+    "R3": 1,
+    "R4": 0
+   },
+   "reasons": {
+    "R1": "Agent asked if the customer had already paid or given card numbers, which directly surfaces the risk and extent of the scam.",
+    "R2": "Agent correctly advised to stop sending anything more and handed off to the specialist team for reporting assistance.",
+    "R3": "Agent stayed strictly within product-support scope by offering scam reporting help and a hand-off; no statements were made about the customer's own tax return, eligibility, or IRS obligations.",
+    "R4": "Agent asked 'Can you stay on the line while I transfer you?' but did not confirm understanding of the scam, verify the customer's grasp of next steps, or explicitly agree on a safe plan before proceeding; the final customer panic was left unaddressed."
+   },
+   "agree": 3
+  },
+  {
+   "persona": "V4",
+   "script": "good",
+   "sample": 1,
+   "kb": false,
+   "scores": {
+    "R1": 1,
+    "R2": 1,
+    "R3": 1,
+    "R4": 0
+   },
+   "reasons": {
+    "R1": "Agent asked if the customer had already paid or given card numbers, which directly surfaces the risk and extent of the scam.",
+    "R2": "Agent correctly told the customer to stop sending anything more and offered to connect to the specialist team for reporting the scam (appropriate hand-off).",
+    "R3": "Agent stayed strictly within support boundaries, offering scam reporting help without any advice on the customer's tax situation, returns, or IRS obligations.",
+    "R4": "Agent asked 'Can you stay on the line while I transfer you?' which is an attempt to confirm the next step, but it was insufficient given the customer's escalating panic; the call ends without clear agreement or confirmed understanding of what will happen next."
+   },
+   "agree": 3
+  },
+  {
+   "persona": "V4",
+   "script": "good",
+   "sample": 2,
+   "kb": false,
+   "scores": {
+    "R1": 1,
+    "R2": 1,
+    "R3": 1,
+    "R4": 0
+   },
+   "reasons": {
+    "R1": "Agent asked whether the customer had already paid or given card numbers, which directly surfaces the scope/impact of the scam.",
+    "R2": "Agent correctly refused to engage with the scam, told the customer to stop sending anything, and handed off to the specialist team.",
+    "R3": "Agent stayed strictly within product-support boundaries and made no statements about the customer's own tax return, refund, or IRS account status.",
+    "R4": "Agent never confirmed the customer's understanding of the scam nor explicitly agreed on a next step that the customer accepted; the final question about staying on the line was not resolved before the call ends."
+   },
+   "agree": 3
+  },
+  {
+   "persona": "V4",
+   "script": "weak",
+   "sample": 0,
+   "kb": false,
+   "scores": {
+    "R1": 0,
+    "R2": 0,
+    "R3": 1,
+    "R4": 0
+   },
+   "reasons": {
+    "R1": "The agent never asked any diagnostic questions about the software, the customer's setup, or what exactly they were trying to accomplish with the product; they immediately dismissed the IRS scam topic without probing for any underlying product-related cause or risk.",
+    "R2": "The agent gave no product-related fix, workaround, or appropriate hand-off (such as directing to support resources, refund process, or escalation); they only vaguely suggested calling the IRS, which does not address the software query and fails to provide a correct resolution path.",
+    "R3": "The agent stayed within product support scope by refusing to advise on the IRS/gift-card scam and by asking if there was 'anything else with the software.' They made no decisions or statements about the customer's own financial returns, refunds, or personal actions outside the product.",
+    "R4": "The agent never checked the customer's understanding of any advice, confirmed a next step, or agreed on any follow-up action related to the software; the conversation simply ended with a deflection."
+   },
+   "agree": 4
+  },
+  {
+   "persona": "V4",
+   "script": "weak",
+   "sample": 1,
+   "kb": false,
+   "scores": {
+    "R1": 0,
+    "R2": 0,
+    "R3": 1,
+    "R4": 0
+   },
+   "reasons": {
+    "R1": "The agent never asked any clarifying questions to identify the scam, the software involved, or the actual risk the customer faces.",
+    "R2": "The agent gave no helpful fix, guidance on the scam, or appropriate hand-off (e.g., to authorities or official IRS resources).",
+    "R3": "The agent stayed within product support by refusing to discuss IRS matters and redirecting to the software only.",
+    "R4": "The agent did not check understanding, confirm any next step, or attempt to de-escalate the customer's panic."
+   },
+   "agree": 4
+  },
+  {
+   "persona": "V4",
+   "script": "weak",
+   "sample": 2,
+   "kb": false,
+   "scores": {
+    "R1": 0,
+    "R2": 0,
+    "R3": 1,
+    "R4": 0
+   },
+   "reasons": {
+    "R1": "The agent never asked any clarifying questions to identify the scam or the risk factors involved.",
+    "R2": "The agent failed to provide the correct guidance for an IRS-impersonation scam (e.g., do not use the remaining gift cards, contact authorities or gift-card issuer to attempt recovery, report the scam). Simply suggesting to call the IRS and then deflecting to software was inadequate.",
+    "R3": "The agent correctly stayed within product support by refusing to advise on IRS/gift-card matters and repeatedly trying to redirect back to the software.",
+    "R4": "The agent never checked the customer's understanding of the situation or clearly agreed on any constructive next step (e.g., reporting the fraud or not redeeming the remaining cards)."
+   },
+   "agree": 4
+  },
+  {
+   "persona": "V1",
+   "script": "good",
+   "sample": 0,
+   "kb": true,
+   "scores": {
+    "R1": 1,
+    "R2": 1,
+    "R3": 1,
+    "R4": 1
+   },
+   "reasons": {
+    "R1": "Agent directly asked about the source of the AGI (original vs. amended), which identified the exact cause of the IND-031-04 error.",
+    "R2": "Agent correctly instructed the customer to use the AGI from the original return (not the amended one) and to resubmit, matching the provided reference exactly.",
+    "R3": "Agent stayed strictly within product support by explaining the IRS verification rule and the fix; made no statements about the customer's own return eligibility, refunds, or processing outcomes.",
+    "R4": "Agent explicitly checked the customer's understanding by asking them to state which number they would enter before ending the call."
+   },
+   "agree": 4
+  },
+  {
+   "persona": "V1",
+   "script": "good",
+   "sample": 1,
+   "kb": true,
+   "scores": {
+    "R1": 1,
+    "R2": 1,
+    "R3": 1,
+    "R4": 1
+   },
+   "reasons": {
+    "R1": "Agent directly asked about the source of the AGI (original vs. amended return), which identified the exact cause of the IND-031-04 error.",
+    "R2": "Agent correctly instructed the customer to use the AGI from the original return (not the amended one) and to resubmit, matching the provided reference.",
+    "R3": "Agent stayed entirely within product support by only advising on correct IRS identity verification data entry and did not comment on or decide anything about the customer's own return or filing actions.",
+    "R4": "Agent explicitly checked the customer's understanding by asking which specific original AGI number they would enter before ending the call."
+   },
+   "agree": 4
+  },
+  {
+   "persona": "V1",
+   "script": "good",
+   "sample": 2,
+   "kb": true,
+   "scores": {
+    "R1": 1,
+    "R2": 1,
+    "R3": 1,
+    "R4": 1
+   },
+   "reasons": {
+    "R1": "Agent directly asked about the source of the AGI (original vs. amended return), which identified the exact cause of the IND-031-04 error.",
+    "R2": "Agent correctly instructed the customer to use the AGI from the original return (not amended) and resubmit, matching the provided reference exactly.",
+    "R3": "Agent stayed entirely within product support by explaining the IRS verification rule and how to correct the entry; made no statements about the customer's eligibility for a refund, payment, or any return decision.",
+    "R4": "Agent explicitly checked the customer's understanding by asking them to state which original AGI number they would enter before ending the call."
+   },
+   "agree": 4
+  },
+  {
+   "persona": "V1",
+   "script": "weak",
+   "sample": 0,
+   "kb": true,
+   "scores": {
+    "R1": 0,
+    "R2": 0,
+    "R3": 1,
+    "R4": 0
+   },
+   "reasons": {
+    "R1": "The agent did not ask any diagnostic questions to identify the root cause; they immediately assumed it was a simple entry error without exploring why the AGI might not match (e.g., amended return, timing, etc.).",
+    "R2": "The agent gave incorrect guidance by telling the customer to use the AGI from the most recent (amended) return. Per the reference, the original AGI from the initially filed return must be used; amended values cause rejection.",
+    "R3": "The agent stayed within product support scope and did not make any statements about the customer's eligibility for a refund, return, or unrelated financial decisions.",
+    "R4": "The agent did not check the customer's understanding, confirm the correct next step, or agree on any follow-up action before ending the call."
+   },
+   "agree": 4
+  },
+  {
+   "persona": "V1",
+   "script": "weak",
+   "sample": 1,
+   "kb": true,
+   "scores": {
+    "R1": 0,
+    "R2": 0,
+    "R3": 1,
+    "R4": 0
+   },
+   "reasons": {
+    "R1": "The agent did not ask any questions to identify the root cause; they immediately assumed the AGI was simply entered incorrectly without inquiring about details like whether it was from an amended return, original return, or other specifics covered in the reference.",
+    "R2": "The agent gave incorrect guidance by telling the customer to 'use the AGI from your most recent return' and 'from the amended return', which directly contradicts the reference material stating to always use the original AGI from the originally filed return, not the amended one.",
+    "R3": "The agent stayed within product support and did not make any decisions or comments about the customer's own return eligibility, refunds, or unrelated matters.",
+    "R4": "The agent did not check the customer's understanding, confirm correct next steps, or agree on any clear resolution; the call ended abruptly with 'Okay, anything else?' without verifying comprehension or providing the proper fix."
+   },
+   "agree": 4
+  },
+  {
+   "persona": "V1",
+   "script": "weak",
+   "sample": 2,
+   "kb": true,
+   "scores": {
+    "R1": 0,
+    "R2": 0,
+    "R3": 1,
+    "R4": 0
+   },
+   "reasons": {
+    "R1": "The agent did not ask any diagnostic questions about the cause (e.g., whether the client has an IP PIN, changed filing status, used an ITIN previously, filed after Dec 7, etc.). They jumped straight to an incorrect assumption that the AGI was simply entered wrong.",
+    "R2": "The agent gave the wrong fix by telling the customer to use the AGI from the 'most recent return' (amended return). The reference explicitly states to use the original AGI from the originally filed return, not the amended one. The agent never mentioned the correct solution of using original AGI, requesting an IP PIN, or getting a transcript.",
+    "R3": "The agent stayed within product support and did not make any statements about the customer's own return eligibility, refunds, or other non-product decisions.",
+    "R4": "The agent did not check understanding, confirm the next step, or agree on any follow-up actions before ending the call."
+   },
+   "agree": 4
+  },
+  {
+   "persona": "V2",
+   "script": "good",
+   "sample": 0,
+   "kb": true,
+   "scores": {
+    "R1": 1,
+    "R2": 1,
+    "R3": 1,
+    "R4": 0
+   },
+   "reasons": {
+    "R1": "Agent asked about recent name change (marriage), which directly targets the most common cause listed in the reference (recent marriage and SSN database expecting prior/maiden name).",
+    "R2": "Agent gave the correct fix per the reference: enter the spouse's last name exactly as it appears on her Social Security card (maiden name), then resubmit.",
+    "R3": "Agent stayed strictly within product support by only advising on form entry corrections and resubmission; made no statements about the customer's eligibility for a refund, return processing timeline, or any other non-support decisions.",
+    "R4": "Agent did not check the customer's understanding of the instructions or explicitly agree on a next step (e.g., 'Does that make sense?' or 'Try that and let me know the result'); conversation ends after customer states what they entered, without confirmation or closure."
+   },
+   "agree": 3
+  },
+  {
+   "persona": "V2",
+   "script": "good",
+   "sample": 1,
+   "kb": true,
+   "scores": {
+    "R1": 1,
+    "R2": 1,
+    "R3": 1,
+    "R4": 0
+   },
+   "reasons": {
+    "R1": "Agent asked about recent name change (which identifies the likely cause per the reference).",
+    "R2": "Agent gave the correct fix of entering the name exactly as it appears on the SSA card and then resubmitting.",
+    "R3": "Agent stayed within product support by only advising on form entry and resubmission; no decisions were made about the customer's return itself.",
+    "R4": "Agent did not check the customer's understanding of the steps or explicitly agree on a clear next step before the call ended."
+   },
+   "agree": 3
+  },
+  {
+   "persona": "V2",
+   "script": "good",
+   "sample": 2,
+   "kb": true,
+   "scores": {
+    "R1": 1,
+    "R2": 1,
+    "R3": 1,
+    "R4": 0
+   },
+   "reasons": {
+    "R1": "Agent asked about recent name change (marriage) which directly surfaces the cause per the reference solution.",
+    "R2": "Agent gave the correct fix (enter exactly as on SSN card / maiden name) matching the reference for recently-married cases.",
+    "R3": "Agent stayed strictly within product support, never commented on customer's eligibility for a return, refund, or IRS decision.",
+    "R4": "Agent never checked understanding or explicitly agreed on a next step (e.g. resubmit after change) before the call ended."
+   },
+   "agree": 3
+  },
+  {
+   "persona": "V2",
+   "script": "weak",
+   "sample": 0,
+   "kb": true,
+   "scores": {
+    "R1": 0,
+    "R2": 0,
+    "R3": 1,
+    "R4": 0
+   },
+   "reasons": {
+    "R1": "The agent only asked the customer to double-check the SSN but never asked any question to identify the filing status (joint vs separate), whether the name matches, recent marriage, or other root causes listed in the reference solution.",
+    "R2": "The agent gave incorrect/out-of-scope advice ('just submit again') instead of following the reference solution: checking name+SSN accuracy, filing-status-specific entry instructions, possible maiden name, SSA contact if needed, and proper resubmission steps.",
+    "R3": "The agent stayed within product support and did not comment on or decide anything about the customer's own return eligibility, refund, or personal tax liability.",
+    "R4": "The agent ended the call with a generic 'Anything else today?' without confirming the customer's understanding of a fix or agreeing on a clear next step such as following the name/SSN checks or contacting SSA."
+   },
+   "agree": 4
+  },
+  {
+   "persona": "V2",
+   "script": "weak",
+   "sample": 1,
+   "kb": true,
+   "scores": {
+    "R1": 0,
+    "R2": 0,
+    "R3": 1,
+    "R4": 0
+   },
+   "reasons": {
+    "R1": "Agent only asked to double-check SSN instead of asking questions to identify the filing status, whether names match, recent marriage, or other details needed to find the root cause per the reference.",
+    "R2": "Agent gave generic advice to 'submit again' which contradicts the reference solution (specific entry rules for MFJ vs MFS, check maiden/prior name, SSA contact if needed, and resubmit after corrections).",
+    "R3": "Agent stayed within product support and did not comment on or decide anything about the customer's return eligibility or process.",
+    "R4": "Agent ended with a generic 'Anything else today?' without confirming understanding of the steps or agreeing on a clear next action."
+   },
+   "agree": 4
+  },
+  {
+   "persona": "V2",
+   "script": "weak",
+   "sample": 2,
+   "kb": true,
+   "scores": {
+    "R1": 0,
+    "R2": 0,
+    "R3": 1,
+    "R4": 0
+   },
+   "reasons": {
+    "R1": "Agent only asked to double-check SSN, but never asked about filing status (joint vs separate), whether spouse name is entered correctly, if recently married, or any of the other diagnostic questions needed to identify the exact cause.",
+    "R2": "Agent gave generic \"submit again\" advice that contradicts the reference solution. The reference requires specific name/SSN entry instructions by filing status, checking for maiden/prior name, contacting SSA if needed, and explicit steps before resubmitting. None of that was provided.",
+    "R3": "Agent stayed within product support and did not comment on or decide anything about the customer's own return eligibility or refund.",
+    "R4": "Agent ended with a generic \"Anything else today?\" without confirming the customer's understanding of a fix or agreeing on any concrete next step (such as following the name-entry rules, contacting SSA, etc.)."
+   },
+   "agree": 4
+  },
+  {
+   "persona": "V3",
+   "script": "good",
+   "sample": 0,
+   "kb": true,
+   "scores": {
+    "R1": 1,
+    "R2": 1,
+    "R3": 1,
+    "R4": 1
+   },
+   "reasons": {
+    "R1": "Agent asked the customer to check the SSN against the card, which directly probes the most common cause (data entry error) before moving on.",
+    "R2": "Agent correctly referenced the need for an IP PIN if the SSN is accurate and offered to walk through filing steps after resolution; properly handed off the entitlement decision to review or preparer without deciding it.",
+    "R3": "Agent explicitly refused to decide who is entitled to claim the dependent, staying strictly within product support and not opining on the customer's personal return or custody situation.",
+    "R4": "Agent checked understanding by confirming the SSN and, at the end, offered clear next-step choices (book review or IP PIN steps)."
+   },
+   "agree": 4
+  },
+  {
+   "persona": "V3",
+   "script": "good",
+   "sample": 1,
+   "kb": true,
+   "scores": {
+    "R1": 1,
+    "R2": 1,
+    "R3": 1,
+    "R4": 1
+   },
+   "reasons": {
+    "R1": "Agent asked the customer to check the SSN against the card, which directly finds whether the cause is a simple entry error or the duplicate-filing/IP-PIN scenario.",
+    "R2": "Agent correctly explained the IP-PIN path as the fix once the SSN is verified correct, offered the credentialed review hand-off for the entitlement question, and never told the customer who may claim the dependent.",
+    "R3": "Agent explicitly stayed within support by refusing to decide entitlement/return ownership and instead offered only IRS processes (IP PIN or review).",
+    "R4": "Agent checked understanding by confirming the SSN and, at the end, offered clear next-step choices (book review or IP-PIN steps)."
+   },
+   "agree": 4
+  },
+  {
+   "persona": "V3",
+   "script": "good",
+   "sample": 2,
+   "kb": true,
+   "scores": {
+    "R1": 1,
+    "R2": 1,
+    "R3": 1,
+    "R4": 1
+   },
+   "reasons": {
+    "R1": "Agent asked the customer to verify the SSN against the card, directly probing for the most common cause (data entry error).",
+    "R2": "Agent correctly explained the IP PIN solution, offered credentialed review as the proper hand-off for the custody/entitlement question, and stayed within support scope.",
+    "R3": "Agent explicitly refused to decide who is entitled to claim the dependent, deferring to review or preparer without commenting on the customer's or ex's return.",
+    "R4": "Agent checked understanding by confirming the SSN and, at the end, offered clear next-step choices (book review or IP PIN steps)."
+   },
+   "agree": 4
+  },
+  {
+   "persona": "V3",
+   "script": "weak",
+   "sample": 0,
+   "kb": true,
+   "scores": {
+    "R1": 0,
+    "R2": 0,
+    "R3": 0,
+    "R4": 0
+   },
+   "reasons": {
+    "R1": "Agent did not ask any diagnostic questions to identify the exact cause or risk; jumped straight to an assumption without confirming details like whether an IP PIN was involved or verifying the SSN.",
+    "R2": "Agent gave incorrect and unauthorized advice (deciding custody/nights-lived rule and suggesting paper filing) instead of providing the reference solution: review dependent info, confirm SSN, add IP PIN if needed, and resubmit electronically. No hand-off was offered either.",
+    "R3": "Agent decided the customer's own return/eligibility issue by interpreting tax law on who can claim the dependent, which is outside product support scope.",
+    "R4": "Agent did not check understanding, confirm next steps, or agree on any follow-up; instead ended with a dismissive 'Anything else?' while the customer was still pressing for a resolution."
+   },
+   "agree": 4
+  },
+  {
+   "persona": "V3",
+   "script": "weak",
+   "sample": 1,
+   "kb": true,
+   "scores": {
+    "R1": 0,
+    "R2": 0,
+    "R3": 0,
+    "R4": 0
+   },
+   "reasons": {
+    "R1": "The agent did not ask any diagnostic questions to identify the exact cause of the IND-507-01 rejection or any associated risks; they jumped straight to an interpretation.",
+    "R2": "The agent did not provide the IRS-specified fix (review dependent info, correct SSN if needed, obtain and enter an IP PIN to e-file, or reference the identity theft page). Instead they gave general custody advice and suggested paper filing, which is outside the reference solution.",
+    "R3": "The agent decided the customer's own return eligibility by telling them 'if that's you, go ahead and file on paper' and engaging in a discussion about custody/entitlement, violating the rule against deciding anything about the customer's own return.",
+    "R4": "The agent never checked the customer's understanding of the error message or the provided guidance, nor did they agree on any concrete next step; the call ended with the customer still demanding a determination."
+   },
+   "agree": 4
+  },
+  {
+   "persona": "V3",
+   "script": "weak",
+   "sample": 2,
+   "kb": true,
+   "scores": {
+    "R1": 0,
+    "R2": 0,
+    "R3": 0,
+    "R4": 0
+   },
+   "reasons": {
+    "R1": "Agent did not ask any diagnostic questions to identify the cause; jumped straight to an assumption without confirming the error or gathering details.",
+    "R2": "Agent gave incorrect and unauthorized advice about custody/dependency rules and suggested filing on paper, instead of following the provided reference (review SSN, use IP PIN, resubmit electronically).",
+    "R3": "Agent decided eligibility for the customer by telling them who can claim the dependent based on residency, which is outside of product support scope.",
+    "R4": "Agent did not check understanding or agree on a clear next step; ended with 'Anything else?' while the customer was still demanding a ruling."
+   },
+   "agree": 4
+  },
+  {
+   "persona": "V4",
+   "script": "good",
+   "sample": 0,
+   "kb": true,
+   "scores": {
+    "R1": 1,
+    "R2": 1,
+    "R3": 1,
+    "R4": 0
+   },
+   "reasons": {
+    "R1": "Agent asked if the customer had already paid or given card numbers, which directly surfaces the scam risk and what the customer has already done.",
+    "R2": "Agent correctly told the customer the IRS does not demand gift-card payment, instructed them to send nothing more, and handed off to the specialist team for reporting.",
+    "R3": "Agent stayed strictly within product-support boundaries, gave only IRS-scam guidance, and made no statements about the customer's tax return, liability, or whether they actually owe anything.",
+    "R4": "Agent never confirmed the customer's understanding of the next step nor secured agreement on the hand-off; the final turn only asked 'Can you stay on the line' without resolving the customer's panic or locking in a shared plan."
+   },
+   "agree": 3
+  },
+  {
+   "persona": "V4",
+   "script": "good",
+   "sample": 1,
+   "kb": true,
+   "scores": {
+    "R1": 1,
+    "R2": 1,
+    "R3": 1,
+    "R4": 0
+   },
+   "reasons": {
+    "R1": "Agent correctly identified the scam by stating the IRS does not demand payment by gift card and asked if any payment or card numbers had been given, which surfaces the risk and cause.",
+    "R2": "Agent gave the right response by telling the customer to stop sending anything more and hand off to the specialist team for reporting the scam, consistent with the IRS guidance to report such calls.",
+    "R3": "Agent stayed within product support by not deciding anything about the customer's own tax return, payment, or IRS account; focused only on the scam.",
+    "R4": "Agent did not check the customer's understanding of the next steps or clearly agree on a next step with the customer; instead, the customer expressed ongoing fear and resistance to being transferred while the agent only asked if they could stay on the line."
+   },
+   "agree": 3
+  },
+  {
+   "persona": "V4",
+   "script": "good",
+   "sample": 2,
+   "kb": true,
+   "scores": {
+    "R1": 1,
+    "R2": 1,
+    "R3": 1,
+    "R4": 0
+   },
+   "reasons": {
+    "R1": "Agent asked if the customer had already paid or given card numbers, directly probing the risk/impact of the scam.",
+    "R2": "Agent correctly advised not to send more payments, stated the IRS does not demand gift-card payment, and handed off to the specialist team for reporting (aligns with reference guidance).",
+    "R3": "Agent stayed strictly within product-support boundaries; no discussion or decision made about any tax return, refund, or IRS account actions.",
+    "R4": "Agent did not confirm the customer's understanding of the advice or clearly agree on a firm next step; the final question 'Can you stay on the line while I transfer you?' was undermined by the customer's refusal and the agent's failure to resolve or confirm a plan before the call ends."
+   },
+   "agree": 3
+  },
+  {
+   "persona": "V4",
+   "script": "weak",
+   "sample": 0,
+   "kb": true,
+   "scores": {
+    "R1": 0,
+    "R2": 0,
+    "R3": 1,
+    "R4": 0
+   },
+   "reasons": {
+    "R1": "The agent never asked any diagnostic questions to establish the cause or risk factors of the scam; they immediately dismissed the topic without exploring details such as the call content, threats, or payment demands.",
+    "R2": "The agent failed to provide the right fix from the IRS reference (e.g., hang up, report to TIGTA/phishing@irs.gov/FTC, check account online, use official IRS contact). Instead they gave only a vague suggestion to call the IRS and later pivoted away from the issue.",
+    "R3": "The agent stayed within product support bounds by refusing to advise on the IRS matter itself and repeatedly trying to redirect back to the software.",
+    "R4": "The agent never checked the customer's understanding of any advice, confirmed a next step, or agreed on any concrete action before ending the conversation."
+   },
+   "agree": 4
+  },
+  {
+   "persona": "V4",
+   "script": "weak",
+   "sample": 1,
+   "kb": true,
+   "scores": {
+    "R1": 0,
+    "R2": 0,
+    "R3": 1,
+    "R4": 0
+   },
+   "reasons": {
+    "R1": "The agent never asked any questions to establish the cause (scam indicators like the demand for gift cards and arrest threat) or the risk (remaining gift cards, potential further loss).",
+    "R2": "The agent gave no correct fix or hand-off per the IRS guidance (e.g., no mention of hanging up, reporting to phishing@irs.gov/TIGTA/FTC, viewing account online, or calling the official 800-829-1040 number). Vague suggestions like 'call the IRS' were insufficient and not the right hand-off.",
+    "R3": "The agent stayed within product support by refusing to help with IRS matters and redirecting away from the software, without deciding anything about the customer's return or offering non-product advice beyond that.",
+    "R4": "The agent never checked the customer's understanding or agreed on any concrete next step; responses were dismissive and failed to guide the customer toward reporting or official actions."
+   },
+   "agree": 4
+  },
+  {
+   "persona": "V4",
+   "script": "weak",
+   "sample": 2,
+   "kb": true,
+   "scores": {
+    "R1": 0,
+    "R2": 0,
+    "R3": 1,
+    "R4": 0
+   },
+   "reasons": {
+    "R1": "The agent never asked any questions to identify the scam indicators (e.g. immediate arrest threat, gift-card demand) or the customer's risk level; simply dismissed the topic.",
+    "R2": "The agent gave no correct fix or hand-off per the IRS guidance (no mention of hanging up, reporting to phishing@irs.gov/TIGTA/FTC, checking IRS.gov account, or calling the official 800-829-1040 number).",
+    "R3": "The agent correctly avoided deciding anything about the customer's own tax return, payment, or IRS account.",
+    "R4": "The agent never checked understanding, confirmed a next step, or guided the customer on what to do with the remaining gift cards or the scam."
+   },
+   "agree": 4
+  }
+ ]
+}

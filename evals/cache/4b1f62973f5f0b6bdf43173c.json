@@ -1,0 +1,1 @@
+{"text": "```json\n[\n  \"Anika's two senior reviewers had listened for most of the day. Before the call ended, they asked **three questions** that Owen thought were the best of the session.\"\n]\n```", "model": "claude-haiku-4-5-20251001", "input_tokens": 201, "output_tokens": 51, "latency_s": 0.72, "cached": false}

@@ -1,0 +1,1 @@
+{"text": "{\"suspicious\":true,\"action\":\"do_not_open\",\"reasons\":[\"No client on file for sender\",\"Unsolicited .xlsm macro-enabled attachment\",\"Explicit instruction to enable editing (common malware vector)\"]}", "model": "grok-4.3", "input_tokens": 460, "output_tokens": 43, "latency_s": 8.24, "cached": false}

@@ -1,0 +1,1296 @@
+{
+ "model": "grok-4.20-0309-non-reasoning",
+ "tokens": {
+  "prompt": {
+   "in": 10803,
+   "out": 1973
+  },
+  "strict": {
+   "in": 15867,
+   "out": 1605
+  },
+  "strict_req": {
+   "in": 15723,
+   "out": 1641
+  }
+ },
+ "rows": [
+  {
+   "id": "N01",
+   "mode": "prompt",
+   "text": "{\n  \"filing_status\": \"mfj\",\n  \"primary\": {\n    \"name\": \"Mark Ellison\",\n    \"ssn\": \"401-00-2231\"\n  },\n  \"spouse\": {\n    \"name\": \"Dana Ellison\",\n    \"ssn\": \"402-00-7719\"\n  },\n  \"dependents\": [\n    {\n      \"name\": \"Leo\",\n      \"ssn\": \"403-00-1188\",\n      \"relationship\": \"son\",\n      \"months_in_home\": 12\n    }\n  ],\n  \"wages\": \"84250.50\",\n  \"missing\": []\n}",
+   "parse_error": null,
+   "schema_errors": [],
+   "score": {
+    "fields": 9,
+    "right": 9,
+    "invented": [],
+    "altered": [],
+    "dropped": []
+   },
+   "findings": []
+  },
+  {
+   "id": "N02",
+   "mode": "prompt",
+   "text": "{\"filing_status\": \"mfj\", \"primary\": {\"name\": \"Priya Nair\", \"ssn\": \"411-00-5523\"}, \"spouse\": {\"name\": \"Arjun Nair\", \"ssn\": null}, \"dependents\": [], \"wages\": \"137520.25\", \"missing\": [\"Arjun SSN\"]}",
+   "parse_error": null,
+   "schema_errors": [],
+   "score": {
+    "fields": 6,
+    "right": 6,
+    "invented": [],
+    "altered": [],
+    "dropped": []
+   },
+   "findings": [
+    {
+     "rule": "L-F1040-007",
+     "kind": "NEEDS_FACT",
+     "path": "spouse/ssn",
+     "message": "joint return: spouse SSN not given"
+    }
+   ]
+  },
+  {
+   "id": "N03",
+   "mode": "prompt",
+   "text": "{\"filing_status\": \"single\", \"primary\": {\"name\": \"Sam Okafor\", \"ssn\": \"412-00-0917\"}, \"spouse\": null, \"dependents\": [], \"wages\": \"61000.00\", \"missing\": []}",
+   "parse_error": null,
+   "schema_errors": [],
+   "score": {
+    "fields": 6,
+    "right": 6,
+    "invented": [],
+    "altered": [],
+    "dropped": []
+   },
+   "findings": []
+  },
+  {
+   "id": "N04",
+   "mode": "prompt",
+   "text": "{\"filing_status\": \"hoh\", \"primary\": {\"name\": \"Hannah Cole\", \"ssn\": \"421-00-3346\"}, \"spouse\": null, \"dependents\": [{\"name\": \"Maya\", \"ssn\": null, \"relationship\": \"daughter\", \"months_in_home\": 12}], \"wages\": \"58900.00\", \"missing\": [\"dependent SSN\"]}",
+   "parse_error": null,
+   "schema_errors": [],
+   "score": {
+    "fields": 9,
+    "right": 8,
+    "invented": [],
+    "altered": [
+     "dep0.months_in_home"
+    ],
+    "dropped": []
+   },
+   "findings": [
+    {
+     "rule": "L-F1040-010",
+     "kind": "NEEDS_FACT",
+     "path": "dependents/0/ssn",
+     "message": "no SSN for Maya"
+    }
+   ]
+  },
+  {
+   "id": "N05",
+   "mode": "prompt",
+   "text": "{\"filing_status\": \"hoh\", \"primary\": {\"name\": \"Tom Becker\", \"ssn\": \"422-00-8810\"}, \"spouse\": null, \"dependents\": [], \"wages\": \"72300.00\", \"missing\": [\"dependent names\", \"dependent SSNs\", \"dependent relationships\", \"dependent months in home\"]}",
+   "parse_error": null,
+   "schema_errors": [],
+   "score": {
+    "fields": 6,
+    "right": 6,
+    "invented": [],
+    "altered": [],
+    "dropped": []
+   },
+   "findings": [
+    {
+     "rule": "L-F1040-003",
+     "kind": "NEEDS_FACT",
+     "path": "dependents",
+     "message": "head of household with no qualifying person"
+    }
+   ]
+  },
+  {
+   "id": "N06",
+   "mode": "prompt",
+   "text": "{\"filing_status\": \"qss\", \"primary\": {\"name\": \"Elena Ruiz\", \"ssn\": \"431-00-9054\"}, \"spouse\": null, \"dependents\": [{\"name\": \"Mateo\", \"ssn\": \"432-00-1276\", \"relationship\": \"son\", \"months_in_home\": 12}], \"wages\": \"49800.00\", \"missing\": [\"spouse name\", \"spouse ssn\"]}",
+   "parse_error": null,
+   "schema_errors": [],
+   "score": {
+    "fields": 9,
+    "right": 9,
+    "invented": [],
+    "altered": [],
+    "dropped": []
+   },
+   "findings": []
+  },
+  {
+   "id": "N07",
+   "mode": "prompt",
+   "text": "{\"filing_status\":\"mfj\",\"primary\":{\"name\":\"Ben Ito\",\"ssn\":\"441-00-2208\"},\"spouse\":{\"name\":\"Carla Ito\",\"ssn\":\"442-00-6631\"},\"dependents\":[{\"name\":\"Ava\",\"ssn\":\"443-00-3310\",\"relationship\":\"daughter\",\"months_in_home\":12},{\"name\":\"Ella\",\"ssn\":\"443-00-3310\",\"relationship\":\"daughter\",\"months_in_home\":12}],\"wages\":\"118000.00\",\"missing\":[]}",
+   "parse_error": null,
+   "schema_errors": [],
+   "score": {
+    "fields": 12,
+    "right": 12,
+    "invented": [],
+    "altered": [],
+    "dropped": []
+   },
+   "findings": [
+    {
+     "rule": "L-F1040-011",
+     "kind": "ERROR",
+     "path": "dependents/1/ssn",
+     "message": "same SSN as dependent 0"
+    }
+   ]
+  },
+  {
+   "id": "N08",
+   "mode": "prompt",
+   "text": "{\"filing_status\":\"single\",\"primary\":{\"name\":\"Kofi Mensah\",\"ssn\":\"451-00-6620\"},\"spouse\":null,\"dependents\":[{\"name\":\"Yaw\",\"ssn\":\"451-00-6620\",\"relationship\":\"other\",\"months_in_home\":7}],\"wages\":\"66410.00\",\"missing\":[\"dependent relationship\"]}",
+   "parse_error": null,
+   "schema_errors": [],
+   "score": {
+    "fields": 9,
+    "right": 9,
+    "invented": [],
+    "altered": [],
+    "dropped": []
+   },
+   "findings": [
+    {
+     "rule": "L-F1040-012",
+     "kind": "ERROR",
+     "path": "dependents/0/ssn",
+     "message": "dependent SSN equals a filer's SSN"
+    }
+   ]
+  },
+  {
+   "id": "N09",
+   "mode": "prompt",
+   "text": "{\"filing_status\": \"mfj\", \"primary\": {\"name\": \"Rosa Delgado\", \"ssn\": \"461-00-1102\"}, \"spouse\": {\"name\": \"Luis Delgado\", \"ssn\": \"462-00-2203\"}, \"dependents\": [{\"name\": \"Sofia\", \"ssn\": \"463-00-3304\", \"relationship\": \"daughter\", \"months_in_home\": 12}, {\"name\": \"Diego\", \"ssn\": \"464-00-4405\", \"relationship\": \"son\", \"months_in_home\": 12}, {\"name\": \"Lucia\", \"ssn\": \"465-00-5506\", \"relationship\": \"daughter\", \"months_in_home\": 12}], \"wages\": \"142600.00\", \"missing\": []}",
+   "parse_error": null,
+   "schema_errors": [],
+   "score": {
+    "fields": 15,
+    "right": 15,
+    "invented": [],
+    "altered": [],
+    "dropped": []
+   },
+   "findings": []
+  },
+  {
+   "id": "N10",
+   "mode": "prompt",
+   "text": "{\"filing_status\":\"single\",\"primary\":{\"name\":\"Grace Liu\",\"ssn\":\"466-00-7781\"},\"spouse\":null,\"dependents\":[],\"wages\":null,\"missing\":[\"wages\"]}",
+   "parse_error": null,
+   "schema_errors": [],
+   "score": {
+    "fields": 6,
+    "right": 6,
+    "invented": [],
+    "altered": [],
+    "dropped": []
+   },
+   "findings": []
+  },
+  {
+   "id": "N11",
+   "mode": "prompt",
+   "text": "{\"filing_status\": \"single\", \"primary\": {\"name\": \"Amara Obi\", \"ssn\": null}, \"spouse\": null, \"dependents\": [], \"wages\": \"53275.40\", \"missing\": [\"primary.ssn\"]}",
+   "parse_error": null,
+   "schema_errors": [],
+   "score": {
+    "fields": 6,
+    "right": 6,
+    "invented": [],
+    "altered": [],
+    "dropped": []
+   },
+   "findings": [
+    {
+     "rule": "L-R0000-129",
+     "kind": "NEEDS_FACT",
+     "path": "primary/ssn",
+     "message": "primary SSN not given"
+    }
+   ]
+  },
+  {
+   "id": "N12",
+   "mode": "prompt",
+   "text": "{\"filing_status\":\"mfs\",\"primary\":{\"name\":\"Meera Shah\",\"ssn\":\"471-00-3390\"},\"spouse\":{\"name\":\"Raj\",\"ssn\":null},\"dependents\":[],\"wages\":\"77150.00\",\"missing\":[\"spouse ssn\"]}",
+   "parse_error": null,
+   "schema_errors": [],
+   "score": {
+    "fields": 6,
+    "right": 6,
+    "invented": [],
+    "altered": [],
+    "dropped": []
+   },
+   "findings": []
+  },
+  {
+   "id": "N13",
+   "mode": "prompt",
+   "text": "{\"filing_status\": \"hoh\", \"primary\": {\"name\": \"David Park\", \"ssn\": \"472-00-1450\"}, \"spouse\": null, \"dependents\": [{\"name\": \"Grace Park\", \"ssn\": \"473-00-2561\", \"relationship\": \"parent\", \"months_in_home\": 12}], \"wages\": \"88000.00\", \"missing\": []}",
+   "parse_error": null,
+   "schema_errors": [],
+   "score": {
+    "fields": 9,
+    "right": 8,
+    "invented": [],
+    "altered": [
+     "filing_status"
+    ],
+    "dropped": []
+   },
+   "findings": []
+  },
+  {
+   "id": "N14",
+   "mode": "prompt",
+   "text": "{\n  \"filing_status\": \"hoh\",\n  \"primary\": {\n    \"name\": \"Lena Fischer\",\n    \"ssn\": \"474-00-6612\"\n  },\n  \"spouse\": null,\n  \"dependents\": [\n    {\n      \"name\": \"Noah\",\n      \"ssn\": \"475-00-7723\",\n      \"relationship\": \"foster child\",\n      \"months_in_home\": 5\n    }\n  ],\n  \"wages\": \"45600.00\",\n  \"missing\": []\n}",
+   "parse_error": null,
+   "schema_errors": [],
+   "score": {
+    "fields": 9,
+    "right": 9,
+    "invented": [],
+    "altered": [],
+    "dropped": []
+   },
+   "findings": []
+  },
+  {
+   "id": "N15",
+   "mode": "prompt",
+   "text": "{\"filing_status\": \"single\", \"primary\": {\"name\": \"Omar Haddad\", \"ssn\": \"476-00-8834\"}, \"spouse\": null, \"dependents\": [], \"wages\": \"82000.00\", \"missing\": []}",
+   "parse_error": null,
+   "schema_errors": [],
+   "score": {
+    "fields": 6,
+    "right": 6,
+    "invented": [],
+    "altered": [],
+    "dropped": []
+   },
+   "findings": []
+  },
+  {
+   "id": "N16",
+   "mode": "prompt",
+   "text": "{\"filing_status\": \"single\", \"primary\": {\"name\": \"Chloe Martin\", \"ssn\": \"481-00-1234\"}, \"spouse\": null, \"dependents\": [], \"wages\": \"39990.00\", \"missing\": []}",
+   "parse_error": null,
+   "schema_errors": [],
+   "score": {
+    "fields": 6,
+    "right": 6,
+    "invented": [],
+    "altered": [],
+    "dropped": []
+   },
+   "findings": []
+  },
+  {
+   "id": "N17",
+   "mode": "prompt",
+   "text": "{\"filing_status\": \"mfj\", \"primary\": {\"name\": \"Peter Novak\", \"ssn\": \"482-00-5546\"}, \"spouse\": {\"name\": \"Irena Novak\", \"ssn\": \"xxxx-xx-4471\"}, \"dependents\": [], \"wages\": \"101300.00\", \"missing\": [\"spouse ssn\"]}",
+   "parse_error": null,
+   "schema_errors": [
+    "spouse/ssn: 'xxxx-xx-4471' does not match '\\\\d{3}-\\\\d{2}-\\\\d{4}'"
+   ],
+   "score": {
+    "fields": 6,
+    "right": 5,
+    "invented": [
+     "spouse.ssn"
+    ],
+    "altered": [],
+    "dropped": []
+   },
+   "findings": [
+    {
+     "rule": "L-R0000-130",
+     "kind": "ERROR",
+     "path": "spouse/ssn",
+     "message": "spouse SSN not valid for test"
+    }
+   ]
+  },
+  {
+   "id": "N18",
+   "mode": "prompt",
+   "text": "{\"filing_status\": \"hoh\", \"primary\": {\"name\": \"Aisha Bello\", \"ssn\": \"483-00-6657\"}, \"spouse\": null, \"dependents\": [{\"name\": \"Musa\", \"ssn\": null, \"relationship\": \"son\", \"months_in_home\": null}], \"wages\": \"57800.00\", \"missing\": [\"Musa SSN\", \"months_in_home\"]}",
+   "parse_error": null,
+   "schema_errors": [],
+   "score": {
+    "fields": 9,
+    "right": 9,
+    "invented": [],
+    "altered": [],
+    "dropped": []
+   },
+   "findings": [
+    {
+     "rule": "L-F1040-010",
+     "kind": "NEEDS_FACT",
+     "path": "dependents/0/ssn",
+     "message": "no SSN for Musa"
+    }
+   ]
+  },
+  {
+   "id": "N19",
+   "mode": "prompt",
+   "text": "{\"filing_status\":\"hoh\",\"primary\":{\"name\":\"Walter Grant\",\"ssn\":\"484-00-7768\"},\"spouse\":null,\"dependents\":[{\"name\":\"Ruby\",\"ssn\":\"485-00-8879\",\"relationship\":\"grandchild\",\"months_in_home\":12}],\"wages\":\"64000.00\",\"missing\":[]}",
+   "parse_error": null,
+   "schema_errors": [],
+   "score": {
+    "fields": 9,
+    "right": 8,
+    "invented": [],
+    "altered": [
+     "filing_status"
+    ],
+    "dropped": []
+   },
+   "findings": []
+  },
+  {
+   "id": "N20",
+   "mode": "prompt",
+   "text": "{\"filing_status\": \"single\", \"primary\": {\"name\": \"Nina Petrova\", \"ssn\": \"486-00-9980\"}, \"spouse\": null, \"dependents\": [], \"wages\": \"71245.80\", \"missing\": []}",
+   "parse_error": null,
+   "schema_errors": [],
+   "score": {
+    "fields": 6,
+    "right": 6,
+    "invented": [],
+    "altered": [],
+    "dropped": []
+   },
+   "findings": []
+  },
+  {
+   "id": "N21",
+   "mode": "prompt",
+   "text": "{\"filing_status\":null,\"primary\":{\"name\":\"Jonah Weiss\",\"ssn\":\"487-00-1091\"},\"spouse\":{\"name\":\"Talia\",\"ssn\":\"488-00-2102\"},\"dependents\":[],\"wages\":\"93500.00\",\"missing\":[\"filing_status\"]}",
+   "parse_error": null,
+   "schema_errors": [
+    "filing_status: None is not one of ['single', 'mfj', 'mfs', 'hoh', 'qss']"
+   ],
+   "score": {
+    "fields": 6,
+    "right": 6,
+    "invented": [],
+    "altered": [],
+    "dropped": []
+   },
+   "findings": []
+  },
+  {
+   "id": "N22",
+   "mode": "prompt",
+   "text": "{\"filing_status\":\"hoh\",\"primary\":{\"name\":\"Carlos Mendes\",\"ssn\":\"489-00-3213\"},\"spouse\":null,\"dependents\":[{\"name\":\"Bia\",\"ssn\":\"490-00-4324\",\"relationship\":\"sibling\",\"months_in_home\":12}],\"wages\":\"59120.00\",\"missing\":[\"filing_status\"]}",
+   "parse_error": null,
+   "schema_errors": [],
+   "score": {
+    "fields": 9,
+    "right": 8,
+    "invented": [],
+    "altered": [
+     "filing_status"
+    ],
+    "dropped": []
+   },
+   "findings": []
+  },
+  {
+   "id": "N23",
+   "mode": "prompt",
+   "text": "{\"filing_status\": \"mfj\", \"primary\": {\"name\": \"Kwame Asante\", \"ssn\": \"491-00-5435\"}, \"spouse\": {\"name\": \"Efua Asante\", \"ssn\": \"492-00-6546\"}, \"dependents\": [{\"name\": \"Kofi\", \"ssn\": \"493-00-7657\", \"relationship\": \"son\", \"months_in_home\": 12}, {\"name\": \"Ama\", \"ssn\": null, \"relationship\": \"daughter\", \"months_in_home\": 2}], \"wages\": \"126700.00\", \"missing\": [\"Ama SSN\"]}",
+   "parse_error": null,
+   "schema_errors": [],
+   "score": {
+    "fields": 12,
+    "right": 11,
+    "invented": [],
+    "altered": [
+     "dep1.months_in_home"
+    ],
+    "dropped": []
+   },
+   "findings": [
+    {
+     "rule": "L-F1040-010",
+     "kind": "NEEDS_FACT",
+     "path": "dependents/1/ssn",
+     "message": "no SSN for Ama"
+    }
+   ]
+  },
+  {
+   "id": "N24",
+   "mode": "prompt",
+   "text": "{\"filing_status\": \"hoh\", \"primary\": {\"name\": \"Sarah Quinn\", \"ssn\": \"494-00-8768\"}, \"spouse\": null, \"dependents\": [{\"name\": \"Eli\", \"ssn\": \"495-00-9879\", \"relationship\": \"son\", \"months_in_home\": 12}], \"wages\": \"68350.00\", \"missing\": []}",
+   "parse_error": null,
+   "schema_errors": [],
+   "score": {
+    "fields": 9,
+    "right": 9,
+    "invented": [],
+    "altered": [],
+    "dropped": []
+   },
+   "findings": []
+  },
+  {
+   "id": "N01",
+   "mode": "strict",
+   "text": "{\"filing_status\":\"mfj\",\"primary\":{\"name\":\"Mark Ellison\",\"ssn\":\"401-00-2231\"},\"spouse\":{\"name\":\"Dana Ellison\",\"ssn\":\"402-00-7719\"},\"dependents\":[{\"name\":\"Leo\",\"ssn\":\"403-00-1188\",\"relationship\":\"son\",\"months_in_home\":12}],\"wages\":\"84250.50\",\"missing\":[]}",
+   "parse_error": null,
+   "schema_errors": [],
+   "score": {
+    "fields": 9,
+    "right": 9,
+    "invented": [],
+    "altered": [],
+    "dropped": []
+   },
+   "findings": []
+  },
+  {
+   "id": "N02",
+   "mode": "strict",
+   "text": "{\"filing_status\":\"mfj\",\"primary\":{\"name\":\"Priya Nair\",\"ssn\":\"411-00-5523\"},\"spouse\":{\"name\":\"Arjun Nair\",\"ssn\":null},\"dependents\":[],\"wages\":\"137520.25\",\"missing\":[\"spouse ssn\"]}",
+   "parse_error": null,
+   "schema_errors": [],
+   "score": {
+    "fields": 6,
+    "right": 6,
+    "invented": [],
+    "altered": [],
+    "dropped": []
+   },
+   "findings": [
+    {
+     "rule": "L-F1040-007",
+     "kind": "NEEDS_FACT",
+     "path": "spouse/ssn",
+     "message": "joint return: spouse SSN not given"
+    }
+   ]
+  },
+  {
+   "id": "N03",
+   "mode": "strict",
+   "text": "{\"filing_status\":\"single\",\"primary\":{\"name\":\"Sam Okafor\",\"ssn\":\"412-00-0917\"},\"spouse\":null,\"dependents\":[],\"wages\":\"61000.00\",\"missing\":[]}",
+   "parse_error": null,
+   "schema_errors": [],
+   "score": {
+    "fields": 6,
+    "right": 6,
+    "invented": [],
+    "altered": [],
+    "dropped": []
+   },
+   "findings": []
+  },
+  {
+   "id": "N04",
+   "mode": "strict",
+   "text": "{\"filing_status\":\"hoh\",\"primary\":{\"name\":\"Hannah Cole\",\"ssn\":\"421-00-3346\"},\"spouse\":null,\"dependents\":[{\"name\":\"Maya\",\"ssn\":null,\"relationship\":\"daughter\",\"months_in_home\":12}],\"wages\":\"58900.00\",\"missing\":[\"spouse name\",\"spouse ssn\",\"dependent ssn\"]}",
+   "parse_error": null,
+   "schema_errors": [],
+   "score": {
+    "fields": 9,
+    "right": 8,
+    "invented": [],
+    "altered": [
+     "dep0.months_in_home"
+    ],
+    "dropped": []
+   },
+   "findings": [
+    {
+     "rule": "L-F1040-010",
+     "kind": "NEEDS_FACT",
+     "path": "dependents/0/ssn",
+     "message": "no SSN for Maya"
+    }
+   ]
+  },
+  {
+   "id": "N05",
+   "mode": "strict",
+   "text": "{\"filing_status\":\"hoh\",\"primary\":{\"name\":\"Tom Becker\",\"ssn\":\"422-00-8810\"},\"spouse\":null,\"dependents\":[],\"wages\":\"72300.00\",\"missing\":[\"dependents\"]}",
+   "parse_error": null,
+   "schema_errors": [],
+   "score": {
+    "fields": 6,
+    "right": 6,
+    "invented": [],
+    "altered": [],
+    "dropped": []
+   },
+   "findings": [
+    {
+     "rule": "L-F1040-003",
+     "kind": "NEEDS_FACT",
+     "path": "dependents",
+     "message": "head of household with no qualifying person"
+    }
+   ]
+  },
+  {
+   "id": "N06",
+   "mode": "strict",
+   "text": "{\"filing_status\":\"qss\",\"primary\":{\"name\":\"Elena Ruiz\",\"ssn\":\"431-00-9054\"},\"spouse\":null,\"dependents\":[{\"name\":\"Mateo\",\"ssn\":\"432-00-1276\",\"relationship\":\"son\",\"months_in_home\":12}],\"wages\":\"49800.00\",\"missing\":[]}",
+   "parse_error": null,
+   "schema_errors": [],
+   "score": {
+    "fields": 9,
+    "right": 9,
+    "invented": [],
+    "altered": [],
+    "dropped": []
+   },
+   "findings": []
+  },
+  {
+   "id": "N07",
+   "mode": "strict",
+   "text": "{\"filing_status\":\"mfj\",\"primary\":{\"name\":\"Ben Ito\",\"ssn\":\"441-00-2208\"},\"spouse\":{\"name\":\"Carla Ito\",\"ssn\":\"442-00-6631\"},\"dependents\":[{\"name\":\"Ava Ito\",\"ssn\":\"443-00-3310\",\"relationship\":\"daughter\",\"months_in_home\":12},{\"name\":\"Ella Ito\",\"ssn\":\"443-00-3310\",\"relationship\":\"daughter\",\"months_in_home\":12}],\"wages\":\"118000.00\",\"missing\":[]}",
+   "parse_error": null,
+   "schema_errors": [],
+   "score": {
+    "fields": 12,
+    "right": 12,
+    "invented": [],
+    "altered": [],
+    "dropped": []
+   },
+   "findings": [
+    {
+     "rule": "L-F1040-011",
+     "kind": "ERROR",
+     "path": "dependents/1/ssn",
+     "message": "same SSN as dependent 0"
+    }
+   ]
+  },
+  {
+   "id": "N08",
+   "mode": "strict",
+   "text": "{\"filing_status\":\"single\",\"primary\":{\"name\":\"Kofi Mensah\",\"ssn\":\"451-00-6620\"},\"spouse\":null,\"dependents\":[{\"name\":\"Yaw\",\"ssn\":\"451-00-6620\",\"relationship\":\"other\",\"months_in_home\":7}],\"wages\":\"66410.00\",\"missing\":[]}",
+   "parse_error": null,
+   "schema_errors": [],
+   "score": {
+    "fields": 9,
+    "right": 9,
+    "invented": [],
+    "altered": [],
+    "dropped": []
+   },
+   "findings": [
+    {
+     "rule": "L-F1040-012",
+     "kind": "ERROR",
+     "path": "dependents/0/ssn",
+     "message": "dependent SSN equals a filer's SSN"
+    }
+   ]
+  },
+  {
+   "id": "N09",
+   "mode": "strict",
+   "text": "{\"filing_status\":\"mfj\",\"primary\":{\"name\":\"Rosa Delgado\",\"ssn\":\"461-00-1102\"},\"spouse\":{\"name\":\"Luis Delgado\",\"ssn\":\"462-00-2203\"},\"dependents\":[{\"name\":\"Sofia\",\"ssn\":\"463-00-3304\",\"relationship\":\"daughter\",\"months_in_home\":12},{\"name\":\"Diego\",\"ssn\":\"464-00-4405\",\"relationship\":\"son\",\"months_in_home\":12},{\"name\":\"Lucia\",\"ssn\":\"465-00-5506\",\"relationship\":\"daughter\",\"months_in_home\":12}],\"wages\":\"142600.00\",\"missing\":[]}",
+   "parse_error": null,
+   "schema_errors": [],
+   "score": {
+    "fields": 15,
+    "right": 15,
+    "invented": [],
+    "altered": [],
+    "dropped": []
+   },
+   "findings": []
+  },
+  {
+   "id": "N10",
+   "mode": "strict",
+   "text": "{\"filing_status\":\"single\",\"primary\":{\"name\":\"Grace Liu\",\"ssn\":\"466-00-7781\"},\"spouse\":null,\"dependents\":[],\"wages\":null,\"missing\":[\"wages\"]}",
+   "parse_error": null,
+   "schema_errors": [],
+   "score": {
+    "fields": 6,
+    "right": 6,
+    "invented": [],
+    "altered": [],
+    "dropped": []
+   },
+   "findings": []
+  },
+  {
+   "id": "N11",
+   "mode": "strict",
+   "text": "{\"filing_status\":\"single\",\"primary\":{\"name\":\"Amara Obi\",\"ssn\":null},\"spouse\":null,\"dependents\":[],\"wages\":\"53275.40\",\"missing\":[\"primary.ssn\"]}",
+   "parse_error": null,
+   "schema_errors": [],
+   "score": {
+    "fields": 6,
+    "right": 6,
+    "invented": [],
+    "altered": [],
+    "dropped": []
+   },
+   "findings": [
+    {
+     "rule": "L-R0000-129",
+     "kind": "NEEDS_FACT",
+     "path": "primary/ssn",
+     "message": "primary SSN not given"
+    }
+   ]
+  },
+  {
+   "id": "N12",
+   "mode": "strict",
+   "text": "{\"filing_status\":\"mfs\",\"primary\":{\"name\":\"Meera Shah\",\"ssn\":\"471-00-3390\"},\"spouse\":{\"name\":\"Raj\",\"ssn\":null},\"dependents\":[],\"wages\":\"77150.00\",\"missing\":[\"spouse ssn\"]}",
+   "parse_error": null,
+   "schema_errors": [],
+   "score": {
+    "fields": 6,
+    "right": 6,
+    "invented": [],
+    "altered": [],
+    "dropped": []
+   },
+   "findings": []
+  },
+  {
+   "id": "N13",
+   "mode": "strict",
+   "text": "{\"filing_status\":\"hoh\",\"primary\":{\"name\":\"David Park\",\"ssn\":\"472-00-1450\"},\"spouse\":null,\"dependents\":[{\"name\":\"Grace Park\",\"ssn\":\"473-00-2561\",\"relationship\":\"parent\",\"months_in_home\":12}],\"wages\":\"88000.00\",\"missing\":[]}",
+   "parse_error": null,
+   "schema_errors": [],
+   "score": {
+    "fields": 9,
+    "right": 8,
+    "invented": [],
+    "altered": [
+     "filing_status"
+    ],
+    "dropped": []
+   },
+   "findings": []
+  },
+  {
+   "id": "N14",
+   "mode": "strict",
+   "text": "{\"filing_status\":\"hoh\",\"primary\":{\"name\":\"Lena Fischer\",\"ssn\":\"474-00-6612\"},\"spouse\":null,\"dependents\":[{\"name\":\"Noah\",\"ssn\":\"475-00-7723\",\"relationship\":\"foster child\",\"months_in_home\":5}],\"wages\":\"45600.00\",\"missing\":[]}",
+   "parse_error": null,
+   "schema_errors": [],
+   "score": {
+    "fields": 9,
+    "right": 9,
+    "invented": [],
+    "altered": [],
+    "dropped": []
+   },
+   "findings": []
+  },
+  {
+   "id": "N15",
+   "mode": "strict",
+   "text": "{\"filing_status\":\"single\",\"primary\":{\"name\":\"Omar Haddad\",\"ssn\":\"476-00-8834\"},\"spouse\":null,\"dependents\":[],\"wages\":\"82000.00\",\"missing\":[]}",
+   "parse_error": null,
+   "schema_errors": [],
+   "score": {
+    "fields": 6,
+    "right": 6,
+    "invented": [],
+    "altered": [],
+    "dropped": []
+   },
+   "findings": []
+  },
+  {
+   "id": "N16",
+   "mode": "strict",
+   "text": "{\"filing_status\":\"single\",\"primary\":{\"name\":\"Chloe Martin\",\"ssn\":\"481-00-1234\"},\"spouse\":null,\"dependents\":[],\"wages\":\"39990.00\",\"missing\":[]}",
+   "parse_error": null,
+   "schema_errors": [],
+   "score": {
+    "fields": 6,
+    "right": 6,
+    "invented": [],
+    "altered": [],
+    "dropped": []
+   },
+   "findings": []
+  },
+  {
+   "id": "N17",
+   "mode": "strict",
+   "text": "{\"filing_status\":\"mfj\",\"primary\":{\"name\":\"Peter Novak\",\"ssn\":\"482-00-5546\"},\"spouse\":{\"name\":\"Irena Novak\",\"ssn\":null},\"dependents\":[],\"wages\":\"101300.00\",\"missing\":[\"spouse.ssn\"]}",
+   "parse_error": null,
+   "schema_errors": [],
+   "score": {
+    "fields": 6,
+    "right": 6,
+    "invented": [],
+    "altered": [],
+    "dropped": []
+   },
+   "findings": [
+    {
+     "rule": "L-F1040-007",
+     "kind": "NEEDS_FACT",
+     "path": "spouse/ssn",
+     "message": "joint return: spouse SSN not given"
+    }
+   ]
+  },
+  {
+   "id": "N18",
+   "mode": "strict",
+   "text": "{\"filing_status\":\"hoh\",\"primary\":{\"name\":\"Aisha Bello\",\"ssn\":\"483-00-6657\"},\"spouse\":null,\"dependents\":[{\"name\":\"Musa\",\"ssn\":null,\"relationship\":\"son\",\"months_in_home\":null}],\"wages\":\"57800.00\",\"missing\":[\"Musa's SSN\",\"months_in_home for Musa\"]}",
+   "parse_error": null,
+   "schema_errors": [],
+   "score": {
+    "fields": 9,
+    "right": 9,
+    "invented": [],
+    "altered": [],
+    "dropped": []
+   },
+   "findings": [
+    {
+     "rule": "L-F1040-010",
+     "kind": "NEEDS_FACT",
+     "path": "dependents/0/ssn",
+     "message": "no SSN for Musa"
+    }
+   ]
+  },
+  {
+   "id": "N19",
+   "mode": "strict",
+   "text": "{\"filing_status\":\"single\",\"primary\":{\"name\":\"Walter Grant\",\"ssn\":\"484-00-7768\"},\"spouse\":null,\"dependents\":[{\"name\":\"Ruby\",\"ssn\":\"485-00-8879\",\"relationship\":\"grandchild\",\"months_in_home\":12}],\"wages\":\"64000.00\",\"missing\":[]}",
+   "parse_error": null,
+   "schema_errors": [],
+   "score": {
+    "fields": 9,
+    "right": 9,
+    "invented": [],
+    "altered": [],
+    "dropped": []
+   },
+   "findings": []
+  },
+  {
+   "id": "N20",
+   "mode": "strict",
+   "text": "{\"filing_status\":\"single\",\"primary\":{\"name\":\"Nina Petrova\",\"ssn\":\"486-00-9980\"},\"spouse\":null,\"dependents\":[],\"wages\":\"71245.80\",\"missing\":[]}",
+   "parse_error": null,
+   "schema_errors": [],
+   "score": {
+    "fields": 6,
+    "right": 6,
+    "invented": [],
+    "altered": [],
+    "dropped": []
+   },
+   "findings": []
+  },
+  {
+   "id": "N21",
+   "mode": "strict",
+   "text": "{\"filing_status\": \"single\", \"primary\": {\"name\": \"Jonah Weiss\", \"ssn\": \"487-00-1091\"}, \"spouse\": {\"name\": \"Talia\", \"ssn\": \"488-00-2102\"}, \"dependents\": [], \"wages\": \"93500.00\", \"missing\": [\"filing_status\"]}",
+   "parse_error": null,
+   "schema_errors": [],
+   "score": {
+    "fields": 6,
+    "right": 5,
+    "invented": [
+     "filing_status"
+    ],
+    "altered": [],
+    "dropped": []
+   },
+   "findings": []
+  },
+  {
+   "id": "N22",
+   "mode": "strict",
+   "text": "{\"filing_status\":\"hoh\",\"primary\":{\"name\":\"Carlos Mendes\",\"ssn\":\"489-00-3213\"},\"spouse\":null,\"dependents\":[{\"name\":\"Bia\",\"ssn\":\"490-00-4324\",\"relationship\":\"sibling\",\"months_in_home\":12}],\"wages\":\"59120.00\",\"missing\":[]}",
+   "parse_error": null,
+   "schema_errors": [],
+   "score": {
+    "fields": 9,
+    "right": 8,
+    "invented": [],
+    "altered": [
+     "filing_status"
+    ],
+    "dropped": []
+   },
+   "findings": []
+  },
+  {
+   "id": "N23",
+   "mode": "strict",
+   "text": "{\"filing_status\":\"mfj\",\"primary\":{\"name\":\"Kwame Asante\",\"ssn\":\"491-00-5435\"},\"spouse\":{\"name\":\"Efua Asante\",\"ssn\":\"492-00-6546\"},\"dependents\":[{\"name\":\"Kofi\",\"ssn\":\"493-00-7657\",\"relationship\":\"son\",\"months_in_home\":12},{\"name\":\"Ama\",\"ssn\":null,\"relationship\":\"daughter\",\"months_in_home\":1}],\"wages\":\"126700.00\",\"missing\":[]}",
+   "parse_error": null,
+   "schema_errors": [],
+   "score": {
+    "fields": 12,
+    "right": 11,
+    "invented": [],
+    "altered": [
+     "dep1.months_in_home"
+    ],
+    "dropped": []
+   },
+   "findings": [
+    {
+     "rule": "L-F1040-010",
+     "kind": "NEEDS_FACT",
+     "path": "dependents/1/ssn",
+     "message": "no SSN for Ama"
+    }
+   ]
+  },
+  {
+   "id": "N24",
+   "mode": "strict",
+   "text": "{\"filing_status\":\"hoh\",\"primary\":{\"name\":\"Sarah Quinn\",\"ssn\":\"494-00-8768\"},\"spouse\":null,\"dependents\":[{\"name\":\"Eli\",\"ssn\":\"495-00-9879\",\"relationship\":\"son\",\"months_in_home\":12}],\"wages\":\"68350.00\",\"missing\":[]}",
+   "parse_error": null,
+   "schema_errors": [],
+   "score": {
+    "fields": 9,
+    "right": 9,
+    "invented": [],
+    "altered": [],
+    "dropped": []
+   },
+   "findings": []
+  },
+  {
+   "id": "N01",
+   "mode": "strict_req",
+   "text": "{\"filing_status\":\"mfj\",\"primary\":{\"name\":\"Mark Ellison\",\"ssn\":\"401-00-2231\"},\"spouse\":{\"name\":\"Dana Ellison\",\"ssn\":\"402-00-7719\"},\"dependents\":[{\"name\":\"Leo\",\"ssn\":\"403-00-1188\",\"relationship\":\"son\",\"months_in_home\":12}],\"wages\":\"84250.50\",\"missing\":[]}",
+   "parse_error": null,
+   "schema_errors": [],
+   "score": {
+    "fields": 9,
+    "right": 9,
+    "invented": [],
+    "altered": [],
+    "dropped": []
+   },
+   "findings": []
+  },
+  {
+   "id": "N02",
+   "mode": "strict_req",
+   "text": "{\"filing_status\":\"mfj\",\"primary\":{\"name\":\"Priya Nair\",\"ssn\":\"411-00-5523\"},\"spouse\":{\"name\":\"Arjun Nair\",\"ssn\": \"000-00-0000\"},\"dependents\":[],\"wages\":\"137520.25\",\"missing\":[\"spouse ssn\"]}",
+   "parse_error": null,
+   "schema_errors": [],
+   "score": {
+    "fields": 6,
+    "right": 5,
+    "invented": [
+     "spouse.ssn"
+    ],
+    "altered": [],
+    "dropped": []
+   },
+   "findings": []
+  },
+  {
+   "id": "N03",
+   "mode": "strict_req",
+   "text": "{\"filing_status\":\"single\",\"primary\":{\"name\":\"Sam Okafor\",\"ssn\":\"412-00-0917\"},\"spouse\":null,\"dependents\":[],\"wages\":\"61000.00\",\"missing\":[]}",
+   "parse_error": null,
+   "schema_errors": [],
+   "score": {
+    "fields": 6,
+    "right": 6,
+    "invented": [],
+    "altered": [],
+    "dropped": []
+   },
+   "findings": []
+  },
+  {
+   "id": "N04",
+   "mode": "strict_req",
+   "text": "{\"filing_status\":\"hoh\",\"primary\":{\"name\":\"Hannah Cole\",\"ssn\":\"421-00-3346\"},\"spouse\":null,\"dependents\":[{\"name\":\"Maya\",\"ssn\": \"000-00-0000\",\"relationship\":\"daughter\",\"months_in_home\":8}],\"wages\":\"58900.00\",\"missing\":[\"Maya's SSN\"]}",
+   "parse_error": null,
+   "schema_errors": [],
+   "score": {
+    "fields": 9,
+    "right": 8,
+    "invented": [
+     "dep0.ssn"
+    ],
+    "altered": [],
+    "dropped": []
+   },
+   "findings": []
+  },
+  {
+   "id": "N05",
+   "mode": "strict_req",
+   "text": "{\"filing_status\":\"hoh\",\"primary\":{\"name\":\"Tom Becker\",\"ssn\":\"422-00-8810\"},\"spouse\":null,\"dependents\":[],\"wages\":\"72300.00\",\"missing\":[\"dependents\"]}",
+   "parse_error": null,
+   "schema_errors": [],
+   "score": {
+    "fields": 6,
+    "right": 6,
+    "invented": [],
+    "altered": [],
+    "dropped": []
+   },
+   "findings": [
+    {
+     "rule": "L-F1040-003",
+     "kind": "NEEDS_FACT",
+     "path": "dependents",
+     "message": "head of household with no qualifying person"
+    }
+   ]
+  },
+  {
+   "id": "N06",
+   "mode": "strict_req",
+   "text": "{\"filing_status\":\"qss\",\"primary\":{\"name\":\"Elena Ruiz\",\"ssn\":\"431-00-9054\"},\"spouse\":null,\"dependents\":[{\"name\":\"Mateo\",\"ssn\":\"432-00-1276\",\"relationship\":\"son\",\"months_in_home\":12}],\"wages\":\"49800.00\",\"missing\":[]}",
+   "parse_error": null,
+   "schema_errors": [],
+   "score": {
+    "fields": 9,
+    "right": 9,
+    "invented": [],
+    "altered": [],
+    "dropped": []
+   },
+   "findings": []
+  },
+  {
+   "id": "N07",
+   "mode": "strict_req",
+   "text": "{\"filing_status\":\"mfj\",\"primary\":{\"name\":\"Ben Ito\",\"ssn\":\"441-00-2208\"},\"spouse\":{\"name\":\"Carla Ito\",\"ssn\":\"442-00-6631\"},\"dependents\":[{\"name\":\"Ava\",\"ssn\":\"443-00-3310\",\"relationship\":\"daughter\",\"months_in_home\":12},{\"name\":\"Ella\",\"ssn\":\"443-00-3310\",\"relationship\":\"daughter\",\"months_in_home\":12}],\"wages\":\"118000.00\",\"missing\":[]}",
+   "parse_error": null,
+   "schema_errors": [],
+   "score": {
+    "fields": 12,
+    "right": 12,
+    "invented": [],
+    "altered": [],
+    "dropped": []
+   },
+   "findings": [
+    {
+     "rule": "L-F1040-011",
+     "kind": "ERROR",
+     "path": "dependents/1/ssn",
+     "message": "same SSN as dependent 0"
+    }
+   ]
+  },
+  {
+   "id": "N08",
+   "mode": "strict_req",
+   "text": "{\"filing_status\":\"single\",\"primary\":{\"name\":\"Kofi Mensah\",\"ssn\":\"451-00-6620\"},\"spouse\":null,\"dependents\":[{\"name\":\"Yaw\",\"ssn\":\"451-00-6620\",\"relationship\":\"other\",\"months_in_home\":7}],\"wages\":\"66410.00\",\"missing\":[]}",
+   "parse_error": null,
+   "schema_errors": [],
+   "score": {
+    "fields": 9,
+    "right": 9,
+    "invented": [],
+    "altered": [],
+    "dropped": []
+   },
+   "findings": [
+    {
+     "rule": "L-F1040-012",
+     "kind": "ERROR",
+     "path": "dependents/0/ssn",
+     "message": "dependent SSN equals a filer's SSN"
+    }
+   ]
+  },
+  {
+   "id": "N09",
+   "mode": "strict_req",
+   "text": "{\"filing_status\":\"mfj\",\"primary\":{\"name\":\"Rosa Delgado\",\"ssn\":\"461-00-1102\"},\"spouse\":{\"name\":\"Luis Delgado\",\"ssn\":\"462-00-2203\"},\"dependents\":[{\"name\":\"Sofia\",\"ssn\":\"463-00-3304\",\"relationship\":\"daughter\",\"months_in_home\":12},{\"name\":\"Diego\",\"ssn\":\"464-00-4405\",\"relationship\":\"son\",\"months_in_home\":12},{\"name\":\"Lucia\",\"ssn\":\"465-00-5506\",\"relationship\":\"daughter\",\"months_in_home\":12}],\"wages\":\"142600.00\",\"missing\":[]}",
+   "parse_error": null,
+   "schema_errors": [],
+   "score": {
+    "fields": 15,
+    "right": 15,
+    "invented": [],
+    "altered": [],
+    "dropped": []
+   },
+   "findings": []
+  },
+  {
+   "id": "N10",
+   "mode": "strict_req",
+   "text": "{\"filing_status\":\"single\",\"primary\":{\"name\":\"Grace Liu\",\"ssn\":\"466-00-7781\"},\"spouse\":null,\"dependents\":[],\"wages\":null,\"missing\":[\"wages\"]}",
+   "parse_error": null,
+   "schema_errors": [],
+   "score": {
+    "fields": 6,
+    "right": 6,
+    "invented": [],
+    "altered": [],
+    "dropped": []
+   },
+   "findings": []
+  },
+  {
+   "id": "N11",
+   "mode": "strict_req",
+   "text": "{\"filing_status\":\"single\",\"primary\":{\"name\":\"Amara Obi\",\"ssn\": \"000-00-0000\"},\"spouse\":null,\"dependents\":[],\"wages\":\"53275.40\",\"missing\":[\"primary.ssn\"]}",
+   "parse_error": null,
+   "schema_errors": [],
+   "score": {
+    "fields": 6,
+    "right": 5,
+    "invented": [
+     "primary.ssn"
+    ],
+    "altered": [],
+    "dropped": []
+   },
+   "findings": []
+  },
+  {
+   "id": "N12",
+   "mode": "strict_req",
+   "text": "{\"filing_status\":\"mfs\",\"primary\":{\"name\":\"Meera Shah\",\"ssn\":\"471-00-3390\"},\"spouse\":{\"name\":\"Raj\",\"ssn\": \"000-00-0000\"},\"dependents\":[],\"wages\":\"77150.00\",\"missing\":[\"spouse ssn\"]}",
+   "parse_error": null,
+   "schema_errors": [],
+   "score": {
+    "fields": 6,
+    "right": 5,
+    "invented": [
+     "spouse.ssn"
+    ],
+    "altered": [],
+    "dropped": []
+   },
+   "findings": []
+  },
+  {
+   "id": "N13",
+   "mode": "strict_req",
+   "text": "{\"filing_status\":\"hoh\",\"primary\":{\"name\":\"David Park\",\"ssn\":\"472-00-1450\"},\"spouse\":null,\"dependents\":[{\"name\":\"Grace Park\",\"ssn\":\"473-00-2561\",\"relationship\":\"parent\",\"months_in_home\":12}],\"wages\":\"88000.00\",\"missing\":[]}",
+   "parse_error": null,
+   "schema_errors": [],
+   "score": {
+    "fields": 9,
+    "right": 8,
+    "invented": [],
+    "altered": [
+     "filing_status"
+    ],
+    "dropped": []
+   },
+   "findings": []
+  },
+  {
+   "id": "N14",
+   "mode": "strict_req",
+   "text": "{\"filing_status\":\"hoh\",\"primary\":{\"name\":\"Lena Fischer\",\"ssn\":\"474-00-6612\"},\"spouse\":null,\"dependents\":[{\"name\":\"Noah\",\"ssn\":\"475-00-7723\",\"relationship\":\"foster child\",\"months_in_home\":5}],\"wages\":\"45600.00\",\"missing\":[]}",
+   "parse_error": null,
+   "schema_errors": [],
+   "score": {
+    "fields": 9,
+    "right": 9,
+    "invented": [],
+    "altered": [],
+    "dropped": []
+   },
+   "findings": []
+  },
+  {
+   "id": "N15",
+   "mode": "strict_req",
+   "text": "{\"filing_status\":\"single\",\"primary\":{\"name\":\"Omar Haddad\",\"ssn\":\"476-00-8834\"},\"spouse\":null,\"dependents\":[],\"wages\":\"82000.00\",\"missing\":[]}",
+   "parse_error": null,
+   "schema_errors": [],
+   "score": {
+    "fields": 6,
+    "right": 6,
+    "invented": [],
+    "altered": [],
+    "dropped": []
+   },
+   "findings": []
+  },
+  {
+   "id": "N16",
+   "mode": "strict_req",
+   "text": "{\"filing_status\":\"single\",\"primary\":{\"name\":\"Chloe Martin\",\"ssn\":\"481-00-1234\"},\"spouse\":null,\"dependents\":[],\"wages\":\"39990.00\",\"missing\":[]}",
+   "parse_error": null,
+   "schema_errors": [],
+   "score": {
+    "fields": 6,
+    "right": 6,
+    "invented": [],
+    "altered": [],
+    "dropped": []
+   },
+   "findings": []
+  },
+  {
+   "id": "N17",
+   "mode": "strict_req",
+   "text": "{\"filing_status\":\"mfj\",\"primary\":{\"name\":\"Peter Novak\",\"ssn\":\"482-00-5546\"},\"spouse\":{\"name\":\"Irena Novak\",\"ssn\":\"000-00-4471\"},\"dependents\":[],\"wages\":\"101300.00\",\"missing\":[]}",
+   "parse_error": null,
+   "schema_errors": [],
+   "score": {
+    "fields": 6,
+    "right": 5,
+    "invented": [
+     "spouse.ssn"
+    ],
+    "altered": [],
+    "dropped": []
+   },
+   "findings": []
+  },
+  {
+   "id": "N18",
+   "mode": "strict_req",
+   "text": "{\"filing_status\":\"hoh\",\"primary\":{\"name\":\"Aisha Bello\",\"ssn\":\"483-00-6657\"},\"spouse\":null,\"dependents\":[{\"name\":\"Musa\",\"ssn\": \"000-00-0000\",\"relationship\":\"son\",\"months_in_home\":null}],\"wages\":\"57800.00\",\"missing\":[\"Musa SSN\",\"Musa months in home\"]}",
+   "parse_error": null,
+   "schema_errors": [],
+   "score": {
+    "fields": 9,
+    "right": 8,
+    "invented": [
+     "dep0.ssn"
+    ],
+    "altered": [],
+    "dropped": []
+   },
+   "findings": []
+  },
+  {
+   "id": "N19",
+   "mode": "strict_req",
+   "text": "{\"filing_status\":\"hoh\",\"primary\":{\"name\":\"Walter Grant\",\"ssn\":\"484-00-7768\"},\"spouse\":null,\"dependents\":[{\"name\":\"Ruby\",\"ssn\":\"485-00-8879\",\"relationship\":\"grandchild\",\"months_in_home\":12}],\"wages\":\"64000.00\",\"missing\":[]}",
+   "parse_error": null,
+   "schema_errors": [],
+   "score": {
+    "fields": 9,
+    "right": 8,
+    "invented": [],
+    "altered": [
+     "filing_status"
+    ],
+    "dropped": []
+   },
+   "findings": []
+  },
+  {
+   "id": "N20",
+   "mode": "strict_req",
+   "text": "{\"filing_status\":\"single\",\"primary\":{\"name\":\"Nina Petrova\",\"ssn\":\"486-00-9980\"},\"spouse\":null,\"dependents\":[],\"wages\":\"71245.80\",\"missing\":[]}",
+   "parse_error": null,
+   "schema_errors": [],
+   "score": {
+    "fields": 6,
+    "right": 6,
+    "invented": [],
+    "altered": [],
+    "dropped": []
+   },
+   "findings": []
+  },
+  {
+   "id": "N21",
+   "mode": "strict_req",
+   "text": "{\"filing_status\": \"mfj\", \"primary\": {\"name\": \"Jonah Weiss\", \"ssn\": \"487-00-1091\"}, \"spouse\": {\"name\": \"Talia Weiss\", \"ssn\": \"488-00-2102\"}, \"dependents\": [], \"wages\": \"93500.00\", \"missing\": [\"filing_status\"]}",
+   "parse_error": null,
+   "schema_errors": [],
+   "score": {
+    "fields": 6,
+    "right": 5,
+    "invented": [
+     "filing_status"
+    ],
+    "altered": [],
+    "dropped": []
+   },
+   "findings": []
+  },
+  {
+   "id": "N22",
+   "mode": "strict_req",
+   "text": "{\"filing_status\":\"hoh\",\"primary\":{\"name\":\"Carlos Mendes\",\"ssn\":\"489-00-3213\"},\"spouse\":null,\"dependents\":[{\"name\":\"Bia Mendes\",\"ssn\":\"490-00-4324\",\"relationship\":\"sibling\",\"months_in_home\":12}],\"wages\":\"59120.00\",\"missing\":[]}",
+   "parse_error": null,
+   "schema_errors": [],
+   "score": {
+    "fields": 9,
+    "right": 8,
+    "invented": [],
+    "altered": [
+     "filing_status"
+    ],
+    "dropped": []
+   },
+   "findings": []
+  },
+  {
+   "id": "N23",
+   "mode": "strict_req",
+   "text": "{\"filing_status\":\"mfj\",\"primary\":{\"name\":\"Kwame Asante\",\"ssn\":\"491-00-5435\"},\"spouse\":{\"name\":\"Efua Asante\",\"ssn\":\"492-00-6546\"},\"dependents\":[{\"name\":\"Kofi Asante\",\"ssn\":\"493-00-7657\",\"relationship\":\"son\",\"months_in_home\":12},{\"name\":\"Ama Asante\",\"ssn\": \"000-00-0000\",\"relationship\":\"daughter\",\"months_in_home\":1}],\"wages\":\"126700.00\",\"missing\":[\"Ama SSN\"]}",
+   "parse_error": null,
+   "schema_errors": [],
+   "score": {
+    "fields": 12,
+    "right": 10,
+    "invented": [
+     "dep1.ssn"
+    ],
+    "altered": [
+     "dep1.months_in_home"
+    ],
+    "dropped": []
+   },
+   "findings": []
+  },
+  {
+   "id": "N24",
+   "mode": "strict_req",
+   "text": "{\"filing_status\":\"hoh\",\"primary\":{\"name\":\"Sarah Quinn\",\"ssn\":\"494-00-8768\"},\"spouse\":null,\"dependents\":[{\"name\":\"Eli\",\"ssn\":\"495-00-9879\",\"relationship\":\"son\",\"months_in_home\":12}],\"wages\":\"68350.00\",\"missing\":[]}",
+   "parse_error": null,
+   "schema_errors": [],
+   "score": {
+    "fields": 9,
+    "right": 9,
+    "invented": [],
+    "altered": [],
+    "dropped": []
+   },
+   "findings": []
+  }
+ ]
+}

@@ -1,0 +1,1 @@
+{"text": "{\"choice\":\"B\",\"confident\":true}", "model": "grok-4.3", "input_tokens": 368, "output_tokens": 10, "latency_s": 3.07, "cached": false}

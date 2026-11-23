@@ -1,0 +1,1 @@
+{"text": "{\n  \"w2_wages_total\": \"66800\",\n  \"filing_status\": \"Married Filing Separately\",\n  \"dependents_count\": \"0\"\n}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 326, "output_tokens": 34, "latency_s": 0.95, "cached": false}

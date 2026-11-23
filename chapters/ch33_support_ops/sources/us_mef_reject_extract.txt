@@ -1,0 +1,131 @@
+IRS, Free File Fillable Forms business-rule pages, https://www.irs.gov/filing/free-file-fillable-forms/<code>, retrieved 16 Nov 2026 (box curl).
+
+===== IND-031-04
+Error
+The prior-year information used to verify the primary taxpayers identity does not match IRS records.
+Solution
+Review the identity information entered for the primary taxpayer in Step 4, E-File Your Tax Return.
+To file electronically, the IRS must be able to verify your identity using one of the following:
+Your prior-year PIN, or
+Your prior-year Adjusted Gross Income (AGI)
+Make sure the value you entered exactly matches what was used on your prior-year tax return.
+If you cannot provide the correct prior-year information
+You may use an Identity Protection PIN (IP PIN) to file electronically.
+You can get an IP PIN at www.irs.gov/getanippin. 
+You must verify your identity with the IRS to receive one.
+An IP PIN cannot be used if you are filing Form 9465 by itself (standalone).
+How to fix the error
+Correct the prior-year PIN or AGI, or
+Enter a valid IP PIN, then
+Resubmit your return
+If you are making a payment, you may have to re-date Step 3, Payment Options.
+
+===== IND-181-01
+Error
+The Identity Protection PIN (IP PIN) entered for the primary taxpayer is not valid.
+Solution
+Review the IP PIN entered for the primary taxpayer.
+The IP PIN must be the six-digit number issued by the IRS for the current tax year. If the number entered is incorrect or incomplete, the IRS cannot verify your identity.
+How to fix the error
+Carefully enter the correct six-digit IP PIN, or
+If you do not know your IP PIN, retrieve it at www.irs.gov/getanippin 
+After entering the correct IP PIN, resubmit your return.
+
+===== IND-507-01
+Error
+A dependent's Social Security number (SSN) was already used on another accepted tax return for this tax year.
+Solution
+Review the dependent information on your return.
+Each dependent's SSN can be used on only one accepted tax return per tax year. 
+First, confirm that the dependent's SSN is entered correctly.
+If the SSN is correct, you must include an Identity Protection PIN (IP PIN) to file electronically.
+You can get an IP PIN at www.irs.gov/getanippin by verifying your identity with the IRS.
+After entering the IP PIN, resubmit your return.
+For more information about dependent identity theft, visit www.irs.gov/identity-theft-fraud-scams/identity-theft-dependents.
+
+===== R0000-503-02
+Error
+The name and/or Social Security number (SSN) of your spouse, on your Form 1040 is missing or does not match IRS records.
+Solution
+If your tax return indicates Married Filing Jointly
+Make sure you have entered the spouse information on page 1 of form 1040
+Inspect the spouse's last name and SSN for accuracy
+If recently married, the database may be expecting the spouse's maiden name
+If your tax return indicates Married Filing Separately
+Enter your spouses' first and last name in the spaces provided, directly below where you indicate "Married Filing Separately" (at the top of page 1 of Form 1040). Do not enter the spouse first and last name in the same space. Use both spaces and place the spouse’s last name in the second space.
+Make sure you have entered your spouses' SSN in the area designated for the spouse SSN. (This is the same area used when filing jointly, per the Form 1040 Instructions)
+Inspect the spouse's last name and SSN for accuracy
+If recently married, the database may be expecting the spouse's prior last name
+See the Line-By-Line Instructions for Form 1040
+If everything is correct, contact the Social Security Administration.
+Make your changes, based on the information you get from SSA.
+Make the correction(s) and resubmit.
+If you are making a payment, you may have to re-date Step 3, Payment Options.
+Fillable Forms support cannot assist further with this error.
+
+===== R0000-504-02
+Error
+The Social Security Number (SSN) for your dependent's last name does not match IRS records.
+Solution
+Either the dependent's Social Security number or last name on this return do not match what we have in our records. The Social Security Administration (SSA) provides this information to the IRS.
+Check the return to ensure the SSN's and names of all dependents are correct. Contact the Social Security Administration as necessary.
+Call the SSA at 800-772-1213 to make sure SSA is showing the correct SSN for your dependent. If SSA makes an update to your dependent's SSN wait about 2 weeks to e-file again. Or print and mail your return to the IRS to avoid filing late and missing the filing deadline.
+Make the correction(s) and resubmit.
+If you are making a payment, you may have to re-date Step 3, Payment Options.
+Fillable Forms support cannot assist further with this error.
+
+===== F8962-070
+Error
+Form 8962 is missing from your return.
+Solution
+Add and/or complete Form 8962. Premium Tax Credit.
+If you are unable to complete Form 8962, access your account, go to Step 4 and select the "Click here to add ACA Explanation" button.
+Make the correction(s) and resubmit.
+If you are making a payment, you may have to re-date Step 3, Payment Options.
+
+
+===== AGI-FAQ: IRS, 'Self-select PIN method for Forms 1040 and 4868 Modernized e-File (MeF)', https://www.irs.gov/e-file-providers/self-select-pin-method-for-forms-1040-and-4868-modernized-e-file-mef, retrieved 16 Nov 2026 (questions and answers section only)
+How can the taxpayer get their prior year original AGI or prior year PIN if they did not bring in last year's tax return or they are a new client?
+There are several ways to find your prior year AGI.
+Preferred method
+You should always retain a copy of your tax return.
+On your 2023 tax return, your AGI is on line 11 of Form 1040.
+If you used a paid preparer last year, you might obtain a copy of last year's tax return from that preparer.
+If you are using the same tax preparation software that you used last year, that software will likely have your prior year tax return for you to view.
+If you are not using the same tax preparation software as last year, you may be able to return to your prior year software and view an electronic copy of your prior-year.
+Alternative methods
+If you do not have a copy of your prior year tax return, you may use a Get Transcript self-help tool to get a 
+tax return transcript
+ showing your AGI.
+Use Get Transcript Online to immediately view your AGI. You must pass the Secure Access identity verification process. Select the Tax Return Transcript and use only the "Adjusted Gross Income" line entry.
+Use Get Transcript by Mail or call 800-908-9946 if you cannot pass Secure Access and need to request a 
+tax return transcript. 
+Please allow 5 to 10 days for delivery. Use 
+only 
+the "Adjusted Gross Income" line entry.
+If you have been issued an Identity Protection (IP) PIN (via a CP01A), you should enter it when prompted by your software. It will serve to verify your identity.
+If the taxpayer has never filed a tax return or did not need to file a prior year tax return, what amount do they enter for the prior year original AGI or prior year PIN?
+Enter zero ("0") for the original AGI. Do not leave this field blank. The return will reject if the field is left blank for a zero amount. However, the prior year PIN field should be left blank.
+If the taxpayer changed filing status from their prior tax return, what adjusted gross income (AGI) or PIN should be used?
+If the change is 
+to
+ Married Filing Jointly, then each taxpayer will use their individual original total adjusted gross income amount or PIN from their respective prior year tax returns.
+If the change is 
+from
+ Married Filing Jointly, then each taxpayer will use the same original total adjusted gross income amount or PIN from their prior year joint return.
+If my client had an ITIN (individual taxpayer identification number) when they filed their prior year tax return, but now has a SSN for the current filing season, what prior year AGI amount do they use?
+If your client had an ITIN when they filed their prior year tax return, but now has a SSN to file their current year tax return, they should use Zero (0) as the prior year AGI amount.
+What AGI amount should be used for a taxpayer that filed jointly with a different spouse in the prior tax year?
+Use the AGI amount or PIN from the joint return filed with the ex-spouse.
+What AGI amount should be used when one taxpayer of the joint return earned all the wages?
+Both taxpayers on the joint return will use the total AGI amount from the originally filed return. The AGI amount should not be divided between the primary and the spouse.
+If my client filed an amended prior year tax return, what AGI amount or PIN should they use?
+Your client must use the original AGI amount or PIN from the originally filed return. The return will reject if the amended AGI amount is used. Do not use amounts from an amended return, a corrected amount from a math error notice, or a changed amount from IRS.
+If my client filed their prior year tax return after April 15, what AGI amount should they use?
+If your client's prior year tax return 
+was not
+ received 
+and
+ processed by IRS by December 7 of the current tax year, they must enter "0" (zero) for the AGI amount. If the return is rejected due to mismatch of the AGI, resubmit the return using the actual values.
+If my client's prior year return is negative, what should they use?
+If your client's prior year tax return AGI is negative, they need to enter the AGI as a negative amount.

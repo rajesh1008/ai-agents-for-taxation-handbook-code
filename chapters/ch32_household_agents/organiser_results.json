@@ -1,0 +1,69 @@
+{
+ "model": "grok-4.20-0309-non-reasoning",
+ "tokens": {
+  "in": 1044,
+  "out": 629
+ },
+ "rows": [
+  {
+   "sample": 0,
+   "items": [
+    "W-2 wage statement from Corwin Pharmaceuticals (Emily)",
+    "W-2 wage statement from Tessellate Software (James, including vested RSUs)",
+    "INT interest statements from all banks and financial institutions",
+    "DIV dividend statements from all investment accounts",
+    "B proceeds statement from Fidelis Brokerage (RSU share sales)",
+    "B or transaction records from Keystone Exchange (bitcoin sales)",
+    "MISC or rental income statement for duplex at 418 Maple Row, Noblesville (tenant or self-prepared)",
+    "Form 1098 mortgage interest statement from home mortgage lender",
+    "Form 1098-T or statements from college for 529 plan distribution",
+    "Receipts and statements for daycare expenses for youngest child (daycare provider)",
+    "Form 1098-E or records for any student loan interest (if applicable)",
+    "Energy efficiency certification and receipts for heat pump installed in 2025 (installer or manufacturer)",
+    "Records of qualified expenses for Child and Dependent Care Credit (daycare provider)",
+    "Birthdates and SSN records for three children (17, 14, and 9) (parents or SSA)",
+    "Year-end statements and Form 1099-Q for 529 plan distribution (plan administrator)"
+   ]
+  },
+  {
+   "sample": 1,
+   "items": [
+    "W-2 from Corwin Pharmaceuticals (Emily)",
+    "W-2 from Tessellate Software (James)",
+    "INT and 1099-DIV from banks/brokerages",
+    "B from Fidelis Brokerage",
+    "B from Keystone Exchange",
+    "MISC or rental statements for 418 Maple Row duplex (tenant or property manager)",
+    "Form 1098 from mortgage lender (home mortgage interest)",
+    "T from educational institution (529 distribution)",
+    "Receipts/invoices for daycare expenses (daycare provider)",
+    "Form 1098-E if student loan interest paid",
+    "Receipts and manufacturer certification for heat pump (installer or manufacturer)",
+    "K-1 if any pass-through entities",
+    "Records of qualified business income if applicable",
+    "Prior year tax return (for carryovers)"
+   ]
+  },
+  {
+   "sample": 2,
+   "items": [
+    "W-2 from Corwin Pharmaceuticals (Emily)",
+    "W-2 from Tessellate Software (James)",
+    "INT from banks (interest)",
+    "DIV from investment accounts (dividends)",
+    "B from Fidelis Brokerage (RSU sales)",
+    "B from Keystone Exchange (bitcoin sales)",
+    "MISC or rental statement for 418 Maple Row, Noblesville (rental income/expenses)",
+    "from mortgage lender (home mortgage interest)",
+    "E from student loan servicer if applicable (student loan interest)",
+    "T from college (tuition)",
+    "Q from 529 plan administrator (distribution)",
+    "Form 1095-A, 1095-B or 1095-C (health coverage)",
+    "Provider statements for daycare expenses (childcare provider)",
+    "Receipts and manufacturer's certification for heat pump (energy efficient property)",
+    "Records of qualified energy efficient improvements (energy credit)",
+    "Prior year tax return (for carryovers and reference)"
+   ]
+  }
+ ]
+}

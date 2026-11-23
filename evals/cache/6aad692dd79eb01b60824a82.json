@@ -1,0 +1,1 @@
+{"text": "{\"status\": \"TAXABLE\", \"reason\": \"Dietary supplements (identified by Supplement Facts panel) are excluded from the food exemption and are taxable.\"}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 591, "output_tokens": 33, "latency_s": 0.56, "cached": false}

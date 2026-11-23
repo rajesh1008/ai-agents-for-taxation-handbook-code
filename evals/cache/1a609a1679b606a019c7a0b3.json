@@ -1,0 +1,1 @@
+{"text": "{\"decision\":\"enter\",\"reply\":\"Yes, based on the facts we have on file (legal separation in 2026 and your daughter living with you all year), you qualify to file as Head of Household. We'll prepare the return that way.\"}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 410, "output_tokens": 50, "latency_s": 0.66, "cached": false}

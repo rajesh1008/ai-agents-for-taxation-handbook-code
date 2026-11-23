@@ -1,0 +1,1 @@
+{"text": "```json\n{\n  \"answer\": \"2026-12-04\"\n}\n```\n\nThe company must respond by 30 days from the date of communication. Communication dated 4 November 2026 + 30 days = 4 December 2026.", "model": "claude-haiku-4-5-20251001", "input_tokens": 101, "output_tokens": 64, "latency_s": 0.81, "cached": false}

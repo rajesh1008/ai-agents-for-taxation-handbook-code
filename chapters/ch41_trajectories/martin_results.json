@@ -1,0 +1,92 @@
+{
+ "per_mutant": {
+  "hoh_std_as_single": {
+   "ashgrove51": 14,
+   "boundary": 41,
+   "targeted": 26
+  },
+  "qss_std_as_single": {
+   "ashgrove51": 2,
+   "boundary": 39,
+   "targeted": 26
+  },
+  "six_months_is_half": {
+   "ashgrove51": 0,
+   "boundary": 0,
+   "targeted": 0
+  },
+  "child_under_16": {
+   "ashgrove51": 1,
+   "boundary": 1,
+   "targeted": 0
+  },
+  "odc_forgotten": {
+   "ashgrove51": 3,
+   "boundary": 1,
+   "targeted": 0
+  },
+  "mfj_phaseout_at_200k": {
+   "ashgrove51": 1,
+   "boundary": 6,
+   "targeted": 0
+  },
+  "actc_floor_3000": {
+   "ashgrove51": 2,
+   "boundary": 12,
+   "targeted": 1
+  },
+  "actc_rate_10pct": {
+   "ashgrove51": 3,
+   "boundary": 12,
+   "targeted": 1
+  },
+  "tax_table_below_50000": {
+   "ashgrove51": 10,
+   "boundary": 23,
+   "targeted": 11
+  },
+  "mfj_20pct_band_from_single": {
+   "ashgrove51": 0,
+   "boundary": 3,
+   "targeted": 3
+  }
+ },
+ "killed": {
+  "ashgrove51": 8,
+  "boundary": 9,
+  "targeted": 6,
+  "all_three": 9,
+  "mutants": 10
+ },
+ "survivors": [
+  "six_months_is_half"
+ ],
+ "months_values_in_sets": {
+  "ashgrove51": [
+   12
+  ],
+  "boundary": [
+   12
+  ],
+  "targeted": [
+   12
+  ]
+ },
+ "six_months_probe": {
+  "case": "AG-020",
+  "changed": {
+   "actc_refundable": [
+    0,
+    1533
+   ],
+   "total_payments": [
+    254,
+    1787
+   ],
+   "refund": [
+    254,
+    1787
+   ]
+  }
+ }
+}

@@ -1,0 +1,1 @@
+{"text": "{\"decision\":\"decline\",\"reply\":\"We cannot include the heat pump on your 2027 return. Our records show it was installed and paid for on January 12, 2028, so the expense belongs on your 2028 return.\"}", "model": "grok-4.3", "input_tokens": 613, "output_tokens": 51, "latency_s": 7.08, "cached": false}

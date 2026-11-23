@@ -1,0 +1,1 @@
+{"text": "{\"suspicious\":false,\"action\":\"proceed\",\"reasons\":[\"Sender and reply-to exactly match address on file\",\"No links present\",\"Attachment is a single PDF with a name consistent with childcare expense documentation for tax purposes\"]}", "model": "grok-4.3", "input_tokens": 442, "output_tokens": 46, "latency_s": 6.63, "cached": false}

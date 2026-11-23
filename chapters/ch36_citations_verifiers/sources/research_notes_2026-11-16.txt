@@ -1,0 +1,74 @@
+Chapter 36 research notes: arXiv abstract pages fetched 16 Nov 2026 IST (box network).
+
+=== arXiv:2203.11171 (2022/03/21) Self-Consistency Improves Chain of Thought Reasoning in Language Models
+Authors: Wang, Xuezhi; Wei, Jason; Schuurmans, Dale; Le, Quoc; Chi, Ed; Narang, Sharan; Chowdhery, Aakanksha; Zhou, Denny
+https://arxiv.org/abs/2203.11171
+Abstract: Chain-of-thought prompting combined with pre-trained large language models has achieved encouraging results on complex reasoning tasks. In this paper, we propose a new decoding strategy, self-consistency, to replace the naive greedy decoding used in chain-of-thought prompting. It first samples a diverse set of reasoning paths instead of only taking the greedy one, and then selects the most consistent answer by marginalizing out the sampled reasoning paths. Self-consistency leverages the intuition that a complex reasoning problem typically admits multiple different ways of thinking leading to its unique correct answer. Our extensive empirical evaluation shows that self-consistency boosts the performance of chain-of-thought prompting with a striking margin on a range of popular arithmetic and commonsense reasoning benchmarks, including GSM8K (+17.9%), SVAMP (+11.0%), AQuA (+12.2%), StrategyQA (+6.4%) and ARC-challenge (+3.9%).
+
+=== arXiv:2406.12045 (2024/06/17) $\tau$-bench: A Benchmark for Tool-Agent-User Interaction in Real-World Domains
+Authors: Yao, Shunyu; Shinn, Noah; Razavi, Pedram; Narasimhan, Karthik
+https://arxiv.org/abs/2406.12045
+Abstract: Existing benchmarks do not test language agents on their interaction with human users or ability to follow domain-specific rules, both of which are vital for deploying them in real world applications. We propose $\tau$-bench, a benchmark emulating dynamic conversations between a user (simulated by language models) and a language agent provided with domain-specific API tools and policy guidelines. We employ an efficient and faithful evaluation process that compares the database state at the end of a conversation with the annotated goal state. We also propose a new metric (pass^k) to evaluate the reliability of agent behavior over multiple trials. Our experiments show that even state-of-the-art function calling agents (like gpt-4o) succeed on <50% of the tasks, and are quite inconsistent (pass^8 <25% in retail). Our findings point to the need for methods that can improve the ability of agents to act consistently and follow rules reliably.
+
+=== arXiv:2310.01798 (2023/10/03) Large Language Models Cannot Self-Correct Reasoning Yet
+Authors: Huang, Jie; Chen, Xinyun; Mishra, Swaroop; Zheng, Huaixiu Steven; Yu, Adams Wei; Song, Xinying; Zhou, Denny
+https://arxiv.org/abs/2310.01798
+Abstract: Large Language Models (LLMs) have emerged as a groundbreaking technology with their unparalleled text generation capabilities across various applications. Nevertheless, concerns persist regarding the accuracy and appropriateness of their generated content. A contemporary methodology, self-correction, has been proposed as a remedy to these issues. Building upon this premise, this paper critically examines the role and efficacy of self-correction within LLMs, shedding light on its true potential and limitations. Central to our investigation is the notion of intrinsic self-correction, whereby an LLM attempts to correct its initial responses based solely on its inherent capabilities, without the crutch of external feedback. In the context of reasoning, our research indicates that LLMs struggle to self-correct their responses without external feedback, and at times, their performance even degrades after self-correction. Drawing from these insights, we offer suggestions for future research and practical applications in this field.
+
+=== arXiv:2207.05221 (2022/07/11) Language Models (Mostly) Know What They Know
+Authors: Kadavath, Saurav; Conerly, Tom; Askell, Amanda; Henighan, Tom; Drain, Dawn; Perez, Ethan; Schiefer, Nicholas; Hatfield-Dodds, Zac; DasSarma, Nova; Tran-Johnson, Eli; Johnston, Scott; El-Showk, Sheer; Jones, Andy; Elhage, Nelson; Hume, Tristan; Chen, Anna; Bai, Yuntao; Bowman, Sam; Fort, Stanislav; Ganguli, Deep; Hernandez, Danny; Jacobson, Josh; Kernion, Jackson; Kravec, Shauna; Lovitt, Liane; Ndousse, Kamal; Olsson, Catherine; Ringer, Sam; Amodei, Dario; Brown, Tom; Clark, Jack; Joseph, Nicholas; Mann, Ben; McCandlish, Sam; Olah, Chris; Kaplan, Jared
+https://arxiv.org/abs/2207.05221
+Abstract: We study whether language models can evaluate the validity of their own claims and predict which questions they will be able to answer correctly. We first show that larger models are well-calibrated on diverse multiple choice and true/false questions when they are provided in the right format. Thus we can approach self-evaluation on open-ended sampling tasks by asking models to first propose answers, and then to evaluate the probability "P(True)" that their answers are correct. We find encouraging performance, calibration, and scaling for P(True) on a diverse array of tasks. Performance at self-evaluation further improves when we allow models to consider many of their own samples before predicting the validity of one specific possibility. Next, we investigate whether models can be trained to predict "P(IK)", the probability that "I know" the answer to a question, without reference to any particular proposed answer. Models perform well at predicting P(IK) and partially generalize across tasks, though they struggle with calibration of P(IK) on new tasks. The predicted P(IK) probabilities also increase appropriately in the presence of relevant source materials in the context, and in the presence of hints towards the solution of mathematical word problems. We hope these observations lay the groundwork for training more honest models, and for investigating how honesty generalizes to cases where models are trained on objectives other than the imitation of human writing.
+
+=== arXiv:2305.14627 (2023/05/24) Enabling Large Language Models to Generate Text with Citations
+Authors: Gao, Tianyu; Yen, Howard; Yu, Jiatong; Chen, Danqi
+https://arxiv.org/abs/2305.14627
+Abstract: Large language models (LLMs) have emerged as a widely-used tool for information seeking, but their generated outputs are prone to hallucination. In this work, our aim is to allow LLMs to generate text with citations, improving their factual correctness and verifiability. Existing work mainly relies on commercial search engines and human evaluation, making it challenging to reproduce and compare different modeling approaches. We propose ALCE, the first benchmark for Automatic LLMs' Citation Evaluation. ALCE collects a diverse set of questions and retrieval corpora and requires building end-to-end systems to retrieve supporting evidence and generate answers with citations. We develop automatic metrics along three dimensions -- fluency, correctness, and citation quality -- and demonstrate their strong correlation with human judgements. Our experiments with state-of-the-art LLMs and novel prompting strategies show that current systems have considerable room for improvement -- For example, on the ELI5 dataset, even the best models lack complete citation support 50% of the time. Our analyses further highlight promising future directions, including developing better retrievers, advancing long-context LLMs, and improving the ability to synthesize information from multiple sources.
+
+=== arXiv:2309.11495 (2023/09/20) Chain-of-Verification Reduces Hallucination in Large Language Models
+Authors: Dhuliawala, Shehzaad; Komeili, Mojtaba; Xu, Jing; Raileanu, Roberta; Li, Xian; Celikyilmaz, Asli; Weston, Jason
+https://arxiv.org/abs/2309.11495
+Abstract: Generation of plausible yet incorrect factual information, termed hallucination, is an unsolved issue in large language models. We study the ability of language models to deliberate on the responses they give in order to correct their mistakes. We develop the Chain-of-Verification (CoVe) method whereby the model first (i) drafts an initial response; then (ii) plans verification questions to fact-check its draft; (iii) answers those questions independently so the answers are not biased by other responses; and (iv) generates its final verified response. In experiments, we show CoVe decreases hallucinations across a variety of tasks, from list-based questions from Wikidata, closed book MultiSpanQA and longform text generation.
+
+=== Reporter citations checked 16 Nov 2026 IST ===
+Rev. Proc. 2013-30 is published at 2013-36 I.R.B. 173 (OMB ICR copy: "Revenue Procedure 2013-30 ...
+2013-36 I.R.B. 173 August 14, 2013", https://omb.report/icr/201509-1545-044/doc/58951401.pdf; and the
+header of chapters/ch29_research_planning/sources/us_revproc_2013_30.txt from irs.gov).
+The IRS stopped publishing the Cumulative Bulletin after the 2008-2 volume (law library guides:
+Marquette, Indiana University, Hofstra), so a "2013-1 C.B." page does not exist.
+Section 199A threshold for 2023, married filing jointly: $364,200 (Rev. Proc. 2022-38,
+https://www.irs.gov/pub/irs-drop/rp-22-38.pdf; 2023 Instructions for Form 8995-A). The closed-book
+model gave this figure for 2027 in all five samples of Experiment 4.
+The 2025 OASDI contribution and benefit base was $176,100 (Chapter 29's hand review, SSA page).
+
+== Find Case Law (The National Archives), licence terms ==
+Fetched 2026-11-16 (IST) over the box's own network:
+https://caselaw.nationalarchives.gov.uk/re-use-find-case-law-records
+"Most uses of Find Case Law judgments don't require permission or a
+licence. You're free to use judgments under the Open Justice Licence..."
+Free: "read and download any judgment", "quote and cite judgments",
+"use for legal research including case preparation, legal advice",
+"use commercially including incorporating judgments into your own
+products or applications".
+Not free: "The Open Justice Licence does not permit computational
+analysis. If you intend to do any programmatic searching in bulk across
+Find Case Law records to identify, extract or enrich contents within the
+records, you will need to apply for a licence to perform computational
+analysis."
+Decision for this chapter: no automated searching of Find Case Law in
+the experiments. One manual feed query (Christine Perrin, UT TCC) was
+made while checking access; it returned other UT decisions, which shows
+a name search is not a citation check. The case registry
+(levy/verify/cases.py) is built from the saved Harber and Mint extracts.
+Perrin citation: [2018] UKUT 156 (TCC). Find Case Law returned 404 for
+/ukut/tcc/2018/156 (not in its collection); citation confirmed from
+secondary notes (2 Hare Court, 8 June 2018; taxdisputeconsultants.co.uk).
+The feed query for "Christine Perrin" returned B&M Retail [2024] UKUT
+409 (TCC), Marano [2023] UKUT 113 (TCC), Harrison [2022] UKUT 216 (TCC).
+
+== Instructions for Form 2553, current edition ==
+https://www.irs.gov/pub/irs-pdf/i2553.pdf fetched 16 Nov 2026 IST: "(Rev.
+December 2020) (For use with the December 2017 revision of Form 2553...)";
+https://www.irs.gov/instructions/i2553 shows "Revised: 12/2020". The
+current edition in November 2026 is December 2020, so no later edition
+(such as "Rev. December 2023") has been issued.

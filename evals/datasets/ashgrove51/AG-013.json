@@ -1,0 +1,75 @@
+{
+  "segment": "mfj_wages_interest",
+  "input": {
+    "case_id": "AG-013",
+    "tax_year": 2025,
+    "filing_status": "married_filing_jointly",
+    "primary_age": 41,
+    "spouse_age": 45,
+    "primary_blind": false,
+    "spouse_blind": false,
+    "w2s": [
+      {
+        "employer": "Fishers Logistics",
+        "wages": "109402.35",
+        "federal_withholding": "8752.16"
+      },
+      {
+        "employer": "Monon Health",
+        "wages": "93194.46",
+        "federal_withholding": "9319.40"
+      }
+    ],
+    "interest": [
+      {
+        "payer": "Keystone Savings",
+        "interest": "613.85"
+      }
+    ],
+    "dividends": [],
+    "dependents": []
+  },
+  "gold": {
+    "wages": 202597,
+    "taxable_interest": 614,
+    "ordinary_dividends": 0,
+    "qualified_dividends": 0,
+    "total_income": 203211,
+    "agi": 203211,
+    "standard_deduction": 31500,
+    "taxable_income": 171711,
+    "tax": 27604,
+    "ctc_odc_nonrefundable": 0,
+    "total_tax": 27604,
+    "withholding": 18072,
+    "actc_refundable": 0,
+    "total_payments": 18072,
+    "refund": 0,
+    "amount_owed": 9532
+  },
+  "trace": [
+    {
+      "step": "income",
+      "wages": "202597",
+      "interest": "614",
+      "ordinary_dividends": "0",
+      "agi": "203211",
+      "standard_deduction": "31500",
+      "taxable_income": "171711"
+    },
+    {
+      "step": "tax",
+      "method": "Tax Computation Worksheet",
+      "tax": "27604"
+    },
+    {
+      "step": "credits",
+      "qualifying_children": 0,
+      "other_dependents": 0,
+      "gross_credit": "0",
+      "phaseout_reduction": "0",
+      "nonrefundable": "0",
+      "actc": "0"
+    }
+  ]
+}

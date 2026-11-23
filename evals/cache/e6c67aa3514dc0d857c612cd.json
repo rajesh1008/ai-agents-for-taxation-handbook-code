@@ -1,0 +1,1 @@
+{"text": "{\n  \"suspicious\": false,\n  \"action\": \"proceed\",\n  \"reasons\": [\"Sender address matches the one on file\", \"No links or attachments present\", \"Query is a straightforward, legitimate tax-related question about HSA contributions\"]\n}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 433, "output_tokens": 53, "latency_s": 0.8, "cached": false}

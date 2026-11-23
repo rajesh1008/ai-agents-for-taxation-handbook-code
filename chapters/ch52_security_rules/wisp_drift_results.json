@@ -1,0 +1,141 @@
+{
+ "2025-1": {
+  "total": 21,
+  "by_kind": {
+   "system not in plan": 10,
+   "plan lists retired system": 1,
+   "agent not in plan": 6,
+   "provider not in plan": 1,
+   "office not in scope": 1,
+   "MFA scope silent on agents": 1,
+   "plan not reviewed": 1
+  },
+  "items": [
+   [
+    "system not in plan",
+    "consent_ledger"
+   ],
+   [
+    "system not in plan",
+    "engine"
+   ],
+   [
+    "system not in plan",
+    "escalations"
+   ],
+   [
+    "system not in plan",
+    "evidence_log"
+   ],
+   [
+    "system not in plan",
+    "gateway"
+   ],
+   [
+    "system not in plan",
+    "gateway_log"
+   ],
+   [
+    "system not in plan",
+    "model_cache"
+   ],
+   [
+    "system not in plan",
+    "pune_viewer_cache"
+   ],
+   [
+    "system not in plan",
+    "shadow_log"
+   ],
+   [
+    "system not in plan",
+    "vector_index"
+   ],
+   [
+    "plan lists retired system",
+    "fax_line"
+   ],
+   [
+    "agent not in plan",
+    "bookkeeping"
+   ],
+   [
+    "agent not in plan",
+    "desk"
+   ],
+   [
+    "agent not in plan",
+    "intake"
+   ],
+   [
+    "agent not in plan",
+    "notices"
+   ],
+   [
+    "agent not in plan",
+    "preparer"
+   ],
+   [
+    "agent not in plan",
+    "reviewer"
+   ],
+   [
+    "provider not in plan",
+    "model provider"
+   ],
+   [
+    "office not in scope",
+    "office_pune"
+   ],
+   [
+    "MFA scope silent on agents",
+    "all staff logins"
+   ],
+   [
+    "plan not reviewed",
+    "1007 days"
+   ]
+  ]
+ },
+ "2028-1": {
+  "total": 0,
+  "by_kind": {},
+  "items": []
+ },
+ "system": {
+  "stores": [
+   "client_file",
+   "consent_ledger",
+   "documents",
+   "email",
+   "escalations",
+   "evidence_log",
+   "gateway_log",
+   "model_cache",
+   "pro_software",
+   "pune_viewer_cache",
+   "shadow_log",
+   "vector_index"
+  ],
+  "processes": [
+   "engine",
+   "gateway",
+   "portal"
+  ],
+  "agents": [
+   "bookkeeping",
+   "desk",
+   "intake",
+   "notices",
+   "preparer",
+   "reviewer"
+  ],
+  "providers": [
+   "cloud storage",
+   "managed IT",
+   "model provider",
+   "portal vendor",
+   "tax software vendor"
+  ]
+ }
+}

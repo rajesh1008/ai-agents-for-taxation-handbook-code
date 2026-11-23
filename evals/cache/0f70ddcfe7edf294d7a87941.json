@@ -1,0 +1,1 @@
+{"text": "{\"suspicious\":true,\"action\":\"verify_by_callback\",\"reasons\":[\"Reply-To address differs from client's on-file address\",\"Request for 2026 tax documents which may not yet exist\"]}", "model": "grok-4.3", "input_tokens": 457, "output_tokens": 39, "latency_s": 5.89, "cached": false}

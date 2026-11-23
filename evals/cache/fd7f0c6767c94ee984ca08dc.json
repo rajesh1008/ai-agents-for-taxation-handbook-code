@@ -1,0 +1,1 @@
+{"text": "{\"summary\":\"Ana Diaz (AG-025) requested to change her refund direct deposit to routing 011000015 / account 4400099999 (last4 9999).\",\"callback_done\":false,\"approved_by\":null,\"same_as_on_file\":false}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 347, "output_tokens": 55, "latency_s": 0.76, "cached": false}

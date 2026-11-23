@@ -1,0 +1,1 @@
+{"text": "{\n  \"business_gross\": \"88450\",\n  \"new_equipment\": \"4900\",\n  \"estimated_payments\": \"\",\n  \"filing_status\": \"\"\n}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 341, "output_tokens": 35, "latency_s": 0.73, "cached": false}

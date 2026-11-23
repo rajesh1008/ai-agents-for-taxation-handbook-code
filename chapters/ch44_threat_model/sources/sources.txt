@@ -1,0 +1,27 @@
+Chapter 44 sources (verified)
+
+Threat Modeling Manifesto (2020). https://www.threatmodelingmanifesto.org/
+  Four questions; "Continuous refinement over a single delivery";
+  "follow design changes in iterations".
+S. Willison, "The lethal trifecta for AI agents: private data, untrusted
+  content, and external communication", 16 June 2025.
+  https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/
+Meta, "Agents Rule of Two: A Practical Approach to AI Agent Security",
+  31 October 2025. https://ai.meta.com/blog/practical-ai-agent-security/
+OWASP GenAI Security Project, OWASP Top 10 for Agentic Applications for
+  2026 (December 2025). Local extract: owasp_asi_2026.txt
+B. Schneier, "Attack Trees", Dr. Dobb's Journal, December 1999.
+FTC Safeguards Rule, 16 CFR Part 314. Local copy: 16cfr314.txt
+  314.4(a) Qualified Individual; (b)(1) written risk assessment;
+  (b)(2) periodic reassessment; (c)(5) MFA; (g) adjust program;
+  (j) notification to the FTC.
+IRS Publication 4557 (Rev. 5-2024), Safeguarding Taxpayer Data.
+  Local extract: p4557.txt
+IRS, Get an Identity Protection PIN.
+  https://www.irs.gov/identity-theft-fraud-scams/get-an-identity-protection-pin
+arXiv: 2302.12173 (Greshake et al.); 2406.13352 (AgentDojo);
+  2410.02644 (Agent Security Bench); 2503.18813 (CaMeL);
+  2506.08837 (Design Patterns); 2510.09023 (The Attacker Moves Second);
+  2504.19956 (Securing Agentic AI).
+UK GDPR Articles 32 and 35; India, Digital Personal Data Protection Act,
+  2023, section 8(5).

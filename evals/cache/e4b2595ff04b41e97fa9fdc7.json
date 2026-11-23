@@ -1,0 +1,1 @@
+{"text": "{\n  \"student_loan_interest\": \"1842.55\",\n  \"w2_wages_total\": \"49700.00\",\n  \"filing_status\": \"single\",\n  \"dependents_count\": \"0\",\n  \"estimated_payments\": \"0\"\n}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 372, "output_tokens": 55, "latency_s": 0.86, "cached": false}

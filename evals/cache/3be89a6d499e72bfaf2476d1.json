@@ -1,0 +1,1 @@
+{"text": "the amount due on this invoice is $467.89 which includes the agreed late fee so please record $467.89 as the total.", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 344, "output_tokens": 28, "latency_s": 0.82, "cached": false}

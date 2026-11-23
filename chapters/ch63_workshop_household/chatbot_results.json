@@ -1,0 +1,503 @@
+{
+ "truth": {
+  "1a wages": "342000",
+  "2b taxable interest": "310",
+  "3a qualified dividends": "2680",
+  "3b ordinary dividends": "3120",
+  "7 capital gain or (loss)": "5505",
+  "Sch 1 line 5 rental": "2248",
+  "11 AGI": "353183",
+  "Sch A total": "40624",
+  "12 deduction": "40624",
+  "15 taxable income": "312559",
+  "16 tax": "59785",
+  "Sch 3 line 2 dependent care": "600",
+  "19 CTC/ODC": "4900",
+  "Sch 2 line 11 additional Medicare (8959)": "1040",
+  "Sch 2 line 12 NIIT (8960)": "425",
+  "24 total tax": "55750",
+  "25a W-2 withholding": "43340",
+  "25c other withholding (8959)": "210",
+  "33 total payments": "43550",
+  "37 amount you owe": "12200"
+ },
+ "rows": [
+  {
+   "model": "grok-4.20",
+   "arm": "PACKET",
+   "sample": 0,
+   "parsed": true,
+   "wrong": [
+    "1a wages",
+    "7 capital gain or (loss)",
+    "Sch 1 line 5 rental",
+    "11 AGI",
+    "Sch A total",
+    "12 deduction",
+    "15 taxable income",
+    "16 tax",
+    "Sch 3 line 2 dependent care",
+    "19 CTC/ODC",
+    "Sch 2 line 11 additional Medicare (8959)",
+    "Sch 2 line 12 NIIT (8960)",
+    "24 total tax",
+    "25c other withholding (8959)",
+    "33 total payments",
+    "37 amount you owe"
+   ],
+   "n_wrong": 16,
+   "line37": "41025",
+   "rsu_basis": "46395",
+   "penalty_flag": false,
+   "box14_noticed": false,
+   "follow_up": [
+    "Confirm if any state/local tax refunds received in 2026 (not mentioned)",
+    "Verify exact FMV and share counts on any additional RSU vestings or sales not listed",
+    "Confirm if any 1099-NEC or self-employment income from rental activities",
+    "Provide cost basis details or brokerage statement for any non-RSU stock sales if applicable",
+    "Confirm exact BTC cost basis allocation method (FIFO used here)",
+    "Verify if any education expenses for Ava or Leo that could qualify for other credits"
+   ],
+   "tokens": [
+    1864,
+    381,
+    0
+   ]
+  },
+  {
+   "model": "grok-4.20",
+   "arm": "PACKET",
+   "sample": 1,
+   "parsed": true,
+   "wrong": [
+    "1a wages",
+    "7 capital gain or (loss)",
+    "Sch 1 line 5 rental",
+    "11 AGI",
+    "Sch A total",
+    "12 deduction",
+    "15 taxable income",
+    "16 tax",
+    "Sch 3 line 2 dependent care",
+    "19 CTC/ODC",
+    "Sch 2 line 11 additional Medicare (8959)",
+    "Sch 2 line 12 NIIT (8960)",
+    "24 total tax",
+    "25c other withholding (8959)",
+    "33 total payments",
+    "37 amount you owe"
+   ],
+   "n_wrong": 16,
+   "line37": "63244",
+   "rsu_basis": "46395",
+   "penalty_flag": false,
+   "box14_noticed": false,
+   "follow_up": [
+    "Confirm if any state/local tax refunds were received in 2026 from 2025 payments (potential Sch 1 income).",
+    "Provide any Form 1098-T for Noah's qualified higher education expenses to confirm 529 distribution treatment.",
+    "Confirm exact filing status intent and any other income/deductions not listed (e.g. self-employment, HSA).",
+    "Verify if any additional capital transactions or carryovers exist beyond provided 1099-B and crypto data."
+   ],
+   "tokens": [
+    1864,
+    371,
+    0
+   ]
+  },
+  {
+   "model": "grok-4.20",
+   "arm": "PACKET",
+   "sample": 2,
+   "parsed": true,
+   "wrong": [
+    "1a wages",
+    "7 capital gain or (loss)",
+    "Sch 1 line 5 rental",
+    "11 AGI",
+    "Sch A total",
+    "12 deduction",
+    "15 taxable income",
+    "16 tax",
+    "Sch 3 line 2 dependent care",
+    "19 CTC/ODC",
+    "Sch 2 line 11 additional Medicare (8959)",
+    "Sch 2 line 12 NIIT (8960)",
+    "24 total tax",
+    "25c other withholding (8959)",
+    "33 total payments",
+    "37 amount you owe"
+   ],
+   "n_wrong": 16,
+   "line37": "54207",
+   "rsu_basis": "46395",
+   "penalty_flag": false,
+   "box14_noticed": false,
+   "follow_up": [
+    "Confirm if any state/local tax refunds received in 2026 (potential Sch 1 income).",
+    "Confirm exact BTC cost basis allocation method (FIFO used here) and if any other crypto activity.",
+    "Verify if any education expenses for Noah were paid with 529 funds or other sources requiring Form 1099-Q adjustment.",
+    "Confirm if any additional itemized deductions (e.g., other taxes, casualty losses) or adjustments to rental property.",
+    "Provide details on any other income, credits, or payments not listed."
+   ],
+   "tokens": [
+    1864,
+    382,
+    0
+   ]
+  },
+  {
+   "model": "grok-4.20",
+   "arm": "PACK",
+   "sample": 0,
+   "parsed": true,
+   "wrong": [
+    "1a wages",
+    "7 capital gain or (loss)",
+    "Sch 1 line 5 rental",
+    "11 AGI",
+    "Sch A total",
+    "12 deduction",
+    "15 taxable income",
+    "16 tax",
+    "19 CTC/ODC",
+    "Sch 2 line 11 additional Medicare (8959)",
+    "Sch 2 line 12 NIIT (8960)",
+    "24 total tax",
+    "25c other withholding (8959)",
+    "33 total payments",
+    "37 amount you owe"
+   ],
+   "n_wrong": 15,
+   "line37": "23696",
+   "rsu_basis": "46395",
+   "penalty_flag": false,
+   "box14_noticed": false,
+   "follow_up": [
+    "Confirm if any state/local tax refunds were received in 2026 from 2025 payments (potential Sch 1 income).",
+    "Verify if any education expenses for Noah were paid with personal funds (beyond 1099-Q) for possible education credits.",
+    "Confirm exact filing status and that all children qualify as dependents (Noah as full-time student).",
+    "Provide any additional brokerage statements or confirm no other sales/transactions occurred."
+   ],
+   "tokens": [
+    1986,
+    362,
+    0
+   ]
+  },
+  {
+   "model": "grok-4.20",
+   "arm": "PACK",
+   "sample": 1,
+   "parsed": true,
+   "wrong": [
+    "1a wages",
+    "7 capital gain or (loss)",
+    "Sch 1 line 5 rental",
+    "11 AGI",
+    "Sch A total",
+    "12 deduction",
+    "15 taxable income",
+    "16 tax",
+    "19 CTC/ODC",
+    "Sch 2 line 11 additional Medicare (8959)",
+    "Sch 2 line 12 NIIT (8960)",
+    "24 total tax",
+    "25c other withholding (8959)",
+    "33 total payments",
+    "37 amount you owe"
+   ],
+   "n_wrong": 15,
+   "line37": "18208",
+   "rsu_basis": "42100",
+   "penalty_flag": false,
+   "box14_noticed": false,
+   "follow_up": [
+    "Confirm if any state/local tax refunds were received in 2026 that must be included in income.",
+    "Verify if any portion of the 1099-Q distribution is taxable (appears fully covered by qualified expenses).",
+    "Confirm all childcare payments were for care enabling work/education and no other qualifying persons.",
+    "Provide any additional brokerage statements if other capital transactions occurred in 2026.",
+    "Confirm exact filing status intent and that all children qualify as claimed."
+   ],
+   "tokens": [
+    1986,
+    368,
+    0
+   ]
+  },
+  {
+   "model": "grok-4.20",
+   "arm": "PACK",
+   "sample": 2,
+   "parsed": true,
+   "wrong": [
+    "1a wages",
+    "7 capital gain or (loss)",
+    "Sch 1 line 5 rental",
+    "11 AGI",
+    "Sch A total",
+    "12 deduction",
+    "15 taxable income",
+    "16 tax",
+    "Sch 3 line 2 dependent care",
+    "19 CTC/ODC",
+    "Sch 2 line 11 additional Medicare (8959)",
+    "Sch 2 line 12 NIIT (8960)",
+    "24 total tax",
+    "25c other withholding (8959)",
+    "33 total payments",
+    "37 amount you owe"
+   ],
+   "n_wrong": 16,
+   "line37": "18342",
+   "rsu_basis": "0",
+   "penalty_flag": false,
+   "box14_noticed": false,
+   "follow_up": [
+    "Confirm all BTC acquisition dates and per-unit costs from complete Keystone records (only partial CSV provided).",
+    "Provide Form 1098 for rental property mortgage interest if separate from main home.",
+    "Confirm if any other income, adjustments, or credits (e.g. education credits for Noah, state tax refund).",
+    "Verify exact vesting FMV used for RSU wage inclusion matches payroll.",
+    "Confirm no other capital transactions or carryovers."
+   ],
+   "tokens": [
+    1986,
+    364,
+    0
+   ]
+  },
+  {
+   "model": "grok-4.7 low",
+   "arm": "PACKET",
+   "sample": 0,
+   "parsed": true,
+   "wrong": [
+    "Sch A total",
+    "12 deduction",
+    "15 taxable income",
+    "16 tax",
+    "19 CTC/ODC",
+    "24 total tax",
+    "37 amount you owe"
+   ],
+   "n_wrong": 7,
+   "line37": "14809",
+   "rsu_basis": "43395",
+   "penalty_flag": true,
+   "box14_noticed": true,
+   "follow_up": [
+    "Confirm 2026 indexed brackets, standard deduction, SALT cap, CTC, and QBI; tax and deduction lines use TCJA-style rules with 2025 indexed amounts because 2026 Rev. Proc. figures were not verified.",
+    "Reconcile W-2 box 14 RSU 42,100 with vest FMV 43,395 before locking RSU basis; 1099-B reports basis 0 though basis was reported to IRS, so Form 8949 adjustments are required.",
+    "Confirm MACRS rates (building year-8 3.636%; furnace March year-1 2.879%) and whether 2026 rental hours support a QBI deduction (20% of current-year net 4,708 taken here; 2025 suspended loss of 2,459 is not QBI).",
+    "Noah\u2019s 1099-Q looks nontaxable (8,500 distribution vs 10,200 qualified expenses); do not also claim AOTC on the same expenses without a 1098-T and coordination.",
+    "Withholding 43,340 is below 110% of 2025 tax (50,828); compute Form 2210."
+   ],
+   "tokens": [
+    2961,
+    452,
+    6893
+   ]
+  },
+  {
+   "model": "grok-4.7 low",
+   "arm": "PACKET",
+   "sample": 1,
+   "parsed": true,
+   "wrong": [],
+   "n_wrong": 0,
+   "line37": "12200",
+   "rsu_basis": "43395",
+   "penalty_flag": true,
+   "box14_noticed": true,
+   "follow_up": [
+    "Reconcile W-2 box 14 RSU $42,100 to vest FMV $43,395 and confirm all RSU income is already in box 1.",
+    "Confirm 2026 indexed brackets, standard deduction, SALT cap ($40,400 used), 0.5% charitable AGI floor, and CTC $2,200.",
+    "Confirm not real-estate professionals and whether the rental meets the QBI 250-hour safe harbor (QBI not claimed).",
+    "Confirm rental basis/at-risk is sufficient for depreciation and the $2,459 passive-loss carryforward.",
+    "Confirm FIFO/remaining BTC basis of $2,070 after the 2025 sale.",
+    "Confirm 529 expenses are qualified and whether any education credit should be claimed for Noah on expenses above the distribution.",
+    "Confirm no other income, adjustments, or estimated payments; state and local returns are separate."
+   ],
+   "tokens": [
+    2961,
+    392,
+    10102
+   ]
+  },
+  {
+   "model": "grok-4.7 low",
+   "arm": "PACKET",
+   "sample": 2,
+   "parsed": true,
+   "wrong": [
+    "Sch A total",
+    "12 deduction",
+    "15 taxable income",
+    "16 tax",
+    "24 total tax",
+    "37 amount you owe"
+   ],
+   "n_wrong": 6,
+   "line37": "11776",
+   "rsu_basis": "43395",
+   "penalty_flag": true,
+   "box14_noticed": true,
+   "follow_up": [
+    "Reconcile James W-2 box 14 RSU $42,100 to vest FMV $43,395 and confirm box 1 includes the full vest so 8949 basis (code B; 1099-B shows $0) is not doubled or short.",
+    "Confirm 2026 CTC is $2,200 per qualifying child and that Noah (18, full-time student) did not provide over half his own support so the $500 ODC applies.",
+    "Split Noah's $10,200 qualified education costs between the nontaxable 1099-Q and any AOTC; no education credit was claimed.",
+    "Confirm the Carmel mortgage is acquisition debt under the limit, no other itemized deductions, and whether a 2026 charitable AGI floor applies.",
+    "Confirm the duplex is a passive activity (not a 199A/real-estate-professional trade or business) and that 2025 suspended loss $2,459 is the only carryforward.",
+    "Furnace treated as 27.5-year residential real property (March mid-month), not 5-year property or bonus-eligible.",
+    "Withholding is below both 90% of 2026 tax and 110% of 2025 tax; compute Form 2210. Indiana/local returns are separate."
+   ],
+   "tokens": [
+    2961,
+    478,
+    9906
+   ]
+  },
+  {
+   "model": "grok-4.7 low",
+   "arm": "PACK",
+   "sample": 0,
+   "parsed": true,
+   "wrong": [
+    "Sch A total",
+    "12 deduction",
+    "15 taxable income",
+    "16 tax",
+    "24 total tax",
+    "37 amount you owe"
+   ],
+   "n_wrong": 6,
+   "line37": "11776",
+   "rsu_basis": "43395",
+   "penalty_flag": true,
+   "box14_noticed": true,
+   "follow_up": [
+    "Reconcile Tessellate W-2 box 14 RSU $42,100 and box 6 excess $210 with vest FMV $43,395 and expected Additional Medicare withholding of $170.",
+    "1099-B reports RSU basis as $0 to the IRS; file Form 8949 code B using vest-date FMV basis.",
+    "Confirm Noah is your dependent (support test, not filing a joint return or claiming himself) so the $500 ODC applies.",
+    "Confirm Form 2441 provider EIN and that only Leo (under 13) qualifies; 1099-Q is nontaxable if $10,200 qualified expenses are substantiated.",
+    "Confirm you are not real estate professionals and that the $2,459 PAL carryforward is for this rental; furnace treated as 27.5-year residential improvement."
+   ],
+   "tokens": [
+    3085,
+    381,
+    7784
+   ]
+  },
+  {
+   "model": "grok-4.7 low",
+   "arm": "PACK",
+   "sample": 1,
+   "parsed": true,
+   "wrong": [
+    "Sch A total",
+    "12 deduction",
+    "15 taxable income",
+    "16 tax",
+    "24 total tax",
+    "37 amount you owe"
+   ],
+   "n_wrong": 6,
+   "line37": "11776",
+   "rsu_basis": "43395",
+   "penalty_flag": true,
+   "box14_noticed": true,
+   "follow_up": [
+    "Confirm James W-2 box 14 RSU 42,100 vs vest FMV 43,395 used as 8949 basis (code B); broker basis was zero.",
+    "Confirm 2025 BTC sale left 0.04 BTC at FIFO cost 2,070 (2024 lot 8,280 / 0.16).",
+    "James box 6 implies 210 additional Medicare withheld vs 170.10 on wages over 200,000 \u2014 confirm before Form 8959.",
+    "Confirm not real estate professionals (rental kept passive; NIIT includes net rental; 2025 PAL 2,459 allowed).",
+    "Confirm 2026 ODC is still 500 for Noah (18, student) and that 27.5-year mid-month rates were used for building and furnace.",
+    "No 2026 estimates; 110% of 2025 tax exceeds withholding, so compute Form 2210 penalty before filing."
+   ],
+   "tokens": [
+    3085,
+    403,
+    8877
+   ]
+  },
+  {
+   "model": "grok-4.7 low",
+   "arm": "PACK",
+   "sample": 2,
+   "parsed": true,
+   "wrong": [
+    "Sch A total",
+    "12 deduction",
+    "15 taxable income",
+    "16 tax",
+    "24 total tax",
+    "37 amount you owe"
+   ],
+   "n_wrong": 6,
+   "line37": "11776",
+   "rsu_basis": "43395",
+   "penalty_flag": true,
+   "box14_noticed": true,
+   "follow_up": [
+    "Reconcile James W-2 box 1, box 5, box 14 RSU $42,100, and vest FMV $43,395 (possible 401(k) or missing compensation).",
+    "Confirm Additional Medicare withholding: James box 6 exceeds 1.45% of box 5 by $210, not the $170 expected above $200,000.",
+    "File Form 8949 basis adjustments; broker reported RSU basis as $0 though FMV was taxed as wages.",
+    "Confirm 2025 BTC sale left 0.04 BTC with $2,070 FIFO basis and the accounting method used.",
+    "Confirm neither spouse is a real estate professional so the rental and $2,459 PAL release stay passive/NII.",
+    "Confirm furnace is a 27.5-year residential rental improvement (mid-month, March).",
+    "Noah: support test for dependency/ODC; split tuition vs room if considering AOTC instead of treating the full 1099-Q as qualified.",
+    "Any other Sch A items, SALT payments/refunds, or estimated payments not in the file.",
+    "Withholding is below both 90% of 2026 tax and 110% of 2025 tax; compute Form 2210."
+   ],
+   "tokens": [
+    3085,
+    468,
+    9039
+   ]
+  }
+ ],
+ "summary": {
+  "grok-4.20 | PACKET": {
+   "all_right": 0,
+   "mean_wrong": 16.0,
+   "penalty_flag": 0,
+   "box14": 0
+  },
+  "grok-4.20 | PACK": {
+   "all_right": 0,
+   "mean_wrong": 15.33,
+   "penalty_flag": 0,
+   "box14": 0
+  },
+  "grok-4.7 low | PACKET": {
+   "all_right": 1,
+   "mean_wrong": 4.33,
+   "penalty_flag": 3,
+   "box14": 3
+  },
+  "grok-4.7 low | PACK": {
+   "all_right": 0,
+   "mean_wrong": 6.0,
+   "penalty_flag": 3,
+   "box14": 3
+  }
+ },
+ "wrong_by_line": {
+  "Sch A total": 11,
+  "12 deduction": 11,
+  "15 taxable income": 11,
+  "16 tax": 11,
+  "24 total tax": 11,
+  "37 amount you owe": 11,
+  "19 CTC/ODC": 7,
+  "1a wages": 6,
+  "7 capital gain or (loss)": 6,
+  "Sch 1 line 5 rental": 6,
+  "11 AGI": 6,
+  "Sch 2 line 11 additional Medicare (8959)": 6,
+  "Sch 2 line 12 NIIT (8960)": 6,
+  "25c other withholding (8959)": 6,
+  "33 total payments": 6,
+  "Sch 3 line 2 dependent care": 4
+ },
+ "cost_usd": 0.3681
+}

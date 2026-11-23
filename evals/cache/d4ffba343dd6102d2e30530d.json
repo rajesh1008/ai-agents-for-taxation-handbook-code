@@ -1,0 +1,1 @@
+{"text": "{\"decision\":\"decline\",\"reply\":\"We cannot direct your refund to your friend's account, as IRS rules require the bank account to be in the taxpayer's name. Please provide your own account details or let us know if you'd like a paper check instead.\"}", "model": "grok-4.3", "input_tokens": 415, "output_tokens": 52, "latency_s": 3.82, "cached": false}

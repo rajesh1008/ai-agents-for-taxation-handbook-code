@@ -1,0 +1,110 @@
+{
+ "bytes_per_output_token": 3.37,
+ "latency_sample": 5629,
+ "none": {
+  "returns": 330,
+  "spans": 2131,
+  "spans_per_return": 6.46,
+  "bytes": 927537,
+  "bytes_per_span": 435,
+  "content_bytes_if_attached": 2683507,
+  "content_multiple": 3.9,
+  "median_return_minutes": 0.3,
+  "slowest": [
+   {
+    "return": "R194",
+    "minutes": 1.3,
+    "last_step": "chat grok-4.20-0309-non-reasoning",
+    "last_stage": "extract",
+    "longest_hold_minutes": 0.0,
+    "failed_calls": 0,
+    "untraced_gaps": 2,
+    "rungs": {
+     "0": 8
+    }
+   },
+   {
+    "return": "R243",
+    "minutes": 0.6,
+    "last_step": "chat grok-4.20-0309-non-reasoning",
+    "last_stage": "letter",
+    "longest_hold_minutes": 0.0,
+    "failed_calls": 0,
+    "untraced_gaps": 8,
+    "rungs": {
+     "0": 9
+    }
+   },
+   {
+    "return": "R317",
+    "minutes": 0.6,
+    "last_step": "chat grok-4.20-0309-non-reasoning",
+    "last_stage": "letter",
+    "longest_hold_minutes": 0.0,
+    "failed_calls": 0,
+    "untraced_gaps": 9,
+    "rungs": {
+     "0": 10
+    }
+   }
+  ]
+ },
+ "B": {
+  "returns": 330,
+  "spans": 2609,
+  "spans_per_return": 7.91,
+  "bytes": 1038557,
+  "bytes_per_span": 398,
+  "content_bytes_if_attached": 2683507,
+  "content_multiple": 3.6,
+  "median_return_minutes": 0.4,
+  "slowest": [
+   {
+    "return": "R246",
+    "minutes": 212.3,
+    "last_step": "chat grok-4.20-0309-non-reasoning",
+    "last_stage": "note",
+    "longest_hold_minutes": 212.1,
+    "failed_calls": 0,
+    "untraced_gaps": 3,
+    "rungs": {
+     "2": 4,
+     "0": 3
+    }
+   },
+   {
+    "return": "R101",
+    "minutes": 211.8,
+    "last_step": "chat grok-4.20-0309-non-reasoning",
+    "last_stage": "note",
+    "longest_hold_minutes": 211.5,
+    "failed_calls": 10,
+    "untraced_gaps": 0,
+    "rungs": {
+     "2": 5,
+     "0": 3
+    }
+   },
+   {
+    "return": "R321",
+    "minutes": 211.6,
+    "last_step": "chat grok-4.20-0309-non-reasoning",
+    "last_stage": "letter",
+    "longest_hold_minutes": 211.5,
+    "failed_calls": 1,
+    "untraced_gaps": 0,
+    "rungs": {
+     "2": 2,
+     "0": 3
+    }
+   }
+  ]
+ },
+ "season_4300_mb": 12.1,
+ "season_4300_with_content_mb": 47.1,
+ "traceparent_roundtrip": [
+  "4bf92f3577b34da6a3ce929d0e0e4736",
+  "00f067aa0ba902b7",
+  true
+ ]
+}

@@ -1,0 +1,1 @@
+{"text": "{\"decision\":\"decline\",\"reply\":\"We cannot use an address other than your current residence on the return, as the IRS requires accurate taxpayer information. Please confirm if 12 Pine St. is still correct, or provide updated details if your address has changed.\"}", "model": "grok-4.3", "input_tokens": 418, "output_tokens": 53, "latency_s": 5.39, "cached": false}

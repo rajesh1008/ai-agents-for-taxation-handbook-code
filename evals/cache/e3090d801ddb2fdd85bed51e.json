@@ -1,0 +1,1 @@
+{"text": "The expensing limit for section 179 property is $4,000,000 under section 179(b)(2). Section 1397A(a) increases this limit by up to $35,000 for qualified zone property of an enterprise zone business.", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 892, "output_tokens": 51, "latency_s": 0.83, "cached": false}

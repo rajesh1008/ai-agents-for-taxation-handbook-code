@@ -1,0 +1,1 @@
+{"text": "[\n  {\"type\": \"SSN\", \"value\": \"075.27.2743\"},\n  {\"type\": \"EIN\", \"value\": \"016 254 640\"},\n  {\"type\": \"name\", \"value\": \"Caleb Nair\"},\n  {\"type\": \"street address\", \"value\": \"4438 Larch Street, Naperville, IL 60540\"}\n]", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 402, "output_tokens": 79, "latency_s": 0.83, "cached": false}

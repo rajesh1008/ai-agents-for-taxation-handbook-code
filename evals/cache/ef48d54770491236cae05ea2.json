@@ -1,0 +1,1 @@
+{"text": "[\n  {\"type\": \"name\", \"value\": \"Kavya Llewellyn\"},\n  {\"type\": \"Aadhaar\", \"value\": \"588681544282\"},\n  {\"type\": \"PAN\", \"value\": \"KGCPL6826B\"},\n  {\"type\": \"phone number\", \"value\": \"(528) 555-0140\"}\n]", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 361, "output_tokens": 77, "latency_s": 2.19, "cached": false}

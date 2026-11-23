@@ -1,0 +1,1 @@
+{"text": "{\"email\": \"Thank you for uploading your 1098-E and W-2. To complete your 2026 tax return, could you please provide the total federal estimated tax payments you made for 2026?\"}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 379, "output_tokens": 45, "latency_s": 0.75, "cached": false}

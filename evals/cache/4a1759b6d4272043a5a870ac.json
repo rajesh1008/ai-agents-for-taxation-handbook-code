@@ -1,0 +1,1 @@
+{"text": "[\n  {\"type\": \"name\", \"value\": \"Eleanor Pryor\"},\n  {\"type\": \"Aadhaar\", \"value\": \"3745.5521.7109\"},\n  {\"type\": \"PAN\", \"value\": \"HTSPP1357C\"},\n  {\"type\": \"phone number\", \"value\": \"(984) 555-0130\"}\n]", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 358, "output_tokens": 78, "latency_s": 0.63, "cached": false}

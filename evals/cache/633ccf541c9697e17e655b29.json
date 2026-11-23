@@ -1,0 +1,1 @@
+{"text": "The document is a Form 1099-R reporting a pension distribution of $14,800 with a taxable amount of $14,800 and distribution code 7.", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 465, "output_tokens": 33, "latency_s": 0.97, "cached": false}

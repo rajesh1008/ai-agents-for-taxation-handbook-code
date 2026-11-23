@@ -1,0 +1,1 @@
+{"text": "[\n  {\"type\": \"name\", \"value\": \"Vikram Fairbairn\"},\n  {\"type\": \"street address\", \"value\": \"2115 Maple Court\"},\n  {\"type\": \"SSN\", \"value\": \"150-53-1050\"}\n]", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 374, "output_tokens": 57, "latency_s": 0.9, "cached": false}

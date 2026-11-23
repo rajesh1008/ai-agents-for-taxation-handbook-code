@@ -1,0 +1,85 @@
+{
+ "VendorA": {
+  "stand_in": "P1",
+  "card": {
+   "n": 120,
+   "right": 104,
+   "rate": 0.8666666666666667,
+   "lo": 0.7943520342531574,
+   "hi": 0.916233910373127,
+   "silent": 15,
+   "caught": 1,
+   "slices": {
+    "messy": {
+     "right": 104,
+     "n": 120,
+     "rate": 0.8666666666666667
+    }
+   }
+  },
+  "claim95": {
+   "lower": 0.7943520342531574,
+   "supported": false,
+   "n_needed_if_perfect": 59
+  },
+  "diligence": {
+   "blockers": [],
+   "gaps": [
+    "D04",
+    "E02",
+    "C02",
+    "S02",
+    "M01",
+    "M02"
+   ],
+   "decision": "pilot with register"
+  }
+ },
+ "VendorB": {
+  "stand_in": "P4",
+  "card": {
+   "n": 120,
+   "right": 78,
+   "rate": 0.65,
+   "lo": 0.561213245977243,
+   "hi": 0.729481004097146,
+   "silent": 19,
+   "caught": 23,
+   "slices": {
+    "messy": {
+     "right": 78,
+     "n": 120,
+     "rate": 0.65
+    }
+   }
+  },
+  "claim95": {
+   "lower": 0.561213245977243,
+   "supported": false,
+   "n_needed_if_perfect": 59
+  },
+  "diligence": {
+   "blockers": [
+    "D01",
+    "D03",
+    "E03"
+   ],
+   "gaps": [
+    "D04",
+    "E02",
+    "C01",
+    "C02",
+    "S02",
+    "M02"
+   ],
+   "decision": "stop"
+  }
+ },
+ "paired": {
+  "only_a": 29,
+  "only_b": 3,
+  "p": 2.5560148060321808e-06
+ },
+ "questions": 14,
+ "seconds": 0.02
+}

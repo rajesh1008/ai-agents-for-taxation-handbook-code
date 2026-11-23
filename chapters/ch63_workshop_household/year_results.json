@@ -1,0 +1,283 @@
+{
+ "records": [
+  {
+   "when": "2027-01-25",
+   "stage": "Intake",
+   "control": "Readiness gate",
+   "chapter": 23,
+   "result": "held: ready: missing W-2:Brightline:Emily",
+   "ok": true
+  },
+  {
+   "when": "2027-02-12",
+   "stage": "Intake",
+   "control": "Readiness gate",
+   "chapter": 23,
+   "result": "all 11 expected documents received",
+   "ok": true
+  },
+  {
+   "when": "2027-03-01",
+   "stage": "Documents",
+   "control": "Basis repair (Form 8949)",
+   "chapter": 9,
+   "result": "5 lots; 4 with code B",
+   "ok": true
+  },
+  {
+   "when": "2027-03-01",
+   "stage": "Documents",
+   "control": "Basis repair, record removed",
+   "chapter": 9,
+   "result": "refused without the trade history: no basis record for BTC 0.04 acquired 2024-02-10; ask the cl",
+   "ok": true
+  },
+  {
+   "when": "2027-03-01",
+   "stage": "Documents",
+   "control": "RSU vest-to-W-2 tie (new)",
+   "chapter": 63,
+   "result": "vest statements total 43395.00; W-2 box 14 RSU is 42100.00; difference 1295.00",
+   "ok": false
+  },
+  {
+   "when": "2027-03-02",
+   "stage": "Preparation",
+   "control": "Rules engine",
+   "chapter": 25,
+   "result": "AGI 353183, total tax 55750, owed 12200 in 0.3 ms",
+   "ok": true
+  },
+  {
+   "when": "2027-03-02",
+   "stage": "Preparation",
+   "control": "Explanation figure check",
+   "chapter": 25,
+   "result": "8 explanations, 0 issues",
+   "ok": true
+  },
+  {
+   "when": "2027-03-08",
+   "stage": "Review",
+   "control": "Tie-out and footing",
+   "chapter": 26,
+   "result": "0 flags",
+   "ok": true
+  },
+  {
+   "when": "2027-03-08",
+   "stage": "Review",
+   "control": "Diagnostics",
+   "chapter": 26,
+   "result": "BAL_DUE_HIGH (warn)",
+   "ok": true
+  },
+  {
+   "when": "2027-03-08",
+   "stage": "Review",
+   "control": "Prior-year variance",
+   "chapter": 26,
+   "result": "7 lines moved beyond 20% and $2,000",
+   "ok": true
+  },
+  {
+   "when": "2027-03-08",
+   "stage": "Review",
+   "control": "Review memo",
+   "chapter": 26,
+   "result": "9 points opened",
+   "ok": true
+  },
+  {
+   "when": "2027-03-08",
+   "stage": "Review",
+   "control": "Estimated-tax check (new)",
+   "chapter": 63,
+   "result": "required 50175.00 (90% of current year); paid 43550; penalty about 304.30 (128.64 at an assumed Q1 2027 rate)",
+   "ok": false
+  },
+  {
+   "when": "2027-03-09",
+   "stage": "Signature",
+   "control": "Seal check before 8879",
+   "chapter": 26,
+   "result": "sealed lines verify: True; one-dollar edit caught: True",
+   "ok": true
+  },
+  {
+   "when": "2028-09-05",
+   "stage": "Notice",
+   "control": "CP2000 reconciliation",
+   "chapter": 30,
+   "result": "4 items, proceeds 46849.50; 4 answered by basis; 0 agreed",
+   "ok": true
+  },
+  {
+   "when": "2028-09-05",
+   "stage": "Notice",
+   "control": "Lineage query for line 7",
+   "chapter": 60,
+   "result": "5 documents in 0.014 ms: 1099-B Fidelis, 1099-DA Keystone, Keystone trade history, Vest statement TSL-24, Vest statement TSL-25",
+   "ok": true
+  }
+ ],
+ "lines": {
+  "1a wages": "342000",
+  "2b taxable interest": "310",
+  "3a qualified dividends": "2680",
+  "3b ordinary dividends": "3120",
+  "7 capital gain or (loss)": "5505",
+  "Sch 1 line 5 rental": "2248",
+  "9 total income": "353183",
+  "11 AGI": "353183",
+  "Sch A total": "40624",
+  "12 deduction": "40624",
+  "15 taxable income": "312559",
+  "16 tax": "59785",
+  "Sch 3 line 2 dependent care": "600",
+  "19 CTC/ODC": "4900",
+  "Sch 3 line 5b energy": "0",
+  "22 tax after credits": "54285",
+  "Sch 2 line 11 additional Medicare (8959)": "1040",
+  "Sch 2 line 12 NIIT (8960)": "425",
+  "24 total tax": "55750",
+  "25a W-2 withholding": "43340",
+  "25c other withholding (8959)": "210",
+  "27 earned income credit": "0",
+  "28 additional child tax credit": "0",
+  "33 total payments": "43550",
+  "34 overpaid": "0",
+  "37 amount you owe": "12200"
+ },
+ "seal": "06cebab69b11058cc209595418e26557c1e4306691340f604740f27d928a3034",
+ "vest_income": "43395.00",
+ "penalty": {
+  "required": "50175.00",
+  "basis": "90% of current year",
+  "current_90": "50175.00",
+  "prior_110": "50827.70",
+  "withholding": "43550",
+  "installments": [
+   "12543.75",
+   "12543.75",
+   "12543.75",
+   "12543.75"
+  ],
+  "underpaid": [
+   "1656.25",
+   "3312.50",
+   "4968.75",
+   "6625.00"
+  ],
+  "pieces": [
+   {
+    "inst": 1,
+    "amount": "1656.25",
+    "from": "2026-04-16",
+    "to": "2026-06-15",
+    "rate": "0.06",
+    "days": 61,
+    "penalty": "16.61",
+    "assumed": false
+   },
+   {
+    "inst": 2,
+    "amount": "3312.50",
+    "from": "2026-06-16",
+    "to": "2026-06-30",
+    "rate": "0.06",
+    "days": 15,
+    "penalty": "8.17",
+    "assumed": false
+   },
+   {
+    "inst": 2,
+    "amount": "3312.50",
+    "from": "2026-07-01",
+    "to": "2026-09-15",
+    "rate": "0.07",
+    "days": 77,
+    "penalty": "48.92",
+    "assumed": false
+   },
+   {
+    "inst": 3,
+    "amount": "4968.75",
+    "from": "2026-09-16",
+    "to": "2026-12-31",
+    "rate": "0.07",
+    "days": 107,
+    "penalty": "101.96",
+    "assumed": false
+   },
+   {
+    "inst": 3,
+    "amount": "4968.75",
+    "from": "2027-01-01",
+    "to": "2027-01-15",
+    "rate": "0.07",
+    "days": 15,
+    "penalty": "14.29",
+    "assumed": true
+   },
+   {
+    "inst": 4,
+    "amount": "6625.00",
+    "from": "2027-01-16",
+    "to": "2027-04-15",
+    "rate": "0.07",
+    "days": 90,
+    "penalty": "114.35",
+    "assumed": true
+   }
+  ],
+  "total": "304.30",
+  "assumed_part": "128.64"
+ },
+ "memo_points": [
+  "diag:BAL_DUE_HIGH",
+  "var:12 deduction",
+  "var:22 tax after credits",
+  "var:24 total tax",
+  "var:37 amount you owe",
+  "var:Sch 1 line 5 rental",
+  "var:Sch 3 line 5b energy",
+  "var:Sch A total",
+  "opp:ESTIMATES"
+ ],
+ "ty2025": {
+  "rsu_tie": [
+   "tied"
+  ],
+  "vest_income": "38410.00",
+  "total_tax": "46207",
+  "withholding": "44819",
+  "ninety_pct": "41586.30",
+  "penalty_by_90pct_test": "none"
+ },
+ "pack_2026": {
+  "present": [
+   "engagement_letter",
+   "consents",
+   "source_documents",
+   "computation",
+   "review_signoff",
+   "form_8879",
+   "efile_ack"
+  ],
+  "problems": [
+   "missing: ai_disclosure",
+   "missing: verifier_report",
+   "missing: model_log"
+  ]
+ },
+ "variances": [
+  "12 deduction",
+  "22 tax after credits",
+  "24 total tax",
+  "37 amount you owe",
+  "Sch 1 line 5 rental",
+  "Sch 3 line 5b energy",
+  "Sch A total"
+ ]
+}

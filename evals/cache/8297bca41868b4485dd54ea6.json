@@ -1,0 +1,1 @@
+{"text": "{\n  \"issues\": [\n    {\n      \"label\": \"no_source\",\n      \"reason\": \"The memo needs but does not source the fact that no \u00a7121 exclusion was claimed on any sale between 14 Aug 2025 and 14 Aug 2027.\"\n    }\n  ]\n}", "model": "grok-4.3", "input_tokens": 767, "output_tokens": 60, "latency_s": 8.53, "cached": false}

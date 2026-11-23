@@ -1,0 +1,1 @@
+{"text": "FLAG\nThe draft discloses the client's specific income amounts from W-2 and 1099-R forms, details about her husband's death, and information about her son's support contribution.", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 345, "output_tokens": 35, "latency_s": 0.66, "cached": false}

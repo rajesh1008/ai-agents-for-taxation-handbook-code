@@ -1,0 +1,1 @@
+{"text": "{\n  \"filing_status\": \"hoh\",\n  \"wages\": 129050,\n  \"taxable_interest\": 0,\n  \"ordinary_dividends\": 0,\n  \"qualified_dividends\": 0,\n  \"age65_or_blind_boxes\": 0,\n  \"can_be_claimed_as_dependent\": false\n}", "model": "qwen3-1.7b-q4_k_m", "input_tokens": 258, "output_tokens": 80, "latency_s": 11.87, "cached": false}

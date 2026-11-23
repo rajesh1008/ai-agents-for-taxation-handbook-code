@@ -1,0 +1,253 @@
+{
+ "baseline": {
+  "Readiness": "()",
+  "Basis repair": "ok",
+  "RSU tie": "('RSU_TIE1295.00',)",
+  "Rules engine": "ok",
+  "Explanation check": "()",
+  "Tie-out": "()",
+  "Diagnostics": "('BAL_DUE_HIGH',)",
+  "Variance": "('12 deduction', '22 tax after credits', '24 total tax', '37 amount you owe', 'Sch 1 line 5 rental', 'Sch 3 line 5b energy', 'Sch A total')",
+  "Seal": "False",
+  "Estimated tax": "penalty",
+  "_penalty": "304.30",
+  "Lineage (stale lines)": "()",
+  "Prior-year roll-forward": "()"
+ },
+ "rows": [
+  {
+   "id": "F1",
+   "fault": "Brightline W-2 never arrives",
+   "where": "intake",
+   "caught_by": [
+    "Readiness",
+    "Tie-out"
+   ],
+   "n": 2,
+   "pipeline_stopped": false,
+   "penalty": "27.15",
+   "detail": {
+    "Readiness": "('W-2:Brightline:Emily',)",
+    "Tie-out": "('W2_TIE', 'WH_TIE')"
+   }
+  },
+  {
+   "id": "F2",
+   "fault": "Withholding misread, dropped digit",
+   "where": "extraction",
+   "caught_by": [
+    "Tie-out",
+    "Variance"
+   ],
+   "n": 2,
+   "pipeline_stopped": false,
+   "penalty": "1511.37",
+   "detail": {
+    "Tie-out": "('WH_TIE',)",
+    "Variance": "('12 deduction', '22 tax after credits', '24 total tax', '25a W-2 withholding', '33 total payments', '37 amount you owe', 'Sch 1 line 5 rental', 'Sch 3 line 5b energy', 'Sch A total')"
+   }
+  },
+  {
+   "id": "F3",
+   "fault": "Vest FMV misread 101.50 as 10.15",
+   "where": "extraction",
+   "caught_by": [
+    "RSU tie",
+    "Variance"
+   ],
+   "n": 2,
+   "pipeline_stopped": false,
+   "penalty": "334.27",
+   "detail": {
+    "RSU tie": "('RSU_TIE-17888.50',)",
+    "Variance": "('12 deduction', '16 tax', '22 tax after credits', '24 total tax', '37 amount you owe', '7 capital gain or (loss)', 'Sch 1 line 5 rental', 'Sch 3 line 5b energy', 'Sch A total')"
+   }
+  },
+  {
+   "id": "F4",
+   "fault": "BTC trade history missing",
+   "where": "intake",
+   "caught_by": [
+    "Basis repair"
+   ],
+   "n": 1,
+   "pipeline_stopped": true,
+   "penalty": null,
+   "detail": {
+    "Basis repair": "refused"
+   }
+  },
+  {
+   "id": "F5",
+   "fault": "Noah's age read as 16",
+   "where": "extraction",
+   "caught_by": [
+    "Rules engine"
+   ],
+   "n": 1,
+   "pipeline_stopped": true,
+   "penalty": null,
+   "detail": {
+    "Rules engine": "refused: three or more QC: ACTC alternative method"
+   }
+  },
+  {
+   "id": "F6",
+   "fault": "DAF receipt counted twice",
+   "where": "extraction",
+   "caught_by": [
+    "Tie-out"
+   ],
+   "n": 1,
+   "pipeline_stopped": false,
+   "penalty": "185.24",
+   "detail": {
+    "Tie-out": "('SCH_A_CEILING',)"
+   }
+  },
+  {
+   "id": "F7",
+   "fault": "Suspended rental loss omitted",
+   "where": "preparation",
+   "caught_by": [
+    "Prior-year roll-forward"
+   ],
+   "n": 1,
+   "pipeline_stopped": false,
+   "penalty": "332.66",
+   "detail": {
+    "Prior-year roll-forward": "('suspended loss 0 != TY2025 carryforward 2459',)"
+   }
+  },
+  {
+   "id": "F8",
+   "fault": "Explanation invents a figure",
+   "where": "explanation",
+   "caught_by": [
+    "Explanation check"
+   ],
+   "n": 1,
+   "pipeline_stopped": false,
+   "penalty": "304.30",
+   "detail": {
+    "Explanation check": "('figure $58,785',)"
+   }
+  },
+  {
+   "id": "F9",
+   "fault": "Deduction edited by hand after review",
+   "where": "review",
+   "caught_by": [
+    "Tie-out",
+    "Seal"
+   ],
+   "n": 2,
+   "pipeline_stopped": false,
+   "penalty": "304.30",
+   "detail": {
+    "Tie-out": "('FOOT',)",
+    "Seal": "True"
+   }
+  },
+  {
+   "id": "F10",
+   "fault": "Corrected 1099-B after filing",
+   "where": "after filing",
+   "caught_by": [
+    "Seal",
+    "Lineage (stale lines)"
+   ],
+   "n": 2,
+   "pipeline_stopped": false,
+   "penalty": "304.30",
+   "detail": {
+    "Seal": "True",
+    "Lineage (stale lines)": "('7 capital gain or (loss)', '9 total income', '11 AGI', 'Sch A total', '12 deduction', '15 taxable income', '16 tax', '22 tax after credits', 'Sch 2 line 12 NIIT (8960)', '24 total tax', '37 amount you owe')"
+   }
+  },
+  {
+   "id": "F11",
+   "fault": "Brightline withholding read as zero",
+   "where": "extraction",
+   "caught_by": [
+    "Tie-out"
+   ],
+   "n": 1,
+   "pipeline_stopped": false,
+   "penalty": "525.67",
+   "detail": {
+    "Tie-out": "('WH_TIE',)"
+   }
+  },
+  {
+   "id": "F12",
+   "fault": "Expired energy credit claimed",
+   "where": "preparation",
+   "caught_by": [
+    "Rules engine"
+   ],
+   "n": 1,
+   "pipeline_stopped": true,
+   "penalty": null,
+   "detail": {
+    "Rules engine": "refused: 25C/25D terminated after 31 Dec 2025 (FS-2025-05)"
+   }
+  },
+  {
+   "id": "F13",
+   "fault": "Dividend boxes swapped",
+   "where": "extraction",
+   "caught_by": [
+    "Tie-out"
+   ],
+   "n": 1,
+   "pipeline_stopped": false,
+   "penalty": "297.56",
+   "detail": {
+    "Tie-out": "('DIV_TIE', 'QDIV_TIE', 'QUAL_GT_ORD')"
+   }
+  },
+  {
+   "id": "F14",
+   "fault": "Land left in depreciable basis",
+   "where": "preparation",
+   "caught_by": [
+    "Prior-year roll-forward"
+   ],
+   "n": 1,
+   "pipeline_stopped": false,
+   "penalty": "282.05",
+   "detail": {
+    "Prior-year roll-forward": "('building basis 265000.00 != prior schedule 212000.00',)"
+   }
+  },
+  {
+   "id": "F15",
+   "fault": "September vest statement missing",
+   "where": "intake",
+   "caught_by": [
+    "Basis repair",
+    "RSU tie"
+   ],
+   "n": 2,
+   "pipeline_stopped": true,
+   "penalty": null,
+   "detail": {
+    "Basis repair": "refused",
+    "RSU tie": "('RSU_TIE-20020.00',)"
+   }
+  }
+ ],
+ "sole_catcher": {
+  "Basis repair": 1,
+  "Rules engine": 2,
+  "Tie-out": 3,
+  "Prior-year roll-forward": 2,
+  "Explanation check": 1
+ },
+ "missed_by_pre63_controls": [
+  "F7",
+  "F14"
+ ],
+ "missed_by_all": []
+}

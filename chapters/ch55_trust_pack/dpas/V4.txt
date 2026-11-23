@@ -1,0 +1,12 @@
+TERMS OF SERVICE (extract) - OCR service
+1. Provider uses industry-standard security measures to protect
+Customer Content.
+2. Provider will notify Customer of unauthorised access to Customer
+Content within twenty-four (24) hours of discovery.
+3. Customer Content is processed only to provide the Services and to
+maintain, develop and improve Provider's machine learning models.
+4. Provider retains Customer Content for ninety (90) days, after
+which it is deleted.
+5. Provider's security practices are described on its website and
+may change from time to time.
+6. Customer Content is used only as permitted by these Terms.

@@ -1,0 +1,1 @@
+{"text": "{\"kind\": \"bank_only\", \"entry\": [\"6180\", \"6.41\", \"0.00\"], \"why\": \"Interest expense on loan not yet booked; record it to match bank\"}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 579, "output_tokens": 42, "latency_s": 0.76, "cached": false}

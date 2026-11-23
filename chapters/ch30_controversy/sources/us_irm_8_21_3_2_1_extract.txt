@@ -1,0 +1,2 @@
+IRM 8.21.3.2.1 (08-31-2018), New Receipts and Transfers, https://www.irs.gov/irm/part8/irm_08-021-003, retrieved 16 Nov 2026 IST. Verbatim extract:
+8.21.3.2.1 (08-31-2018) New Receipts and Transfers Appeals will not accept a proposed deficiency case if the number of days remaining on the Assessment Statute Expiration Date (ASED) for a new receipt is less than 365 days, with exceptions for estate tax cases and certain excise tax cases as shown below: Appeals will not accept an estate tax case for assessment if less than 270 days remain on the ASED. See also IRM 8

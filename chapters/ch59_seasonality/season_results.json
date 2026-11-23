@@ -1,0 +1,230 @@
+{
+ "2025": {
+  "weeks": [
+   {
+    "week_ending": "2025-01-31",
+    "taxpro": 4312000
+   },
+   {
+    "week_ending": "2025-02-07",
+    "taxpro": 4388000
+   },
+   {
+    "week_ending": "2025-02-14",
+    "taxpro": 4713000
+   },
+   {
+    "week_ending": "2025-02-21",
+    "taxpro": 4922000
+   },
+   {
+    "week_ending": "2025-02-28",
+    "taxpro": 5359000
+   },
+   {
+    "week_ending": "2025-03-07",
+    "taxpro": 5310000
+   },
+   {
+    "week_ending": "2025-03-14",
+    "taxpro": 5463000
+   },
+   {
+    "week_ending": "2025-03-21",
+    "taxpro": 5653000
+   },
+   {
+    "week_ending": "2025-03-28",
+    "taxpro": 6247000
+   },
+   {
+    "week_ending": "2025-04-04",
+    "taxpro": 7025000
+   },
+   {
+    "week_ending": "2025-04-11",
+    "taxpro": 9411000
+   },
+   {
+    "week_ending": "2025-04-18",
+    "taxpro": 9701000
+   },
+   {
+    "week_ending": "2025-04-25",
+    "taxpro": 956000
+   },
+   {
+    "week_ending": "2025-05-02",
+    "taxpro": 985000
+   },
+   {
+    "week_ending": "2025-05-09",
+    "taxpro": 451000
+   }
+  ],
+  "spring_total": 74896000,
+  "latest_total": 87855000,
+  "after_spring_share": 0.1475,
+  "deadline_week": {
+   "week_ending": "2025-04-18",
+   "taxpro": 9701000
+  },
+  "deadline_multiple_of_median": 1.79,
+  "deadline_week_share": 0.1295
+ },
+ "2026": {
+  "weeks": [
+   {
+    "week_ending": "2026-02-06",
+    "taxpro": 7865000
+   },
+   {
+    "week_ending": "2026-02-13",
+    "taxpro": 4859000
+   },
+   {
+    "week_ending": "2026-02-20",
+    "taxpro": 5071000
+   },
+   {
+    "week_ending": "2026-02-27",
+    "taxpro": 5269000
+   },
+   {
+    "week_ending": "2026-03-06",
+    "taxpro": 5362000
+   },
+   {
+    "week_ending": "2026-03-13",
+    "taxpro": 5633000
+   },
+   {
+    "week_ending": "2026-03-20",
+    "taxpro": 5679000
+   },
+   {
+    "week_ending": "2026-03-27",
+    "taxpro": 6116000
+   },
+   {
+    "week_ending": "2026-04-03",
+    "taxpro": 6919000
+   },
+   {
+    "week_ending": "2026-04-10",
+    "taxpro": 8592000
+   },
+   {
+    "week_ending": "2026-04-17",
+    "taxpro": 11456000
+   },
+   {
+    "week_ending": "2026-04-24",
+    "taxpro": 1077000
+   },
+   {
+    "week_ending": "2026-05-01",
+    "taxpro": 780000
+   },
+   {
+    "week_ending": "2026-05-08",
+    "taxpro": 638000
+   }
+  ],
+  "spring_total": 75316000,
+  "latest_total": 87229000,
+  "after_spring_share": 0.1366,
+  "deadline_week": {
+   "week_ending": "2026-04-17",
+   "taxpro": 11456000
+  },
+  "deadline_multiple_of_median": 2.03,
+  "deadline_week_share": 0.1521
+ },
+ "ashgrove_profile_2026": [
+  0.054,
+  0.054,
+  0.0667,
+  0.0696,
+  0.0724,
+  0.0736,
+  0.0774,
+  0.078,
+  0.084,
+  0.095,
+  0.118,
+  0.1573
+ ],
+ "ch58_profile": [
+  0.02,
+  0.04,
+  0.07,
+  0.1,
+  0.12,
+  0.12,
+  0.11,
+  0.1,
+  0.1,
+  0.09,
+  0.08,
+  0.05
+ ],
+ "queue_on_real_curve": {
+  "returns": 4049,
+  "review_hours_by_week": [
+   93.4,
+   90.9,
+   104.5,
+   127.8,
+   126.0,
+   126.1,
+   135.2,
+   128.9,
+   144.4,
+   178.2,
+   206.3,
+   171.5
+  ],
+  "staffing": {
+   "4": {
+    "risk_first": {
+     "items": 4049,
+     "p95_wait_days": 2.92,
+     "late": 245,
+     "late_high": 0,
+     "after_15_april": 245
+    },
+    "pressure": {
+     "worst_gap_min": 0,
+     "share_of_need": 0.0
+    }
+   },
+   "5": {
+    "risk_first": {
+     "items": 4049,
+     "p95_wait_days": 0.49,
+     "late": 107,
+     "late_high": 0,
+     "after_15_april": 107
+    },
+    "pressure": {
+     "worst_gap_min": 0,
+     "share_of_need": 0.0
+    }
+   },
+   "6": {
+    "risk_first": {
+     "items": 4049,
+     "p95_wait_days": 0.14,
+     "late": 46,
+     "late_high": 0,
+     "after_15_april": 46
+    },
+    "pressure": {
+     "worst_gap_min": 0,
+     "share_of_need": 0.0
+    }
+   }
+  }
+ }
+}

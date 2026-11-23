@@ -1,0 +1,60 @@
+{
+ "Carters (2026, 2025 facts)": {
+  "asked": [
+   "/filingStatus",
+   "/canBeClaimedAsDependent",
+   "/dualStatusAlien",
+   "/agedBlindBoxes",
+   "/electsToItemize",
+   "/adjustments",
+   "/capitalGain",
+   "/ordinaryDividends",
+   "/otherWages",
+   "/qbiDeduction",
+   "/qdcgNetGain",
+   "/qualifiedDividends",
+   "/retirementIncome",
+   "/schedule1A",
+   "/schedule1Income",
+   "/taxableInterest",
+   "/w2Box1Total"
+  ],
+  "line16": "51864",
+  "complete": true,
+  "writable_facts": 20,
+  "never_asked": [
+   "/earnedIncome",
+   "/itemizedDeductions",
+   "/spouseItemizesSeparately"
+  ]
+ },
+ "Student dependent, single, wages only": {
+  "asked": [
+   "/filingStatus",
+   "/canBeClaimedAsDependent",
+   "/dualStatusAlien",
+   "/agedBlindBoxes",
+   "/electsToItemize",
+   "/adjustments",
+   "/capitalGain",
+   "/earnedIncome",
+   "/ordinaryDividends",
+   "/otherWages",
+   "/qbiDeduction",
+   "/qdcgNetGain",
+   "/qualifiedDividends",
+   "/retirementIncome",
+   "/schedule1A",
+   "/schedule1Income",
+   "/taxableInterest",
+   "/w2Box1Total"
+  ],
+  "line16": "0",
+  "complete": true,
+  "writable_facts": 20,
+  "never_asked": [
+   "/itemizedDeductions",
+   "/spouseItemizesSeparately"
+  ]
+ }
+}

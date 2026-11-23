@@ -1,0 +1,1 @@
+{"text": "{\"kind\": \"bank_only\", \"entry\": null, \"why\": \"Returned item fee charged by bank\"}", "model": "grok-4.20-0309-non-reasoning", "input_tokens": 588, "output_tokens": 23, "latency_s": 0.51, "cached": false}
