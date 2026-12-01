@@ -1,12 +1,17 @@
-"""The book's interview questions, collected from the manuscript.
+"""The book's interview questions.
 
-Every chapter ends with Interview Questions and Answers: a question in
-bold, a strong answer, and a line beginning "A weak answer:". This
-module parses them into records (chapter, number, question, strong,
-weak), for the screening-judge experiment and for Appendix J.
+The questions were written at the end of each chapter section (a
+question in bold, a strong answer, and a line beginning "A weak
+answer:") and now live together in Appendix J. `parse` reads that
+format from a Markdown file; `bank()` returns the 693 records (chapter,
+number, question, strong, weak) frozen in question_bank.json, with
+`chapter` the number of this code folder and `new_chapter` the book
+chapter. The screening-judge experiment and its cached responses use
+these records exactly as frozen.
 """
 from __future__ import annotations
 
+import json
 import re
 from pathlib import Path
 
@@ -54,11 +59,11 @@ def parse(path):
     return [r for r in out if r["strong"] and r["weak"]]
 
 
+BANK = Path(__file__).resolve().parent / "question_bank.json"
+
+
 def bank():
-    rows = []
-    for p in chapter_files():
-        rows += parse(p)
-    return rows
+    return json.loads(BANK.read_text())
 
 
 if __name__ == "__main__":

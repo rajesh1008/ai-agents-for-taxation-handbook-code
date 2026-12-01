@@ -20,7 +20,8 @@ evals/
   harness/            run_v0.py
   reports/            scored runs used in the book
   cache/              cached model responses (re-score for free)
-chapters/chNN_*/      one folder per chapter: labs, scripts, tests
+chapters/chNN_*/      one folder per section of a chapter (see the
+                      table below): labs, scripts, tests
 tests/                engine tests
 ```
 
@@ -42,100 +43,109 @@ without network access (`LEVY_BACKEND=replay`, which the test suite
 sets for you). To run fully locally, use `--backend ollama` (or
 `llamacpp`, `hf`) with a model you have pulled.
 
-A few experiments in Chapters 2 to 15 were recorded on an earlier
+A few experiments in Chapters 1 to 6 were recorded on an earlier
 hosted model, and the book reports those results under that model's
 name. Their responses are in the cache and replay without any key;
 rerunning them live uses xAI unless you choose another backend.
 
 ## Chapters
 
-| Chapter | Folder | Title |
-|---|---|---|
-| 1 | `ch01_return_that_looked_right` | A Return That Looked Right |
-| 2 | `ch02_levy_v0` | An End-to-End Tax Agent in One Afternoon |
-| 3 | `ch03_tax_first_principles` | Tax from First Principles for Engineers |
-| 4 | `ch04_llm_agent_basics` | LLMs and Agents from First Principles for Tax Professionals |
-| 5 | `ch05_work_map` | The Tax Work Map |
-| 6 | `ch06_books` | The Books Beneath Every Return |
-| 7 | `ch07_close` | Close, Reconciliation and Cleanup |
-| 8 | `ch08_ar_ap_payroll` | Receivables, Payables, Payroll and Information Returns |
-| 9 | `ch09_individual_return` | The Individual Return |
-| 10 | `ch10_business_returns` | Business Entities and Their Returns |
-| 11 | `ch11_indirect_tax` | Indirect Tax: Sales Tax, VAT and GST |
-| 12 | `ch12_corporate_international` | Corporate and International Tax |
-| 13 | `ch13_calendar_notices` | The Calendar, Notices, Audits and Professional Duty |
-| 14 | `ch14_authority_corpus` | The Authority Corpus |
-| 15 | `ch15_documents` | Reading Tax Documents |
-| 16 | `ch16_retrieval` | Retrieval over the Tax Code |
-| 17 | `ch17_tax_graph` | A Tax Ontology and Knowledge Graph |
-| 18 | `ch18_rules_as_code` | Rules as Code |
-| 19 | `ch19_neurosymbolic` | Neuro-symbolic Tax Reasoning |
-| 20 | `ch20_context` | Context Engineering for Tax Agents |
-| 21 | `ch21_architectures` | Agent Architectures for Tax Work |
-| 22 | `ch22_tools_mcp_a2a` | Tools, MCP and A2A for Tax Systems |
-| 23 | `ch23_intake` | The Intake and Readiness Agent |
-| 24 | `ch24_bookkeeping_agents` | Bookkeeping and Reconciliation Agents |
-| 25 | `ch25_preparer` | The Return-Preparation Agent |
-| 26 | `ch26_reviewer` | The Review Agent |
-| 27 | `ch27_indirect_agents` | Indirect-tax agents |
-| 28 | `ch28_corporate_agents` | Corporate, international and transfer-pricing agents |
-| 29 | `ch29_research_planning` | Tax research and planning agents |
-| 30 | `ch30_controversy` | Notices, audits and controversy agents |
-| 31 | `ch31_payroll_agents` | Payroll and information-reporting agents |
-| 32 | `ch32_household_agents` | Agents for individuals and households |
-| 33 | `ch33_support_ops` | Agents inside tax-software support operations |
-| 34 | `ch34_hallucination_taxonomy` | The anatomy of tax hallucinations |
-| 35 | `ch35_arithmetic` | Arithmetic, tables and determinism |
-| 36 | `ch36_citations_verifiers` | Citations, grounding and verifiers |
-| 37 | `ch37_schema_gates` | Structured outputs and schema gates |
-| 38 | `ch38_eval_foundations` | Evaluation from first principles for tax |
-| 39 | `ch39_gold_sets` | Gold sets with CPAs |
-| 40 | `ch40_judges` | Judges for tax work, and their limits |
-| 41 | `ch41_trajectories` | Trajectories and simulated taxpayers |
-| 42 | `ch42_stats_gates` | Statistics, variance and release gates |
-| 43 | `ch43_online_eval` | Online evaluation, shadow mode and the season pilot |
-| 44 | `ch44_threat_model` | Threat-modelling a tax agent |
-| 45 | `ch45_pii` | PII and taxpayer data |
-| 46 | `ch46_least_privilege` | Identity, least privilege and the money path |
-| 47 | `ch47_injection` | Prompt injection through tax documents |
-| 48 | `ch48_mcp_supply_chain` | MCP, supply chain and sandboxing |
-| 49 | `ch49_fraud` | Fraud, identity theft and adversarial taxpayers |
-| 50 | `ch50_incident_response` | Detection, incident response and breach notification |
-| 51 | `ch51_circular230` | Circular 230 and the practitioner's duties |
-| 52 | `ch52_security_rules` | The security rules |
-| 53 | `ch53_privacy` | Privacy across jurisdictions |
-| 54 | `ch54_ai_regulation` | AI regulation and the tax authorities |
-| 55 | `ch55_trust_pack` | The trust pack |
-| 56 | `ch56_economics` | The economics of tax agents |
-| 57 | `ch57_model_strategy` | Model strategy: gateways, routing and small models |
-| 58 | `ch58_human_review` | Human review that means something |
-| 59 | `ch59_seasonality` | Seasonality, capacity and degradation |
-| 60 | `ch60_observability` | Observability, lineage and record retention |
-| 61 | `ch61_build_buy` | Build, buy or configure: the tax-AI market |
-| 62 | `ch62_people` | People, skills and change in tax practice |
-| 63 | `ch63_workshop_household` | Workshop: the Carter household, end to end |
-| 64 | `ch64_workshop_small_business` | Workshop: Lakeview Bakery, end to end |
-| 65 | `ch65_workshop_multinational` | Workshop: Northbridge Components, end to end |
-| 66 | `ch66_patterns` | Patterns and anti-patterns |
-| 67 | `ch67_programme` | Leading a tax-AI programme |
-| 68 | `ch68_interview` | The tax-AI interview, from both sides |
-| 69 | `ch69_future` | Where this is going |
+The book has 29 chapters. Each chapter combines two or three major
+sections, and each section has its own code folder, so the folder
+numbers (01 to 69) are stable identifiers rather than chapter numbers.
+The interview material is in Appendix J, with its code in
+`ch68_interview`.
 
-Each folder has a README with its commands, and `sources/` where the chapter
-records what it checked and when (`sources/sources.txt`, with URLs and check
+| Chapter | Section | Folder |
+|---|---|---|
+| **1.** A Return That Looked Right, and an Agent in One Afternoon | A Return That Looked Right | `ch01_return_that_looked_right` |
+|  | An End-to-End Tax Agent in One Afternoon | `ch02_levy_v0` |
+| **2.** Tax, LLMs, Agents and the Work Map from First Principles | Tax from First Principles for Engineers | `ch03_tax_first_principles` |
+|  | LLMs and Agents from First Principles for Tax Professionals | `ch04_llm_agent_basics` |
+|  | The Tax Work Map | `ch05_work_map` |
+| **3.** The Books, from Ledgers and Close to Payables and Payroll | The Books Beneath Every Return | `ch06_books` |
+|  | Close, Reconciliation and Cleanup | `ch07_close` |
+|  | Receivables, Payables, Payroll and Information Returns | `ch08_ar_ap_payroll` |
+| **4.** Individual and Business Returns | The Individual Return | `ch09_individual_return` |
+|  | Business Entities and Their Returns | `ch10_business_returns` |
+| **5.** Indirect, Corporate and International Tax, and the Calendar of Duties | Sales Tax, VAT and GST | `ch11_indirect_tax` |
+|  | Corporate and International Tax | `ch12_corporate_international` |
+|  | The Calendar, Notices, Audits and Professional Duty | `ch13_calendar_notices` |
+| **6.** The Authority Corpus and Tax Documents | The Authority Corpus | `ch14_authority_corpus` |
+|  | Reading Tax Documents | `ch15_documents` |
+| **7.** Retrieval and the Tax Knowledge Graph | Retrieval over the Tax Code | `ch16_retrieval` |
+|  | A Tax Ontology and Knowledge Graph | `ch17_tax_graph` |
+| **8.** Rules as Code, Neuro-symbolic Reasoning and Context | Rules as Code | `ch18_rules_as_code` |
+|  | Neuro-symbolic Tax Reasoning | `ch19_neurosymbolic` |
+|  | Context Engineering for Tax Agents | `ch20_context` |
+| **9.** Agent Architectures, Tools, MCP and A2A | Agent Architectures for Tax Work | `ch21_architectures` |
+|  | Tools, MCP and A2A for Tax Systems | `ch22_tools_mcp_a2a` |
+| **10.** Intake and Bookkeeping Agents | The Intake and Readiness Agent | `ch23_intake` |
+|  | Bookkeeping and Reconciliation Agents | `ch24_bookkeeping_agents` |
+| **11.** Preparation and Review Agents | The Return-Preparation Agent | `ch25_preparer` |
+|  | The Review Agent | `ch26_reviewer` |
+| **12.** Indirect-Tax, Corporate and Transfer-Pricing Agents | Indirect-tax agents | `ch27_indirect_agents` |
+|  | Corporate, international and transfer-pricing agents | `ch28_corporate_agents` |
+| **13.** Research, Planning and Controversy Agents | Tax research and planning agents | `ch29_research_planning` |
+|  | Notices, audits and controversy agents | `ch30_controversy` |
+| **14.** Payroll, Household and Support Agents | Payroll and information-reporting agents | `ch31_payroll_agents` |
+|  | Agents for individuals and households | `ch32_household_agents` |
+|  | Agents inside tax-software support operations | `ch33_support_ops` |
+| **15.** Tax Hallucinations and Deterministic Arithmetic | The anatomy of tax hallucinations | `ch34_hallucination_taxonomy` |
+|  | Arithmetic, tables and determinism | `ch35_arithmetic` |
+| **16.** Citations, Verifiers and Schema Gates | Citations, grounding and verifiers | `ch36_citations_verifiers` |
+|  | Structured outputs and schema gates | `ch37_schema_gates` |
+| **17.** Evaluation from First Principles, and Gold Sets with CPAs | Evaluation from first principles for tax | `ch38_eval_foundations` |
+|  | Gold sets with CPAs | `ch39_gold_sets` |
+| **18.** Judges, Trajectories and Simulated Taxpayers | Judges for tax work, and their limits | `ch40_judges` |
+|  | Trajectories and simulated taxpayers | `ch41_trajectories` |
+| **19.** Statistics, Release Gates and the Season Pilot | Statistics, variance and release gates | `ch42_stats_gates` |
+|  | Online evaluation, shadow mode and the season pilot | `ch43_online_eval` |
+| **20.** Threat Models and Taxpayer PII | Threat-modelling a tax agent | `ch44_threat_model` |
+|  | PII and taxpayer data | `ch45_pii` |
+| **21.** Least Privilege, Prompt Injection and the Tool Supply Chain | Identity, least privilege and the money path | `ch46_least_privilege` |
+|  | Prompt injection through tax documents | `ch47_injection` |
+|  | MCP, supply chain and sandboxing | `ch48_mcp_supply_chain` |
+| **22.** Fraud, Detection and Incident Response | Fraud, identity theft and adversarial taxpayers | `ch49_fraud` |
+|  | Detection, incident response and breach notification | `ch50_incident_response` |
+| **23.** Circular 230 and the Security Rules | Circular 230 and the practitioner's duties | `ch51_circular230` |
+|  | The security rules | `ch52_security_rules` |
+| **24.** Privacy, AI Regulation and the Trust Pack | Privacy across jurisdictions | `ch53_privacy` |
+|  | AI regulation and the tax authorities | `ch54_ai_regulation` |
+|  | The trust pack | `ch55_trust_pack` |
+| **25.** Economics and Model Strategy | The economics of tax agents | `ch56_economics` |
+|  | Gateways, routing and small models | `ch57_model_strategy` |
+| **26.** Human Review, Seasonality and Observability | Human review that means something | `ch58_human_review` |
+|  | Seasonality, capacity and degradation | `ch59_seasonality` |
+|  | Observability, lineage and record retention | `ch60_observability` |
+| **27.** The Tax-AI Market and the People Who Run It | The tax-AI market, and whether to build, buy or configure | `ch61_build_buy` |
+|  | People, skills and change in tax practice | `ch62_people` |
+| **28.** Three Workshops, End to End: the Carters, Lakeview and Northbridge | The Carter household, end to end | `ch63_workshop_household` |
+|  | Lakeview Bakery, end to end | `ch64_workshop_small_business` |
+|  | Northbridge Components, end to end | `ch65_workshop_multinational` |
+| **29.** Patterns, Leadership and Where This Is Going | Patterns and anti-patterns | `ch66_patterns` |
+|  | Leading a tax-AI programme | `ch67_programme` |
+|  | Where this is going | `ch69_future` |
+| **App. J** | The tax-AI interview, from both sides | `ch68_interview` |
+
+Each folder has a README with its commands, and `sources/` where the
+section records what it checked and when (`sources/sources.txt`, with URLs and check
 dates). Short extracts of official texts that the code reads are included.
 Full downloaded documents (PDFs, web pages, spreadsheets) and third-party
 copyrighted reports are **not redistributed**; fetch them from the URLs in
 `sources.txt` if you want the originals.
 
-**Not included.** The book's manuscript (one test that reads it is skipped
-here), and the dense-retrieval embedding cache (`evals/embeddings/`, about
+Folder READMEs and code comments keep the folder's own number ("Chapter 35"
+in `ch35_arithmetic`); the table above gives the chapter it belongs to in the
+book.
+
+**Not included.** The book's manuscript, and the dense-retrieval embedding cache (`evals/embeddings/`, about
 46 MB), which `levy.retrieval.dense` rebuilds on first use with the local
 `BAAI/bge-small-en-v1.5` model.
 
 ## Continuous integration
 
-`docs/ci/evals.yml` is the GitHub Actions workflow from Chapter 42: pull
+`docs/ci/evals.yml` is the GitHub Actions workflow from Chapter 19 (folder `ch42_stats_gates`): pull
 requests replay the cache and run the tests and the desk gate. Copy it to
 `.github/workflows/` to enable it; its nightly live job is commented out
 until you add `XAI_API_KEY` as a repository secret.

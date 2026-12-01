@@ -1,4 +1,5 @@
-"""Chapter 68: the take-home, the question bank and the judge results."""
+"""Appendix J (folder ch68): the take-home, the question bank and the
+judge results."""
 import json
 from pathlib import Path
 
@@ -22,11 +23,10 @@ def test_h16_rejects_silent_pass_and_old_figures():
                                15)[0]
 
 
-@pytest.mark.skipif(not chapter_files(),
-                    reason="the book's manuscript is not in this repository")
-def test_bank_from_manuscript():
+def test_question_bank():
     b = bank()
-    assert len(b) >= 679 and all(r["strong"] and r["weak"] for r in b)
+    assert len(b) == 693 and all(r["strong"] and r["weak"] for r in b)
+    assert {r["new_chapter"] for r in b} >= set(range(1, 30))
 
     its = judge_exp.items()
     assert len(its) == 240
